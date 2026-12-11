@@ -1,0 +1,1842 @@
+{
+ "name": "29_wardrobe_bodies",
+ "notes": "0.4: clothes and shoes so every body has >= 6 per section, 3 seeds.",
+ "jobs": [
+  {
+   "id": "woman20__we_top_tee_stripe",
+   "mode": "edit",
+   "inputs": [
+    "art-src/template/models/woman20/haircap_v1.png"
+   ],
+   "seeds": [
+    1,
+    2,
+    3
+   ],
+   "kind": "clothes",
+   "base": "art-src/template/models/woman20/haircap_v1.png",
+   "region": [
+    0.1,
+    0.12,
+    0.9,
+    0.5
+   ],
+   "name": "Stripy Tee",
+   "tags": "western,everyday",
+   "bodies": [
+    "woman20"
+   ],
+   "negative": "photo, 3d render, black outlines, blurry, lowres, extra fingers, extra arm, text, watermark, bare midriff, crop top, cropped feet, cropped head",
+   "prompt": "Put a navy and white striped t-shirt with short sleeves, tucked in on this exact young woman. Modest and age-appropriate: no bare midriff, no bare shoulders. Change nothing else: keep her pose, arms, hands, body, face, hair cap, skin and the white background exactly the same. Same illustration style."
+  },
+  {
+   "id": "woman20__we_top_sweater_woman",
+   "mode": "edit",
+   "inputs": [
+    "art-src/template/models/woman20/haircap_v1.png"
+   ],
+   "seeds": [
+    1,
+    2,
+    3
+   ],
+   "kind": "clothes",
+   "base": "art-src/template/models/woman20/haircap_v1.png",
+   "region": [
+    0.1,
+    0.12,
+    0.9,
+    0.5
+   ],
+   "name": "Cosy Jumper",
+   "tags": "western,winter",
+   "bodies": [
+    "woman20"
+   ],
+   "negative": "photo, 3d render, black outlines, blurry, lowres, extra fingers, extra arm, text, watermark, bare midriff, crop top, cropped feet, cropped head",
+   "prompt": "Put a dusty pink knitted jumper with long sleeves, to the hips on this exact young woman. Modest and age-appropriate: no bare midriff, no bare shoulders. Change nothing else: keep her pose, arms, hands, body, face, hair cap, skin and the white background exactly the same. Same illustration style."
+  },
+  {
+   "id": "woman20__we_top_shirt_denim_w",
+   "mode": "edit",
+   "inputs": [
+    "art-src/template/models/woman20/haircap_v1.png"
+   ],
+   "seeds": [
+    1,
+    2,
+    3
+   ],
+   "kind": "clothes",
+   "base": "art-src/template/models/woman20/haircap_v1.png",
+   "region": [
+    0.1,
+    0.12,
+    0.9,
+    0.5
+   ],
+   "name": "Denim Shirt",
+   "tags": "western,everyday",
+   "bodies": [
+    "woman20"
+   ],
+   "negative": "photo, 3d render, black outlines, blurry, lowres, extra fingers, extra arm, text, watermark, bare midriff, crop top, cropped feet, cropped head",
+   "prompt": "Put a light denim shirt buttoned up, long sleeves rolled to the elbow, to the hips on this exact young woman. Modest and age-appropriate: no bare midriff, no bare shoulders. Change nothing else: keep her pose, arms, hands, body, face, hair cap, skin and the white background exactly the same. Same illustration style."
+  },
+  {
+   "id": "woman20__in_top_kurti_short",
+   "mode": "edit",
+   "inputs": [
+    "art-src/template/models/woman20/haircap_v1.png"
+   ],
+   "seeds": [
+    1,
+    2,
+    3
+   ],
+   "kind": "clothes",
+   "base": "art-src/template/models/woman20/haircap_v1.png",
+   "region": [
+    0.1,
+    0.12,
+    0.9,
+    0.5
+   ],
+   "name": "Short Kurti",
+   "tags": "indian,everyday",
+   "bodies": [
+    "woman20"
+   ],
+   "negative": "photo, 3d render, black outlines, blurry, lowres, extra fingers, extra arm, text, watermark, bare midriff, crop top, cropped feet, cropped head",
+   "prompt": "Put a short mustard cotton kurti with a white print and three-quarter sleeves, to mid-thigh on this exact young woman. Modest and age-appropriate: no bare midriff, no bare shoulders. Change nothing else: keep her pose, arms, hands, body, face, hair cap, skin and the white background exactly the same. Same illustration style."
+  },
+  {
+   "id": "woman20__we_top_cardigan_woman",
+   "mode": "edit",
+   "inputs": [
+    "art-src/template/models/woman20/haircap_v1.png"
+   ],
+   "seeds": [
+    1,
+    2,
+    3
+   ],
+   "kind": "clothes",
+   "base": "art-src/template/models/woman20/haircap_v1.png",
+   "region": [
+    0.1,
+    0.12,
+    0.9,
+    0.5
+   ],
+   "name": "Cardigan",
+   "tags": "western,smart",
+   "bodies": [
+    "woman20"
+   ],
+   "negative": "photo, 3d render, black outlines, blurry, lowres, extra fingers, extra arm, text, watermark, bare midriff, crop top, cropped feet, cropped head",
+   "prompt": "Put a cream cardigan buttoned over a white top, long sleeves, to the hips on this exact young woman. Modest and age-appropriate: no bare midriff, no bare shoulders. Change nothing else: keep her pose, arms, hands, body, face, hair cap, skin and the white background exactly the same. Same illustration style."
+  },
+  {
+   "id": "woman20__we_top_hoodie_woman",
+   "mode": "edit",
+   "inputs": [
+    "art-src/template/models/woman20/haircap_v1.png"
+   ],
+   "seeds": [
+    1,
+    2,
+    3
+   ],
+   "kind": "clothes",
+   "base": "art-src/template/models/woman20/haircap_v1.png",
+   "region": [
+    0.1,
+    0.12,
+    0.9,
+    0.5
+   ],
+   "name": "Hoodie",
+   "tags": "western,sporty",
+   "bodies": [
+    "woman20"
+   ],
+   "negative": "photo, 3d render, black outlines, blurry, lowres, extra fingers, extra arm, text, watermark, bare midriff, crop top, cropped feet, cropped head",
+   "prompt": "Put a lavender hoodie with long sleeves, hood down, to the hips on this exact young woman. Modest and age-appropriate: no bare midriff, no bare shoulders. Change nothing else: keep her pose, arms, hands, body, face, hair cap, skin and the white background exactly the same. Same illustration style."
+  },
+  {
+   "id": "woman20__we_bottom_skirt_midi_w",
+   "mode": "edit",
+   "inputs": [
+    "art-src/template/models/woman20/haircap_v1.png"
+   ],
+   "seeds": [
+    1,
+    2,
+    3
+   ],
+   "kind": "clothes",
+   "base": "art-src/template/models/woman20/haircap_v1.png",
+   "region": [
+    0.1,
+    0.4,
+    0.9,
+    0.95
+   ],
+   "name": "Midi Skirt",
+   "tags": "western,everyday",
+   "bodies": [
+    "woman20"
+   ],
+   "negative": "photo, 3d render, black outlines, blurry, lowres, extra fingers, extra arm, text, watermark, bare midriff, crop top, cropped feet, cropped head",
+   "prompt": "Put a flowing sage-green midi skirt to mid-calf on this exact young woman. Modest and age-appropriate: no bare midriff, no bare shoulders. Change nothing else: keep her pose, arms, hands, body, face, hair cap, skin and the white background exactly the same. Same illustration style."
+  },
+  {
+   "id": "woman20__we_bottom_trousers_wide",
+   "mode": "edit",
+   "inputs": [
+    "art-src/template/models/woman20/haircap_v1.png"
+   ],
+   "seeds": [
+    1,
+    2,
+    3
+   ],
+   "kind": "clothes",
+   "base": "art-src/template/models/woman20/haircap_v1.png",
+   "region": [
+    0.1,
+    0.4,
+    0.9,
+    0.95
+   ],
+   "name": "Wide Trousers",
+   "tags": "western,smart",
+   "bodies": [
+    "woman20"
+   ],
+   "negative": "photo, 3d render, black outlines, blurry, lowres, extra fingers, extra arm, text, watermark, bare midriff, crop top, cropped feet, cropped head",
+   "prompt": "Put full-length wide beige trousers on this exact young woman. Modest and age-appropriate: no bare midriff, no bare shoulders. Change nothing else: keep her pose, arms, hands, body, face, hair cap, skin and the white background exactly the same. Same illustration style."
+  },
+  {
+   "id": "woman20__in_bottom_palazzo_w",
+   "mode": "edit",
+   "inputs": [
+    "art-src/template/models/woman20/haircap_v1.png"
+   ],
+   "seeds": [
+    1,
+    2,
+    3
+   ],
+   "kind": "clothes",
+   "base": "art-src/template/models/woman20/haircap_v1.png",
+   "region": [
+    0.1,
+    0.4,
+    0.9,
+    0.95
+   ],
+   "name": "Palazzo",
+   "tags": "indian,everyday",
+   "bodies": [
+    "woman20"
+   ],
+   "negative": "photo, 3d render, black outlines, blurry, lowres, extra fingers, extra arm, text, watermark, bare midriff, crop top, cropped feet, cropped head",
+   "prompt": "Put wide white palazzo trousers to the ankles on this exact young woman. Modest and age-appropriate: no bare midriff, no bare shoulders. Change nothing else: keep her pose, arms, hands, body, face, hair cap, skin and the white background exactly the same. Same illustration style."
+  },
+  {
+   "id": "woman20__we_bottom_joggers_w",
+   "mode": "edit",
+   "inputs": [
+    "art-src/template/models/woman20/haircap_v1.png"
+   ],
+   "seeds": [
+    1,
+    2,
+    3
+   ],
+   "kind": "clothes",
+   "base": "art-src/template/models/woman20/haircap_v1.png",
+   "region": [
+    0.1,
+    0.4,
+    0.9,
+    0.95
+   ],
+   "name": "Joggers",
+   "tags": "western,sporty",
+   "bodies": [
+    "woman20"
+   ],
+   "negative": "photo, 3d render, black outlines, blurry, lowres, extra fingers, extra arm, text, watermark, bare midriff, crop top, cropped feet, cropped head",
+   "prompt": "Put full-length grey joggers on this exact young woman. Modest and age-appropriate: no bare midriff, no bare shoulders. Change nothing else: keep her pose, arms, hands, body, face, hair cap, skin and the white background exactly the same. Same illustration style."
+  },
+  {
+   "id": "woman20__we_bottom_skirt_denim_w",
+   "mode": "edit",
+   "inputs": [
+    "art-src/template/models/woman20/haircap_v1.png"
+   ],
+   "seeds": [
+    1,
+    2,
+    3
+   ],
+   "kind": "clothes",
+   "base": "art-src/template/models/woman20/haircap_v1.png",
+   "region": [
+    0.1,
+    0.4,
+    0.9,
+    0.95
+   ],
+   "name": "Denim Skirt",
+   "tags": "western,everyday",
+   "bodies": [
+    "woman20"
+   ],
+   "negative": "photo, 3d render, black outlines, blurry, lowres, extra fingers, extra arm, text, watermark, bare midriff, crop top, cropped feet, cropped head",
+   "prompt": "Put a denim A-line skirt to below the knees on this exact young woman. Modest and age-appropriate: no bare midriff, no bare shoulders. Change nothing else: keep her pose, arms, hands, body, face, hair cap, skin and the white background exactly the same. Same illustration style."
+  },
+  {
+   "id": "woman20__in_dress_saree_blue",
+   "mode": "edit",
+   "inputs": [
+    "art-src/template/models/woman20/haircap_v1.png"
+   ],
+   "seeds": [
+    1,
+    2,
+    3
+   ],
+   "kind": "clothes",
+   "base": "art-src/template/models/woman20/haircap_v1.png",
+   "region": [
+    0.05,
+    0.12,
+    0.95,
+    0.97
+   ],
+   "name": "Saree",
+   "tags": "indian,cultural,festive",
+   "bodies": [
+    "woman20"
+   ],
+   "negative": "photo, 3d render, black outlines, blurry, lowres, extra fingers, extra arm, text, watermark, bare midriff, crop top, cropped feet, cropped head",
+   "prompt": "Put a royal blue silk saree with a gold border, draped neatly with the pallu over the left shoulder, and a matching elbow-sleeved blouse; the midriff fully covered by the drape on this exact young woman. Modest and age-appropriate: no bare midriff, no bare shoulders. Change nothing else: keep her pose, arms, hands, body, face, hair cap, skin and the white background exactly the same. Same illustration style."
+  },
+  {
+   "id": "woman20__in_dress_anarkali_w",
+   "mode": "edit",
+   "inputs": [
+    "art-src/template/models/woman20/haircap_v1.png"
+   ],
+   "seeds": [
+    1,
+    2,
+    3
+   ],
+   "kind": "clothes",
+   "base": "art-src/template/models/woman20/haircap_v1.png",
+   "region": [
+    0.05,
+    0.12,
+    0.95,
+    0.97
+   ],
+   "name": "Anarkali",
+   "tags": "indian,festive",
+   "bodies": [
+    "woman20"
+   ],
+   "negative": "photo, 3d render, black outlines, blurry, lowres, extra fingers, extra arm, text, watermark, bare midriff, crop top, cropped feet, cropped head",
+   "prompt": "Put a long peach anarkali suit with gold embroidery and full sleeves, to the ankles, with a light dupatta on this exact young woman. Modest and age-appropriate: no bare midriff, no bare shoulders. Change nothing else: keep her pose, arms, hands, body, face, hair cap, skin and the white background exactly the same. Same illustration style."
+  },
+  {
+   "id": "woman20__jp_dress_kimono_w",
+   "mode": "edit",
+   "inputs": [
+    "art-src/template/models/woman20/haircap_v1.png"
+   ],
+   "seeds": [
+    1,
+    2,
+    3
+   ],
+   "kind": "clothes",
+   "base": "art-src/template/models/woman20/haircap_v1.png",
+   "region": [
+    0.05,
+    0.12,
+    0.95,
+    0.97
+   ],
+   "name": "Kimono",
+   "tags": "japanese,cultural",
+   "bodies": [
+    "woman20"
+   ],
+   "negative": "photo, 3d render, black outlines, blurry, lowres, extra fingers, extra arm, text, watermark, bare midriff, crop top, cropped feet, cropped head",
+   "prompt": "Put a lilac kimono with white cranes, wrapped left side over right, with a deep red obi sash, to the ankles on this exact young woman. Modest and age-appropriate: no bare midriff, no bare shoulders. Change nothing else: keep her pose, arms, hands, body, face, hair cap, skin and the white background exactly the same. Same illustration style."
+  },
+  {
+   "id": "woman20__we_dress_shirtdress",
+   "mode": "edit",
+   "inputs": [
+    "art-src/template/models/woman20/haircap_v1.png"
+   ],
+   "seeds": [
+    1,
+    2,
+    3
+   ],
+   "kind": "clothes",
+   "base": "art-src/template/models/woman20/haircap_v1.png",
+   "region": [
+    0.05,
+    0.12,
+    0.95,
+    0.97
+   ],
+   "name": "Shirt Dress",
+   "tags": "western,smart",
+   "bodies": [
+    "woman20"
+   ],
+   "negative": "photo, 3d render, black outlines, blurry, lowres, extra fingers, extra arm, text, watermark, bare midriff, crop top, cropped feet, cropped head",
+   "prompt": "Put a modest light blue shirt dress with elbow sleeves and a belt, to mid-calf on this exact young woman. Modest and age-appropriate: no bare midriff, no bare shoulders. Change nothing else: keep her pose, arms, hands, body, face, hair cap, skin and the white background exactly the same. Same illustration style."
+  },
+  {
+   "id": "woman20__we_shoes_sneakers_w",
+   "mode": "edit",
+   "inputs": [
+    "art-src/template/models/woman20/haircap_v1.png"
+   ],
+   "seeds": [
+    1,
+    2,
+    3
+   ],
+   "kind": "clothes",
+   "base": "art-src/template/models/woman20/haircap_v1.png",
+   "region": [
+    0.15,
+    0.88,
+    0.85,
+    1.0
+   ],
+   "name": "White Sneakers",
+   "tags": "western,sporty",
+   "bodies": [
+    "woman20"
+   ],
+   "negative": "photo, 3d render, black outlines, blurry, lowres, extra fingers, extra arm, text, watermark, bare midriff, crop top, cropped feet, cropped head",
+   "prompt": "Put white sneakers on this exact young woman. Flat soles. Modest and age-appropriate: no bare midriff, no bare shoulders. Change nothing else: keep her pose, arms, hands, body, face, hair cap, skin and the white background exactly the same. Same illustration style."
+  },
+  {
+   "id": "woman20__we_shoes_boots_w",
+   "mode": "edit",
+   "inputs": [
+    "art-src/template/models/woman20/haircap_v1.png"
+   ],
+   "seeds": [
+    1,
+    2,
+    3
+   ],
+   "kind": "clothes",
+   "base": "art-src/template/models/woman20/haircap_v1.png",
+   "region": [
+    0.15,
+    0.88,
+    0.85,
+    1.0
+   ],
+   "name": "Ankle Boots",
+   "tags": "western,winter",
+   "bodies": [
+    "woman20"
+   ],
+   "negative": "photo, 3d render, black outlines, blurry, lowres, extra fingers, extra arm, text, watermark, bare midriff, crop top, cropped feet, cropped head",
+   "prompt": "Put brown flat ankle boots on this exact young woman. Flat soles. Modest and age-appropriate: no bare midriff, no bare shoulders. Change nothing else: keep her pose, arms, hands, body, face, hair cap, skin and the white background exactly the same. Same illustration style."
+  },
+  {
+   "id": "woman20__we_shoes_sandals_w",
+   "mode": "edit",
+   "inputs": [
+    "art-src/template/models/woman20/haircap_v1.png"
+   ],
+   "seeds": [
+    1,
+    2,
+    3
+   ],
+   "kind": "clothes",
+   "base": "art-src/template/models/woman20/haircap_v1.png",
+   "region": [
+    0.15,
+    0.88,
+    0.85,
+    1.0
+   ],
+   "name": "Sandals",
+   "tags": "western,summer",
+   "bodies": [
+    "woman20"
+   ],
+   "negative": "photo, 3d render, black outlines, blurry, lowres, extra fingers, extra arm, text, watermark, bare midriff, crop top, cropped feet, cropped head",
+   "prompt": "Put tan flat strappy sandals on this exact young woman. Flat soles. Modest and age-appropriate: no bare midriff, no bare shoulders. Change nothing else: keep her pose, arms, hands, body, face, hair cap, skin and the white background exactly the same. Same illustration style."
+  },
+  {
+   "id": "woman20__in_shoes_kolhapuri_w",
+   "mode": "edit",
+   "inputs": [
+    "art-src/template/models/woman20/haircap_v1.png"
+   ],
+   "seeds": [
+    1,
+    2,
+    3
+   ],
+   "kind": "clothes",
+   "base": "art-src/template/models/woman20/haircap_v1.png",
+   "region": [
+    0.15,
+    0.88,
+    0.85,
+    1.0
+   ],
+   "name": "Kolhapuris",
+   "tags": "indian,everyday",
+   "bodies": [
+    "woman20"
+   ],
+   "negative": "photo, 3d render, black outlines, blurry, lowres, extra fingers, extra arm, text, watermark, bare midriff, crop top, cropped feet, cropped head",
+   "prompt": "Put brown Kolhapuri leather sandals on this exact young woman. Flat soles. Modest and age-appropriate: no bare midriff, no bare shoulders. Change nothing else: keep her pose, arms, hands, body, face, hair cap, skin and the white background exactly the same. Same illustration style."
+  },
+  {
+   "id": "dad__we_top_tee_dad",
+   "mode": "edit",
+   "inputs": [
+    "art-src/template/models/dad/haircap_v1.png"
+   ],
+   "seeds": [
+    1,
+    2,
+    3
+   ],
+   "kind": "clothes",
+   "base": "art-src/template/models/dad/haircap_v1.png",
+   "region": [
+    0.1,
+    0.12,
+    0.9,
+    0.5
+   ],
+   "name": "Plain Tee",
+   "tags": "western,everyday",
+   "bodies": [
+    "dad"
+   ],
+   "negative": "photo, 3d render, black outlines, blurry, lowres, extra fingers, extra arm, text, watermark, bare midriff, crop top, cropped feet, cropped head",
+   "prompt": "Put a plain navy t-shirt on this exact man. Modest and age-appropriate: no bare midriff, no bare shoulders. Change nothing else: keep his pose, arms, hands, body, face, hair cap, skin and the white background exactly the same. Same illustration style."
+  },
+  {
+   "id": "dad__we_top_hoodie_dad",
+   "mode": "edit",
+   "inputs": [
+    "art-src/template/models/dad/haircap_v1.png"
+   ],
+   "seeds": [
+    1,
+    2,
+    3
+   ],
+   "kind": "clothes",
+   "base": "art-src/template/models/dad/haircap_v1.png",
+   "region": [
+    0.1,
+    0.12,
+    0.9,
+    0.5
+   ],
+   "name": "Hoodie",
+   "tags": "western,sporty",
+   "bodies": [
+    "dad"
+   ],
+   "negative": "photo, 3d render, black outlines, blurry, lowres, extra fingers, extra arm, text, watermark, bare midriff, crop top, cropped feet, cropped head",
+   "prompt": "Put a grey hoodie with long sleeves, hood down on this exact man. Modest and age-appropriate: no bare midriff, no bare shoulders. Change nothing else: keep his pose, arms, hands, body, face, hair cap, skin and the white background exactly the same. Same illustration style."
+  },
+  {
+   "id": "dad__we_top_shirt_white",
+   "mode": "edit",
+   "inputs": [
+    "art-src/template/models/dad/haircap_v1.png"
+   ],
+   "seeds": [
+    1,
+    2,
+    3
+   ],
+   "kind": "clothes",
+   "base": "art-src/template/models/dad/haircap_v1.png",
+   "region": [
+    0.1,
+    0.12,
+    0.9,
+    0.5
+   ],
+   "name": "White Shirt",
+   "tags": "western,smart",
+   "bodies": [
+    "dad"
+   ],
+   "negative": "photo, 3d render, black outlines, blurry, lowres, extra fingers, extra arm, text, watermark, bare midriff, crop top, cropped feet, cropped head",
+   "prompt": "Put a white long-sleeved shirt, buttoned, tucked in on this exact man. Modest and age-appropriate: no bare midriff, no bare shoulders. Change nothing else: keep his pose, arms, hands, body, face, hair cap, skin and the white background exactly the same. Same illustration style."
+  },
+  {
+   "id": "dad__we_bottom_shorts_dad",
+   "mode": "edit",
+   "inputs": [
+    "art-src/template/models/dad/haircap_v1.png"
+   ],
+   "seeds": [
+    1,
+    2,
+    3
+   ],
+   "kind": "clothes",
+   "base": "art-src/template/models/dad/haircap_v1.png",
+   "region": [
+    0.1,
+    0.4,
+    0.9,
+    0.95
+   ],
+   "name": "Shorts",
+   "tags": "western,summer",
+   "bodies": [
+    "dad"
+   ],
+   "negative": "photo, 3d render, black outlines, blurry, lowres, extra fingers, extra arm, text, watermark, bare midriff, crop top, cropped feet, cropped head",
+   "prompt": "Put knee-length khaki shorts on this exact man. Modest and age-appropriate: no bare midriff, no bare shoulders. Change nothing else: keep his pose, arms, hands, body, face, hair cap, skin and the white background exactly the same. Same illustration style."
+  },
+  {
+   "id": "dad__we_bottom_joggers_dad",
+   "mode": "edit",
+   "inputs": [
+    "art-src/template/models/dad/haircap_v1.png"
+   ],
+   "seeds": [
+    1,
+    2,
+    3
+   ],
+   "kind": "clothes",
+   "base": "art-src/template/models/dad/haircap_v1.png",
+   "region": [
+    0.1,
+    0.4,
+    0.9,
+    0.95
+   ],
+   "name": "Joggers",
+   "tags": "western,sporty",
+   "bodies": [
+    "dad"
+   ],
+   "negative": "photo, 3d render, black outlines, blurry, lowres, extra fingers, extra arm, text, watermark, bare midriff, crop top, cropped feet, cropped head",
+   "prompt": "Put full-length black joggers on this exact man. Modest and age-appropriate: no bare midriff, no bare shoulders. Change nothing else: keep his pose, arms, hands, body, face, hair cap, skin and the white background exactly the same. Same illustration style."
+  },
+  {
+   "id": "dad__we_bottom_trousers_grey",
+   "mode": "edit",
+   "inputs": [
+    "art-src/template/models/dad/haircap_v1.png"
+   ],
+   "seeds": [
+    1,
+    2,
+    3
+   ],
+   "kind": "clothes",
+   "base": "art-src/template/models/dad/haircap_v1.png",
+   "region": [
+    0.1,
+    0.4,
+    0.9,
+    0.95
+   ],
+   "name": "Smart Trousers",
+   "tags": "western,smart",
+   "bodies": [
+    "dad"
+   ],
+   "negative": "photo, 3d render, black outlines, blurry, lowres, extra fingers, extra arm, text, watermark, bare midriff, crop top, cropped feet, cropped head",
+   "prompt": "Put full-length grey trousers on this exact man. Modest and age-appropriate: no bare midriff, no bare shoulders. Change nothing else: keep his pose, arms, hands, body, face, hair cap, skin and the white background exactly the same. Same illustration style."
+  },
+  {
+   "id": "dad__in_bottom_pajama_dad",
+   "mode": "edit",
+   "inputs": [
+    "art-src/template/models/dad/haircap_v1.png"
+   ],
+   "seeds": [
+    1,
+    2,
+    3
+   ],
+   "kind": "clothes",
+   "base": "art-src/template/models/dad/haircap_v1.png",
+   "region": [
+    0.1,
+    0.4,
+    0.9,
+    0.95
+   ],
+   "name": "Pajama",
+   "tags": "indian,everyday",
+   "bodies": [
+    "dad"
+   ],
+   "negative": "photo, 3d render, black outlines, blurry, lowres, extra fingers, extra arm, text, watermark, bare midriff, crop top, cropped feet, cropped head",
+   "prompt": "Put loose white cotton pajama trousers to the ankles on this exact man. Modest and age-appropriate: no bare midriff, no bare shoulders. Change nothing else: keep his pose, arms, hands, body, face, hair cap, skin and the white background exactly the same. Same illustration style."
+  },
+  {
+   "id": "dad__in_dress_sherwani_dad",
+   "mode": "edit",
+   "inputs": [
+    "art-src/template/models/dad/haircap_v1.png"
+   ],
+   "seeds": [
+    1,
+    2,
+    3
+   ],
+   "kind": "clothes",
+   "base": "art-src/template/models/dad/haircap_v1.png",
+   "region": [
+    0.05,
+    0.12,
+    0.95,
+    0.97
+   ],
+   "name": "Sherwani",
+   "tags": "indian,festive",
+   "bodies": [
+    "dad"
+   ],
+   "negative": "photo, 3d render, black outlines, blurry, lowres, extra fingers, extra arm, text, watermark, bare midriff, crop top, cropped feet, cropped head",
+   "prompt": "Put a cream and gold sherwani to the knees with churidar trousers on this exact man. Modest and age-appropriate: no bare midriff, no bare shoulders. Change nothing else: keep his pose, arms, hands, body, face, hair cap, skin and the white background exactly the same. Same illustration style."
+  },
+  {
+   "id": "dad__jp_dress_yukata_dad",
+   "mode": "edit",
+   "inputs": [
+    "art-src/template/models/dad/haircap_v1.png"
+   ],
+   "seeds": [
+    1,
+    2,
+    3
+   ],
+   "kind": "clothes",
+   "base": "art-src/template/models/dad/haircap_v1.png",
+   "region": [
+    0.05,
+    0.12,
+    0.95,
+    0.97
+   ],
+   "name": "Yukata",
+   "tags": "japanese,summer",
+   "bodies": [
+    "dad"
+   ],
+   "negative": "photo, 3d render, black outlines, blurry, lowres, extra fingers, extra arm, text, watermark, bare midriff, crop top, cropped feet, cropped head",
+   "prompt": "Put a navy yukata with a thin white stripe, wrapped left side over right, with a grey obi belt on this exact man. Modest and age-appropriate: no bare midriff, no bare shoulders. Change nothing else: keep his pose, arms, hands, body, face, hair cap, skin and the white background exactly the same. Same illustration style."
+  },
+  {
+   "id": "dad__we_dress_tracksuit_dad",
+   "mode": "edit",
+   "inputs": [
+    "art-src/template/models/dad/haircap_v1.png"
+   ],
+   "seeds": [
+    1,
+    2,
+    3
+   ],
+   "kind": "clothes",
+   "base": "art-src/template/models/dad/haircap_v1.png",
+   "region": [
+    0.05,
+    0.12,
+    0.95,
+    0.97
+   ],
+   "name": "Tracksuit",
+   "tags": "western,sporty",
+   "bodies": [
+    "dad"
+   ],
+   "negative": "photo, 3d render, black outlines, blurry, lowres, extra fingers, extra arm, text, watermark, bare midriff, crop top, cropped feet, cropped head",
+   "prompt": "Put a matching blue tracksuit jacket zipped up and trousers on this exact man. Modest and age-appropriate: no bare midriff, no bare shoulders. Change nothing else: keep his pose, arms, hands, body, face, hair cap, skin and the white background exactly the same. Same illustration style."
+  },
+  {
+   "id": "dad__we_dress_raincoat_dad",
+   "mode": "edit",
+   "inputs": [
+    "art-src/template/models/dad/haircap_v1.png"
+   ],
+   "seeds": [
+    1,
+    2,
+    3
+   ],
+   "kind": "clothes",
+   "base": "art-src/template/models/dad/haircap_v1.png",
+   "region": [
+    0.05,
+    0.12,
+    0.95,
+    0.97
+   ],
+   "name": "Raincoat",
+   "tags": "western,rain",
+   "bodies": [
+    "dad"
+   ],
+   "negative": "photo, 3d render, black outlines, blurry, lowres, extra fingers, extra arm, text, watermark, bare midriff, crop top, cropped feet, cropped head",
+   "prompt": "Put a yellow raincoat to the knees over jeans on this exact man. Modest and age-appropriate: no bare midriff, no bare shoulders. Change nothing else: keep his pose, arms, hands, body, face, hair cap, skin and the white background exactly the same. Same illustration style."
+  },
+  {
+   "id": "dad__we_shoes_boots_dad",
+   "mode": "edit",
+   "inputs": [
+    "art-src/template/models/dad/haircap_v1.png"
+   ],
+   "seeds": [
+    1,
+    2,
+    3
+   ],
+   "kind": "clothes",
+   "base": "art-src/template/models/dad/haircap_v1.png",
+   "region": [
+    0.15,
+    0.88,
+    0.85,
+    1.0
+   ],
+   "name": "Boots",
+   "tags": "western,winter",
+   "bodies": [
+    "dad"
+   ],
+   "negative": "photo, 3d render, black outlines, blurry, lowres, extra fingers, extra arm, text, watermark, bare midriff, crop top, cropped feet, cropped head",
+   "prompt": "Put brown lace-up boots on this exact man. Flat soles. Modest and age-appropriate: no bare midriff, no bare shoulders. Change nothing else: keep his pose, arms, hands, body, face, hair cap, skin and the white background exactly the same. Same illustration style."
+  },
+  {
+   "id": "dad__we_shoes_sandals_dad",
+   "mode": "edit",
+   "inputs": [
+    "art-src/template/models/dad/haircap_v1.png"
+   ],
+   "seeds": [
+    1,
+    2,
+    3
+   ],
+   "kind": "clothes",
+   "base": "art-src/template/models/dad/haircap_v1.png",
+   "region": [
+    0.15,
+    0.88,
+    0.85,
+    1.0
+   ],
+   "name": "Sandals",
+   "tags": "western,summer",
+   "bodies": [
+    "dad"
+   ],
+   "negative": "photo, 3d render, black outlines, blurry, lowres, extra fingers, extra arm, text, watermark, bare midriff, crop top, cropped feet, cropped head",
+   "prompt": "Put brown leather sandals on this exact man. Flat soles. Modest and age-appropriate: no bare midriff, no bare shoulders. Change nothing else: keep his pose, arms, hands, body, face, hair cap, skin and the white background exactly the same. Same illustration style."
+  },
+  {
+   "id": "dad__in_shoes_mojari_dad",
+   "mode": "edit",
+   "inputs": [
+    "art-src/template/models/dad/haircap_v1.png"
+   ],
+   "seeds": [
+    1,
+    2,
+    3
+   ],
+   "kind": "clothes",
+   "base": "art-src/template/models/dad/haircap_v1.png",
+   "region": [
+    0.15,
+    0.88,
+    0.85,
+    1.0
+   ],
+   "name": "Mojaris",
+   "tags": "indian,festive",
+   "bodies": [
+    "dad"
+   ],
+   "negative": "photo, 3d render, black outlines, blurry, lowres, extra fingers, extra arm, text, watermark, bare midriff, crop top, cropped feet, cropped head",
+   "prompt": "Put gold embroidered mojari shoes on this exact man. Flat soles. Modest and age-appropriate: no bare midriff, no bare shoulders. Change nothing else: keep his pose, arms, hands, body, face, hair cap, skin and the white background exactly the same. Same illustration style."
+  },
+  {
+   "id": "dad__we_shoes_oxford_dad",
+   "mode": "edit",
+   "inputs": [
+    "art-src/template/models/dad/haircap_v1.png"
+   ],
+   "seeds": [
+    1,
+    2,
+    3
+   ],
+   "kind": "clothes",
+   "base": "art-src/template/models/dad/haircap_v1.png",
+   "region": [
+    0.15,
+    0.88,
+    0.85,
+    1.0
+   ],
+   "name": "Smart Shoes",
+   "tags": "western,smart",
+   "bodies": [
+    "dad"
+   ],
+   "negative": "photo, 3d render, black outlines, blurry, lowres, extra fingers, extra arm, text, watermark, bare midriff, crop top, cropped feet, cropped head",
+   "prompt": "Put black polished lace-up shoes on this exact man. Flat soles. Modest and age-appropriate: no bare midriff, no bare shoulders. Change nothing else: keep his pose, arms, hands, body, face, hair cap, skin and the white background exactly the same. Same illustration style."
+  },
+  {
+   "id": "boy7__we_top_shirt_check_boy",
+   "mode": "edit",
+   "inputs": [
+    "art-src/template/models/boy7/haircap_v1.png"
+   ],
+   "seeds": [
+    1,
+    2,
+    3
+   ],
+   "kind": "clothes",
+   "base": "art-src/template/models/boy7/haircap_v1.png",
+   "region": [
+    0.1,
+    0.17,
+    0.9,
+    0.52
+   ],
+   "name": "Check Shirt",
+   "tags": "western,everyday",
+   "bodies": [
+    "boy7"
+   ],
+   "negative": "photo, 3d render, black outlines, blurry, lowres, extra fingers, extra arm, text, watermark, bare midriff, crop top, cropped feet, cropped head",
+   "prompt": "Put a red and blue checked shirt with short sleeves, buttoned on this exact boy. Modest and age-appropriate: no bare midriff, no bare shoulders. Change nothing else: keep his pose, arms, hands, body, face, hair cap, skin and the white background exactly the same. Same illustration style."
+  },
+  {
+   "id": "boy7__we_top_polo_boy",
+   "mode": "edit",
+   "inputs": [
+    "art-src/template/models/boy7/haircap_v1.png"
+   ],
+   "seeds": [
+    1,
+    2,
+    3
+   ],
+   "kind": "clothes",
+   "base": "art-src/template/models/boy7/haircap_v1.png",
+   "region": [
+    0.1,
+    0.17,
+    0.9,
+    0.52
+   ],
+   "name": "Polo Shirt",
+   "tags": "western,sporty",
+   "bodies": [
+    "boy7"
+   ],
+   "negative": "photo, 3d render, black outlines, blurry, lowres, extra fingers, extra arm, text, watermark, bare midriff, crop top, cropped feet, cropped head",
+   "prompt": "Put a yellow polo shirt on this exact boy. Modest and age-appropriate: no bare midriff, no bare shoulders. Change nothing else: keep his pose, arms, hands, body, face, hair cap, skin and the white background exactly the same. Same illustration style."
+  },
+  {
+   "id": "boy7__we_top_sweater_boy",
+   "mode": "edit",
+   "inputs": [
+    "art-src/template/models/boy7/haircap_v1.png"
+   ],
+   "seeds": [
+    1,
+    2,
+    3
+   ],
+   "kind": "clothes",
+   "base": "art-src/template/models/boy7/haircap_v1.png",
+   "region": [
+    0.1,
+    0.17,
+    0.9,
+    0.52
+   ],
+   "name": "Stripy Jumper",
+   "tags": "western,winter",
+   "bodies": [
+    "boy7"
+   ],
+   "negative": "photo, 3d render, black outlines, blurry, lowres, extra fingers, extra arm, text, watermark, bare midriff, crop top, cropped feet, cropped head",
+   "prompt": "Put a blue and white striped jumper with long sleeves on this exact boy. Modest and age-appropriate: no bare midriff, no bare shoulders. Change nothing else: keep his pose, arms, hands, body, face, hair cap, skin and the white background exactly the same. Same illustration style."
+  },
+  {
+   "id": "boy7__we_top_tee_rocket",
+   "mode": "edit",
+   "inputs": [
+    "art-src/template/models/boy7/haircap_v1.png"
+   ],
+   "seeds": [
+    1,
+    2,
+    3
+   ],
+   "kind": "clothes",
+   "base": "art-src/template/models/boy7/haircap_v1.png",
+   "region": [
+    0.1,
+    0.17,
+    0.9,
+    0.52
+   ],
+   "name": "Rocket Tee",
+   "tags": "western,everyday",
+   "bodies": [
+    "boy7"
+   ],
+   "negative": "photo, 3d render, black outlines, blurry, lowres, extra fingers, extra arm, text, watermark, bare midriff, crop top, cropped feet, cropped head",
+   "prompt": "Put an orange t-shirt with a rocket print on this exact boy. Modest and age-appropriate: no bare midriff, no bare shoulders. Change nothing else: keep his pose, arms, hands, body, face, hair cap, skin and the white background exactly the same. Same illustration style."
+  },
+  {
+   "id": "boy7__we_bottom_joggers_grey",
+   "mode": "edit",
+   "inputs": [
+    "art-src/template/models/boy7/haircap_v1.png"
+   ],
+   "seeds": [
+    1,
+    2,
+    3
+   ],
+   "kind": "clothes",
+   "base": "art-src/template/models/boy7/haircap_v1.png",
+   "region": [
+    0.1,
+    0.38,
+    0.9,
+    0.95
+   ],
+   "name": "Joggers",
+   "tags": "western,sporty",
+   "bodies": [
+    "boy7"
+   ],
+   "negative": "photo, 3d render, black outlines, blurry, lowres, extra fingers, extra arm, text, watermark, bare midriff, crop top, cropped feet, cropped head",
+   "prompt": "Put full-length grey joggers on this exact boy. Modest and age-appropriate: no bare midriff, no bare shoulders. Change nothing else: keep his pose, arms, hands, body, face, hair cap, skin and the white background exactly the same. Same illustration style."
+  },
+  {
+   "id": "boy7__we_bottom_shorts_denim_boy",
+   "mode": "edit",
+   "inputs": [
+    "art-src/template/models/boy7/haircap_v1.png"
+   ],
+   "seeds": [
+    1,
+    2,
+    3
+   ],
+   "kind": "clothes",
+   "base": "art-src/template/models/boy7/haircap_v1.png",
+   "region": [
+    0.1,
+    0.38,
+    0.9,
+    0.95
+   ],
+   "name": "Denim Shorts",
+   "tags": "western,summer",
+   "bodies": [
+    "boy7"
+   ],
+   "negative": "photo, 3d render, black outlines, blurry, lowres, extra fingers, extra arm, text, watermark, bare midriff, crop top, cropped feet, cropped head",
+   "prompt": "Put knee-length denim shorts on this exact boy. Modest and age-appropriate: no bare midriff, no bare shoulders. Change nothing else: keep his pose, arms, hands, body, face, hair cap, skin and the white background exactly the same. Same illustration style."
+  },
+  {
+   "id": "boy7__we_bottom_chinos_boy",
+   "mode": "edit",
+   "inputs": [
+    "art-src/template/models/boy7/haircap_v1.png"
+   ],
+   "seeds": [
+    1,
+    2,
+    3
+   ],
+   "kind": "clothes",
+   "base": "art-src/template/models/boy7/haircap_v1.png",
+   "region": [
+    0.1,
+    0.38,
+    0.9,
+    0.95
+   ],
+   "name": "Chinos",
+   "tags": "western,smart",
+   "bodies": [
+    "boy7"
+   ],
+   "negative": "photo, 3d render, black outlines, blurry, lowres, extra fingers, extra arm, text, watermark, bare midriff, crop top, cropped feet, cropped head",
+   "prompt": "Put full-length navy chino trousers on this exact boy. Modest and age-appropriate: no bare midriff, no bare shoulders. Change nothing else: keep his pose, arms, hands, body, face, hair cap, skin and the white background exactly the same. Same illustration style."
+  },
+  {
+   "id": "boy7__in_bottom_dhoti_boy",
+   "mode": "edit",
+   "inputs": [
+    "art-src/template/models/boy7/haircap_v1.png"
+   ],
+   "seeds": [
+    1,
+    2,
+    3
+   ],
+   "kind": "clothes",
+   "base": "art-src/template/models/boy7/haircap_v1.png",
+   "region": [
+    0.1,
+    0.38,
+    0.9,
+    0.95
+   ],
+   "name": "Dhoti Pants",
+   "tags": "indian,festive",
+   "bodies": [
+    "boy7"
+   ],
+   "negative": "photo, 3d render, black outlines, blurry, lowres, extra fingers, extra arm, text, watermark, bare midriff, crop top, cropped feet, cropped head",
+   "prompt": "Put cream dhoti pants with neat pleats, to the ankles on this exact boy. Modest and age-appropriate: no bare midriff, no bare shoulders. Change nothing else: keep his pose, arms, hands, body, face, hair cap, skin and the white background exactly the same. Same illustration style."
+  },
+  {
+   "id": "boy7__jp_dress_jinbei_boy",
+   "mode": "edit",
+   "inputs": [
+    "art-src/template/models/boy7/haircap_v1.png"
+   ],
+   "seeds": [
+    1,
+    2,
+    3
+   ],
+   "kind": "clothes",
+   "base": "art-src/template/models/boy7/haircap_v1.png",
+   "region": [
+    0.05,
+    0.12,
+    0.95,
+    0.97
+   ],
+   "name": "Jinbei",
+   "tags": "japanese,summer",
+   "bodies": [
+    "boy7"
+   ],
+   "negative": "photo, 3d render, black outlines, blurry, lowres, extra fingers, extra arm, text, watermark, bare midriff, crop top, cropped feet, cropped head",
+   "prompt": "Put a blue Japanese jinbei summer set: a short-sleeved top tied left over right and matching knee-length shorts on this exact boy. Modest and age-appropriate: no bare midriff, no bare shoulders. Change nothing else: keep his pose, arms, hands, body, face, hair cap, skin and the white background exactly the same. Same illustration style."
+  },
+  {
+   "id": "boy7__we_dress_dungarees_boy",
+   "mode": "edit",
+   "inputs": [
+    "art-src/template/models/boy7/haircap_v1.png"
+   ],
+   "seeds": [
+    1,
+    2,
+    3
+   ],
+   "kind": "clothes",
+   "base": "art-src/template/models/boy7/haircap_v1.png",
+   "region": [
+    0.05,
+    0.12,
+    0.95,
+    0.97
+   ],
+   "name": "Dungarees",
+   "tags": "western,playful",
+   "bodies": [
+    "boy7"
+   ],
+   "negative": "photo, 3d render, black outlines, blurry, lowres, extra fingers, extra arm, text, watermark, bare midriff, crop top, cropped feet, cropped head",
+   "prompt": "Put blue denim dungarees over a red t-shirt on this exact boy. Modest and age-appropriate: no bare midriff, no bare shoulders. Change nothing else: keep his pose, arms, hands, body, face, hair cap, skin and the white background exactly the same. Same illustration style."
+  },
+  {
+   "id": "boy7__we_dress_raincoat_boy",
+   "mode": "edit",
+   "inputs": [
+    "art-src/template/models/boy7/haircap_v1.png"
+   ],
+   "seeds": [
+    1,
+    2,
+    3
+   ],
+   "kind": "clothes",
+   "base": "art-src/template/models/boy7/haircap_v1.png",
+   "region": [
+    0.05,
+    0.12,
+    0.95,
+    0.97
+   ],
+   "name": "Raincoat",
+   "tags": "western,rain",
+   "bodies": [
+    "boy7"
+   ],
+   "negative": "photo, 3d render, black outlines, blurry, lowres, extra fingers, extra arm, text, watermark, bare midriff, crop top, cropped feet, cropped head",
+   "prompt": "Put a green hooded raincoat buttoned to the knees, hood down, over jeans on this exact boy. Modest and age-appropriate: no bare midriff, no bare shoulders. Change nothing else: keep his pose, arms, hands, body, face, hair cap, skin and the white background exactly the same. Same illustration style."
+  },
+  {
+   "id": "boy7__we_shoes_wellies_boy",
+   "mode": "edit",
+   "inputs": [
+    "art-src/template/models/boy7/haircap_v1.png"
+   ],
+   "seeds": [
+    1,
+    2,
+    3
+   ],
+   "kind": "clothes",
+   "base": "art-src/template/models/boy7/haircap_v1.png",
+   "region": [
+    0.15,
+    0.85,
+    0.85,
+    1.0
+   ],
+   "name": "Wellies",
+   "tags": "western,rain",
+   "bodies": [
+    "boy7"
+   ],
+   "negative": "photo, 3d render, black outlines, blurry, lowres, extra fingers, extra arm, text, watermark, bare midriff, crop top, cropped feet, cropped head",
+   "prompt": "Put green rubber rain boots to mid-calf on this exact boy. Flat soles. Modest and age-appropriate: no bare midriff, no bare shoulders. Change nothing else: keep his pose, arms, hands, body, face, hair cap, skin and the white background exactly the same. Same illustration style."
+  },
+  {
+   "id": "boy7__we_shoes_boots_boy",
+   "mode": "edit",
+   "inputs": [
+    "art-src/template/models/boy7/haircap_v1.png"
+   ],
+   "seeds": [
+    1,
+    2,
+    3
+   ],
+   "kind": "clothes",
+   "base": "art-src/template/models/boy7/haircap_v1.png",
+   "region": [
+    0.15,
+    0.85,
+    0.85,
+    1.0
+   ],
+   "name": "Boots",
+   "tags": "western,winter",
+   "bodies": [
+    "boy7"
+   ],
+   "negative": "photo, 3d render, black outlines, blurry, lowres, extra fingers, extra arm, text, watermark, bare midriff, crop top, cropped feet, cropped head",
+   "prompt": "Put brown lace-up boots on this exact boy. Flat soles. Modest and age-appropriate: no bare midriff, no bare shoulders. Change nothing else: keep his pose, arms, hands, body, face, hair cap, skin and the white background exactly the same. Same illustration style."
+  },
+  {
+   "id": "boy7__in_shoes_mojari_boy",
+   "mode": "edit",
+   "inputs": [
+    "art-src/template/models/boy7/haircap_v1.png"
+   ],
+   "seeds": [
+    1,
+    2,
+    3
+   ],
+   "kind": "clothes",
+   "base": "art-src/template/models/boy7/haircap_v1.png",
+   "region": [
+    0.15,
+    0.85,
+    0.85,
+    1.0
+   ],
+   "name": "Mojaris",
+   "tags": "indian,festive",
+   "bodies": [
+    "boy7"
+   ],
+   "negative": "photo, 3d render, black outlines, blurry, lowres, extra fingers, extra arm, text, watermark, bare midriff, crop top, cropped feet, cropped head",
+   "prompt": "Put gold embroidered mojari shoes on this exact boy. Flat soles. Modest and age-appropriate: no bare midriff, no bare shoulders. Change nothing else: keep his pose, arms, hands, body, face, hair cap, skin and the white background exactly the same. Same illustration style."
+  },
+  {
+   "id": "boy7__we_shoes_slipons_boy",
+   "mode": "edit",
+   "inputs": [
+    "art-src/template/models/boy7/haircap_v1.png"
+   ],
+   "seeds": [
+    1,
+    2,
+    3
+   ],
+   "kind": "clothes",
+   "base": "art-src/template/models/boy7/haircap_v1.png",
+   "region": [
+    0.15,
+    0.85,
+    0.85,
+    1.0
+   ],
+   "name": "Slip-ons",
+   "tags": "western,everyday",
+   "bodies": [
+    "boy7"
+   ],
+   "negative": "photo, 3d render, black outlines, blurry, lowres, extra fingers, extra arm, text, watermark, bare midriff, crop top, cropped feet, cropped head",
+   "prompt": "Put checked black and white slip-on canvas shoes on this exact boy. Flat soles. Modest and age-appropriate: no bare midriff, no bare shoulders. Change nothing else: keep his pose, arms, hands, body, face, hair cap, skin and the white background exactly the same. Same illustration style."
+  },
+  {
+   "id": "bunny__we_top_bunny_hoodie",
+   "mode": "edit",
+   "inputs": [
+    "art-src/template/models/bunny/haircap_v1.png"
+   ],
+   "seeds": [
+    1,
+    2,
+    3
+   ],
+   "kind": "clothes",
+   "base": "art-src/template/models/bunny/haircap_v1.png",
+   "region": [
+    0.1,
+    0.17,
+    0.9,
+    0.52
+   ],
+   "name": "Hoodie",
+   "tags": "western,sporty",
+   "bodies": [
+    "bunny"
+   ],
+   "negative": "photo, 3d render, black outlines, blurry, lowres, extra fingers, extra arm, text, watermark, bare midriff, crop top, cropped feet, cropped head",
+   "prompt": "Put a tiny blue hoodie, hood down between the ears on this exact bunny. Modest and age-appropriate: no bare midriff, no bare shoulders. Change nothing else: keep its pose, arms, hands, body, face, hair cap, skin and the white background exactly the same. Same illustration style."
+  },
+  {
+   "id": "bunny__we_top_bunny_sweater",
+   "mode": "edit",
+   "inputs": [
+    "art-src/template/models/bunny/haircap_v1.png"
+   ],
+   "seeds": [
+    1,
+    2,
+    3
+   ],
+   "kind": "clothes",
+   "base": "art-src/template/models/bunny/haircap_v1.png",
+   "region": [
+    0.1,
+    0.17,
+    0.9,
+    0.52
+   ],
+   "name": "Jumper",
+   "tags": "western,winter",
+   "bodies": [
+    "bunny"
+   ],
+   "negative": "photo, 3d render, black outlines, blurry, lowres, extra fingers, extra arm, text, watermark, bare midriff, crop top, cropped feet, cropped head",
+   "prompt": "Put a red knitted jumper with a white carrot on this exact bunny. Modest and age-appropriate: no bare midriff, no bare shoulders. Change nothing else: keep its pose, arms, hands, body, face, hair cap, skin and the white background exactly the same. Same illustration style."
+  },
+  {
+   "id": "bunny__we_top_bunny_shirt",
+   "mode": "edit",
+   "inputs": [
+    "art-src/template/models/bunny/haircap_v1.png"
+   ],
+   "seeds": [
+    1,
+    2,
+    3
+   ],
+   "kind": "clothes",
+   "base": "art-src/template/models/bunny/haircap_v1.png",
+   "region": [
+    0.1,
+    0.17,
+    0.9,
+    0.52
+   ],
+   "name": "Check Shirt",
+   "tags": "western,everyday",
+   "bodies": [
+    "bunny"
+   ],
+   "negative": "photo, 3d render, black outlines, blurry, lowres, extra fingers, extra arm, text, watermark, bare midriff, crop top, cropped feet, cropped head",
+   "prompt": "Put a small green checked shirt with short sleeves on this exact bunny. Modest and age-appropriate: no bare midriff, no bare shoulders. Change nothing else: keep its pose, arms, hands, body, face, hair cap, skin and the white background exactly the same. Same illustration style."
+  },
+  {
+   "id": "bunny__we_top_bunny_cardigan",
+   "mode": "edit",
+   "inputs": [
+    "art-src/template/models/bunny/haircap_v1.png"
+   ],
+   "seeds": [
+    1,
+    2,
+    3
+   ],
+   "kind": "clothes",
+   "base": "art-src/template/models/bunny/haircap_v1.png",
+   "region": [
+    0.1,
+    0.17,
+    0.9,
+    0.52
+   ],
+   "name": "Cardigan",
+   "tags": "western,cosy",
+   "bodies": [
+    "bunny"
+   ],
+   "negative": "photo, 3d render, black outlines, blurry, lowres, extra fingers, extra arm, text, watermark, bare midriff, crop top, cropped feet, cropped head",
+   "prompt": "Put a lilac knitted cardigan on this exact bunny. Modest and age-appropriate: no bare midriff, no bare shoulders. Change nothing else: keep its pose, arms, hands, body, face, hair cap, skin and the white background exactly the same. Same illustration style."
+  },
+  {
+   "id": "bunny__we_top_bunny_tee_heart",
+   "mode": "edit",
+   "inputs": [
+    "art-src/template/models/bunny/haircap_v1.png"
+   ],
+   "seeds": [
+    1,
+    2,
+    3
+   ],
+   "kind": "clothes",
+   "base": "art-src/template/models/bunny/haircap_v1.png",
+   "region": [
+    0.1,
+    0.17,
+    0.9,
+    0.52
+   ],
+   "name": "Heart Tee",
+   "tags": "western,everyday",
+   "bodies": [
+    "bunny"
+   ],
+   "negative": "photo, 3d render, black outlines, blurry, lowres, extra fingers, extra arm, text, watermark, bare midriff, crop top, cropped feet, cropped head",
+   "prompt": "Put a white t-shirt with a pink heart on this exact bunny. Modest and age-appropriate: no bare midriff, no bare shoulders. Change nothing else: keep its pose, arms, hands, body, face, hair cap, skin and the white background exactly the same. Same illustration style."
+  },
+  {
+   "id": "bunny__we_bottom_bunny_shorts",
+   "mode": "edit",
+   "inputs": [
+    "art-src/template/models/bunny/haircap_v1.png"
+   ],
+   "seeds": [
+    1,
+    2,
+    3
+   ],
+   "kind": "clothes",
+   "base": "art-src/template/models/bunny/haircap_v1.png",
+   "region": [
+    0.1,
+    0.38,
+    0.9,
+    0.95
+   ],
+   "name": "Shorts",
+   "tags": "western,summer",
+   "bodies": [
+    "bunny"
+   ],
+   "negative": "photo, 3d render, black outlines, blurry, lowres, extra fingers, extra arm, text, watermark, bare midriff, crop top, cropped feet, cropped head",
+   "prompt": "Put little blue shorts on this exact bunny. Modest and age-appropriate: no bare midriff, no bare shoulders. Change nothing else: keep its pose, arms, hands, body, face, hair cap, skin and the white background exactly the same. Same illustration style."
+  },
+  {
+   "id": "bunny__we_bottom_bunny_jeans",
+   "mode": "edit",
+   "inputs": [
+    "art-src/template/models/bunny/haircap_v1.png"
+   ],
+   "seeds": [
+    1,
+    2,
+    3
+   ],
+   "kind": "clothes",
+   "base": "art-src/template/models/bunny/haircap_v1.png",
+   "region": [
+    0.1,
+    0.38,
+    0.9,
+    0.95
+   ],
+   "name": "Jeans",
+   "tags": "western,everyday",
+   "bodies": [
+    "bunny"
+   ],
+   "negative": "photo, 3d render, black outlines, blurry, lowres, extra fingers, extra arm, text, watermark, bare midriff, crop top, cropped feet, cropped head",
+   "prompt": "Put little full-length blue jeans on this exact bunny. Modest and age-appropriate: no bare midriff, no bare shoulders. Change nothing else: keep its pose, arms, hands, body, face, hair cap, skin and the white background exactly the same. Same illustration style."
+  },
+  {
+   "id": "bunny__we_bottom_bunny_tutu",
+   "mode": "edit",
+   "inputs": [
+    "art-src/template/models/bunny/haircap_v1.png"
+   ],
+   "seeds": [
+    1,
+    2,
+    3
+   ],
+   "kind": "clothes",
+   "base": "art-src/template/models/bunny/haircap_v1.png",
+   "region": [
+    0.1,
+    0.38,
+    0.9,
+    0.95
+   ],
+   "name": "Tutu",
+   "tags": "western,party",
+   "bodies": [
+    "bunny"
+   ],
+   "negative": "photo, 3d render, black outlines, blurry, lowres, extra fingers, extra arm, text, watermark, bare midriff, crop top, cropped feet, cropped head",
+   "prompt": "Put a pink tulle tutu skirt on this exact bunny. Modest and age-appropriate: no bare midriff, no bare shoulders. Change nothing else: keep its pose, arms, hands, body, face, hair cap, skin and the white background exactly the same. Same illustration style."
+  },
+  {
+   "id": "bunny__we_bottom_bunny_dungaree_shorts",
+   "mode": "edit",
+   "inputs": [
+    "art-src/template/models/bunny/haircap_v1.png"
+   ],
+   "seeds": [
+    1,
+    2,
+    3
+   ],
+   "kind": "clothes",
+   "base": "art-src/template/models/bunny/haircap_v1.png",
+   "region": [
+    0.1,
+    0.38,
+    0.9,
+    0.95
+   ],
+   "name": "Check Shorts",
+   "tags": "western,playful",
+   "bodies": [
+    "bunny"
+   ],
+   "negative": "photo, 3d render, black outlines, blurry, lowres, extra fingers, extra arm, text, watermark, bare midriff, crop top, cropped feet, cropped head",
+   "prompt": "Put little red check shorts on this exact bunny. Modest and age-appropriate: no bare midriff, no bare shoulders. Change nothing else: keep its pose, arms, hands, body, face, hair cap, skin and the white background exactly the same. Same illustration style."
+  },
+  {
+   "id": "bunny__we_bottom_bunny_leggings",
+   "mode": "edit",
+   "inputs": [
+    "art-src/template/models/bunny/haircap_v1.png"
+   ],
+   "seeds": [
+    1,
+    2,
+    3
+   ],
+   "kind": "clothes",
+   "base": "art-src/template/models/bunny/haircap_v1.png",
+   "region": [
+    0.1,
+    0.38,
+    0.9,
+    0.95
+   ],
+   "name": "Leggings",
+   "tags": "western,sporty",
+   "bodies": [
+    "bunny"
+   ],
+   "negative": "photo, 3d render, black outlines, blurry, lowres, extra fingers, extra arm, text, watermark, bare midriff, crop top, cropped feet, cropped head",
+   "prompt": "Put little striped leggings on this exact bunny. Modest and age-appropriate: no bare midriff, no bare shoulders. Change nothing else: keep its pose, arms, hands, body, face, hair cap, skin and the white background exactly the same. Same illustration style."
+  },
+  {
+   "id": "bunny__we_dress_bunny_party",
+   "mode": "edit",
+   "inputs": [
+    "art-src/template/models/bunny/haircap_v1.png"
+   ],
+   "seeds": [
+    1,
+    2,
+    3
+   ],
+   "kind": "clothes",
+   "base": "art-src/template/models/bunny/haircap_v1.png",
+   "region": [
+    0.05,
+    0.12,
+    0.95,
+    0.97
+   ],
+   "name": "Party Dress",
+   "tags": "western,party",
+   "bodies": [
+    "bunny"
+   ],
+   "negative": "photo, 3d render, black outlines, blurry, lowres, extra fingers, extra arm, text, watermark, bare midriff, crop top, cropped feet, cropped head",
+   "prompt": "Put a little yellow party dress with a white collar on this exact bunny. Modest and age-appropriate: no bare midriff, no bare shoulders. Change nothing else: keep its pose, arms, hands, body, face, hair cap, skin and the white background exactly the same. Same illustration style."
+  },
+  {
+   "id": "bunny__jp_dress_bunny_kimono",
+   "mode": "edit",
+   "inputs": [
+    "art-src/template/models/bunny/haircap_v1.png"
+   ],
+   "seeds": [
+    1,
+    2,
+    3
+   ],
+   "kind": "clothes",
+   "base": "art-src/template/models/bunny/haircap_v1.png",
+   "region": [
+    0.05,
+    0.12,
+    0.95,
+    0.97
+   ],
+   "name": "Kimono",
+   "tags": "japanese,cultural",
+   "bodies": [
+    "bunny"
+   ],
+   "negative": "photo, 3d render, black outlines, blurry, lowres, extra fingers, extra arm, text, watermark, bare midriff, crop top, cropped feet, cropped head",
+   "prompt": "Put a little pink kimono with white flowers, wrapped left side over right, with a red obi sash on this exact bunny. Modest and age-appropriate: no bare midriff, no bare shoulders. Change nothing else: keep its pose, arms, hands, body, face, hair cap, skin and the white background exactly the same. Same illustration style."
+  },
+  {
+   "id": "bunny__we_dress_bunny_pyjamas",
+   "mode": "edit",
+   "inputs": [
+    "art-src/template/models/bunny/haircap_v1.png"
+   ],
+   "seeds": [
+    1,
+    2,
+    3
+   ],
+   "kind": "clothes",
+   "base": "art-src/template/models/bunny/haircap_v1.png",
+   "region": [
+    0.05,
+    0.12,
+    0.95,
+    0.97
+   ],
+   "name": "Pyjamas",
+   "tags": "western,cosy",
+   "bodies": [
+    "bunny"
+   ],
+   "negative": "photo, 3d render, black outlines, blurry, lowres, extra fingers, extra arm, text, watermark, bare midriff, crop top, cropped feet, cropped head",
+   "prompt": "Put blue pyjamas with little moons and stars on this exact bunny. Modest and age-appropriate: no bare midriff, no bare shoulders. Change nothing else: keep its pose, arms, hands, body, face, hair cap, skin and the white background exactly the same. Same illustration style."
+  },
+  {
+   "id": "bunny__we_shoes_bunny_wellies",
+   "mode": "edit",
+   "inputs": [
+    "art-src/template/models/bunny/haircap_v1.png"
+   ],
+   "seeds": [
+    1,
+    2,
+    3
+   ],
+   "kind": "clothes",
+   "base": "art-src/template/models/bunny/haircap_v1.png",
+   "region": [
+    0.15,
+    0.85,
+    0.85,
+    1.0
+   ],
+   "name": "Wellies",
+   "tags": "western,rain",
+   "bodies": [
+    "bunny"
+   ],
+   "negative": "photo, 3d render, black outlines, blurry, lowres, extra fingers, extra arm, text, watermark, bare midriff, crop top, cropped feet, cropped head",
+   "prompt": "Put tiny yellow rain boots on this exact bunny. Flat soles. Modest and age-appropriate: no bare midriff, no bare shoulders. Change nothing else: keep its pose, arms, hands, body, face, hair cap, skin and the white background exactly the same. Same illustration style."
+  },
+  {
+   "id": "bunny__we_shoes_bunny_boots",
+   "mode": "edit",
+   "inputs": [
+    "art-src/template/models/bunny/haircap_v1.png"
+   ],
+   "seeds": [
+    1,
+    2,
+    3
+   ],
+   "kind": "clothes",
+   "base": "art-src/template/models/bunny/haircap_v1.png",
+   "region": [
+    0.15,
+    0.85,
+    0.85,
+    1.0
+   ],
+   "name": "Boots",
+   "tags": "western,winter",
+   "bodies": [
+    "bunny"
+   ],
+   "negative": "photo, 3d render, black outlines, blurry, lowres, extra fingers, extra arm, text, watermark, bare midriff, crop top, cropped feet, cropped head",
+   "prompt": "Put tiny brown boots with white fur trim on this exact bunny. Flat soles. Modest and age-appropriate: no bare midriff, no bare shoulders. Change nothing else: keep its pose, arms, hands, body, face, hair cap, skin and the white background exactly the same. Same illustration style."
+  },
+  {
+   "id": "bunny__we_shoes_bunny_sandals",
+   "mode": "edit",
+   "inputs": [
+    "art-src/template/models/bunny/haircap_v1.png"
+   ],
+   "seeds": [
+    1,
+    2,
+    3
+   ],
+   "kind": "clothes",
+   "base": "art-src/template/models/bunny/haircap_v1.png",
+   "region": [
+    0.15,
+    0.85,
+    0.85,
+    1.0
+   ],
+   "name": "Sandals",
+   "tags": "western,summer",
+   "bodies": [
+    "bunny"
+   ],
+   "negative": "photo, 3d render, black outlines, blurry, lowres, extra fingers, extra arm, text, watermark, bare midriff, crop top, cropped feet, cropped head",
+   "prompt": "Put tiny red sandals on this exact bunny. Flat soles. Modest and age-appropriate: no bare midriff, no bare shoulders. Change nothing else: keep its pose, arms, hands, body, face, hair cap, skin and the white background exactly the same. Same illustration style."
+  },
+  {
+   "id": "bunny__we_shoes_bunny_slippers",
+   "mode": "edit",
+   "inputs": [
+    "art-src/template/models/bunny/haircap_v1.png"
+   ],
+   "seeds": [
+    1,
+    2,
+    3
+   ],
+   "kind": "clothes",
+   "base": "art-src/template/models/bunny/haircap_v1.png",
+   "region": [
+    0.15,
+    0.85,
+    0.85,
+    1.0
+   ],
+   "name": "Slippers",
+   "tags": "western,cosy",
+   "bodies": [
+    "bunny"
+   ],
+   "negative": "photo, 3d render, black outlines, blurry, lowres, extra fingers, extra arm, text, watermark, bare midriff, crop top, cropped feet, cropped head",
+   "prompt": "Put fluffy carrot-shaped slippers on this exact bunny. Flat soles. Modest and age-appropriate: no bare midriff, no bare shoulders. Change nothing else: keep its pose, arms, hands, body, face, hair cap, skin and the white background exactly the same. Same illustration style."
+  },
+  {
+   "id": "bunny__we_shoes_bunny_maryjane",
+   "mode": "edit",
+   "inputs": [
+    "art-src/template/models/bunny/haircap_v1.png"
+   ],
+   "seeds": [
+    1,
+    2,
+    3
+   ],
+   "kind": "clothes",
+   "base": "art-src/template/models/bunny/haircap_v1.png",
+   "region": [
+    0.15,
+    0.85,
+    0.85,
+    1.0
+   ],
+   "name": "Mary Janes",
+   "tags": "western,party",
+   "bodies": [
+    "bunny"
+   ],
+   "negative": "photo, 3d render, black outlines, blurry, lowres, extra fingers, extra arm, text, watermark, bare midriff, crop top, cropped feet, cropped head",
+   "prompt": "Put tiny shiny blue Mary Jane shoes on this exact bunny. Flat soles. Modest and age-appropriate: no bare midriff, no bare shoulders. Change nothing else: keep its pose, arms, hands, body, face, hair cap, skin and the white background exactly the same. Same illustration style."
+  },
+  {
+   "id": "bunny__we_shoes_bunny_sneakers2",
+   "mode": "edit",
+   "inputs": [
+    "art-src/template/models/bunny/haircap_v1.png"
+   ],
+   "seeds": [
+    1,
+    2,
+    3
+   ],
+   "kind": "clothes",
+   "base": "art-src/template/models/bunny/haircap_v1.png",
+   "region": [
+    0.15,
+    0.85,
+    0.85,
+    1.0
+   ],
+   "name": "Sneakers",
+   "tags": "western,sporty",
+   "bodies": [
+    "bunny"
+   ],
+   "negative": "photo, 3d render, black outlines, blurry, lowres, extra fingers, extra arm, text, watermark, bare midriff, crop top, cropped feet, cropped head",
+   "prompt": "Put tiny white sneakers with pink laces on this exact bunny. Flat soles. Modest and age-appropriate: no bare midriff, no bare shoulders. Change nothing else: keep its pose, arms, hands, body, face, hair cap, skin and the white background exactly the same. Same illustration style."
+  }
+ ]
+}

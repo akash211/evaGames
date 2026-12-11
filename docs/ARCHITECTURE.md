@@ -162,6 +162,16 @@ Turnaround data model: each part gets a `view` (one of the 8 ids above); the ren
 - Storage: view images stay at the generator's resolution (736×1440 canvas) and are placed in template space like the front base, so they are about half the pixels of the front layers. In non-front views every hair part sits above the dress (z 602 > 322); there are no face sub-layers (no blink).
 - App: `Catalog.baseFor(view)` / `ItemSpec.partsFor(view)` return the parts and a flip flag; `availableViews` is the set of views the whole look has art for and `resolveView` snaps a missing view to the nearest one (ties towards the front). `ViewImageCache` decodes and recolours a view's layers lazily (prefetched ~1 s after an equip) and keeps only the current look's views. The painter's `SpinBlend` crossfades old → new view over 0.24 s with a horizontal squash. A swipe of 56 dp is one 45° step; the round arrow buttons are 64 dp; eight dots under the feet show the view. Tapping an item or a colour first spins her back to the front.
 
+### 4.10 Body types, models and bending (0.4, decided 2026-12-11)
+Models no longer need their own copy of every item. The work is split into body types and models:
+- **Body type**: a body with its own pose and proportions. `app/assets/packs/core/bodies.json` holds, per body, 9 joint lines (head top, chin, shoulders, chest, waist, hips, knees, ankles, soles), each with a left edge, right edge and centre, plus points (hands, eyes, face width). Lines are measured by `tools/assets/body_anchors.py` from the clothes parser's labels of the body's hair-cap picture; the bunny's are set by hand. There are 7 bodies in 3 families: child (`girl` = Eva, `girl6`, `girl11`, `boy7`), adult (`woman20`, `dad`) and `bunny`.
+- **Model**: a body type plus a face, hairstyle, skin, eye colour and name. Adding a model costs a face and a few hairstyles, not a wardrobe.
+- **Bending** (`lib/engine/avatar/body_warp.dart`): an item drawn for one body is drawn on another body of the **same family** as a triangle mesh. The mesh rows follow the joint lines and the columns follow the body edges and centre (`bendMesh`, drawn with `Canvas.drawVertices`). Families share a pose, so this works: Eva's dresses, tops, jeans and kimonos bend onto Little Sister, Big Sister and Little Brother (`tools/assets/bend_preview.py`). Items never bend across families. The adults and the bunny get native art.
+- **Universal items** (crossbody bags, hats, glasses, necklaces, stickers) are placed with `placeAt`: they move to the target body's matching point (hand, eyes, neck) and scale by shoulder or face width.
+- Each item is checked per body: if bending leaves the body's own underwear showing, the item gets an `under` fill part or is not offered on that body. A section is never left empty; see `docs/MATRIX_0.4.md`.
+- Sections that do not suit a body get an equivalent instead of being hidden: face paint in place of makeup for Little Brother, Dad and the Bunny; accessories (cap, sunglasses, watch, bow tie) in place of jewellery; head pieces in place of hairstyles, and fur colours, for the Bunny.
+- 360°: each body has base views fr, r, br and b (the other side is mirrored). Bent items reuse Eva's views, bent with the body's view anchors.
+
 ## 5. Animation systems
 
 ### 5.1 Idle life (`IdleAnimator`)
@@ -219,7 +229,7 @@ pickTheme → intro (both models appear on the runway, theme card) → styling �
 - **No timers** that pressure young children; the child taps "Ready!" when done (the AI finishes its look at the same moment).
 - **Scoring** (`StyleScorer`): categories Outfit Style (colour harmony + completeness), Makeup Glow (makeup channels used, harmony with outfit), Theme Match (tag overlap). Each category shows 3–5 animated stars (never below 3 for the child), Total as a big sparkly number. Ties and AI wins always end with a name-based celebration ("{name}, your look is so creative! Let's play again!"). Confetti for everyone.
 
-## 9. Photo-to-avatar ("Make me!")
+## 9. Photo-to-avatar ("Make me!"): removed in 0.3.3 (Akash, 2026-12-11)
 
 Flow: grown-up gate → choose photo (system Photo Picker) or take one (system camera intent) → analysing animation → result → "Is this you?" tweak screen → save as a custom avatar.
 

@@ -1,0 +1,552 @@
+{
+ "version": 1,
+ "notes": "0.4 body types: joint lines and points in template-canvas pixels (tools/assets/body_anchors.py). Items bend only within one family.",
+ "bodies": [
+  {
+   "id": "girl",
+   "family": "child",
+   "lines": {
+    "headTop": {
+     "y": 108,
+     "left": 493,
+     "right": 597,
+     "centre": 545
+    },
+    "chin": {
+     "y": 734,
+     "left": 444,
+     "right": 617,
+     "centre": 530
+    },
+    "shoulders": {
+     "y": 778,
+     "left": 397,
+     "right": 664,
+     "centre": 530
+    },
+    "chest": {
+     "y": 1003,
+     "left": 366,
+     "right": 689,
+     "centre": 527
+    },
+    "waist": {
+     "y": 1248,
+     "left": 323,
+     "right": 725,
+     "centre": 524
+    },
+    "hips": {
+     "y": 1294,
+     "left": 319,
+     "right": 732,
+     "centre": 525
+    },
+    "knees": {
+     "y": 1691,
+     "left": 377,
+     "right": 688,
+     "centre": 532
+    },
+    "ankles": {
+     "y": 1931,
+     "left": 409,
+     "right": 661,
+     "centre": 535
+    },
+    "soles": {
+     "y": 1992,
+     "left": 487,
+     "right": 629,
+     "centre": 558
+    }
+   },
+   "points": {
+    "leftHand": [
+     913,
+     1322
+    ],
+    "rightHand": [
+     478,
+     1987
+    ],
+    "eyes": [
+     532,
+     471
+    ],
+    "faceWidth": [
+     500,
+     0
+    ]
+   }
+  },
+  {
+   "id": "girl6",
+   "family": "child",
+   "lines": {
+    "headTop": {
+     "y": 122,
+     "left": 483,
+     "right": 583,
+     "centre": 533
+    },
+    "chin": {
+     "y": 714,
+     "left": 455,
+     "right": 607,
+     "centre": 531
+    },
+    "shoulders": {
+     "y": 758,
+     "left": 378,
+     "right": 671,
+     "centre": 524
+    },
+    "chest": {
+     "y": 1013,
+     "left": 360,
+     "right": 689,
+     "centre": 524
+    },
+    "waist": {
+     "y": 1289,
+     "left": 326,
+     "right": 736,
+     "centre": 531
+    },
+    "hips": {
+     "y": 1371,
+     "left": 333,
+     "right": 735,
+     "centre": 534
+    },
+    "knees": {
+     "y": 1762,
+     "left": 390,
+     "right": 675,
+     "centre": 532
+    },
+    "ankles": {
+     "y": 1931,
+     "left": 409,
+     "right": 663,
+     "centre": 536
+    },
+    "soles": {
+     "y": 1992,
+     "left": 484,
+     "right": 629,
+     "centre": 556
+    }
+   },
+   "points": {
+    "leftHand": [
+     912,
+     1320
+    ],
+    "rightHand": [
+     471,
+     1980
+    ],
+    "eyes": [
+     531,
+     465
+    ],
+    "faceWidth": [
+     401,
+     0
+    ]
+   }
+  },
+  {
+   "id": "girl11",
+   "family": "child",
+   "lines": {
+    "headTop": {
+     "y": 81,
+     "left": 439,
+     "right": 609,
+     "centre": 524
+    },
+    "chin": {
+     "y": 690,
+     "left": 435,
+     "right": 607,
+     "centre": 521
+    },
+    "shoulders": {
+     "y": 734,
+     "left": 375,
+     "right": 670,
+     "centre": 522
+    },
+    "chest": {
+     "y": 969,
+     "left": 337,
+     "right": 702,
+     "centre": 519
+    },
+    "waist": {
+     "y": 1224,
+     "left": 281,
+     "right": 769,
+     "centre": 525
+    },
+    "hips": {
+     "y": 1287,
+     "left": 270,
+     "right": 778,
+     "centre": 524
+    },
+    "knees": {
+     "y": 1677,
+     "left": 336,
+     "right": 702,
+     "centre": 519
+    },
+    "ankles": {
+     "y": 1941,
+     "left": 369,
+     "right": 702,
+     "centre": 535
+    },
+    "soles": {
+     "y": 2000,
+     "left": 397,
+     "right": 639,
+     "centre": 518
+    }
+   },
+   "points": {
+    "leftHand": [
+     835,
+     1388
+    ],
+    "rightHand": [
+     198,
+     1390
+    ],
+    "eyes": [
+     525,
+     434
+    ],
+    "faceWidth": [
+     414,
+     0
+    ]
+   }
+  },
+  {
+   "id": "boy7",
+   "family": "child",
+   "lines": {
+    "headTop": {
+     "y": 96,
+     "left": 459,
+     "right": 606,
+     "centre": 532
+    },
+    "chin": {
+     "y": 719,
+     "left": 448,
+     "right": 609,
+     "centre": 528
+    },
+    "shoulders": {
+     "y": 763,
+     "left": 370,
+     "right": 688,
+     "centre": 529
+    },
+    "chest": {
+     "y": 1007,
+     "left": 353,
+     "right": 701,
+     "centre": 527
+    },
+    "waist": {
+     "y": 1272,
+     "left": 325,
+     "right": 726,
+     "centre": 525
+    },
+    "hips": {
+     "y": 1318,
+     "left": 321,
+     "right": 732,
+     "centre": 526
+    },
+    "knees": {
+     "y": 1755,
+     "left": 381,
+     "right": 687,
+     "centre": 534
+    },
+    "ankles": {
+     "y": 1985,
+     "left": 489,
+     "right": 617,
+     "centre": 553
+    },
+    "soles": {
+     "y": 1988,
+     "left": 458,
+     "right": 636,
+     "centre": 547
+    }
+   },
+   "points": {
+    "leftHand": [
+     635,
+     1975
+    ],
+    "rightHand": [
+     479,
+     1982
+    ],
+    "eyes": [
+     516,
+     457
+    ],
+    "faceWidth": [
+     507,
+     0
+    ]
+   }
+  },
+  {
+   "id": "woman20",
+   "family": "adult",
+   "lines": {
+    "headTop": {
+     "y": 77,
+     "left": 480,
+     "right": 574,
+     "centre": 527
+    },
+    "chin": {
+     "y": 492,
+     "left": 454,
+     "right": 585,
+     "centre": 519
+    },
+    "shoulders": {
+     "y": 536,
+     "left": 356,
+     "right": 693,
+     "centre": 524
+    },
+    "chest": {
+     "y": 802,
+     "left": 370,
+     "right": 670,
+     "centre": 520
+    },
+    "waist": {
+     "y": 1088,
+     "left": 323,
+     "right": 711,
+     "centre": 517
+    },
+    "hips": {
+     "y": 1165,
+     "left": 323,
+     "right": 713,
+     "centre": 518
+    },
+    "knees": {
+     "y": 1661,
+     "left": 374,
+     "right": 661,
+     "centre": 517
+    },
+    "ankles": {
+     "y": 1940,
+     "left": 392,
+     "right": 640,
+     "centre": 516
+    },
+    "soles": {
+     "y": 1994,
+     "left": 399,
+     "right": 626,
+     "centre": 512
+    }
+   },
+   "points": {
+    "leftHand": [
+     725,
+     1279
+    ],
+    "rightHand": [
+     303,
+     1279
+    ],
+    "eyes": [
+     523,
+     317
+    ],
+    "faceWidth": [
+     234,
+     0
+    ]
+   }
+  },
+  {
+   "id": "dad",
+   "family": "adult",
+   "lines": {
+    "headTop": {
+     "y": 113,
+     "left": 453,
+     "right": 573,
+     "centre": 513
+    },
+    "chin": {
+     "y": 698,
+     "left": 432,
+     "right": 613,
+     "centre": 522
+    },
+    "shoulders": {
+     "y": 742,
+     "left": 347,
+     "right": 695,
+     "centre": 521
+    },
+    "chest": {
+     "y": 1022,
+     "left": 328,
+     "right": 718,
+     "centre": 523
+    },
+    "waist": {
+     "y": 1322,
+     "left": 312,
+     "right": 734,
+     "centre": 523
+    },
+    "hips": {
+     "y": 1362,
+     "left": 310,
+     "right": 736,
+     "centre": 523
+    },
+    "knees": {
+     "y": 1740,
+     "left": 361,
+     "right": 685,
+     "centre": 523
+    },
+    "ankles": {
+     "y": 1927,
+     "left": 333,
+     "right": 709,
+     "centre": 521
+    },
+    "soles": {
+     "y": 1984,
+     "left": 351,
+     "right": 694,
+     "centre": 522
+    }
+   },
+   "points": {
+    "leftHand": [
+     806,
+     1447
+    ],
+    "rightHand": [
+     401,
+     1977
+    ],
+    "eyes": [
+     531,
+     452
+    ],
+    "faceWidth": [
+     450,
+     0
+    ]
+   }
+  },
+  {
+   "id": "bunny",
+   "family": "bunny",
+   "lines": {
+    "headTop": {
+     "y": 560,
+     "left": 300,
+     "right": 724,
+     "centre": 512
+    },
+    "chin": {
+     "y": 1090,
+     "left": 330,
+     "right": 700,
+     "centre": 515
+    },
+    "shoulders": {
+     "y": 1150,
+     "left": 290,
+     "right": 740,
+     "centre": 515
+    },
+    "chest": {
+     "y": 1300,
+     "left": 280,
+     "right": 750,
+     "centre": 515
+    },
+    "waist": {
+     "y": 1450,
+     "left": 270,
+     "right": 760,
+     "centre": 515
+    },
+    "hips": {
+     "y": 1530,
+     "left": 270,
+     "right": 760,
+     "centre": 515
+    },
+    "knees": {
+     "y": 1720,
+     "left": 320,
+     "right": 710,
+     "centre": 515
+    },
+    "ankles": {
+     "y": 1840,
+     "left": 340,
+     "right": 690,
+     "centre": 515
+    },
+    "soles": {
+     "y": 1962,
+     "left": 330,
+     "right": 700,
+     "centre": 515
+    }
+   },
+   "points": {
+    "leftHand": [
+     168,
+     1360
+    ],
+    "rightHand": [
+     856,
+     1360
+    ],
+    "eyes": [
+     512,
+     850
+    ],
+    "faceWidth": [
+     420,
+     0
+    ]
+   }
+  }
+ ]
+}

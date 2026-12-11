@@ -4,6 +4,13 @@
 # hair cap before its base is picked) is skipped until it is. ~200 s per image, ~135 images per night (02:00-10:00).
 # Print the plan: uv run python queue_plan.py
 #
+# 0.4.0: every model gets every section (docs/MATRIX_0.4.md); fronts first, then base views. 684 images, ~2 nights.
+1 tools/artgen/jobs/28_hair_bodies.json
+2 tools/artgen/jobs/29_wardrobe_bodies.json
+3 tools/artgen/jobs/30_bags_bodies.json
+4 tools/artgen/jobs/31_jewel_bodies.json
+5 tools/artgen/jobs/32_face_bodies.json
+6 tools/artgen/jobs/27_body_views.json
 # 0.3.0 wardrobe (fronts on the hair-cap base, 3 seeds each)
 10 tools/artgen/jobs/19_tops.json
 20 tools/artgen/jobs/20_bottoms.json

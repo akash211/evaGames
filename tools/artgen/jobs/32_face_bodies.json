@@ -1,0 +1,654 @@
+{
+ "name": "32_face_bodies",
+ "notes": "0.4: 4 makeup or face-paint looks per body, 3 seeds.",
+ "jobs": [
+  {
+   "id": "woman20__makeup_blush_pink",
+   "mode": "edit",
+   "inputs": [
+    "art-src/template/models/woman20/haircap_v1.png"
+   ],
+   "seeds": [
+    1,
+    2,
+    3
+   ],
+   "kind": "diff",
+   "base": "art-src/template/models/woman20/haircap_v1.png",
+   "region": [
+    0.3,
+    0.02,
+    0.7,
+    0.16
+   ],
+   "name": "Pink Blush",
+   "tags": "face",
+   "bodies": [
+    "woman20"
+   ],
+   "negative": "photo, 3d render, black outlines, blurry, lowres, extra fingers, extra arm, text, watermark, bare midriff, crop top, cropped feet, cropped head",
+   "prompt": "Give this exact young woman soft pink blush on both cheeks. Keep her face shape, eyes, expression, hair cap, pose and the white background exactly the same. Same illustration style."
+  },
+  {
+   "id": "woman20__makeup_lip_rose",
+   "mode": "edit",
+   "inputs": [
+    "art-src/template/models/woman20/haircap_v1.png"
+   ],
+   "seeds": [
+    1,
+    2,
+    3
+   ],
+   "kind": "diff",
+   "base": "art-src/template/models/woman20/haircap_v1.png",
+   "region": [
+    0.3,
+    0.02,
+    0.7,
+    0.16
+   ],
+   "name": "Rose Lips",
+   "tags": "face",
+   "bodies": [
+    "woman20"
+   ],
+   "negative": "photo, 3d render, black outlines, blurry, lowres, extra fingers, extra arm, text, watermark, bare midriff, crop top, cropped feet, cropped head",
+   "prompt": "Give this exact young woman a soft rose lip tint. Keep her face shape, eyes, expression, hair cap, pose and the white background exactly the same. Same illustration style."
+  },
+  {
+   "id": "woman20__makeup_lid_lilac",
+   "mode": "edit",
+   "inputs": [
+    "art-src/template/models/woman20/haircap_v1.png"
+   ],
+   "seeds": [
+    1,
+    2,
+    3
+   ],
+   "kind": "diff",
+   "base": "art-src/template/models/woman20/haircap_v1.png",
+   "region": [
+    0.3,
+    0.02,
+    0.7,
+    0.16
+   ],
+   "name": "Lilac Shimmer",
+   "tags": "face",
+   "bodies": [
+    "woman20"
+   ],
+   "negative": "photo, 3d render, black outlines, blurry, lowres, extra fingers, extra arm, text, watermark, bare midriff, crop top, cropped feet, cropped head",
+   "prompt": "Give this exact young woman a light lilac shimmer on both eyelids. Keep her face shape, eyes, expression, hair cap, pose and the white background exactly the same. Same illustration style."
+  },
+  {
+   "id": "woman20__makeup_sparkles",
+   "mode": "edit",
+   "inputs": [
+    "art-src/template/models/woman20/haircap_v1.png"
+   ],
+   "seeds": [
+    1,
+    2,
+    3
+   ],
+   "kind": "diff",
+   "base": "art-src/template/models/woman20/haircap_v1.png",
+   "region": [
+    0.3,
+    0.02,
+    0.7,
+    0.16
+   ],
+   "name": "Face Sparkles",
+   "tags": "face",
+   "bodies": [
+    "woman20"
+   ],
+   "negative": "photo, 3d render, black outlines, blurry, lowres, extra fingers, extra arm, text, watermark, bare midriff, crop top, cropped feet, cropped head",
+   "prompt": "Give this exact young woman tiny silver sparkles on the cheekbones. Keep her face shape, eyes, expression, hair cap, pose and the white background exactly the same. Same illustration style."
+  },
+  {
+   "id": "dad__facepaint_tiger",
+   "mode": "edit",
+   "inputs": [
+    "art-src/template/models/dad/haircap_v1.png"
+   ],
+   "seeds": [
+    1,
+    2,
+    3
+   ],
+   "kind": "diff",
+   "base": "art-src/template/models/dad/haircap_v1.png",
+   "region": [
+    0.3,
+    0.02,
+    0.7,
+    0.16
+   ],
+   "name": "Tiger Stripes",
+   "tags": "face",
+   "bodies": [
+    "dad"
+   ],
+   "negative": "photo, 3d render, black outlines, blurry, lowres, extra fingers, extra arm, text, watermark, bare midriff, crop top, cropped feet, cropped head",
+   "prompt": "Give this exact man orange and black tiger-stripe face paint on the cheeks and forehead, the eyes and mouth clear. Keep his face shape, eyes, expression, hair cap, pose and the white background exactly the same. Same illustration style."
+  },
+  {
+   "id": "dad__facepaint_superhero",
+   "mode": "edit",
+   "inputs": [
+    "art-src/template/models/dad/haircap_v1.png"
+   ],
+   "seeds": [
+    1,
+    2,
+    3
+   ],
+   "kind": "diff",
+   "base": "art-src/template/models/dad/haircap_v1.png",
+   "region": [
+    0.3,
+    0.02,
+    0.7,
+    0.16
+   ],
+   "name": "Hero Mask",
+   "tags": "face",
+   "bodies": [
+    "dad"
+   ],
+   "negative": "photo, 3d render, black outlines, blurry, lowres, extra fingers, extra arm, text, watermark, bare midriff, crop top, cropped feet, cropped head",
+   "prompt": "Give this exact man a blue superhero mask painted around the eyes. Keep his face shape, eyes, expression, hair cap, pose and the white background exactly the same. Same illustration style."
+  },
+  {
+   "id": "dad__facepaint_stars",
+   "mode": "edit",
+   "inputs": [
+    "art-src/template/models/dad/haircap_v1.png"
+   ],
+   "seeds": [
+    1,
+    2,
+    3
+   ],
+   "kind": "diff",
+   "base": "art-src/template/models/dad/haircap_v1.png",
+   "region": [
+    0.3,
+    0.02,
+    0.7,
+    0.16
+   ],
+   "name": "Star Cheeks",
+   "tags": "face",
+   "bodies": [
+    "dad"
+   ],
+   "negative": "photo, 3d render, black outlines, blurry, lowres, extra fingers, extra arm, text, watermark, bare midriff, crop top, cropped feet, cropped head",
+   "prompt": "Give this exact man a few painted gold stars on both cheeks. Keep his face shape, eyes, expression, hair cap, pose and the white background exactly the same. Same illustration style."
+  },
+  {
+   "id": "dad__facepaint_rainbow",
+   "mode": "edit",
+   "inputs": [
+    "art-src/template/models/dad/haircap_v1.png"
+   ],
+   "seeds": [
+    1,
+    2,
+    3
+   ],
+   "kind": "diff",
+   "base": "art-src/template/models/dad/haircap_v1.png",
+   "region": [
+    0.3,
+    0.02,
+    0.7,
+    0.16
+   ],
+   "name": "Rainbow",
+   "tags": "face",
+   "bodies": [
+    "dad"
+   ],
+   "negative": "photo, 3d render, black outlines, blurry, lowres, extra fingers, extra arm, text, watermark, bare midriff, crop top, cropped feet, cropped head",
+   "prompt": "Give this exact man a small painted rainbow on one cheek. Keep his face shape, eyes, expression, hair cap, pose and the white background exactly the same. Same illustration style."
+  },
+  {
+   "id": "boy7__facepaint_tiger",
+   "mode": "edit",
+   "inputs": [
+    "art-src/template/models/boy7/haircap_v1.png"
+   ],
+   "seeds": [
+    1,
+    2,
+    3
+   ],
+   "kind": "diff",
+   "base": "art-src/template/models/boy7/haircap_v1.png",
+   "region": [
+    0.25,
+    0.05,
+    0.75,
+    0.25
+   ],
+   "name": "Tiger Stripes",
+   "tags": "face",
+   "bodies": [
+    "boy7"
+   ],
+   "negative": "photo, 3d render, black outlines, blurry, lowres, extra fingers, extra arm, text, watermark, bare midriff, crop top, cropped feet, cropped head",
+   "prompt": "Give this exact boy orange and black tiger-stripe face paint on the cheeks and forehead, the eyes and mouth clear. Keep his face shape, eyes, expression, hair cap, pose and the white background exactly the same. Same illustration style."
+  },
+  {
+   "id": "boy7__facepaint_superhero",
+   "mode": "edit",
+   "inputs": [
+    "art-src/template/models/boy7/haircap_v1.png"
+   ],
+   "seeds": [
+    1,
+    2,
+    3
+   ],
+   "kind": "diff",
+   "base": "art-src/template/models/boy7/haircap_v1.png",
+   "region": [
+    0.25,
+    0.05,
+    0.75,
+    0.25
+   ],
+   "name": "Hero Mask",
+   "tags": "face",
+   "bodies": [
+    "boy7"
+   ],
+   "negative": "photo, 3d render, black outlines, blurry, lowres, extra fingers, extra arm, text, watermark, bare midriff, crop top, cropped feet, cropped head",
+   "prompt": "Give this exact boy a blue superhero mask painted around the eyes. Keep his face shape, eyes, expression, hair cap, pose and the white background exactly the same. Same illustration style."
+  },
+  {
+   "id": "boy7__facepaint_stars",
+   "mode": "edit",
+   "inputs": [
+    "art-src/template/models/boy7/haircap_v1.png"
+   ],
+   "seeds": [
+    1,
+    2,
+    3
+   ],
+   "kind": "diff",
+   "base": "art-src/template/models/boy7/haircap_v1.png",
+   "region": [
+    0.25,
+    0.05,
+    0.75,
+    0.25
+   ],
+   "name": "Star Cheeks",
+   "tags": "face",
+   "bodies": [
+    "boy7"
+   ],
+   "negative": "photo, 3d render, black outlines, blurry, lowres, extra fingers, extra arm, text, watermark, bare midriff, crop top, cropped feet, cropped head",
+   "prompt": "Give this exact boy a few painted gold stars on both cheeks. Keep his face shape, eyes, expression, hair cap, pose and the white background exactly the same. Same illustration style."
+  },
+  {
+   "id": "boy7__facepaint_rainbow",
+   "mode": "edit",
+   "inputs": [
+    "art-src/template/models/boy7/haircap_v1.png"
+   ],
+   "seeds": [
+    1,
+    2,
+    3
+   ],
+   "kind": "diff",
+   "base": "art-src/template/models/boy7/haircap_v1.png",
+   "region": [
+    0.25,
+    0.05,
+    0.75,
+    0.25
+   ],
+   "name": "Rainbow",
+   "tags": "face",
+   "bodies": [
+    "boy7"
+   ],
+   "negative": "photo, 3d render, black outlines, blurry, lowres, extra fingers, extra arm, text, watermark, bare midriff, crop top, cropped feet, cropped head",
+   "prompt": "Give this exact boy a small painted rainbow on one cheek. Keep his face shape, eyes, expression, hair cap, pose and the white background exactly the same. Same illustration style."
+  },
+  {
+   "id": "girl11__makeup_blush_pink",
+   "mode": "edit",
+   "inputs": [
+    "art-src/template/models/girl11/haircap_v1.png"
+   ],
+   "seeds": [
+    1,
+    2,
+    3
+   ],
+   "kind": "diff",
+   "base": "art-src/template/models/girl11/haircap_v1.png",
+   "region": [
+    0.25,
+    0.05,
+    0.75,
+    0.25
+   ],
+   "name": "Pink Blush",
+   "tags": "face",
+   "bodies": [
+    "girl11"
+   ],
+   "negative": "photo, 3d render, black outlines, blurry, lowres, extra fingers, extra arm, text, watermark, bare midriff, crop top, cropped feet, cropped head",
+   "prompt": "Give this exact girl soft pink blush on both cheeks. Keep her face shape, eyes, expression, hair cap, pose and the white background exactly the same. Same illustration style."
+  },
+  {
+   "id": "girl11__makeup_lip_rose",
+   "mode": "edit",
+   "inputs": [
+    "art-src/template/models/girl11/haircap_v1.png"
+   ],
+   "seeds": [
+    1,
+    2,
+    3
+   ],
+   "kind": "diff",
+   "base": "art-src/template/models/girl11/haircap_v1.png",
+   "region": [
+    0.25,
+    0.05,
+    0.75,
+    0.25
+   ],
+   "name": "Rose Lips",
+   "tags": "face",
+   "bodies": [
+    "girl11"
+   ],
+   "negative": "photo, 3d render, black outlines, blurry, lowres, extra fingers, extra arm, text, watermark, bare midriff, crop top, cropped feet, cropped head",
+   "prompt": "Give this exact girl a soft rose lip tint. Keep her face shape, eyes, expression, hair cap, pose and the white background exactly the same. Same illustration style."
+  },
+  {
+   "id": "girl11__makeup_lid_lilac",
+   "mode": "edit",
+   "inputs": [
+    "art-src/template/models/girl11/haircap_v1.png"
+   ],
+   "seeds": [
+    1,
+    2,
+    3
+   ],
+   "kind": "diff",
+   "base": "art-src/template/models/girl11/haircap_v1.png",
+   "region": [
+    0.25,
+    0.05,
+    0.75,
+    0.25
+   ],
+   "name": "Lilac Shimmer",
+   "tags": "face",
+   "bodies": [
+    "girl11"
+   ],
+   "negative": "photo, 3d render, black outlines, blurry, lowres, extra fingers, extra arm, text, watermark, bare midriff, crop top, cropped feet, cropped head",
+   "prompt": "Give this exact girl a light lilac shimmer on both eyelids. Keep her face shape, eyes, expression, hair cap, pose and the white background exactly the same. Same illustration style."
+  },
+  {
+   "id": "girl11__makeup_sparkles",
+   "mode": "edit",
+   "inputs": [
+    "art-src/template/models/girl11/haircap_v1.png"
+   ],
+   "seeds": [
+    1,
+    2,
+    3
+   ],
+   "kind": "diff",
+   "base": "art-src/template/models/girl11/haircap_v1.png",
+   "region": [
+    0.25,
+    0.05,
+    0.75,
+    0.25
+   ],
+   "name": "Face Sparkles",
+   "tags": "face",
+   "bodies": [
+    "girl11"
+   ],
+   "negative": "photo, 3d render, black outlines, blurry, lowres, extra fingers, extra arm, text, watermark, bare midriff, crop top, cropped feet, cropped head",
+   "prompt": "Give this exact girl tiny silver sparkles on the cheekbones. Keep her face shape, eyes, expression, hair cap, pose and the white background exactly the same. Same illustration style."
+  },
+  {
+   "id": "girl6__makeup_blush_pink",
+   "mode": "edit",
+   "inputs": [
+    "art-src/template/models/girl6/haircap_v1.png"
+   ],
+   "seeds": [
+    1,
+    2,
+    3
+   ],
+   "kind": "diff",
+   "base": "art-src/template/models/girl6/haircap_v1.png",
+   "region": [
+    0.25,
+    0.05,
+    0.75,
+    0.25
+   ],
+   "name": "Pink Blush",
+   "tags": "face",
+   "bodies": [
+    "girl6"
+   ],
+   "negative": "photo, 3d render, black outlines, blurry, lowres, extra fingers, extra arm, text, watermark, bare midriff, crop top, cropped feet, cropped head",
+   "prompt": "Give this exact little girl soft pink blush on both cheeks. Keep her face shape, eyes, expression, hair cap, pose and the white background exactly the same. Same illustration style."
+  },
+  {
+   "id": "girl6__makeup_lip_rose",
+   "mode": "edit",
+   "inputs": [
+    "art-src/template/models/girl6/haircap_v1.png"
+   ],
+   "seeds": [
+    1,
+    2,
+    3
+   ],
+   "kind": "diff",
+   "base": "art-src/template/models/girl6/haircap_v1.png",
+   "region": [
+    0.25,
+    0.05,
+    0.75,
+    0.25
+   ],
+   "name": "Rose Lips",
+   "tags": "face",
+   "bodies": [
+    "girl6"
+   ],
+   "negative": "photo, 3d render, black outlines, blurry, lowres, extra fingers, extra arm, text, watermark, bare midriff, crop top, cropped feet, cropped head",
+   "prompt": "Give this exact little girl a soft rose lip tint. Keep her face shape, eyes, expression, hair cap, pose and the white background exactly the same. Same illustration style."
+  },
+  {
+   "id": "girl6__makeup_lid_lilac",
+   "mode": "edit",
+   "inputs": [
+    "art-src/template/models/girl6/haircap_v1.png"
+   ],
+   "seeds": [
+    1,
+    2,
+    3
+   ],
+   "kind": "diff",
+   "base": "art-src/template/models/girl6/haircap_v1.png",
+   "region": [
+    0.25,
+    0.05,
+    0.75,
+    0.25
+   ],
+   "name": "Lilac Shimmer",
+   "tags": "face",
+   "bodies": [
+    "girl6"
+   ],
+   "negative": "photo, 3d render, black outlines, blurry, lowres, extra fingers, extra arm, text, watermark, bare midriff, crop top, cropped feet, cropped head",
+   "prompt": "Give this exact little girl a light lilac shimmer on both eyelids. Keep her face shape, eyes, expression, hair cap, pose and the white background exactly the same. Same illustration style."
+  },
+  {
+   "id": "girl6__makeup_sparkles",
+   "mode": "edit",
+   "inputs": [
+    "art-src/template/models/girl6/haircap_v1.png"
+   ],
+   "seeds": [
+    1,
+    2,
+    3
+   ],
+   "kind": "diff",
+   "base": "art-src/template/models/girl6/haircap_v1.png",
+   "region": [
+    0.25,
+    0.05,
+    0.75,
+    0.25
+   ],
+   "name": "Face Sparkles",
+   "tags": "face",
+   "bodies": [
+    "girl6"
+   ],
+   "negative": "photo, 3d render, black outlines, blurry, lowres, extra fingers, extra arm, text, watermark, bare midriff, crop top, cropped feet, cropped head",
+   "prompt": "Give this exact little girl tiny silver sparkles on the cheekbones. Keep her face shape, eyes, expression, hair cap, pose and the white background exactly the same. Same illustration style."
+  },
+  {
+   "id": "bunny__facepaint_tiger",
+   "mode": "edit",
+   "inputs": [
+    "art-src/template/models/bunny/haircap_v1.png"
+   ],
+   "seeds": [
+    1,
+    2,
+    3
+   ],
+   "kind": "diff",
+   "base": "art-src/template/models/bunny/haircap_v1.png",
+   "region": [
+    0.25,
+    0.05,
+    0.75,
+    0.25
+   ],
+   "name": "Tiger Stripes",
+   "tags": "face",
+   "bodies": [
+    "bunny"
+   ],
+   "negative": "photo, 3d render, black outlines, blurry, lowres, extra fingers, extra arm, text, watermark, bare midriff, crop top, cropped feet, cropped head",
+   "prompt": "Give this exact bunny orange and black tiger-stripe face paint on the cheeks and forehead, the eyes and mouth clear. Keep its face shape, eyes, expression, hair cap, pose and the white background exactly the same. Same illustration style."
+  },
+  {
+   "id": "bunny__facepaint_superhero",
+   "mode": "edit",
+   "inputs": [
+    "art-src/template/models/bunny/haircap_v1.png"
+   ],
+   "seeds": [
+    1,
+    2,
+    3
+   ],
+   "kind": "diff",
+   "base": "art-src/template/models/bunny/haircap_v1.png",
+   "region": [
+    0.25,
+    0.05,
+    0.75,
+    0.25
+   ],
+   "name": "Hero Mask",
+   "tags": "face",
+   "bodies": [
+    "bunny"
+   ],
+   "negative": "photo, 3d render, black outlines, blurry, lowres, extra fingers, extra arm, text, watermark, bare midriff, crop top, cropped feet, cropped head",
+   "prompt": "Give this exact bunny a blue superhero mask painted around the eyes. Keep its face shape, eyes, expression, hair cap, pose and the white background exactly the same. Same illustration style."
+  },
+  {
+   "id": "bunny__facepaint_stars",
+   "mode": "edit",
+   "inputs": [
+    "art-src/template/models/bunny/haircap_v1.png"
+   ],
+   "seeds": [
+    1,
+    2,
+    3
+   ],
+   "kind": "diff",
+   "base": "art-src/template/models/bunny/haircap_v1.png",
+   "region": [
+    0.25,
+    0.05,
+    0.75,
+    0.25
+   ],
+   "name": "Star Cheeks",
+   "tags": "face",
+   "bodies": [
+    "bunny"
+   ],
+   "negative": "photo, 3d render, black outlines, blurry, lowres, extra fingers, extra arm, text, watermark, bare midriff, crop top, cropped feet, cropped head",
+   "prompt": "Give this exact bunny a few painted gold stars on both cheeks. Keep its face shape, eyes, expression, hair cap, pose and the white background exactly the same. Same illustration style."
+  },
+  {
+   "id": "bunny__facepaint_rainbow",
+   "mode": "edit",
+   "inputs": [
+    "art-src/template/models/bunny/haircap_v1.png"
+   ],
+   "seeds": [
+    1,
+    2,
+    3
+   ],
+   "kind": "diff",
+   "base": "art-src/template/models/bunny/haircap_v1.png",
+   "region": [
+    0.25,
+    0.05,
+    0.75,
+    0.25
+   ],
+   "name": "Rainbow",
+   "tags": "face",
+   "bodies": [
+    "bunny"
+   ],
+   "negative": "photo, 3d render, black outlines, blurry, lowres, extra fingers, extra arm, text, watermark, bare midriff, crop top, cropped feet, cropped head",
+   "prompt": "Give this exact bunny a small painted rainbow on one cheek. Keep its face shape, eyes, expression, hair cap, pose and the white background exactly the same. Same illustration style."
+  }
+ ]
+}

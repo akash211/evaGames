@@ -13,7 +13,7 @@ from pathlib import Path
 
 HERE = Path(__file__).resolve().parent
 REPO = HERE.parents[1]
-SEC_PER_IMAGE = 210       # denoise + decode on the RTX 5050 (Lightning 8 steps), incl. the odd cooling pause
+SEC_PER_IMAGE = 90        # measured 2026-12-11: ~80 s per single-image edit (2-image view edits ~155 s), plus margin
 SEC_PER_JOB = 150         # model loads + prompt encoding per job file
 NIGHT_S = 8 * 3600        # 02:00 - 10:00
 

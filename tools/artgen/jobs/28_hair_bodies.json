@@ -1,0 +1,978 @@
+{
+ "name": "28_hair_bodies",
+ "notes": "0.4: 6 hairstyles per body (bunny: head pieces), 3 seeds.",
+ "jobs": [
+  {
+   "id": "woman20__hair_woman20_1",
+   "mode": "edit",
+   "inputs": [
+    "art-src/template/models/woman20/haircap_v1.png"
+   ],
+   "seeds": [
+    1,
+    2,
+    3
+   ],
+   "kind": "hair",
+   "base": "art-src/template/models/woman20/haircap_v1.png",
+   "region": [
+    0.0,
+    0.0,
+    1.0,
+    0.6
+   ],
+   "name": "A long braid over one shoulder",
+   "tags": "hair",
+   "bodies": [
+    "woman20"
+   ],
+   "negative": "photo, 3d render, black outlines, blurry, lowres, extra fingers, extra arm, text, watermark, bare midriff, crop top, cropped feet, cropped head",
+   "prompt": "Give this exact young woman a new hairstyle: a long braid over one shoulder, glossy painted hair with soft highlights, covering the hair cap completely. Keep her face, pose, body, clothes and the white background exactly the same. Same illustration style."
+  },
+  {
+   "id": "woman20__hair_woman20_2",
+   "mode": "edit",
+   "inputs": [
+    "art-src/template/models/woman20/haircap_v1.png"
+   ],
+   "seeds": [
+    1,
+    2,
+    3
+   ],
+   "kind": "hair",
+   "base": "art-src/template/models/woman20/haircap_v1.png",
+   "region": [
+    0.0,
+    0.0,
+    1.0,
+    0.6
+   ],
+   "name": "A neat low bun",
+   "tags": "hair",
+   "bodies": [
+    "woman20"
+   ],
+   "negative": "photo, 3d render, black outlines, blurry, lowres, extra fingers, extra arm, text, watermark, bare midriff, crop top, cropped feet, cropped head",
+   "prompt": "Give this exact young woman a new hairstyle: a neat low bun, glossy painted hair with soft highlights, covering the hair cap completely. Keep her face, pose, body, clothes and the white background exactly the same. Same illustration style."
+  },
+  {
+   "id": "woman20__hair_woman20_3",
+   "mode": "edit",
+   "inputs": [
+    "art-src/template/models/woman20/haircap_v1.png"
+   ],
+   "seeds": [
+    1,
+    2,
+    3
+   ],
+   "kind": "hair",
+   "base": "art-src/template/models/woman20/haircap_v1.png",
+   "region": [
+    0.0,
+    0.0,
+    1.0,
+    0.6
+   ],
+   "name": "Long straight hair to the middle of the back",
+   "tags": "hair",
+   "bodies": [
+    "woman20"
+   ],
+   "negative": "photo, 3d render, black outlines, blurry, lowres, extra fingers, extra arm, text, watermark, bare midriff, crop top, cropped feet, cropped head",
+   "prompt": "Give this exact young woman a new hairstyle: long straight hair to the middle of the back, glossy painted hair with soft highlights, covering the hair cap completely. Keep her face, pose, body, clothes and the white background exactly the same. Same illustration style."
+  },
+  {
+   "id": "woman20__hair_woman20_4",
+   "mode": "edit",
+   "inputs": [
+    "art-src/template/models/woman20/haircap_v1.png"
+   ],
+   "seeds": [
+    1,
+    2,
+    3
+   ],
+   "kind": "hair",
+   "base": "art-src/template/models/woman20/haircap_v1.png",
+   "region": [
+    0.0,
+    0.0,
+    1.0,
+    0.6
+   ],
+   "name": "A shoulder-length bob",
+   "tags": "hair",
+   "bodies": [
+    "woman20"
+   ],
+   "negative": "photo, 3d render, black outlines, blurry, lowres, extra fingers, extra arm, text, watermark, bare midriff, crop top, cropped feet, cropped head",
+   "prompt": "Give this exact young woman a new hairstyle: a shoulder-length bob, glossy painted hair with soft highlights, covering the hair cap completely. Keep her face, pose, body, clothes and the white background exactly the same. Same illustration style."
+  },
+  {
+   "id": "woman20__hair_woman20_5",
+   "mode": "edit",
+   "inputs": [
+    "art-src/template/models/woman20/haircap_v1.png"
+   ],
+   "seeds": [
+    1,
+    2,
+    3
+   ],
+   "kind": "hair",
+   "base": "art-src/template/models/woman20/haircap_v1.png",
+   "region": [
+    0.0,
+    0.0,
+    1.0,
+    0.6
+   ],
+   "name": "Long curly hair",
+   "tags": "hair",
+   "bodies": [
+    "woman20"
+   ],
+   "negative": "photo, 3d render, black outlines, blurry, lowres, extra fingers, extra arm, text, watermark, bare midriff, crop top, cropped feet, cropped head",
+   "prompt": "Give this exact young woman a new hairstyle: long curly hair, glossy painted hair with soft highlights, covering the hair cap completely. Keep her face, pose, body, clothes and the white background exactly the same. Same illustration style."
+  },
+  {
+   "id": "woman20__hair_woman20_6",
+   "mode": "edit",
+   "inputs": [
+    "art-src/template/models/woman20/haircap_v1.png"
+   ],
+   "seeds": [
+    1,
+    2,
+    3
+   ],
+   "kind": "hair",
+   "base": "art-src/template/models/woman20/haircap_v1.png",
+   "region": [
+    0.0,
+    0.0,
+    1.0,
+    0.6
+   ],
+   "name": "A high ponytail",
+   "tags": "hair",
+   "bodies": [
+    "woman20"
+   ],
+   "negative": "photo, 3d render, black outlines, blurry, lowres, extra fingers, extra arm, text, watermark, bare midriff, crop top, cropped feet, cropped head",
+   "prompt": "Give this exact young woman a new hairstyle: a high ponytail, glossy painted hair with soft highlights, covering the hair cap completely. Keep her face, pose, body, clothes and the white background exactly the same. Same illustration style."
+  },
+  {
+   "id": "dad__hair_dad_1",
+   "mode": "edit",
+   "inputs": [
+    "art-src/template/models/dad/haircap_v1.png"
+   ],
+   "seeds": [
+    1,
+    2,
+    3
+   ],
+   "kind": "hair",
+   "base": "art-src/template/models/dad/haircap_v1.png",
+   "region": [
+    0.0,
+    0.0,
+    1.0,
+    0.6
+   ],
+   "name": "Short neat hair",
+   "tags": "hair",
+   "bodies": [
+    "dad"
+   ],
+   "negative": "photo, 3d render, black outlines, blurry, lowres, extra fingers, extra arm, text, watermark, bare midriff, crop top, cropped feet, cropped head",
+   "prompt": "Give this exact man a new hairstyle: short neat hair with a side parting, glossy painted hair with soft highlights, covering the hair cap completely. Keep his face, pose, body, clothes and the white background exactly the same. Same illustration style."
+  },
+  {
+   "id": "dad__hair_dad_2",
+   "mode": "edit",
+   "inputs": [
+    "art-src/template/models/dad/haircap_v1.png"
+   ],
+   "seeds": [
+    1,
+    2,
+    3
+   ],
+   "kind": "hair",
+   "base": "art-src/template/models/dad/haircap_v1.png",
+   "region": [
+    0.0,
+    0.0,
+    1.0,
+    0.6
+   ],
+   "name": "A short buzz cut",
+   "tags": "hair",
+   "bodies": [
+    "dad"
+   ],
+   "negative": "photo, 3d render, black outlines, blurry, lowres, extra fingers, extra arm, text, watermark, bare midriff, crop top, cropped feet, cropped head",
+   "prompt": "Give this exact man a new hairstyle: a short buzz cut, glossy painted hair with soft highlights, covering the hair cap completely. Keep his face, pose, body, clothes and the white background exactly the same. Same illustration style."
+  },
+  {
+   "id": "dad__hair_dad_3",
+   "mode": "edit",
+   "inputs": [
+    "art-src/template/models/dad/haircap_v1.png"
+   ],
+   "seeds": [
+    1,
+    2,
+    3
+   ],
+   "kind": "hair",
+   "base": "art-src/template/models/dad/haircap_v1.png",
+   "region": [
+    0.0,
+    0.0,
+    1.0,
+    0.6
+   ],
+   "name": "Short curly hair",
+   "tags": "hair",
+   "bodies": [
+    "dad"
+   ],
+   "negative": "photo, 3d render, black outlines, blurry, lowres, extra fingers, extra arm, text, watermark, bare midriff, crop top, cropped feet, cropped head",
+   "prompt": "Give this exact man a new hairstyle: short curly hair, glossy painted hair with soft highlights, covering the hair cap completely. Keep his face, pose, body, clothes and the white background exactly the same. Same illustration style."
+  },
+  {
+   "id": "dad__hair_dad_4",
+   "mode": "edit",
+   "inputs": [
+    "art-src/template/models/dad/haircap_v1.png"
+   ],
+   "seeds": [
+    1,
+    2,
+    3
+   ],
+   "kind": "hair",
+   "base": "art-src/template/models/dad/haircap_v1.png",
+   "region": [
+    0.0,
+    0.0,
+    1.0,
+    0.6
+   ],
+   "name": "Slightly longer swept-back hair",
+   "tags": "hair",
+   "bodies": [
+    "dad"
+   ],
+   "negative": "photo, 3d render, black outlines, blurry, lowres, extra fingers, extra arm, text, watermark, bare midriff, crop top, cropped feet, cropped head",
+   "prompt": "Give this exact man a new hairstyle: slightly longer swept-back hair, glossy painted hair with soft highlights, covering the hair cap completely. Keep his face, pose, body, clothes and the white background exactly the same. Same illustration style."
+  },
+  {
+   "id": "dad__hair_dad_5",
+   "mode": "edit",
+   "inputs": [
+    "art-src/template/models/dad/haircap_v1.png"
+   ],
+   "seeds": [
+    1,
+    2,
+    3
+   ],
+   "kind": "hair",
+   "base": "art-src/template/models/dad/haircap_v1.png",
+   "region": [
+    0.0,
+    0.0,
+    1.0,
+    0.6
+   ],
+   "name": "Short spiky hair",
+   "tags": "hair",
+   "bodies": [
+    "dad"
+   ],
+   "negative": "photo, 3d render, black outlines, blurry, lowres, extra fingers, extra arm, text, watermark, bare midriff, crop top, cropped feet, cropped head",
+   "prompt": "Give this exact man a new hairstyle: short spiky hair, glossy painted hair with soft highlights, covering the hair cap completely. Keep his face, pose, body, clothes and the white background exactly the same. Same illustration style."
+  },
+  {
+   "id": "dad__hair_dad_6",
+   "mode": "edit",
+   "inputs": [
+    "art-src/template/models/dad/haircap_v1.png"
+   ],
+   "seeds": [
+    1,
+    2,
+    3
+   ],
+   "kind": "hair",
+   "base": "art-src/template/models/dad/haircap_v1.png",
+   "region": [
+    0.0,
+    0.0,
+    1.0,
+    0.6
+   ],
+   "name": "Short hair",
+   "tags": "hair",
+   "bodies": [
+    "dad"
+   ],
+   "negative": "photo, 3d render, black outlines, blurry, lowres, extra fingers, extra arm, text, watermark, bare midriff, crop top, cropped feet, cropped head",
+   "prompt": "Give this exact man a new hairstyle: short hair with a quiff, glossy painted hair with soft highlights, covering the hair cap completely. Keep his face, pose, body, clothes and the white background exactly the same. Same illustration style."
+  },
+  {
+   "id": "boy7__hair_boy7_1",
+   "mode": "edit",
+   "inputs": [
+    "art-src/template/models/boy7/haircap_v1.png"
+   ],
+   "seeds": [
+    1,
+    2,
+    3
+   ],
+   "kind": "hair",
+   "base": "art-src/template/models/boy7/haircap_v1.png",
+   "region": [
+    0.0,
+    0.0,
+    1.0,
+    0.6
+   ],
+   "name": "A short neat side parting",
+   "tags": "hair",
+   "bodies": [
+    "boy7"
+   ],
+   "negative": "photo, 3d render, black outlines, blurry, lowres, extra fingers, extra arm, text, watermark, bare midriff, crop top, cropped feet, cropped head",
+   "prompt": "Give this exact boy a new hairstyle: a short neat side parting, glossy painted hair with soft highlights, covering the hair cap completely. Keep his face, pose, body, clothes and the white background exactly the same. Same illustration style."
+  },
+  {
+   "id": "boy7__hair_boy7_2",
+   "mode": "edit",
+   "inputs": [
+    "art-src/template/models/boy7/haircap_v1.png"
+   ],
+   "seeds": [
+    1,
+    2,
+    3
+   ],
+   "kind": "hair",
+   "base": "art-src/template/models/boy7/haircap_v1.png",
+   "region": [
+    0.0,
+    0.0,
+    1.0,
+    0.6
+   ],
+   "name": "Short spiky hair",
+   "tags": "hair",
+   "bodies": [
+    "boy7"
+   ],
+   "negative": "photo, 3d render, black outlines, blurry, lowres, extra fingers, extra arm, text, watermark, bare midriff, crop top, cropped feet, cropped head",
+   "prompt": "Give this exact boy a new hairstyle: short spiky hair, glossy painted hair with soft highlights, covering the hair cap completely. Keep his face, pose, body, clothes and the white background exactly the same. Same illustration style."
+  },
+  {
+   "id": "boy7__hair_boy7_3",
+   "mode": "edit",
+   "inputs": [
+    "art-src/template/models/boy7/haircap_v1.png"
+   ],
+   "seeds": [
+    1,
+    2,
+    3
+   ],
+   "kind": "hair",
+   "base": "art-src/template/models/boy7/haircap_v1.png",
+   "region": [
+    0.0,
+    0.0,
+    1.0,
+    0.6
+   ],
+   "name": "Short curly hair",
+   "tags": "hair",
+   "bodies": [
+    "boy7"
+   ],
+   "negative": "photo, 3d render, black outlines, blurry, lowres, extra fingers, extra arm, text, watermark, bare midriff, crop top, cropped feet, cropped head",
+   "prompt": "Give this exact boy a new hairstyle: short curly hair, glossy painted hair with soft highlights, covering the hair cap completely. Keep his face, pose, body, clothes and the white background exactly the same. Same illustration style."
+  },
+  {
+   "id": "boy7__hair_boy7_4",
+   "mode": "edit",
+   "inputs": [
+    "art-src/template/models/boy7/haircap_v1.png"
+   ],
+   "seeds": [
+    1,
+    2,
+    3
+   ],
+   "kind": "hair",
+   "base": "art-src/template/models/boy7/haircap_v1.png",
+   "region": [
+    0.0,
+    0.0,
+    1.0,
+    0.6
+   ],
+   "name": "A short buzz cut",
+   "tags": "hair",
+   "bodies": [
+    "boy7"
+   ],
+   "negative": "photo, 3d render, black outlines, blurry, lowres, extra fingers, extra arm, text, watermark, bare midriff, crop top, cropped feet, cropped head",
+   "prompt": "Give this exact boy a new hairstyle: a short buzz cut, glossy painted hair with soft highlights, covering the hair cap completely. Keep his face, pose, body, clothes and the white background exactly the same. Same illustration style."
+  },
+  {
+   "id": "boy7__hair_boy7_5",
+   "mode": "edit",
+   "inputs": [
+    "art-src/template/models/boy7/haircap_v1.png"
+   ],
+   "seeds": [
+    1,
+    2,
+    3
+   ],
+   "kind": "hair",
+   "base": "art-src/template/models/boy7/haircap_v1.png",
+   "region": [
+    0.0,
+    0.0,
+    1.0,
+    0.6
+   ],
+   "name": "A little longer hair",
+   "tags": "hair",
+   "bodies": [
+    "boy7"
+   ],
+   "negative": "photo, 3d render, black outlines, blurry, lowres, extra fingers, extra arm, text, watermark, bare midriff, crop top, cropped feet, cropped head",
+   "prompt": "Give this exact boy a new hairstyle: a little longer hair with a fringe, glossy painted hair with soft highlights, covering the hair cap completely. Keep his face, pose, body, clothes and the white background exactly the same. Same illustration style."
+  },
+  {
+   "id": "boy7__hair_boy7_6",
+   "mode": "edit",
+   "inputs": [
+    "art-src/template/models/boy7/haircap_v1.png"
+   ],
+   "seeds": [
+    1,
+    2,
+    3
+   ],
+   "kind": "hair",
+   "base": "art-src/template/models/boy7/haircap_v1.png",
+   "region": [
+    0.0,
+    0.0,
+    1.0,
+    0.6
+   ],
+   "name": "Short hair swept up at the front",
+   "tags": "hair",
+   "bodies": [
+    "boy7"
+   ],
+   "negative": "photo, 3d render, black outlines, blurry, lowres, extra fingers, extra arm, text, watermark, bare midriff, crop top, cropped feet, cropped head",
+   "prompt": "Give this exact boy a new hairstyle: short hair swept up at the front, glossy painted hair with soft highlights, covering the hair cap completely. Keep his face, pose, body, clothes and the white background exactly the same. Same illustration style."
+  },
+  {
+   "id": "girl11__hair_girl11_1",
+   "mode": "edit",
+   "inputs": [
+    "art-src/template/models/girl11/haircap_v1.png"
+   ],
+   "seeds": [
+    1,
+    2,
+    3
+   ],
+   "kind": "hair",
+   "base": "art-src/template/models/girl11/haircap_v1.png",
+   "region": [
+    0.0,
+    0.0,
+    1.0,
+    0.6
+   ],
+   "name": "A long side braid over one shoulder",
+   "tags": "hair",
+   "bodies": [
+    "girl11"
+   ],
+   "negative": "photo, 3d render, black outlines, blurry, lowres, extra fingers, extra arm, text, watermark, bare midriff, crop top, cropped feet, cropped head",
+   "prompt": "Give this exact girl a new hairstyle: a long side braid over one shoulder, glossy painted hair with soft highlights, covering the hair cap completely. Keep her face, pose, body, clothes and the white background exactly the same. Same illustration style."
+  },
+  {
+   "id": "girl11__hair_girl11_2",
+   "mode": "edit",
+   "inputs": [
+    "art-src/template/models/girl11/haircap_v1.png"
+   ],
+   "seeds": [
+    1,
+    2,
+    3
+   ],
+   "kind": "hair",
+   "base": "art-src/template/models/girl11/haircap_v1.png",
+   "region": [
+    0.0,
+    0.0,
+    1.0,
+    0.6
+   ],
+   "name": "A high ponytail",
+   "tags": "hair",
+   "bodies": [
+    "girl11"
+   ],
+   "negative": "photo, 3d render, black outlines, blurry, lowres, extra fingers, extra arm, text, watermark, bare midriff, crop top, cropped feet, cropped head",
+   "prompt": "Give this exact girl a new hairstyle: a high ponytail with a scrunchie, glossy painted hair with soft highlights, covering the hair cap completely. Keep her face, pose, body, clothes and the white background exactly the same. Same illustration style."
+  },
+  {
+   "id": "girl11__hair_girl11_3",
+   "mode": "edit",
+   "inputs": [
+    "art-src/template/models/girl11/haircap_v1.png"
+   ],
+   "seeds": [
+    1,
+    2,
+    3
+   ],
+   "kind": "hair",
+   "base": "art-src/template/models/girl11/haircap_v1.png",
+   "region": [
+    0.0,
+    0.0,
+    1.0,
+    0.6
+   ],
+   "name": "A short bob",
+   "tags": "hair",
+   "bodies": [
+    "girl11"
+   ],
+   "negative": "photo, 3d render, black outlines, blurry, lowres, extra fingers, extra arm, text, watermark, bare midriff, crop top, cropped feet, cropped head",
+   "prompt": "Give this exact girl a new hairstyle: a short bob, glossy painted hair with soft highlights, covering the hair cap completely. Keep her face, pose, body, clothes and the white background exactly the same. Same illustration style."
+  },
+  {
+   "id": "girl11__hair_girl11_4",
+   "mode": "edit",
+   "inputs": [
+    "art-src/template/models/girl11/haircap_v1.png"
+   ],
+   "seeds": [
+    1,
+    2,
+    3
+   ],
+   "kind": "hair",
+   "base": "art-src/template/models/girl11/haircap_v1.png",
+   "region": [
+    0.0,
+    0.0,
+    1.0,
+    0.6
+   ],
+   "name": "Long wavy hair to the middle of the back",
+   "tags": "hair",
+   "bodies": [
+    "girl11"
+   ],
+   "negative": "photo, 3d render, black outlines, blurry, lowres, extra fingers, extra arm, text, watermark, bare midriff, crop top, cropped feet, cropped head",
+   "prompt": "Give this exact girl a new hairstyle: long wavy hair to the middle of the back, glossy painted hair with soft highlights, covering the hair cap completely. Keep her face, pose, body, clothes and the white background exactly the same. Same illustration style."
+  },
+  {
+   "id": "girl11__hair_girl11_5",
+   "mode": "edit",
+   "inputs": [
+    "art-src/template/models/girl11/haircap_v1.png"
+   ],
+   "seeds": [
+    1,
+    2,
+    3
+   ],
+   "kind": "hair",
+   "base": "art-src/template/models/girl11/haircap_v1.png",
+   "region": [
+    0.0,
+    0.0,
+    1.0,
+    0.6
+   ],
+   "name": "A neat bun at the back of the head",
+   "tags": "hair",
+   "bodies": [
+    "girl11"
+   ],
+   "negative": "photo, 3d render, black outlines, blurry, lowres, extra fingers, extra arm, text, watermark, bare midriff, crop top, cropped feet, cropped head",
+   "prompt": "Give this exact girl a new hairstyle: a neat bun at the back of the head, glossy painted hair with soft highlights, covering the hair cap completely. Keep her face, pose, body, clothes and the white background exactly the same. Same illustration style."
+  },
+  {
+   "id": "girl11__hair_girl11_6",
+   "mode": "edit",
+   "inputs": [
+    "art-src/template/models/girl11/haircap_v1.png"
+   ],
+   "seeds": [
+    1,
+    2,
+    3
+   ],
+   "kind": "hair",
+   "base": "art-src/template/models/girl11/haircap_v1.png",
+   "region": [
+    0.0,
+    0.0,
+    1.0,
+    0.6
+   ],
+   "name": "Two long plaits",
+   "tags": "hair",
+   "bodies": [
+    "girl11"
+   ],
+   "negative": "photo, 3d render, black outlines, blurry, lowres, extra fingers, extra arm, text, watermark, bare midriff, crop top, cropped feet, cropped head",
+   "prompt": "Give this exact girl a new hairstyle: two long plaits, glossy painted hair with soft highlights, covering the hair cap completely. Keep her face, pose, body, clothes and the white background exactly the same. Same illustration style."
+  },
+  {
+   "id": "girl6__hair_girl6_1",
+   "mode": "edit",
+   "inputs": [
+    "art-src/template/models/girl6/haircap_v1.png"
+   ],
+   "seeds": [
+    1,
+    2,
+    3
+   ],
+   "kind": "hair",
+   "base": "art-src/template/models/girl6/haircap_v1.png",
+   "region": [
+    0.0,
+    0.0,
+    1.0,
+    0.6
+   ],
+   "name": "Two high pigtails",
+   "tags": "hair",
+   "bodies": [
+    "girl6"
+   ],
+   "negative": "photo, 3d render, black outlines, blurry, lowres, extra fingers, extra arm, text, watermark, bare midriff, crop top, cropped feet, cropped head",
+   "prompt": "Give this exact little girl a new hairstyle: two high pigtails with pink bobbles, glossy painted hair with soft highlights, covering the hair cap completely. Keep her face, pose, body, clothes and the white background exactly the same. Same illustration style."
+  },
+  {
+   "id": "girl6__hair_girl6_2",
+   "mode": "edit",
+   "inputs": [
+    "art-src/template/models/girl6/haircap_v1.png"
+   ],
+   "seeds": [
+    1,
+    2,
+    3
+   ],
+   "kind": "hair",
+   "base": "art-src/template/models/girl6/haircap_v1.png",
+   "region": [
+    0.0,
+    0.0,
+    1.0,
+    0.6
+   ],
+   "name": "A short bob",
+   "tags": "hair",
+   "bodies": [
+    "girl6"
+   ],
+   "negative": "photo, 3d render, black outlines, blurry, lowres, extra fingers, extra arm, text, watermark, bare midriff, crop top, cropped feet, cropped head",
+   "prompt": "Give this exact little girl a new hairstyle: a short bob with a fringe, glossy painted hair with soft highlights, covering the hair cap completely. Keep her face, pose, body, clothes and the white background exactly the same. Same illustration style."
+  },
+  {
+   "id": "girl6__hair_girl6_3",
+   "mode": "edit",
+   "inputs": [
+    "art-src/template/models/girl6/haircap_v1.png"
+   ],
+   "seeds": [
+    1,
+    2,
+    3
+   ],
+   "kind": "hair",
+   "base": "art-src/template/models/girl6/haircap_v1.png",
+   "region": [
+    0.0,
+    0.0,
+    1.0,
+    0.6
+   ],
+   "name": "Two short plaits tied",
+   "tags": "hair",
+   "bodies": [
+    "girl6"
+   ],
+   "negative": "photo, 3d render, black outlines, blurry, lowres, extra fingers, extra arm, text, watermark, bare midriff, crop top, cropped feet, cropped head",
+   "prompt": "Give this exact little girl a new hairstyle: two short plaits tied with ribbons, glossy painted hair with soft highlights, covering the hair cap completely. Keep her face, pose, body, clothes and the white background exactly the same. Same illustration style."
+  },
+  {
+   "id": "girl6__hair_girl6_4",
+   "mode": "edit",
+   "inputs": [
+    "art-src/template/models/girl6/haircap_v1.png"
+   ],
+   "seeds": [
+    1,
+    2,
+    3
+   ],
+   "kind": "hair",
+   "base": "art-src/template/models/girl6/haircap_v1.png",
+   "region": [
+    0.0,
+    0.0,
+    1.0,
+    0.6
+   ],
+   "name": "A high bun",
+   "tags": "hair",
+   "bodies": [
+    "girl6"
+   ],
+   "negative": "photo, 3d render, black outlines, blurry, lowres, extra fingers, extra arm, text, watermark, bare midriff, crop top, cropped feet, cropped head",
+   "prompt": "Give this exact little girl a new hairstyle: a high bun with a scrunchie, glossy painted hair with soft highlights, covering the hair cap completely. Keep her face, pose, body, clothes and the white background exactly the same. Same illustration style."
+  },
+  {
+   "id": "girl6__hair_girl6_5",
+   "mode": "edit",
+   "inputs": [
+    "art-src/template/models/girl6/haircap_v1.png"
+   ],
+   "seeds": [
+    1,
+    2,
+    3
+   ],
+   "kind": "hair",
+   "base": "art-src/template/models/girl6/haircap_v1.png",
+   "region": [
+    0.0,
+    0.0,
+    1.0,
+    0.6
+   ],
+   "name": "Long straight hair to the shoulders",
+   "tags": "hair",
+   "bodies": [
+    "girl6"
+   ],
+   "negative": "photo, 3d render, black outlines, blurry, lowres, extra fingers, extra arm, text, watermark, bare midriff, crop top, cropped feet, cropped head",
+   "prompt": "Give this exact little girl a new hairstyle: long straight hair to the shoulders with a headband, glossy painted hair with soft highlights, covering the hair cap completely. Keep her face, pose, body, clothes and the white background exactly the same. Same illustration style."
+  },
+  {
+   "id": "girl6__hair_girl6_6",
+   "mode": "edit",
+   "inputs": [
+    "art-src/template/models/girl6/haircap_v1.png"
+   ],
+   "seeds": [
+    1,
+    2,
+    3
+   ],
+   "kind": "hair",
+   "base": "art-src/template/models/girl6/haircap_v1.png",
+   "region": [
+    0.0,
+    0.0,
+    1.0,
+    0.6
+   ],
+   "name": "Soft curly hair to the shoulders",
+   "tags": "hair",
+   "bodies": [
+    "girl6"
+   ],
+   "negative": "photo, 3d render, black outlines, blurry, lowres, extra fingers, extra arm, text, watermark, bare midriff, crop top, cropped feet, cropped head",
+   "prompt": "Give this exact little girl a new hairstyle: soft curly hair to the shoulders, glossy painted hair with soft highlights, covering the hair cap completely. Keep her face, pose, body, clothes and the white background exactly the same. Same illustration style."
+  },
+  {
+   "id": "bunny__hairacc_bunny_1",
+   "mode": "edit",
+   "inputs": [
+    "art-src/template/models/bunny/haircap_v1.png"
+   ],
+   "seeds": [
+    1,
+    2,
+    3
+   ],
+   "kind": "diff",
+   "base": "art-src/template/models/bunny/haircap_v1.png",
+   "region": [
+    0.15,
+    0.0,
+    0.85,
+    0.2
+   ],
+   "name": "Fur Tuft",
+   "tags": "bunny",
+   "bodies": [
+    "bunny"
+   ],
+   "negative": "photo, 3d render, black outlines, blurry, lowres, extra fingers, extra arm, text, watermark, bare midriff, crop top, cropped feet, cropped head",
+   "prompt": "Give this exact bunny a fluffy fur tuft on top of the head between the ears. Keep the ears, face, fur, pose and the white background exactly the same. Same illustration style."
+  },
+  {
+   "id": "bunny__hairacc_bunny_2",
+   "mode": "edit",
+   "inputs": [
+    "art-src/template/models/bunny/haircap_v1.png"
+   ],
+   "seeds": [
+    1,
+    2,
+    3
+   ],
+   "kind": "diff",
+   "base": "art-src/template/models/bunny/haircap_v1.png",
+   "region": [
+    0.15,
+    0.0,
+    0.85,
+    0.2
+   ],
+   "name": "Pink Bow",
+   "tags": "bunny",
+   "bodies": [
+    "bunny"
+   ],
+   "negative": "photo, 3d render, black outlines, blurry, lowres, extra fingers, extra arm, text, watermark, bare midriff, crop top, cropped feet, cropped head",
+   "prompt": "Give this exact bunny a big pink bow on one ear. Keep the ears, face, fur, pose and the white background exactly the same. Same illustration style."
+  },
+  {
+   "id": "bunny__hairacc_bunny_3",
+   "mode": "edit",
+   "inputs": [
+    "art-src/template/models/bunny/haircap_v1.png"
+   ],
+   "seeds": [
+    1,
+    2,
+    3
+   ],
+   "kind": "diff",
+   "base": "art-src/template/models/bunny/haircap_v1.png",
+   "region": [
+    0.15,
+    0.0,
+    0.85,
+    0.2
+   ],
+   "name": "Sun Hat",
+   "tags": "bunny",
+   "bodies": [
+    "bunny"
+   ],
+   "negative": "photo, 3d render, black outlines, blurry, lowres, extra fingers, extra arm, text, watermark, bare midriff, crop top, cropped feet, cropped head",
+   "prompt": "Give this exact bunny a little straw sun hat between the ears. Keep the ears, face, fur, pose and the white background exactly the same. Same illustration style."
+  },
+  {
+   "id": "bunny__hairacc_bunny_4",
+   "mode": "edit",
+   "inputs": [
+    "art-src/template/models/bunny/haircap_v1.png"
+   ],
+   "seeds": [
+    1,
+    2,
+    3
+   ],
+   "kind": "diff",
+   "base": "art-src/template/models/bunny/haircap_v1.png",
+   "region": [
+    0.15,
+    0.0,
+    0.85,
+    0.2
+   ],
+   "name": "Daisy",
+   "tags": "bunny",
+   "bodies": [
+    "bunny"
+   ],
+   "negative": "photo, 3d render, black outlines, blurry, lowres, extra fingers, extra arm, text, watermark, bare midriff, crop top, cropped feet, cropped head",
+   "prompt": "Give this exact bunny a daisy behind one ear. Keep the ears, face, fur, pose and the white background exactly the same. Same illustration style."
+  },
+  {
+   "id": "bunny__hairacc_bunny_5",
+   "mode": "edit",
+   "inputs": [
+    "art-src/template/models/bunny/haircap_v1.png"
+   ],
+   "seeds": [
+    1,
+    2,
+    3
+   ],
+   "kind": "diff",
+   "base": "art-src/template/models/bunny/haircap_v1.png",
+   "region": [
+    0.15,
+    0.0,
+    0.85,
+    0.2
+   ],
+   "name": "Beanie",
+   "tags": "bunny",
+   "bodies": [
+    "bunny"
+   ],
+   "negative": "photo, 3d render, black outlines, blurry, lowres, extra fingers, extra arm, text, watermark, bare midriff, crop top, cropped feet, cropped head",
+   "prompt": "Give this exact bunny a tiny knitted beanie between the ears. Keep the ears, face, fur, pose and the white background exactly the same. Same illustration style."
+  },
+  {
+   "id": "bunny__hairacc_bunny_6",
+   "mode": "edit",
+   "inputs": [
+    "art-src/template/models/bunny/haircap_v1.png"
+   ],
+   "seeds": [
+    1,
+    2,
+    3
+   ],
+   "kind": "diff",
+   "base": "art-src/template/models/bunny/haircap_v1.png",
+   "region": [
+    0.15,
+    0.0,
+    0.85,
+    0.2
+   ],
+   "name": "Tiara",
+   "tags": "bunny",
+   "bodies": [
+    "bunny"
+   ],
+   "negative": "photo, 3d render, black outlines, blurry, lowres, extra fingers, extra arm, text, watermark, bare midriff, crop top, cropped feet, cropped head",
+   "prompt": "Give this exact bunny a sparkly tiara between the ears. Keep the ears, face, fur, pose and the white background exactly the same. Same illustration style."
+  }
+ ]
+}

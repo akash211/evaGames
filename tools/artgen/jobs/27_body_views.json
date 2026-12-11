@@ -1,0 +1,534 @@
+{
+ "name": "27_body_views",
+ "notes": "0.4: base views fr/r/br/b of each body (360 for every model), 3 seeds.",
+ "jobs": [
+  {
+   "id": "woman20__base_view_fr",
+   "mode": "edit",
+   "style": false,
+   "inputs": [
+    "art-src/template/views/base_fr.png",
+    "art-src/template/models/woman20/haircap_v1.png"
+   ],
+   "seeds": [
+    1,
+    2,
+    3
+   ],
+   "kind": "view",
+   "base": "art-src/template/models/woman20/haircap_v1.png",
+   "name": "woman20 fr",
+   "bodies": [
+    "woman20"
+   ],
+   "negative": "photo, 3d render, black outlines, blurry, lowres, extra fingers, extra arm, text, watermark, bare midriff, crop top, cropped feet, cropped head, two people, different person, changed clothes",
+   "prompt": "Image 1 shows a little girl seen from a three-quarter front view, turned to her right. Image 2 shows exact young woman from the front. Draw exact young woman from image 2 exactly as seen from image 1's camera angle: the same face, body, proportions, skin, hair cap and underwear as in image 2, in image 1's pose, size and position, plain white background, same illustration style."
+  },
+  {
+   "id": "woman20__base_view_r",
+   "mode": "edit",
+   "style": false,
+   "inputs": [
+    "art-src/template/views/base_r.png",
+    "art-src/template/models/woman20/haircap_v1.png"
+   ],
+   "seeds": [
+    1,
+    2,
+    3
+   ],
+   "kind": "view",
+   "base": "art-src/template/models/woman20/haircap_v1.png",
+   "name": "woman20 r",
+   "bodies": [
+    "woman20"
+   ],
+   "negative": "photo, 3d render, black outlines, blurry, lowres, extra fingers, extra arm, text, watermark, bare midriff, crop top, cropped feet, cropped head, two people, different person, changed clothes",
+   "prompt": "Image 1 shows a little girl seen from a side view, facing right. Image 2 shows exact young woman from the front. Draw exact young woman from image 2 exactly as seen from image 1's camera angle: the same face, body, proportions, skin, hair cap and underwear as in image 2, in image 1's pose, size and position, plain white background, same illustration style."
+  },
+  {
+   "id": "woman20__base_view_br",
+   "mode": "edit",
+   "style": false,
+   "inputs": [
+    "art-src/template/views/base_br.png",
+    "art-src/template/models/woman20/haircap_v1.png"
+   ],
+   "seeds": [
+    1,
+    2,
+    3
+   ],
+   "kind": "view",
+   "base": "art-src/template/models/woman20/haircap_v1.png",
+   "name": "woman20 br",
+   "bodies": [
+    "woman20"
+   ],
+   "negative": "photo, 3d render, black outlines, blurry, lowres, extra fingers, extra arm, text, watermark, bare midriff, crop top, cropped feet, cropped head, two people, different person, changed clothes",
+   "prompt": "Image 1 shows a little girl seen from a three-quarter back view. Image 2 shows exact young woman from the front. Draw exact young woman from image 2 exactly as seen from image 1's camera angle: the same face, body, proportions, skin, hair cap and underwear as in image 2, in image 1's pose, size and position, plain white background, same illustration style."
+  },
+  {
+   "id": "woman20__base_view_b",
+   "mode": "edit",
+   "style": false,
+   "inputs": [
+    "art-src/template/views/base_b.png",
+    "art-src/template/models/woman20/haircap_v1.png"
+   ],
+   "seeds": [
+    1,
+    2,
+    3
+   ],
+   "kind": "view",
+   "base": "art-src/template/models/woman20/haircap_v1.png",
+   "name": "woman20 b",
+   "bodies": [
+    "woman20"
+   ],
+   "negative": "photo, 3d render, black outlines, blurry, lowres, extra fingers, extra arm, text, watermark, bare midriff, crop top, cropped feet, cropped head, two people, different person, changed clothes",
+   "prompt": "Image 1 shows a little girl seen from the back. Image 2 shows exact young woman from the front. Draw exact young woman from image 2 exactly as seen from image 1's camera angle: the same face, body, proportions, skin, hair cap and underwear as in image 2, in image 1's pose, size and position, plain white background, same illustration style."
+  },
+  {
+   "id": "dad__base_view_fr",
+   "mode": "edit",
+   "style": false,
+   "inputs": [
+    "art-src/template/views/base_fr.png",
+    "art-src/template/models/dad/haircap_v1.png"
+   ],
+   "seeds": [
+    1,
+    2,
+    3
+   ],
+   "kind": "view",
+   "base": "art-src/template/models/dad/haircap_v1.png",
+   "name": "dad fr",
+   "bodies": [
+    "dad"
+   ],
+   "negative": "photo, 3d render, black outlines, blurry, lowres, extra fingers, extra arm, text, watermark, bare midriff, crop top, cropped feet, cropped head, two people, different person, changed clothes",
+   "prompt": "Image 1 shows a little girl seen from a three-quarter front view, turned to her right. Image 2 shows exact man from the front. Draw exact man from image 2 exactly as seen from image 1's camera angle: the same face, body, proportions, skin, hair cap and underwear as in image 2, in image 1's pose, size and position, plain white background, same illustration style."
+  },
+  {
+   "id": "dad__base_view_r",
+   "mode": "edit",
+   "style": false,
+   "inputs": [
+    "art-src/template/views/base_r.png",
+    "art-src/template/models/dad/haircap_v1.png"
+   ],
+   "seeds": [
+    1,
+    2,
+    3
+   ],
+   "kind": "view",
+   "base": "art-src/template/models/dad/haircap_v1.png",
+   "name": "dad r",
+   "bodies": [
+    "dad"
+   ],
+   "negative": "photo, 3d render, black outlines, blurry, lowres, extra fingers, extra arm, text, watermark, bare midriff, crop top, cropped feet, cropped head, two people, different person, changed clothes",
+   "prompt": "Image 1 shows a little girl seen from a side view, facing right. Image 2 shows exact man from the front. Draw exact man from image 2 exactly as seen from image 1's camera angle: the same face, body, proportions, skin, hair cap and underwear as in image 2, in image 1's pose, size and position, plain white background, same illustration style."
+  },
+  {
+   "id": "dad__base_view_br",
+   "mode": "edit",
+   "style": false,
+   "inputs": [
+    "art-src/template/views/base_br.png",
+    "art-src/template/models/dad/haircap_v1.png"
+   ],
+   "seeds": [
+    1,
+    2,
+    3
+   ],
+   "kind": "view",
+   "base": "art-src/template/models/dad/haircap_v1.png",
+   "name": "dad br",
+   "bodies": [
+    "dad"
+   ],
+   "negative": "photo, 3d render, black outlines, blurry, lowres, extra fingers, extra arm, text, watermark, bare midriff, crop top, cropped feet, cropped head, two people, different person, changed clothes",
+   "prompt": "Image 1 shows a little girl seen from a three-quarter back view. Image 2 shows exact man from the front. Draw exact man from image 2 exactly as seen from image 1's camera angle: the same face, body, proportions, skin, hair cap and underwear as in image 2, in image 1's pose, size and position, plain white background, same illustration style."
+  },
+  {
+   "id": "dad__base_view_b",
+   "mode": "edit",
+   "style": false,
+   "inputs": [
+    "art-src/template/views/base_b.png",
+    "art-src/template/models/dad/haircap_v1.png"
+   ],
+   "seeds": [
+    1,
+    2,
+    3
+   ],
+   "kind": "view",
+   "base": "art-src/template/models/dad/haircap_v1.png",
+   "name": "dad b",
+   "bodies": [
+    "dad"
+   ],
+   "negative": "photo, 3d render, black outlines, blurry, lowres, extra fingers, extra arm, text, watermark, bare midriff, crop top, cropped feet, cropped head, two people, different person, changed clothes",
+   "prompt": "Image 1 shows a little girl seen from the back. Image 2 shows exact man from the front. Draw exact man from image 2 exactly as seen from image 1's camera angle: the same face, body, proportions, skin, hair cap and underwear as in image 2, in image 1's pose, size and position, plain white background, same illustration style."
+  },
+  {
+   "id": "boy7__base_view_fr",
+   "mode": "edit",
+   "style": false,
+   "inputs": [
+    "art-src/template/views/base_fr.png",
+    "art-src/template/models/boy7/haircap_v1.png"
+   ],
+   "seeds": [
+    1,
+    2,
+    3
+   ],
+   "kind": "view",
+   "base": "art-src/template/models/boy7/haircap_v1.png",
+   "name": "boy7 fr",
+   "bodies": [
+    "boy7"
+   ],
+   "negative": "photo, 3d render, black outlines, blurry, lowres, extra fingers, extra arm, text, watermark, bare midriff, crop top, cropped feet, cropped head, two people, different person, changed clothes",
+   "prompt": "Image 1 shows a little girl seen from a three-quarter front view, turned to her right. Image 2 shows exact boy from the front. Draw exact boy from image 2 exactly as seen from image 1's camera angle: the same face, body, proportions, skin, hair cap and underwear as in image 2, in image 1's pose, size and position, plain white background, same illustration style."
+  },
+  {
+   "id": "boy7__base_view_r",
+   "mode": "edit",
+   "style": false,
+   "inputs": [
+    "art-src/template/views/base_r.png",
+    "art-src/template/models/boy7/haircap_v1.png"
+   ],
+   "seeds": [
+    1,
+    2,
+    3
+   ],
+   "kind": "view",
+   "base": "art-src/template/models/boy7/haircap_v1.png",
+   "name": "boy7 r",
+   "bodies": [
+    "boy7"
+   ],
+   "negative": "photo, 3d render, black outlines, blurry, lowres, extra fingers, extra arm, text, watermark, bare midriff, crop top, cropped feet, cropped head, two people, different person, changed clothes",
+   "prompt": "Image 1 shows a little girl seen from a side view, facing right. Image 2 shows exact boy from the front. Draw exact boy from image 2 exactly as seen from image 1's camera angle: the same face, body, proportions, skin, hair cap and underwear as in image 2, in image 1's pose, size and position, plain white background, same illustration style."
+  },
+  {
+   "id": "boy7__base_view_br",
+   "mode": "edit",
+   "style": false,
+   "inputs": [
+    "art-src/template/views/base_br.png",
+    "art-src/template/models/boy7/haircap_v1.png"
+   ],
+   "seeds": [
+    1,
+    2,
+    3
+   ],
+   "kind": "view",
+   "base": "art-src/template/models/boy7/haircap_v1.png",
+   "name": "boy7 br",
+   "bodies": [
+    "boy7"
+   ],
+   "negative": "photo, 3d render, black outlines, blurry, lowres, extra fingers, extra arm, text, watermark, bare midriff, crop top, cropped feet, cropped head, two people, different person, changed clothes",
+   "prompt": "Image 1 shows a little girl seen from a three-quarter back view. Image 2 shows exact boy from the front. Draw exact boy from image 2 exactly as seen from image 1's camera angle: the same face, body, proportions, skin, hair cap and underwear as in image 2, in image 1's pose, size and position, plain white background, same illustration style."
+  },
+  {
+   "id": "boy7__base_view_b",
+   "mode": "edit",
+   "style": false,
+   "inputs": [
+    "art-src/template/views/base_b.png",
+    "art-src/template/models/boy7/haircap_v1.png"
+   ],
+   "seeds": [
+    1,
+    2,
+    3
+   ],
+   "kind": "view",
+   "base": "art-src/template/models/boy7/haircap_v1.png",
+   "name": "boy7 b",
+   "bodies": [
+    "boy7"
+   ],
+   "negative": "photo, 3d render, black outlines, blurry, lowres, extra fingers, extra arm, text, watermark, bare midriff, crop top, cropped feet, cropped head, two people, different person, changed clothes",
+   "prompt": "Image 1 shows a little girl seen from the back. Image 2 shows exact boy from the front. Draw exact boy from image 2 exactly as seen from image 1's camera angle: the same face, body, proportions, skin, hair cap and underwear as in image 2, in image 1's pose, size and position, plain white background, same illustration style."
+  },
+  {
+   "id": "girl11__base_view_fr",
+   "mode": "edit",
+   "style": false,
+   "inputs": [
+    "art-src/template/views/base_fr.png",
+    "art-src/template/models/girl11/haircap_v1.png"
+   ],
+   "seeds": [
+    1,
+    2,
+    3
+   ],
+   "kind": "view",
+   "base": "art-src/template/models/girl11/haircap_v1.png",
+   "name": "girl11 fr",
+   "bodies": [
+    "girl11"
+   ],
+   "negative": "photo, 3d render, black outlines, blurry, lowres, extra fingers, extra arm, text, watermark, bare midriff, crop top, cropped feet, cropped head, two people, different person, changed clothes",
+   "prompt": "Image 1 shows a little girl seen from a three-quarter front view, turned to her right. Image 2 shows exact girl from the front. Draw exact girl from image 2 exactly as seen from image 1's camera angle: the same face, body, proportions, skin, hair cap and underwear as in image 2, in image 1's pose, size and position, plain white background, same illustration style."
+  },
+  {
+   "id": "girl11__base_view_r",
+   "mode": "edit",
+   "style": false,
+   "inputs": [
+    "art-src/template/views/base_r.png",
+    "art-src/template/models/girl11/haircap_v1.png"
+   ],
+   "seeds": [
+    1,
+    2,
+    3
+   ],
+   "kind": "view",
+   "base": "art-src/template/models/girl11/haircap_v1.png",
+   "name": "girl11 r",
+   "bodies": [
+    "girl11"
+   ],
+   "negative": "photo, 3d render, black outlines, blurry, lowres, extra fingers, extra arm, text, watermark, bare midriff, crop top, cropped feet, cropped head, two people, different person, changed clothes",
+   "prompt": "Image 1 shows a little girl seen from a side view, facing right. Image 2 shows exact girl from the front. Draw exact girl from image 2 exactly as seen from image 1's camera angle: the same face, body, proportions, skin, hair cap and underwear as in image 2, in image 1's pose, size and position, plain white background, same illustration style."
+  },
+  {
+   "id": "girl11__base_view_br",
+   "mode": "edit",
+   "style": false,
+   "inputs": [
+    "art-src/template/views/base_br.png",
+    "art-src/template/models/girl11/haircap_v1.png"
+   ],
+   "seeds": [
+    1,
+    2,
+    3
+   ],
+   "kind": "view",
+   "base": "art-src/template/models/girl11/haircap_v1.png",
+   "name": "girl11 br",
+   "bodies": [
+    "girl11"
+   ],
+   "negative": "photo, 3d render, black outlines, blurry, lowres, extra fingers, extra arm, text, watermark, bare midriff, crop top, cropped feet, cropped head, two people, different person, changed clothes",
+   "prompt": "Image 1 shows a little girl seen from a three-quarter back view. Image 2 shows exact girl from the front. Draw exact girl from image 2 exactly as seen from image 1's camera angle: the same face, body, proportions, skin, hair cap and underwear as in image 2, in image 1's pose, size and position, plain white background, same illustration style."
+  },
+  {
+   "id": "girl11__base_view_b",
+   "mode": "edit",
+   "style": false,
+   "inputs": [
+    "art-src/template/views/base_b.png",
+    "art-src/template/models/girl11/haircap_v1.png"
+   ],
+   "seeds": [
+    1,
+    2,
+    3
+   ],
+   "kind": "view",
+   "base": "art-src/template/models/girl11/haircap_v1.png",
+   "name": "girl11 b",
+   "bodies": [
+    "girl11"
+   ],
+   "negative": "photo, 3d render, black outlines, blurry, lowres, extra fingers, extra arm, text, watermark, bare midriff, crop top, cropped feet, cropped head, two people, different person, changed clothes",
+   "prompt": "Image 1 shows a little girl seen from the back. Image 2 shows exact girl from the front. Draw exact girl from image 2 exactly as seen from image 1's camera angle: the same face, body, proportions, skin, hair cap and underwear as in image 2, in image 1's pose, size and position, plain white background, same illustration style."
+  },
+  {
+   "id": "girl6__base_view_fr",
+   "mode": "edit",
+   "style": false,
+   "inputs": [
+    "art-src/template/views/base_fr.png",
+    "art-src/template/models/girl6/haircap_v1.png"
+   ],
+   "seeds": [
+    1,
+    2,
+    3
+   ],
+   "kind": "view",
+   "base": "art-src/template/models/girl6/haircap_v1.png",
+   "name": "girl6 fr",
+   "bodies": [
+    "girl6"
+   ],
+   "negative": "photo, 3d render, black outlines, blurry, lowres, extra fingers, extra arm, text, watermark, bare midriff, crop top, cropped feet, cropped head, two people, different person, changed clothes",
+   "prompt": "Image 1 shows a little girl seen from a three-quarter front view, turned to her right. Image 2 shows exact little girl from the front. Draw exact little girl from image 2 exactly as seen from image 1's camera angle: the same face, body, proportions, skin, hair cap and underwear as in image 2, in image 1's pose, size and position, plain white background, same illustration style."
+  },
+  {
+   "id": "girl6__base_view_r",
+   "mode": "edit",
+   "style": false,
+   "inputs": [
+    "art-src/template/views/base_r.png",
+    "art-src/template/models/girl6/haircap_v1.png"
+   ],
+   "seeds": [
+    1,
+    2,
+    3
+   ],
+   "kind": "view",
+   "base": "art-src/template/models/girl6/haircap_v1.png",
+   "name": "girl6 r",
+   "bodies": [
+    "girl6"
+   ],
+   "negative": "photo, 3d render, black outlines, blurry, lowres, extra fingers, extra arm, text, watermark, bare midriff, crop top, cropped feet, cropped head, two people, different person, changed clothes",
+   "prompt": "Image 1 shows a little girl seen from a side view, facing right. Image 2 shows exact little girl from the front. Draw exact little girl from image 2 exactly as seen from image 1's camera angle: the same face, body, proportions, skin, hair cap and underwear as in image 2, in image 1's pose, size and position, plain white background, same illustration style."
+  },
+  {
+   "id": "girl6__base_view_br",
+   "mode": "edit",
+   "style": false,
+   "inputs": [
+    "art-src/template/views/base_br.png",
+    "art-src/template/models/girl6/haircap_v1.png"
+   ],
+   "seeds": [
+    1,
+    2,
+    3
+   ],
+   "kind": "view",
+   "base": "art-src/template/models/girl6/haircap_v1.png",
+   "name": "girl6 br",
+   "bodies": [
+    "girl6"
+   ],
+   "negative": "photo, 3d render, black outlines, blurry, lowres, extra fingers, extra arm, text, watermark, bare midriff, crop top, cropped feet, cropped head, two people, different person, changed clothes",
+   "prompt": "Image 1 shows a little girl seen from a three-quarter back view. Image 2 shows exact little girl from the front. Draw exact little girl from image 2 exactly as seen from image 1's camera angle: the same face, body, proportions, skin, hair cap and underwear as in image 2, in image 1's pose, size and position, plain white background, same illustration style."
+  },
+  {
+   "id": "girl6__base_view_b",
+   "mode": "edit",
+   "style": false,
+   "inputs": [
+    "art-src/template/views/base_b.png",
+    "art-src/template/models/girl6/haircap_v1.png"
+   ],
+   "seeds": [
+    1,
+    2,
+    3
+   ],
+   "kind": "view",
+   "base": "art-src/template/models/girl6/haircap_v1.png",
+   "name": "girl6 b",
+   "bodies": [
+    "girl6"
+   ],
+   "negative": "photo, 3d render, black outlines, blurry, lowres, extra fingers, extra arm, text, watermark, bare midriff, crop top, cropped feet, cropped head, two people, different person, changed clothes",
+   "prompt": "Image 1 shows a little girl seen from the back. Image 2 shows exact little girl from the front. Draw exact little girl from image 2 exactly as seen from image 1's camera angle: the same face, body, proportions, skin, hair cap and underwear as in image 2, in image 1's pose, size and position, plain white background, same illustration style."
+  },
+  {
+   "id": "bunny__base_view_fr",
+   "mode": "edit",
+   "style": false,
+   "inputs": [
+    "art-src/template/views/base_fr.png",
+    "art-src/template/models/bunny/haircap_v1.png"
+   ],
+   "seeds": [
+    1,
+    2,
+    3
+   ],
+   "kind": "view",
+   "base": "art-src/template/models/bunny/haircap_v1.png",
+   "name": "bunny fr",
+   "bodies": [
+    "bunny"
+   ],
+   "negative": "photo, 3d render, black outlines, blurry, lowres, extra fingers, extra arm, text, watermark, bare midriff, crop top, cropped feet, cropped head, two people, different person, changed clothes",
+   "prompt": "Image 1 shows a little girl seen from a three-quarter front view, turned to her right. Image 2 shows exact bunny from the front. Draw exact bunny from image 2 exactly as seen from image 1's camera angle: the same face, body, proportions, skin, hair cap and underwear as in image 2, in image 1's pose, size and position, plain white background, same illustration style."
+  },
+  {
+   "id": "bunny__base_view_r",
+   "mode": "edit",
+   "style": false,
+   "inputs": [
+    "art-src/template/views/base_r.png",
+    "art-src/template/models/bunny/haircap_v1.png"
+   ],
+   "seeds": [
+    1,
+    2,
+    3
+   ],
+   "kind": "view",
+   "base": "art-src/template/models/bunny/haircap_v1.png",
+   "name": "bunny r",
+   "bodies": [
+    "bunny"
+   ],
+   "negative": "photo, 3d render, black outlines, blurry, lowres, extra fingers, extra arm, text, watermark, bare midriff, crop top, cropped feet, cropped head, two people, different person, changed clothes",
+   "prompt": "Image 1 shows a little girl seen from a side view, facing right. Image 2 shows exact bunny from the front. Draw exact bunny from image 2 exactly as seen from image 1's camera angle: the same face, body, proportions, skin, hair cap and underwear as in image 2, in image 1's pose, size and position, plain white background, same illustration style."
+  },
+  {
+   "id": "bunny__base_view_br",
+   "mode": "edit",
+   "style": false,
+   "inputs": [
+    "art-src/template/views/base_br.png",
+    "art-src/template/models/bunny/haircap_v1.png"
+   ],
+   "seeds": [
+    1,
+    2,
+    3
+   ],
+   "kind": "view",
+   "base": "art-src/template/models/bunny/haircap_v1.png",
+   "name": "bunny br",
+   "bodies": [
+    "bunny"
+   ],
+   "negative": "photo, 3d render, black outlines, blurry, lowres, extra fingers, extra arm, text, watermark, bare midriff, crop top, cropped feet, cropped head, two people, different person, changed clothes",
+   "prompt": "Image 1 shows a little girl seen from a three-quarter back view. Image 2 shows exact bunny from the front. Draw exact bunny from image 2 exactly as seen from image 1's camera angle: the same face, body, proportions, skin, hair cap and underwear as in image 2, in image 1's pose, size and position, plain white background, same illustration style."
+  },
+  {
+   "id": "bunny__base_view_b",
+   "mode": "edit",
+   "style": false,
+   "inputs": [
+    "art-src/template/views/base_b.png",
+    "art-src/template/models/bunny/haircap_v1.png"
+   ],
+   "seeds": [
+    1,
+    2,
+    3
+   ],
+   "kind": "view",
+   "base": "art-src/template/models/bunny/haircap_v1.png",
+   "name": "bunny b",
+   "bodies": [
+    "bunny"
+   ],
+   "negative": "photo, 3d render, black outlines, blurry, lowres, extra fingers, extra arm, text, watermark, bare midriff, crop top, cropped feet, cropped head, two people, different person, changed clothes",
+   "prompt": "Image 1 shows a little girl seen from the back. Image 2 shows exact bunny from the front. Draw exact bunny from image 2 exactly as seen from image 1's camera angle: the same face, body, proportions, skin, hair cap and underwear as in image 2, in image 1's pose, size and position, plain white background, same illustration style."
+  }
+ ]
+}

@@ -1,0 +1,438 @@
+{
+ "name": "31_jewel_bodies",
+ "notes": "0.4: 4 jewellery or accessory pieces per body, 3 seeds.",
+ "jobs": [
+  {
+   "id": "woman20__we_necklace_heart",
+   "mode": "edit",
+   "inputs": [
+    "art-src/template/models/woman20/haircap_v1.png"
+   ],
+   "seeds": [
+    1,
+    2,
+    3
+   ],
+   "kind": "diff",
+   "base": "art-src/template/models/woman20/haircap_v1.png",
+   "region": [
+    0.3,
+    0.1,
+    0.7,
+    0.3
+   ],
+   "name": "Heart Necklace",
+   "tags": "accessory",
+   "bodies": [
+    "woman20"
+   ],
+   "negative": "photo, 3d render, black outlines, blurry, lowres, extra fingers, extra arm, text, watermark, bare midriff, crop top, cropped feet, cropped head",
+   "prompt": "Give this exact young woman a thin gold necklace with a small heart pendant. Both of her arms and hands stay exactly where they are: do not move, bend or raise either arm, and do not draw a second arm or hand. Change nothing else: keep her pose, arms, hands, body, face, hair cap, skin and the white background exactly the same. Same illustration style."
+  },
+  {
+   "id": "woman20__we_earrings_studs",
+   "mode": "edit",
+   "inputs": [
+    "art-src/template/models/woman20/haircap_v1.png"
+   ],
+   "seeds": [
+    1,
+    2,
+    3
+   ],
+   "kind": "diff",
+   "base": "art-src/template/models/woman20/haircap_v1.png",
+   "region": [
+    0.25,
+    0.06,
+    0.75,
+    0.18
+   ],
+   "name": "Star Studs",
+   "tags": "accessory",
+   "bodies": [
+    "woman20"
+   ],
+   "negative": "photo, 3d render, black outlines, blurry, lowres, extra fingers, extra arm, text, watermark, bare midriff, crop top, cropped feet, cropped head",
+   "prompt": "Give this exact young woman tiny gold star stud earrings. Both of her arms and hands stay exactly where they are: do not move, bend or raise either arm, and do not draw a second arm or hand. Change nothing else: keep her pose, arms, hands, body, face, hair cap, skin and the white background exactly the same. Same illustration style."
+  },
+  {
+   "id": "woman20__in_bangles_glass",
+   "mode": "edit",
+   "inputs": [
+    "art-src/template/models/woman20/haircap_v1.png"
+   ],
+   "seeds": [
+    1,
+    2,
+    3
+   ],
+   "kind": "diff",
+   "base": "art-src/template/models/woman20/haircap_v1.png",
+   "region": [
+    0.0,
+    0.35,
+    1.0,
+    0.6
+   ],
+   "name": "Glass Bangles",
+   "tags": "accessory",
+   "bodies": [
+    "woman20"
+   ],
+   "negative": "photo, 3d render, black outlines, blurry, lowres, extra fingers, extra arm, text, watermark, bare midriff, crop top, cropped feet, cropped head",
+   "prompt": "Give this exact young woman a few colourful glass bangles on each wrist. Both of her arms and hands stay exactly where they are: do not move, bend or raise either arm, and do not draw a second arm or hand. Change nothing else: keep her pose, arms, hands, body, face, hair cap, skin and the white background exactly the same. Same illustration style."
+  },
+  {
+   "id": "woman20__we_hairacc_clips",
+   "mode": "edit",
+   "inputs": [
+    "art-src/template/models/woman20/haircap_v1.png"
+   ],
+   "seeds": [
+    1,
+    2,
+    3
+   ],
+   "kind": "diff",
+   "base": "art-src/template/models/woman20/haircap_v1.png",
+   "region": [
+    0.2,
+    0.0,
+    0.8,
+    0.14
+   ],
+   "name": "Hair Clips",
+   "tags": "accessory",
+   "bodies": [
+    "woman20"
+   ],
+   "negative": "photo, 3d render, black outlines, blurry, lowres, extra fingers, extra arm, text, watermark, bare midriff, crop top, cropped feet, cropped head",
+   "prompt": "Give this exact young woman two little sparkly hair clips on one side. Both of her arms and hands stay exactly where they are: do not move, bend or raise either arm, and do not draw a second arm or hand. Change nothing else: keep her pose, arms, hands, body, face, hair cap, skin and the white background exactly the same. Same illustration style."
+  },
+  {
+   "id": "dad__we_hairacc_cap",
+   "mode": "edit",
+   "inputs": [
+    "art-src/template/models/dad/haircap_v1.png"
+   ],
+   "seeds": [
+    1,
+    2,
+    3
+   ],
+   "kind": "diff",
+   "base": "art-src/template/models/dad/haircap_v1.png",
+   "region": [
+    0.2,
+    0.0,
+    0.8,
+    0.14
+   ],
+   "name": "Cap",
+   "tags": "accessory",
+   "bodies": [
+    "dad"
+   ],
+   "negative": "photo, 3d render, black outlines, blurry, lowres, extra fingers, extra arm, text, watermark, bare midriff, crop top, cropped feet, cropped head",
+   "prompt": "Give this exact man a red baseball cap. Both of his arms and hands stay exactly where they are: do not move, bend or raise either arm, and do not draw a second arm or hand. Change nothing else: keep his pose, arms, hands, body, face, hair cap, skin and the white background exactly the same. Same illustration style."
+  },
+  {
+   "id": "dad__we_eyewear_sunglasses",
+   "mode": "edit",
+   "inputs": [
+    "art-src/template/models/dad/haircap_v1.png"
+   ],
+   "seeds": [
+    1,
+    2,
+    3
+   ],
+   "kind": "diff",
+   "base": "art-src/template/models/dad/haircap_v1.png",
+   "region": [
+    0.3,
+    0.02,
+    0.7,
+    0.16
+   ],
+   "name": "Sunglasses",
+   "tags": "accessory",
+   "bodies": [
+    "dad"
+   ],
+   "negative": "photo, 3d render, black outlines, blurry, lowres, extra fingers, extra arm, text, watermark, bare midriff, crop top, cropped feet, cropped head",
+   "prompt": "Give this exact man round sunglasses. Both of his arms and hands stay exactly where they are: do not move, bend or raise either arm, and do not draw a second arm or hand. Change nothing else: keep his pose, arms, hands, body, face, hair cap, skin and the white background exactly the same. Same illustration style."
+  },
+  {
+   "id": "dad__we_bracelets_watch",
+   "mode": "edit",
+   "inputs": [
+    "art-src/template/models/dad/haircap_v1.png"
+   ],
+   "seeds": [
+    1,
+    2,
+    3
+   ],
+   "kind": "diff",
+   "base": "art-src/template/models/dad/haircap_v1.png",
+   "region": [
+    0.0,
+    0.35,
+    1.0,
+    0.6
+   ],
+   "name": "Watch",
+   "tags": "accessory",
+   "bodies": [
+    "dad"
+   ],
+   "negative": "photo, 3d render, black outlines, blurry, lowres, extra fingers, extra arm, text, watermark, bare midriff, crop top, cropped feet, cropped head",
+   "prompt": "Give this exact man a simple watch on the left wrist. Both of his arms and hands stay exactly where they are: do not move, bend or raise either arm, and do not draw a second arm or hand. Change nothing else: keep his pose, arms, hands, body, face, hair cap, skin and the white background exactly the same. Same illustration style."
+  },
+  {
+   "id": "dad__we_necklace_bowtie",
+   "mode": "edit",
+   "inputs": [
+    "art-src/template/models/dad/haircap_v1.png"
+   ],
+   "seeds": [
+    1,
+    2,
+    3
+   ],
+   "kind": "diff",
+   "base": "art-src/template/models/dad/haircap_v1.png",
+   "region": [
+    0.3,
+    0.1,
+    0.7,
+    0.3
+   ],
+   "name": "Bow Tie",
+   "tags": "accessory",
+   "bodies": [
+    "dad"
+   ],
+   "negative": "photo, 3d render, black outlines, blurry, lowres, extra fingers, extra arm, text, watermark, bare midriff, crop top, cropped feet, cropped head",
+   "prompt": "Give this exact man a red bow tie at the collar. Both of his arms and hands stay exactly where they are: do not move, bend or raise either arm, and do not draw a second arm or hand. Change nothing else: keep his pose, arms, hands, body, face, hair cap, skin and the white background exactly the same. Same illustration style."
+  },
+  {
+   "id": "boy7__we_hairacc_cap",
+   "mode": "edit",
+   "inputs": [
+    "art-src/template/models/boy7/haircap_v1.png"
+   ],
+   "seeds": [
+    1,
+    2,
+    3
+   ],
+   "kind": "diff",
+   "base": "art-src/template/models/boy7/haircap_v1.png",
+   "region": [
+    0.15,
+    0.0,
+    0.85,
+    0.2
+   ],
+   "name": "Cap",
+   "tags": "accessory",
+   "bodies": [
+    "boy7"
+   ],
+   "negative": "photo, 3d render, black outlines, blurry, lowres, extra fingers, extra arm, text, watermark, bare midriff, crop top, cropped feet, cropped head",
+   "prompt": "Give this exact boy a red baseball cap. Both of his arms and hands stay exactly where they are: do not move, bend or raise either arm, and do not draw a second arm or hand. Change nothing else: keep his pose, arms, hands, body, face, hair cap, skin and the white background exactly the same. Same illustration style."
+  },
+  {
+   "id": "boy7__we_eyewear_sunglasses",
+   "mode": "edit",
+   "inputs": [
+    "art-src/template/models/boy7/haircap_v1.png"
+   ],
+   "seeds": [
+    1,
+    2,
+    3
+   ],
+   "kind": "diff",
+   "base": "art-src/template/models/boy7/haircap_v1.png",
+   "region": [
+    0.25,
+    0.05,
+    0.75,
+    0.25
+   ],
+   "name": "Sunglasses",
+   "tags": "accessory",
+   "bodies": [
+    "boy7"
+   ],
+   "negative": "photo, 3d render, black outlines, blurry, lowres, extra fingers, extra arm, text, watermark, bare midriff, crop top, cropped feet, cropped head",
+   "prompt": "Give this exact boy round sunglasses. Both of his arms and hands stay exactly where they are: do not move, bend or raise either arm, and do not draw a second arm or hand. Change nothing else: keep his pose, arms, hands, body, face, hair cap, skin and the white background exactly the same. Same illustration style."
+  },
+  {
+   "id": "boy7__we_bracelets_watch",
+   "mode": "edit",
+   "inputs": [
+    "art-src/template/models/boy7/haircap_v1.png"
+   ],
+   "seeds": [
+    1,
+    2,
+    3
+   ],
+   "kind": "diff",
+   "base": "art-src/template/models/boy7/haircap_v1.png",
+   "region": [
+    0.0,
+    0.3,
+    1.0,
+    0.62
+   ],
+   "name": "Watch",
+   "tags": "accessory",
+   "bodies": [
+    "boy7"
+   ],
+   "negative": "photo, 3d render, black outlines, blurry, lowres, extra fingers, extra arm, text, watermark, bare midriff, crop top, cropped feet, cropped head",
+   "prompt": "Give this exact boy a simple watch on the left wrist. Both of his arms and hands stay exactly where they are: do not move, bend or raise either arm, and do not draw a second arm or hand. Change nothing else: keep his pose, arms, hands, body, face, hair cap, skin and the white background exactly the same. Same illustration style."
+  },
+  {
+   "id": "boy7__we_necklace_bowtie",
+   "mode": "edit",
+   "inputs": [
+    "art-src/template/models/boy7/haircap_v1.png"
+   ],
+   "seeds": [
+    1,
+    2,
+    3
+   ],
+   "kind": "diff",
+   "base": "art-src/template/models/boy7/haircap_v1.png",
+   "region": [
+    0.3,
+    0.17,
+    0.7,
+    0.38
+   ],
+   "name": "Bow Tie",
+   "tags": "accessory",
+   "bodies": [
+    "boy7"
+   ],
+   "negative": "photo, 3d render, black outlines, blurry, lowres, extra fingers, extra arm, text, watermark, bare midriff, crop top, cropped feet, cropped head",
+   "prompt": "Give this exact boy a red bow tie at the collar. Both of his arms and hands stay exactly where they are: do not move, bend or raise either arm, and do not draw a second arm or hand. Change nothing else: keep his pose, arms, hands, body, face, hair cap, skin and the white background exactly the same. Same illustration style."
+  },
+  {
+   "id": "bunny__we_necklace_bunny_bell",
+   "mode": "edit",
+   "inputs": [
+    "art-src/template/models/bunny/haircap_v1.png"
+   ],
+   "seeds": [
+    1,
+    2,
+    3
+   ],
+   "kind": "diff",
+   "base": "art-src/template/models/bunny/haircap_v1.png",
+   "region": [
+    0.3,
+    0.17,
+    0.7,
+    0.38
+   ],
+   "name": "Bell Collar",
+   "tags": "accessory",
+   "bodies": [
+    "bunny"
+   ],
+   "negative": "photo, 3d render, black outlines, blurry, lowres, extra fingers, extra arm, text, watermark, bare midriff, crop top, cropped feet, cropped head",
+   "prompt": "Give this exact bunny a pink ribbon collar with a tiny golden bell. Both of its arms and hands stay exactly where they are: do not move, bend or raise either arm, and do not draw a second arm or hand. Change nothing else: keep its pose, arms, hands, body, face, hair cap, skin and the white background exactly the same. Same illustration style."
+  },
+  {
+   "id": "bunny__we_eyewear_bunny_glasses",
+   "mode": "edit",
+   "inputs": [
+    "art-src/template/models/bunny/haircap_v1.png"
+   ],
+   "seeds": [
+    1,
+    2,
+    3
+   ],
+   "kind": "diff",
+   "base": "art-src/template/models/bunny/haircap_v1.png",
+   "region": [
+    0.25,
+    0.05,
+    0.75,
+    0.25
+   ],
+   "name": "Glasses",
+   "tags": "accessory",
+   "bodies": [
+    "bunny"
+   ],
+   "negative": "photo, 3d render, black outlines, blurry, lowres, extra fingers, extra arm, text, watermark, bare midriff, crop top, cropped feet, cropped head",
+   "prompt": "Give this exact bunny round red glasses. Both of its arms and hands stay exactly where they are: do not move, bend or raise either arm, and do not draw a second arm or hand. Change nothing else: keep its pose, arms, hands, body, face, hair cap, skin and the white background exactly the same. Same illustration style."
+  },
+  {
+   "id": "bunny__we_bracelets_bunny",
+   "mode": "edit",
+   "inputs": [
+    "art-src/template/models/bunny/haircap_v1.png"
+   ],
+   "seeds": [
+    1,
+    2,
+    3
+   ],
+   "kind": "diff",
+   "base": "art-src/template/models/bunny/haircap_v1.png",
+   "region": [
+    0.0,
+    0.3,
+    1.0,
+    0.62
+   ],
+   "name": "Bracelet",
+   "tags": "accessory",
+   "bodies": [
+    "bunny"
+   ],
+   "negative": "photo, 3d render, black outlines, blurry, lowres, extra fingers, extra arm, text, watermark, bare midriff, crop top, cropped feet, cropped head",
+   "prompt": "Give this exact bunny a little beaded bracelet on one paw. Both of its arms and hands stay exactly where they are: do not move, bend or raise either arm, and do not draw a second arm or hand. Change nothing else: keep its pose, arms, hands, body, face, hair cap, skin and the white background exactly the same. Same illustration style."
+  },
+  {
+   "id": "bunny__we_necklace_bunny_scarf",
+   "mode": "edit",
+   "inputs": [
+    "art-src/template/models/bunny/haircap_v1.png"
+   ],
+   "seeds": [
+    1,
+    2,
+    3
+   ],
+   "kind": "diff",
+   "base": "art-src/template/models/bunny/haircap_v1.png",
+   "region": [
+    0.3,
+    0.17,
+    0.7,
+    0.38
+   ],
+   "name": "Scarf",
+   "tags": "accessory",
+   "bodies": [
+    "bunny"
+   ],
+   "negative": "photo, 3d render, black outlines, blurry, lowres, extra fingers, extra arm, text, watermark, bare midriff, crop top, cropped feet, cropped head",
+   "prompt": "Give this exact bunny a small striped scarf. Both of its arms and hands stay exactly where they are: do not move, bend or raise either arm, and do not draw a second arm or hand. Change nothing else: keep its pose, arms, hands, body, face, hair cap, skin and the white background exactly the same. Same illustration style."
+  }
+ ]
+}

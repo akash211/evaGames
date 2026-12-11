@@ -1,0 +1,454 @@
+{
+ "name": "30_bags_bodies",
+ "notes": "0.4: 4 crossbody bags per body (armcheck), 3 seeds.",
+ "jobs": [
+  {
+   "id": "woman20__we_bag_cross_leather",
+   "mode": "edit",
+   "inputs": [
+    "art-src/template/models/woman20/haircap_v1.png"
+   ],
+   "seeds": [
+    1,
+    2,
+    3
+   ],
+   "kind": "diff",
+   "base": "art-src/template/models/woman20/haircap_v1.png",
+   "region": [
+    0.0,
+    0.1,
+    1.0,
+    0.8
+   ],
+   "name": "Crossbody Bag",
+   "tags": "bag",
+   "bodies": [
+    "woman20"
+   ],
+   "negative": "photo, 3d render, black outlines, blurry, lowres, extra fingers, extra arm, text, watermark, bare midriff, crop top, cropped feet, cropped head",
+   "prompt": "Give this exact young woman a brown leather crossbody bag on a strap across the body. Both of her arms and hands stay exactly where they are: do not move, bend or raise either arm, and do not draw a second arm or hand. Change nothing else: keep her pose, arms, hands, body, face, hair cap, skin and the white background exactly the same. Same illustration style.",
+   "armcheck": true
+  },
+  {
+   "id": "woman20__we_bag_cross_canvas",
+   "mode": "edit",
+   "inputs": [
+    "art-src/template/models/woman20/haircap_v1.png"
+   ],
+   "seeds": [
+    1,
+    2,
+    3
+   ],
+   "kind": "diff",
+   "base": "art-src/template/models/woman20/haircap_v1.png",
+   "region": [
+    0.0,
+    0.1,
+    1.0,
+    0.8
+   ],
+   "name": "Canvas Bag",
+   "tags": "bag",
+   "bodies": [
+    "woman20"
+   ],
+   "negative": "photo, 3d render, black outlines, blurry, lowres, extra fingers, extra arm, text, watermark, bare midriff, crop top, cropped feet, cropped head",
+   "prompt": "Give this exact young woman a green canvas messenger bag on a strap across the body. Both of her arms and hands stay exactly where they are: do not move, bend or raise either arm, and do not draw a second arm or hand. Change nothing else: keep her pose, arms, hands, body, face, hair cap, skin and the white background exactly the same. Same illustration style.",
+   "armcheck": true
+  },
+  {
+   "id": "woman20__we_bag_cross_red",
+   "mode": "edit",
+   "inputs": [
+    "art-src/template/models/woman20/haircap_v1.png"
+   ],
+   "seeds": [
+    1,
+    2,
+    3
+   ],
+   "kind": "diff",
+   "base": "art-src/template/models/woman20/haircap_v1.png",
+   "region": [
+    0.0,
+    0.1,
+    1.0,
+    0.8
+   ],
+   "name": "Red Bag",
+   "tags": "bag",
+   "bodies": [
+    "woman20"
+   ],
+   "negative": "photo, 3d render, black outlines, blurry, lowres, extra fingers, extra arm, text, watermark, bare midriff, crop top, cropped feet, cropped head",
+   "prompt": "Give this exact young woman a small red crossbody bag on a thin strap across the body. Both of her arms and hands stay exactly where they are: do not move, bend or raise either arm, and do not draw a second arm or hand. Change nothing else: keep her pose, arms, hands, body, face, hair cap, skin and the white background exactly the same. Same illustration style.",
+   "armcheck": true
+  },
+  {
+   "id": "woman20__in_bag_cross_embroidered",
+   "mode": "edit",
+   "inputs": [
+    "art-src/template/models/woman20/haircap_v1.png"
+   ],
+   "seeds": [
+    1,
+    2,
+    3
+   ],
+   "kind": "diff",
+   "base": "art-src/template/models/woman20/haircap_v1.png",
+   "region": [
+    0.0,
+    0.1,
+    1.0,
+    0.8
+   ],
+   "name": "Embroidered Bag",
+   "tags": "bag",
+   "bodies": [
+    "woman20"
+   ],
+   "negative": "photo, 3d render, black outlines, blurry, lowres, extra fingers, extra arm, text, watermark, bare midriff, crop top, cropped feet, cropped head",
+   "prompt": "Give this exact young woman a small embroidered Indian crossbody bag with mirror work on a strap across the body. Both of her arms and hands stay exactly where they are: do not move, bend or raise either arm, and do not draw a second arm or hand. Change nothing else: keep her pose, arms, hands, body, face, hair cap, skin and the white background exactly the same. Same illustration style.",
+   "armcheck": true
+  },
+  {
+   "id": "dad__we_bag_cross_leather",
+   "mode": "edit",
+   "inputs": [
+    "art-src/template/models/dad/haircap_v1.png"
+   ],
+   "seeds": [
+    1,
+    2,
+    3
+   ],
+   "kind": "diff",
+   "base": "art-src/template/models/dad/haircap_v1.png",
+   "region": [
+    0.0,
+    0.1,
+    1.0,
+    0.8
+   ],
+   "name": "Crossbody Bag",
+   "tags": "bag",
+   "bodies": [
+    "dad"
+   ],
+   "negative": "photo, 3d render, black outlines, blurry, lowres, extra fingers, extra arm, text, watermark, bare midriff, crop top, cropped feet, cropped head",
+   "prompt": "Give this exact man a brown leather crossbody bag on a strap across the body. Both of his arms and hands stay exactly where they are: do not move, bend or raise either arm, and do not draw a second arm or hand. Change nothing else: keep his pose, arms, hands, body, face, hair cap, skin and the white background exactly the same. Same illustration style.",
+   "armcheck": true
+  },
+  {
+   "id": "dad__we_bag_cross_canvas",
+   "mode": "edit",
+   "inputs": [
+    "art-src/template/models/dad/haircap_v1.png"
+   ],
+   "seeds": [
+    1,
+    2,
+    3
+   ],
+   "kind": "diff",
+   "base": "art-src/template/models/dad/haircap_v1.png",
+   "region": [
+    0.0,
+    0.1,
+    1.0,
+    0.8
+   ],
+   "name": "Canvas Bag",
+   "tags": "bag",
+   "bodies": [
+    "dad"
+   ],
+   "negative": "photo, 3d render, black outlines, blurry, lowres, extra fingers, extra arm, text, watermark, bare midriff, crop top, cropped feet, cropped head",
+   "prompt": "Give this exact man a green canvas messenger bag on a strap across the body. Both of his arms and hands stay exactly where they are: do not move, bend or raise either arm, and do not draw a second arm or hand. Change nothing else: keep his pose, arms, hands, body, face, hair cap, skin and the white background exactly the same. Same illustration style.",
+   "armcheck": true
+  },
+  {
+   "id": "dad__we_bag_cross_red",
+   "mode": "edit",
+   "inputs": [
+    "art-src/template/models/dad/haircap_v1.png"
+   ],
+   "seeds": [
+    1,
+    2,
+    3
+   ],
+   "kind": "diff",
+   "base": "art-src/template/models/dad/haircap_v1.png",
+   "region": [
+    0.0,
+    0.1,
+    1.0,
+    0.8
+   ],
+   "name": "Red Bag",
+   "tags": "bag",
+   "bodies": [
+    "dad"
+   ],
+   "negative": "photo, 3d render, black outlines, blurry, lowres, extra fingers, extra arm, text, watermark, bare midriff, crop top, cropped feet, cropped head",
+   "prompt": "Give this exact man a small red crossbody bag on a thin strap across the body. Both of his arms and hands stay exactly where they are: do not move, bend or raise either arm, and do not draw a second arm or hand. Change nothing else: keep his pose, arms, hands, body, face, hair cap, skin and the white background exactly the same. Same illustration style.",
+   "armcheck": true
+  },
+  {
+   "id": "dad__in_bag_cross_embroidered",
+   "mode": "edit",
+   "inputs": [
+    "art-src/template/models/dad/haircap_v1.png"
+   ],
+   "seeds": [
+    1,
+    2,
+    3
+   ],
+   "kind": "diff",
+   "base": "art-src/template/models/dad/haircap_v1.png",
+   "region": [
+    0.0,
+    0.1,
+    1.0,
+    0.8
+   ],
+   "name": "Embroidered Bag",
+   "tags": "bag",
+   "bodies": [
+    "dad"
+   ],
+   "negative": "photo, 3d render, black outlines, blurry, lowres, extra fingers, extra arm, text, watermark, bare midriff, crop top, cropped feet, cropped head",
+   "prompt": "Give this exact man a small embroidered Indian crossbody bag with mirror work on a strap across the body. Both of his arms and hands stay exactly where they are: do not move, bend or raise either arm, and do not draw a second arm or hand. Change nothing else: keep his pose, arms, hands, body, face, hair cap, skin and the white background exactly the same. Same illustration style.",
+   "armcheck": true
+  },
+  {
+   "id": "boy7__we_bag_cross_star",
+   "mode": "edit",
+   "inputs": [
+    "art-src/template/models/boy7/haircap_v1.png"
+   ],
+   "seeds": [
+    1,
+    2,
+    3
+   ],
+   "kind": "diff",
+   "base": "art-src/template/models/boy7/haircap_v1.png",
+   "region": [
+    0.0,
+    0.15,
+    1.0,
+    0.8
+   ],
+   "name": "Star Bag",
+   "tags": "bag",
+   "bodies": [
+    "boy7"
+   ],
+   "negative": "photo, 3d render, black outlines, blurry, lowres, extra fingers, extra arm, text, watermark, bare midriff, crop top, cropped feet, cropped head",
+   "prompt": "Give this exact boy a small yellow star-shaped crossbody bag on a thin strap across the body. Both of his arms and hands stay exactly where they are: do not move, bend or raise either arm, and do not draw a second arm or hand. Change nothing else: keep his pose, arms, hands, body, face, hair cap, skin and the white background exactly the same. Same illustration style.",
+   "armcheck": true
+  },
+  {
+   "id": "boy7__we_bag_cross_strawberry",
+   "mode": "edit",
+   "inputs": [
+    "art-src/template/models/boy7/haircap_v1.png"
+   ],
+   "seeds": [
+    1,
+    2,
+    3
+   ],
+   "kind": "diff",
+   "base": "art-src/template/models/boy7/haircap_v1.png",
+   "region": [
+    0.0,
+    0.15,
+    1.0,
+    0.8
+   ],
+   "name": "Strawberry Bag",
+   "tags": "bag",
+   "bodies": [
+    "boy7"
+   ],
+   "negative": "photo, 3d render, black outlines, blurry, lowres, extra fingers, extra arm, text, watermark, bare midriff, crop top, cropped feet, cropped head",
+   "prompt": "Give this exact boy a small red strawberry crossbody bag on a thin strap across the body. Both of his arms and hands stay exactly where they are: do not move, bend or raise either arm, and do not draw a second arm or hand. Change nothing else: keep his pose, arms, hands, body, face, hair cap, skin and the white background exactly the same. Same illustration style.",
+   "armcheck": true
+  },
+  {
+   "id": "boy7__we_bag_cross_denim",
+   "mode": "edit",
+   "inputs": [
+    "art-src/template/models/boy7/haircap_v1.png"
+   ],
+   "seeds": [
+    1,
+    2,
+    3
+   ],
+   "kind": "diff",
+   "base": "art-src/template/models/boy7/haircap_v1.png",
+   "region": [
+    0.0,
+    0.15,
+    1.0,
+    0.8
+   ],
+   "name": "Denim Bag",
+   "tags": "bag",
+   "bodies": [
+    "boy7"
+   ],
+   "negative": "photo, 3d render, black outlines, blurry, lowres, extra fingers, extra arm, text, watermark, bare midriff, crop top, cropped feet, cropped head",
+   "prompt": "Give this exact boy a small denim crossbody bag with a button flap on a strap across the body. Both of his arms and hands stay exactly where they are: do not move, bend or raise either arm, and do not draw a second arm or hand. Change nothing else: keep his pose, arms, hands, body, face, hair cap, skin and the white background exactly the same. Same illustration style.",
+   "armcheck": true
+  },
+  {
+   "id": "boy7__we_bag_cross_cat",
+   "mode": "edit",
+   "inputs": [
+    "art-src/template/models/boy7/haircap_v1.png"
+   ],
+   "seeds": [
+    1,
+    2,
+    3
+   ],
+   "kind": "diff",
+   "base": "art-src/template/models/boy7/haircap_v1.png",
+   "region": [
+    0.0,
+    0.15,
+    1.0,
+    0.8
+   ],
+   "name": "Kitty Bag",
+   "tags": "bag",
+   "bodies": [
+    "boy7"
+   ],
+   "negative": "photo, 3d render, black outlines, blurry, lowres, extra fingers, extra arm, text, watermark, bare midriff, crop top, cropped feet, cropped head",
+   "prompt": "Give this exact boy a small round kitty-face crossbody bag on a thin pink strap across the body. Both of his arms and hands stay exactly where they are: do not move, bend or raise either arm, and do not draw a second arm or hand. Change nothing else: keep his pose, arms, hands, body, face, hair cap, skin and the white background exactly the same. Same illustration style.",
+   "armcheck": true
+  },
+  {
+   "id": "bunny__we_bag_cross_star",
+   "mode": "edit",
+   "inputs": [
+    "art-src/template/models/bunny/haircap_v1.png"
+   ],
+   "seeds": [
+    1,
+    2,
+    3
+   ],
+   "kind": "diff",
+   "base": "art-src/template/models/bunny/haircap_v1.png",
+   "region": [
+    0.0,
+    0.15,
+    1.0,
+    0.8
+   ],
+   "name": "Star Bag",
+   "tags": "bag",
+   "bodies": [
+    "bunny"
+   ],
+   "negative": "photo, 3d render, black outlines, blurry, lowres, extra fingers, extra arm, text, watermark, bare midriff, crop top, cropped feet, cropped head",
+   "prompt": "Give this exact bunny a small yellow star-shaped crossbody bag on a thin strap across the body. Both of its arms and hands stay exactly where they are: do not move, bend or raise either arm, and do not draw a second arm or hand. Change nothing else: keep its pose, arms, hands, body, face, hair cap, skin and the white background exactly the same. Same illustration style.",
+   "armcheck": true
+  },
+  {
+   "id": "bunny__we_bag_cross_strawberry",
+   "mode": "edit",
+   "inputs": [
+    "art-src/template/models/bunny/haircap_v1.png"
+   ],
+   "seeds": [
+    1,
+    2,
+    3
+   ],
+   "kind": "diff",
+   "base": "art-src/template/models/bunny/haircap_v1.png",
+   "region": [
+    0.0,
+    0.15,
+    1.0,
+    0.8
+   ],
+   "name": "Strawberry Bag",
+   "tags": "bag",
+   "bodies": [
+    "bunny"
+   ],
+   "negative": "photo, 3d render, black outlines, blurry, lowres, extra fingers, extra arm, text, watermark, bare midriff, crop top, cropped feet, cropped head",
+   "prompt": "Give this exact bunny a small red strawberry crossbody bag on a thin strap across the body. Both of its arms and hands stay exactly where they are: do not move, bend or raise either arm, and do not draw a second arm or hand. Change nothing else: keep its pose, arms, hands, body, face, hair cap, skin and the white background exactly the same. Same illustration style.",
+   "armcheck": true
+  },
+  {
+   "id": "bunny__we_bag_cross_denim",
+   "mode": "edit",
+   "inputs": [
+    "art-src/template/models/bunny/haircap_v1.png"
+   ],
+   "seeds": [
+    1,
+    2,
+    3
+   ],
+   "kind": "diff",
+   "base": "art-src/template/models/bunny/haircap_v1.png",
+   "region": [
+    0.0,
+    0.15,
+    1.0,
+    0.8
+   ],
+   "name": "Denim Bag",
+   "tags": "bag",
+   "bodies": [
+    "bunny"
+   ],
+   "negative": "photo, 3d render, black outlines, blurry, lowres, extra fingers, extra arm, text, watermark, bare midriff, crop top, cropped feet, cropped head",
+   "prompt": "Give this exact bunny a small denim crossbody bag with a button flap on a strap across the body. Both of its arms and hands stay exactly where they are: do not move, bend or raise either arm, and do not draw a second arm or hand. Change nothing else: keep its pose, arms, hands, body, face, hair cap, skin and the white background exactly the same. Same illustration style.",
+   "armcheck": true
+  },
+  {
+   "id": "bunny__we_bag_cross_cat",
+   "mode": "edit",
+   "inputs": [
+    "art-src/template/models/bunny/haircap_v1.png"
+   ],
+   "seeds": [
+    1,
+    2,
+    3
+   ],
+   "kind": "diff",
+   "base": "art-src/template/models/bunny/haircap_v1.png",
+   "region": [
+    0.0,
+    0.15,
+    1.0,
+    0.8
+   ],
+   "name": "Kitty Bag",
+   "tags": "bag",
+   "bodies": [
+    "bunny"
+   ],
+   "negative": "photo, 3d render, black outlines, blurry, lowres, extra fingers, extra arm, text, watermark, bare midriff, crop top, cropped feet, cropped head",
+   "prompt": "Give this exact bunny a small round kitty-face crossbody bag on a thin pink strap across the body. Both of its arms and hands stay exactly where they are: do not move, bend or raise either arm, and do not draw a second arm or hand. Change nothing else: keep its pose, arms, hands, body, face, hair cap, skin and the white background exactly the same. Same illustration style.",
+   "armcheck": true
+  }
+ ]
+}
