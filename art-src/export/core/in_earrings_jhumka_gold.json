@@ -1,0 +1,28 @@
+{
+  "id": "in_earrings_jhumka_gold",
+  "collection": "in",
+  "slot": "earrings",
+  "name": "Gold Jhumkas",
+  "parts": [
+    {
+      "part": "main",
+      "file": "wardrobe/in/in_earrings_jhumka_gold__main.webp",
+      "offset": [
+        289,
+        542
+      ],
+      "size": [
+        485,
+        146
+      ],
+      "z": 612,
+      "group": "head"
+    }
+  ],
+  "thumb": "wardrobe/in/in_earrings_jhumka_gold__thumb.webp",
+  "tags": [
+    "indian",
+    "jewellery"
+  ],
+  "hideInViews": true
+}

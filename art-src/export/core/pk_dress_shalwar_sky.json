@@ -1,0 +1,28 @@
+{
+  "id": "pk_dress_shalwar_sky",
+  "collection": "pk",
+  "slot": "dress",
+  "name": "Sky Shalwar Kameez",
+  "parts": [
+    {
+      "part": "main",
+      "file": "wardrobe/pk/pk_dress_shalwar_sky__main.webp",
+      "offset": [
+        165,
+        718
+      ],
+      "size": [
+        723,
+        1188
+      ],
+      "z": 322,
+      "group": "body"
+    }
+  ],
+  "thumb": "wardrobe/pk/pk_dress_shalwar_sky__thumb.webp",
+  "tags": [
+    "pakistani",
+    "cultural",
+    "everyday"
+  ]
+}

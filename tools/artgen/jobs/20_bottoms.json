@@ -1,0 +1,630 @@
+{
+ "name": "20_bottoms",
+ "notes": "0.3: 24 bottoms, fronts on the hair-cap base, 3 seeds.",
+ "jobs": [
+  {
+   "id": "we_bottom_skirt_pleated_navy",
+   "mode": "edit",
+   "inputs": [
+    "art-src/template/base_haircap_v1.png"
+   ],
+   "seeds": [
+    1,
+    2,
+    3
+   ],
+   "kind": "clothes",
+   "base": "art-src/template/base_haircap_v1.png",
+   "region": [
+    0.1,
+    0.38,
+    0.9,
+    0.95
+   ],
+   "name": "Pleated Skirt",
+   "tags": "western,school",
+   "bodies": [
+    "girl"
+   ],
+   "prompt": "Put a child's navy pleated skirt to the knees on this exact girl, covering her shorts. Change nothing else: keep her pose, arms, hands, body, face, hair cap, skin and the white background exactly the same. Same illustration style."
+  },
+  {
+   "id": "we_bottom_skirt_tiered",
+   "mode": "edit",
+   "inputs": [
+    "art-src/template/base_haircap_v1.png"
+   ],
+   "seeds": [
+    1,
+    2,
+    3
+   ],
+   "kind": "clothes",
+   "base": "art-src/template/base_haircap_v1.png",
+   "region": [
+    0.1,
+    0.38,
+    0.9,
+    0.95
+   ],
+   "name": "Tiered Skirt",
+   "tags": "western,boho",
+   "bodies": [
+    "girl"
+   ],
+   "prompt": "Put a child's three-tiered ruffled skirt in lilac cotton to just below the knees on this exact girl, covering her shorts. Change nothing else: keep her pose, arms, hands, body, face, hair cap, skin and the white background exactly the same. Same illustration style."
+  },
+  {
+   "id": "we_bottom_tutu",
+   "mode": "edit",
+   "inputs": [
+    "art-src/template/base_haircap_v1.png"
+   ],
+   "seeds": [
+    1,
+    2,
+    3
+   ],
+   "kind": "clothes",
+   "base": "art-src/template/base_haircap_v1.png",
+   "region": [
+    0.1,
+    0.38,
+    0.9,
+    0.95
+   ],
+   "name": "Tutu Skirt",
+   "tags": "western,dance,party",
+   "bodies": [
+    "girl"
+   ],
+   "prompt": "Put a child's fluffy layered pink tulle tutu skirt to the knees, worn over white tights on this exact girl, covering her shorts. Change nothing else: keep her pose, arms, hands, body, face, hair cap, skin and the white background exactly the same. Same illustration style."
+  },
+  {
+   "id": "we_bottom_skirt_denim",
+   "mode": "edit",
+   "inputs": [
+    "art-src/template/base_haircap_v1.png"
+   ],
+   "seeds": [
+    1,
+    2,
+    3
+   ],
+   "kind": "clothes",
+   "base": "art-src/template/base_haircap_v1.png",
+   "region": [
+    0.1,
+    0.38,
+    0.9,
+    0.95
+   ],
+   "name": "Denim Skirt",
+   "tags": "western,everyday",
+   "bodies": [
+    "girl"
+   ],
+   "prompt": "Put a child's blue denim A-line skirt to the knees with front pockets and a button, worn over light tights on this exact girl, covering her shorts. Change nothing else: keep her pose, arms, hands, body, face, hair cap, skin and the white background exactly the same. Same illustration style."
+  },
+  {
+   "id": "we_bottom_jeans_flower",
+   "mode": "edit",
+   "inputs": [
+    "art-src/template/base_haircap_v1.png"
+   ],
+   "seeds": [
+    1,
+    2,
+    3
+   ],
+   "kind": "clothes",
+   "base": "art-src/template/base_haircap_v1.png",
+   "region": [
+    0.1,
+    0.38,
+    0.9,
+    0.95
+   ],
+   "name": "Flower Jeans",
+   "tags": "western,everyday",
+   "bodies": [
+    "girl"
+   ],
+   "prompt": "Put a child's full-length mid-blue jeans with small embroidered flowers on one knee on this exact girl, covering her shorts. Change nothing else: keep her pose, arms, hands, body, face, hair cap, skin and the white background exactly the same. Same illustration style."
+  },
+  {
+   "id": "we_bottom_leggings",
+   "mode": "edit",
+   "inputs": [
+    "art-src/template/base_haircap_v1.png"
+   ],
+   "seeds": [
+    1,
+    2,
+    3
+   ],
+   "kind": "clothes",
+   "base": "art-src/template/base_haircap_v1.png",
+   "region": [
+    0.1,
+    0.38,
+    0.9,
+    0.95
+   ],
+   "name": "Leggings",
+   "tags": "western,sporty",
+   "bodies": [
+    "girl"
+   ],
+   "prompt": "Put a child's full-length plum leggings with a little star print on this exact girl, covering her shorts. Change nothing else: keep her pose, arms, hands, body, face, hair cap, skin and the white background exactly the same. Same illustration style."
+  },
+  {
+   "id": "in_bottom_palazzo",
+   "mode": "edit",
+   "inputs": [
+    "art-src/template/base_haircap_v1.png"
+   ],
+   "seeds": [
+    1,
+    2,
+    3
+   ],
+   "kind": "clothes",
+   "base": "art-src/template/base_haircap_v1.png",
+   "region": [
+    0.1,
+    0.38,
+    0.9,
+    0.95
+   ],
+   "name": "Palazzo Pants",
+   "tags": "indian,everyday",
+   "bodies": [
+    "girl"
+   ],
+   "prompt": "Put a child's wide flowing ankle-length palazzo trousers in mustard with a small white block print on this exact girl, covering her shorts. Change nothing else: keep her pose, arms, hands, body, face, hair cap, skin and the white background exactly the same. Same illustration style."
+  },
+  {
+   "id": "in_bottom_salwar_pink",
+   "mode": "edit",
+   "inputs": [
+    "art-src/template/base_haircap_v1.png"
+   ],
+   "seeds": [
+    1,
+    2,
+    3
+   ],
+   "kind": "clothes",
+   "base": "art-src/template/base_haircap_v1.png",
+   "region": [
+    0.1,
+    0.38,
+    0.9,
+    0.95
+   ],
+   "name": "Salwar",
+   "tags": "indian,cultural",
+   "bodies": [
+    "girl"
+   ],
+   "prompt": "Put a child's loose pink cotton salwar trousers gathered at the ankles on this exact girl, covering her shorts. Change nothing else: keep her pose, arms, hands, body, face, hair cap, skin and the white background exactly the same. Same illustration style."
+  },
+  {
+   "id": "in_bottom_churidar",
+   "mode": "edit",
+   "inputs": [
+    "art-src/template/base_haircap_v1.png"
+   ],
+   "seeds": [
+    1,
+    2,
+    3
+   ],
+   "kind": "clothes",
+   "base": "art-src/template/base_haircap_v1.png",
+   "region": [
+    0.1,
+    0.38,
+    0.9,
+    0.95
+   ],
+   "name": "Churidar",
+   "tags": "indian,cultural",
+   "bodies": [
+    "girl"
+   ],
+   "prompt": "Put a child's fitted white churidar leggings with soft gathers at the ankles on this exact girl, covering her shorts. Change nothing else: keep her pose, arms, hands, body, face, hair cap, skin and the white background exactly the same. Same illustration style."
+  },
+  {
+   "id": "pk_bottom_sharara",
+   "mode": "edit",
+   "inputs": [
+    "art-src/template/base_haircap_v1.png"
+   ],
+   "seeds": [
+    1,
+    2,
+    3
+   ],
+   "kind": "clothes",
+   "base": "art-src/template/base_haircap_v1.png",
+   "region": [
+    0.1,
+    0.38,
+    0.9,
+    0.95
+   ],
+   "name": "Sharara Pants",
+   "tags": "pakistani,cultural,festive",
+   "bodies": [
+    "girl"
+   ],
+   "prompt": "Put a child's wide sharara pants in peach that flare from the knee with a gold gota band at the knee seam, to the ankles on this exact girl, covering her shorts. Change nothing else: keep her pose, arms, hands, body, face, hair cap, skin and the white background exactly the same. Same illustration style."
+  },
+  {
+   "id": "kr_bottom_chima",
+   "mode": "edit",
+   "inputs": [
+    "art-src/template/base_haircap_v1.png"
+   ],
+   "seeds": [
+    1,
+    2,
+    3
+   ],
+   "kind": "clothes",
+   "base": "art-src/template/base_haircap_v1.png",
+   "region": [
+    0.1,
+    0.38,
+    0.9,
+    0.95
+   ],
+   "name": "Hanbok Chima",
+   "tags": "korean,cultural,festive",
+   "bodies": [
+    "girl"
+   ],
+   "prompt": "Put a child's Korean hanbok chima: a full high-waisted ankle-length skirt in deep blue silk with a gold-printed hem band on this exact girl, covering her shorts. Change nothing else: keep her pose, arms, hands, body, face, hair cap, skin and the white background exactly the same. Same illustration style."
+  },
+  {
+   "id": "mx_bottom_folklorico",
+   "mode": "edit",
+   "inputs": [
+    "art-src/template/base_haircap_v1.png"
+   ],
+   "seeds": [
+    1,
+    2,
+    3
+   ],
+   "kind": "clothes",
+   "base": "art-src/template/base_haircap_v1.png",
+   "region": [
+    0.1,
+    0.38,
+    0.9,
+    0.95
+   ],
+   "name": "Folklórico Skirt",
+   "tags": "mexican,cultural,dance",
+   "bodies": [
+    "girl"
+   ],
+   "prompt": "Put a child's Mexican folklórico dance skirt: a very full ankle-length red skirt with rows of colourful ribbon bands in green, yellow and white on this exact girl, covering her shorts. Change nothing else: keep her pose, arms, hands, body, face, hair cap, skin and the white background exactly the same. Same illustration style."
+  },
+  {
+   "id": "sc_bottom_kilt_skirt",
+   "mode": "edit",
+   "inputs": [
+    "art-src/template/base_haircap_v1.png"
+   ],
+   "seeds": [
+    1,
+    2,
+    3
+   ],
+   "kind": "clothes",
+   "base": "art-src/template/base_haircap_v1.png",
+   "region": [
+    0.1,
+    0.38,
+    0.9,
+    0.95
+   ],
+   "name": "Tartan Kilt Skirt",
+   "tags": "scottish,cultural",
+   "bodies": [
+    "girl"
+   ],
+   "prompt": "Put a child's Scottish-style red and green tartan kilt skirt with pleats and a small silver pin, to the knees, worn over white knee socks on this exact girl, covering her shorts. Change nothing else: keep her pose, arms, hands, body, face, hair cap, skin and the white background exactly the same. Same illustration style."
+  },
+  {
+   "id": "us_bottom_grass_print",
+   "mode": "edit",
+   "inputs": [
+    "art-src/template/base_haircap_v1.png"
+   ],
+   "seeds": [
+    1,
+    2,
+    3
+   ],
+   "kind": "clothes",
+   "base": "art-src/template/base_haircap_v1.png",
+   "region": [
+    0.1,
+    0.38,
+    0.9,
+    0.95
+   ],
+   "name": "Island Print Skirt",
+   "tags": "hawaiian,summer",
+   "bodies": [
+    "girl"
+   ],
+   "prompt": "Put a child's knee-length fabric skirt printed with a green grass-and-leaf pattern and pink flowers (a printed cotton skirt, fully opaque) on this exact girl, covering her shorts. Change nothing else: keep her pose, arms, hands, body, face, hair cap, skin and the white background exactly the same. Same illustration style."
+  },
+  {
+   "id": "we_bottom_culottes_linen",
+   "mode": "edit",
+   "inputs": [
+    "art-src/template/base_haircap_v1.png"
+   ],
+   "seeds": [
+    1,
+    2,
+    3
+   ],
+   "kind": "clothes",
+   "base": "art-src/template/base_haircap_v1.png",
+   "region": [
+    0.1,
+    0.38,
+    0.9,
+    0.95
+   ],
+   "name": "Linen Culottes",
+   "tags": "western,summer",
+   "bodies": [
+    "girl"
+   ],
+   "prompt": "Put a child's wide knee-length culottes in sage-green linen with a tie belt on this exact girl, covering her shorts. Change nothing else: keep her pose, arms, hands, body, face, hair cap, skin and the white background exactly the same. Same illustration style."
+  },
+  {
+   "id": "we_bottom_shorts_tights",
+   "mode": "edit",
+   "inputs": [
+    "art-src/template/base_haircap_v1.png"
+   ],
+   "seeds": [
+    1,
+    2,
+    3
+   ],
+   "kind": "clothes",
+   "base": "art-src/template/base_haircap_v1.png",
+   "region": [
+    0.1,
+    0.38,
+    0.9,
+    0.95
+   ],
+   "name": "Shorts & Tights",
+   "tags": "western,everyday",
+   "bodies": [
+    "girl"
+   ],
+   "prompt": "Put a child's corduroy shorts in rust orange to mid-thigh worn over opaque navy tights on this exact girl, covering her shorts. Change nothing else: keep her pose, arms, hands, body, face, hair cap, skin and the white background exactly the same. Same illustration style."
+  },
+  {
+   "id": "we_bottom_harem",
+   "mode": "edit",
+   "inputs": [
+    "art-src/template/base_haircap_v1.png"
+   ],
+   "seeds": [
+    1,
+    2,
+    3
+   ],
+   "kind": "clothes",
+   "base": "art-src/template/base_haircap_v1.png",
+   "region": [
+    0.1,
+    0.38,
+    0.9,
+    0.95
+   ],
+   "name": "Harem Pants",
+   "tags": "boho,everyday",
+   "bodies": [
+    "girl"
+   ],
+   "prompt": "Put a child's soft turquoise harem pants, loose and draped, gathered at the ankles on this exact girl, covering her shorts. Change nothing else: keep her pose, arms, hands, body, face, hair cap, skin and the white background exactly the same. Same illustration style."
+  },
+  {
+   "id": "in_bottom_ghagra",
+   "mode": "edit",
+   "inputs": [
+    "art-src/template/base_haircap_v1.png"
+   ],
+   "seeds": [
+    1,
+    2,
+    3
+   ],
+   "kind": "clothes",
+   "base": "art-src/template/base_haircap_v1.png",
+   "region": [
+    0.1,
+    0.38,
+    0.9,
+    0.95
+   ],
+   "name": "Ghagra Skirt",
+   "tags": "indian,rajasthani,cultural,festive",
+   "bodies": [
+    "girl"
+   ],
+   "prompt": "Put a child's Rajasthani ghagra: an ankle-length very full skirt in red and orange bandhani dots with a mirror-work border on this exact girl, covering her shorts. Change nothing else: keep her pose, arms, hands, body, face, hair cap, skin and the white background exactly the same. Same illustration style."
+  },
+  {
+   "id": "in_bottom_dhoti_pants",
+   "mode": "edit",
+   "inputs": [
+    "art-src/template/base_haircap_v1.png"
+   ],
+   "seeds": [
+    1,
+    2,
+    3
+   ],
+   "kind": "clothes",
+   "base": "art-src/template/base_haircap_v1.png",
+   "region": [
+    0.1,
+    0.38,
+    0.9,
+    0.95
+   ],
+   "name": "Dhoti Pants",
+   "tags": "indian,cultural",
+   "bodies": [
+    "girl"
+   ],
+   "prompt": "Put a child's cream dhoti pants with soft drapes at the front, gathered just above the ankles on this exact girl, covering her shorts. Change nothing else: keep her pose, arms, hands, body, face, hair cap, skin and the white background exactly the same. Same illustration style."
+  },
+  {
+   "id": "we_bottom_cargo",
+   "mode": "edit",
+   "inputs": [
+    "art-src/template/base_haircap_v1.png"
+   ],
+   "seeds": [
+    1,
+    2,
+    3
+   ],
+   "kind": "clothes",
+   "base": "art-src/template/base_haircap_v1.png",
+   "region": [
+    0.1,
+    0.38,
+    0.9,
+    0.95
+   ],
+   "name": "Cargo Pants",
+   "tags": "western,sporty",
+   "bodies": [
+    "girl"
+   ],
+   "prompt": "Put a child's khaki cargo trousers with big side pockets and cuffs at the ankles on this exact girl, covering her shorts. Change nothing else: keep her pose, arms, hands, body, face, hair cap, skin and the white background exactly the same. Same illustration style."
+  },
+  {
+   "id": "we_bottom_skirt_sequin",
+   "mode": "edit",
+   "inputs": [
+    "art-src/template/base_haircap_v1.png"
+   ],
+   "seeds": [
+    1,
+    2,
+    3
+   ],
+   "kind": "clothes",
+   "base": "art-src/template/base_haircap_v1.png",
+   "region": [
+    0.1,
+    0.38,
+    0.9,
+    0.95
+   ],
+   "name": "Sequin Skirt",
+   "tags": "western,party,sparkle",
+   "bodies": [
+    "girl"
+   ],
+   "prompt": "Put a child's silver sequin skirt to the knees with a soft tulle lining peeking at the hem on this exact girl, covering her shorts. Change nothing else: keep her pose, arms, hands, body, face, hair cap, skin and the white background exactly the same. Same illustration style."
+  },
+  {
+   "id": "we_bottom_skirt_flower",
+   "mode": "edit",
+   "inputs": [
+    "art-src/template/base_haircap_v1.png"
+   ],
+   "seeds": [
+    1,
+    2,
+    3
+   ],
+   "kind": "clothes",
+   "base": "art-src/template/base_haircap_v1.png",
+   "region": [
+    0.1,
+    0.38,
+    0.9,
+    0.95
+   ],
+   "name": "Flower Skirt",
+   "tags": "western,flowers,party",
+   "bodies": [
+    "girl"
+   ],
+   "prompt": "Put a child's knee-length skirt made of layered fabric petals in pink and peach like an upside-down flower on this exact girl, covering her shorts. Change nothing else: keep her pose, arms, hands, body, face, hair cap, skin and the white background exactly the same. Same illustration style."
+  },
+  {
+   "id": "id_bottom_batik_sarong",
+   "mode": "edit",
+   "inputs": [
+    "art-src/template/base_haircap_v1.png"
+   ],
+   "seeds": [
+    1,
+    2,
+    3
+   ],
+   "kind": "clothes",
+   "base": "art-src/template/base_haircap_v1.png",
+   "region": [
+    0.1,
+    0.38,
+    0.9,
+    0.95
+   ],
+   "name": "Batik Wrap Skirt",
+   "tags": "indonesian,cultural",
+   "bodies": [
+    "girl"
+   ],
+   "prompt": "Put a child's Indonesian batik wrap skirt (sarong style) to the ankles in brown, indigo and cream batik flowers, fully closed on this exact girl, covering her shorts. Change nothing else: keep her pose, arms, hands, body, face, hair cap, skin and the white background exactly the same. Same illustration style."
+  },
+  {
+   "id": "ng_bottom_ankara",
+   "mode": "edit",
+   "inputs": [
+    "art-src/template/base_haircap_v1.png"
+   ],
+   "seeds": [
+    1,
+    2,
+    3
+   ],
+   "kind": "clothes",
+   "base": "art-src/template/base_haircap_v1.png",
+   "region": [
+    0.1,
+    0.38,
+    0.9,
+    0.95
+   ],
+   "name": "Ankara Skirt",
+   "tags": "nigerian,african,cultural",
+   "bodies": [
+    "girl"
+   ],
+   "prompt": "Put a child's West African ankara-print flared skirt to the calves in bright orange, blue and yellow wax-print circles on this exact girl, covering her shorts. Change nothing else: keep her pose, arms, hands, body, face, hair cap, skin and the white background exactly the same. Same illustration style."
+  }
+ ]
+}

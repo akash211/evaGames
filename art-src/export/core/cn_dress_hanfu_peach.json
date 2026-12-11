@@ -1,0 +1,28 @@
+{
+  "id": "cn_dress_hanfu_peach",
+  "collection": "cn",
+  "slot": "dress",
+  "name": "Peach Hanfu",
+  "parts": [
+    {
+      "part": "main",
+      "file": "wardrobe/cn/cn_dress_hanfu_peach__main.webp",
+      "offset": [
+        119,
+        696
+      ],
+      "size": [
+        819,
+        1261
+      ],
+      "z": 322,
+      "group": "body"
+    }
+  ],
+  "thumb": "wardrobe/cn/cn_dress_hanfu_peach__thumb.webp",
+  "tags": [
+    "chinese",
+    "cultural",
+    "traditional"
+  ]
+}

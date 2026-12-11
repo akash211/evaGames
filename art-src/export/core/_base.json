@@ -1,0 +1,15 @@
+{
+  "part": "base",
+  "file": "avatar/core_body_template__base.webp",
+  "offset": [
+    73,
+    103
+  ],
+  "size": [
+    893,
+    1894
+  ],
+  "z": 200,
+  "group": "body",
+  "includesInnerwear": true
+}

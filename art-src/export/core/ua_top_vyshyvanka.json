@@ -1,0 +1,27 @@
+{
+  "id": "ua_top_vyshyvanka",
+  "collection": "ua",
+  "slot": "top",
+  "name": "Vyshyvanka Blouse",
+  "parts": [
+    {
+      "part": "main",
+      "file": "wardrobe/ua/ua_top_vyshyvanka__main.webp",
+      "offset": [
+        136,
+        725
+      ],
+      "size": [
+        774,
+        773
+      ],
+      "z": 312,
+      "group": "body"
+    }
+  ],
+  "thumb": "wardrobe/ua/ua_top_vyshyvanka__thumb.webp",
+  "tags": [
+    "ukrainian",
+    "cultural"
+  ]
+}

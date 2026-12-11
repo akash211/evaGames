@@ -1,0 +1,90 @@
+{
+  "id": "face_01",
+  "parts": [
+    {
+      "channel": "eyes",
+      "state": "closed",
+      "file": "avatar/core_face_01__eyes_closed.webp",
+      "region": "avatar/core_face_01__eyes_closed_region.webp",
+      "offset": [
+        329,
+        404
+      ],
+      "size": [
+        399,
+        173
+      ],
+      "z": 500,
+      "group": "head",
+      "source": "art-src/gen/06_face_states/face_eyes_closed_s1.png",
+      "alignShift": [
+        0,
+        0
+      ]
+    },
+    {
+      "channel": "eyes",
+      "state": "giggle",
+      "file": "avatar/core_face_01__eyes_giggle.webp",
+      "region": "avatar/core_face_01__eyes_giggle_region.webp",
+      "offset": [
+        329,
+        404
+      ],
+      "size": [
+        399,
+        173
+      ],
+      "z": 500,
+      "group": "head",
+      "source": "art-src/gen/06_face_states/face_giggle_s3.png",
+      "alignShift": [
+        0,
+        0
+      ]
+    },
+    {
+      "channel": "mouth",
+      "state": "giggle",
+      "file": "avatar/core_face_01__mouth_giggle.webp",
+      "region": "avatar/core_face_01__mouth_giggle_region.webp",
+      "offset": [
+        397,
+        590
+      ],
+      "size": [
+        252,
+        136
+      ],
+      "z": 535,
+      "group": "head",
+      "source": "art-src/gen/06_face_states/face_giggle_s3.png",
+      "alignShift": [
+        0,
+        0
+      ]
+    },
+    {
+      "channel": "mouth",
+      "state": "bigsmile",
+      "file": "avatar/core_face_01__mouth_bigsmile.webp",
+      "region": "avatar/core_face_01__mouth_bigsmile_region.webp",
+      "offset": [
+        411,
+        590
+      ],
+      "size": [
+        233,
+        135
+      ],
+      "z": 535,
+      "group": "head",
+      "source": "art-src/gen/06_face_states/face_bigsmile_s3.png",
+      "alignShift": [
+        0,
+        0
+      ]
+    }
+  ],
+  "note": "eyes:half is drawn as eyes:closed at 55% opacity (generated half-lids all closed fully)"
+}

@@ -1,0 +1,27 @@
+{
+  "id": "hair_braids_two",
+  "collection": "core",
+  "slot": "hair",
+  "name": "Two Braids",
+  "parts": [
+    {
+      "part": "front",
+      "file": "hair/core_hair_braids_two__front.webp",
+      "offset": [
+        237,
+        109
+      ],
+      "size": [
+        586,
+        1002
+      ],
+      "z": 602,
+      "group": "head"
+    }
+  ],
+  "thumb": "hair/core_hair_braids_two__thumb.webp",
+  "tags": [
+    "long",
+    "braid"
+  ]
+}

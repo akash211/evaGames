@@ -1,0 +1,41 @@
+{
+  "id": "hair_halfup_clip",
+  "collection": "core",
+  "slot": "hair",
+  "name": "Half-Up",
+  "parts": [
+    {
+      "part": "back",
+      "file": "hair/core_hair_halfup_clip__back.webp",
+      "offset": [
+        119,
+        759
+      ],
+      "size": [
+        808,
+        401
+      ],
+      "z": 102,
+      "group": "head"
+    },
+    {
+      "part": "front",
+      "file": "hair/core_hair_halfup_clip__front.webp",
+      "offset": [
+        172,
+        34
+      ],
+      "size": [
+        695,
+        729
+      ],
+      "z": 602,
+      "group": "head"
+    }
+  ],
+  "thumb": "hair/core_hair_halfup_clip__thumb.webp",
+  "tags": [
+    "long",
+    "halfup"
+  ]
+}

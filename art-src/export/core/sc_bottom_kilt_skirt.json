@@ -1,0 +1,27 @@
+{
+  "id": "sc_bottom_kilt_skirt",
+  "collection": "sc",
+  "slot": "bottom",
+  "name": "Tartan Kilt Skirt",
+  "parts": [
+    {
+      "part": "main",
+      "file": "wardrobe/sc/sc_bottom_kilt_skirt__main.webp",
+      "offset": [
+        240,
+        916
+      ],
+      "size": [
+        572,
+        662
+      ],
+      "z": 302,
+      "group": "body"
+    }
+  ],
+  "thumb": "wardrobe/sc/sc_bottom_kilt_skirt__thumb.webp",
+  "tags": [
+    "scottish",
+    "cultural"
+  ]
+}

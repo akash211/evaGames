@@ -1,0 +1,486 @@
+{
+ "name": "12_dresses",
+ "notes": "0.2 wardrobe: 30 child-appropriate dresses on template_v1 (fronts, 3 seeds). Budget run: seeds [1, 2] only (same output folder).",
+ "jobs": [
+  {
+   "id": "in_dress_lehenga_rani",
+   "mode": "edit",
+   "inputs": [
+    "art-src/template/template_v1.png"
+   ],
+   "seeds": [
+    1,
+    2
+   ],
+   "kind": "clothes",
+   "base": "art-src/template/template_v1.png",
+   "name": "Rani Pink Lehenga",
+   "tags": "indian,cultural,festive",
+   "prompt": "Dress this exact girl in a child's Indian lehenga choli: rani-pink flared ankle-length skirt with gold gota border and tiny gold flowers, elbow-sleeved pink choli that meets the skirt waistband, sheer gold-edged dupatta draped over one shoulder. Modest round neckline, no bare midriff, child-appropriate. Keep her pose, body, face, hair, skin and the white background exactly the same. Same illustration style."
+  },
+  {
+   "id": "in_dress_lehenga_mint",
+   "mode": "edit",
+   "inputs": [
+    "art-src/template/template_v1.png"
+   ],
+   "seeds": [
+    1,
+    2
+   ],
+   "kind": "clothes",
+   "base": "art-src/template/template_v1.png",
+   "name": "Mint Floral Lehenga",
+   "tags": "indian,cultural,festive",
+   "prompt": "Dress this exact girl in a child's Indian lehenga choli: mint-green ankle-length flared skirt with pastel embroidered flowers and a silver border, short-sleeved mint choli that meets the skirt waistband. Modest round neckline, no bare midriff, child-appropriate. Keep her pose, body, face, hair, skin and the white background exactly the same. Same illustration style."
+  },
+  {
+   "id": "in_dress_lehenga_marigold",
+   "mode": "edit",
+   "inputs": [
+    "art-src/template/template_v1.png"
+   ],
+   "seeds": [
+    1,
+    2
+   ],
+   "kind": "clothes",
+   "base": "art-src/template/template_v1.png",
+   "name": "Marigold Lehenga",
+   "tags": "indian,cultural,festive",
+   "prompt": "Dress this exact girl in a child's Indian festive lehenga choli: sunny marigold-yellow skirt with orange and pink mirror work and a red border, matching yellow choli with short sleeves that meets the waistband. Modest round neckline, no bare midriff, child-appropriate. Keep her pose, body, face, hair, skin and the white background exactly the same. Same illustration style."
+  },
+  {
+   "id": "in_dress_anarkali_lilac",
+   "mode": "edit",
+   "inputs": [
+    "art-src/template/template_v1.png"
+   ],
+   "seeds": [
+    1,
+    2
+   ],
+   "kind": "clothes",
+   "base": "art-src/template/template_v1.png",
+   "name": "Lilac Anarkali",
+   "tags": "indian,cultural,party",
+   "prompt": "Dress this exact girl in a child's Indian Anarkali gown: lilac, fitted bodice flaring into a very full ankle-length skirt with many panels, silver embroidery at the yoke and hem, three-quarter sleeves, churidar leggings peeking at the ankles. Modest round neckline, no bare midriff, child-appropriate. Keep her pose, body, face, hair, skin and the white background exactly the same. Same illustration style."
+  },
+  {
+   "id": "in_dress_anarkali_red",
+   "mode": "edit",
+   "inputs": [
+    "art-src/template/template_v1.png"
+   ],
+   "seeds": [
+    1,
+    2
+   ],
+   "kind": "clothes",
+   "base": "art-src/template/template_v1.png",
+   "name": "Red & Gold Anarkali",
+   "tags": "indian,cultural,festive,royal",
+   "prompt": "Dress this exact girl in a child's Indian Anarkali gown: deep red with gold zari embroidery on the yoke and a wide gold hem border, full flared ankle-length skirt, elbow sleeves. Modest round neckline, no bare midriff, child-appropriate. Keep her pose, body, face, hair, skin and the white background exactly the same. Same illustration style."
+  },
+  {
+   "id": "in_dress_salwar_teal",
+   "mode": "edit",
+   "inputs": [
+    "art-src/template/template_v1.png"
+   ],
+   "seeds": [
+    1,
+    2
+   ],
+   "kind": "clothes",
+   "base": "art-src/template/template_v1.png",
+   "name": "Festive Salwar Suit",
+   "tags": "indian,cultural,festive",
+   "prompt": "Dress this exact girl in a child's festive Indian salwar kameez: knee-length teal kameez with gold embroidered neckline and side slits, matching soft gathered salwar trousers, a light pink dupatta draped around the neck. Modest round neckline, no bare midriff, child-appropriate. Keep her pose, body, face, hair, skin and the white background exactly the same. Same illustration style."
+  },
+  {
+   "id": "pk_dress_sharara_emerald",
+   "mode": "edit",
+   "inputs": [
+    "art-src/template/template_v1.png"
+   ],
+   "seeds": [
+    1,
+    2
+   ],
+   "kind": "clothes",
+   "base": "art-src/template/template_v1.png",
+   "name": "Emerald Sharara",
+   "tags": "pakistani,cultural,festive",
+   "prompt": "Dress this exact girl in a child's Pakistani sharara suit: emerald-green short kurti to mid-thigh with gold tilla embroidery, wide flared sharara trousers to the ankles, sheer gold-trimmed dupatta over the shoulders. Modest round neckline, no bare midriff, child-appropriate. Keep her pose, body, face, hair, skin and the white background exactly the same. Same illustration style."
+  },
+  {
+   "id": "pk_dress_sharara_peach",
+   "mode": "edit",
+   "inputs": [
+    "art-src/template/template_v1.png"
+   ],
+   "seeds": [
+    1,
+    2
+   ],
+   "kind": "clothes",
+   "base": "art-src/template/template_v1.png",
+   "name": "Peach Sharara",
+   "tags": "pakistani,cultural,party",
+   "prompt": "Dress this exact girl in a child's Pakistani sharara suit: peach kurti with pearl and silver embroidery, wide flowing peach sharara trousers with a silver border, light dupatta draped over one arm. Modest round neckline, no bare midriff, child-appropriate. Keep her pose, body, face, hair, skin and the white background exactly the same. Same illustration style."
+  },
+  {
+   "id": "pk_dress_gharara_maroon",
+   "mode": "edit",
+   "inputs": [
+    "art-src/template/template_v1.png"
+   ],
+   "seeds": [
+    1,
+    2
+   ],
+   "kind": "clothes",
+   "base": "art-src/template/template_v1.png",
+   "name": "Maroon Gharara",
+   "tags": "pakistani,cultural,festive,royal",
+   "prompt": "Dress this exact girl in a child's Pakistani gharara suit: maroon long kurti with gold embroidery, gharara trousers gathered at the knee with a gold gota band and flaring to the ankles, gold-edged dupatta. Modest round neckline, no bare midriff, child-appropriate. Keep her pose, body, face, hair, skin and the white background exactly the same. Same illustration style."
+  },
+  {
+   "id": "pk_dress_shalwar_sky",
+   "mode": "edit",
+   "inputs": [
+    "art-src/template/template_v1.png"
+   ],
+   "seeds": [
+    1,
+    2
+   ],
+   "kind": "clothes",
+   "base": "art-src/template/template_v1.png",
+   "name": "Sky Shalwar Kameez",
+   "tags": "pakistani,cultural,everyday",
+   "prompt": "Dress this exact girl in a child's Pakistani shalwar kameez: sky-blue knee-length kameez with white chikankari embroidery, loose white shalwar trousers gathered at the ankle, white dupatta around the neck. Modest round neckline, no bare midriff, child-appropriate. Keep her pose, body, face, hair, skin and the white background exactly the same. Same illustration style."
+  },
+  {
+   "id": "pk_dress_shalwar_rose",
+   "mode": "edit",
+   "inputs": [
+    "art-src/template/template_v1.png"
+   ],
+   "seeds": [
+    1,
+    2
+   ],
+   "kind": "clothes",
+   "base": "art-src/template/template_v1.png",
+   "name": "Rose Shalwar Kameez",
+   "tags": "pakistani,cultural,everyday",
+   "prompt": "Dress this exact girl in a child's Pakistani shalwar kameez: dusty-rose knee-length kameez with small mirror work at the neckline and cuffs, matching shalwar trousers, light dupatta. Modest round neckline, no bare midriff, child-appropriate. Keep her pose, body, face, hair, skin and the white background exactly the same. Same illustration style."
+  },
+  {
+   "id": "we_dress_ballgown_lavender",
+   "mode": "edit",
+   "inputs": [
+    "art-src/template/template_v1.png"
+   ],
+   "seeds": [
+    1,
+    2
+   ],
+   "kind": "clothes",
+   "base": "art-src/template/template_v1.png",
+   "name": "Lavender Ballgown",
+   "tags": "western,princess,party,sparkle",
+   "prompt": "Dress this exact girl in a child's princess ballgown: lavender satin bodice with puff sleeves, full layered lavender tulle skirt to the ankles with little silver stars, a satin sash at the waist. Modest round neckline, no bare midriff, child-appropriate. Keep her pose, body, face, hair, skin and the white background exactly the same. Same illustration style."
+  },
+  {
+   "id": "we_dress_ballgown_ice",
+   "mode": "edit",
+   "inputs": [
+    "art-src/template/template_v1.png"
+   ],
+   "seeds": [
+    1,
+    2
+   ],
+   "kind": "clothes",
+   "base": "art-src/template/template_v1.png",
+   "name": "Ice Blue Ballgown",
+   "tags": "western,princess,party,sparkle",
+   "prompt": "Dress this exact girl in a child's princess ballgown: icy pale-blue bodice with long sheer sparkly sleeves, full ankle-length skirt with snowflake glitter and a soft shimmery overlay. Modest round neckline, no bare midriff, child-appropriate. Keep her pose, body, face, hair, skin and the white background exactly the same. Same illustration style."
+  },
+  {
+   "id": "we_dress_party_polka",
+   "mode": "edit",
+   "inputs": [
+    "art-src/template/template_v1.png"
+   ],
+   "seeds": [
+    1,
+    2
+   ],
+   "kind": "clothes",
+   "base": "art-src/template/template_v1.png",
+   "name": "Polka Dot Party Dress",
+   "tags": "western,party",
+   "prompt": "Dress this exact girl in a child's party dress: red with white polka dots, short puff sleeves, a Peter Pan collar, a big white bow at the waist, full knee-length skirt with a petticoat. Modest round neckline, no bare midriff, child-appropriate. Keep her pose, body, face, hair, skin and the white background exactly the same. Same illustration style."
+  },
+  {
+   "id": "we_dress_party_sequin",
+   "mode": "edit",
+   "inputs": [
+    "art-src/template/template_v1.png"
+   ],
+   "seeds": [
+    1,
+    2
+   ],
+   "kind": "clothes",
+   "base": "art-src/template/template_v1.png",
+   "name": "Gold Sequin Party Dress",
+   "tags": "western,party,sparkle",
+   "prompt": "Dress this exact girl in a child's party dress: champagne-gold sequin bodice with cap sleeves, knee-length gold tulle skirt. Modest round neckline, no bare midriff, child-appropriate. Keep her pose, body, face, hair, skin and the white background exactly the same. Same illustration style."
+  },
+  {
+   "id": "we_dress_sundress_lemon",
+   "mode": "edit",
+   "inputs": [
+    "art-src/template/template_v1.png"
+   ],
+   "seeds": [
+    1,
+    2
+   ],
+   "kind": "clothes",
+   "base": "art-src/template/template_v1.png",
+   "name": "Lemon Sundress",
+   "tags": "western,summer,everyday",
+   "prompt": "Dress this exact girl in a child's summer sundress: pale yellow cotton with a lemon print, wide shoulder straps over a white t-shirt underneath, knee-length flared skirt. Modest round neckline, no bare midriff, child-appropriate. Keep her pose, body, face, hair, skin and the white background exactly the same. Same illustration style."
+  },
+  {
+   "id": "we_dress_pinafore_denim",
+   "mode": "edit",
+   "inputs": [
+    "art-src/template/template_v1.png"
+   ],
+   "seeds": [
+    1,
+    2
+   ],
+   "kind": "clothes",
+   "base": "art-src/template/template_v1.png",
+   "name": "Denim Pinafore",
+   "tags": "western,everyday",
+   "prompt": "Dress this exact girl in a child's outfit: a blue denim pinafore dress with a front pocket and two buttons, knee length, worn over a white short-sleeved t-shirt with a striped collar. Modest round neckline, no bare midriff, child-appropriate. Keep her pose, body, face, hair, skin and the white background exactly the same. Same illustration style."
+  },
+  {
+   "id": "we_dress_tutu_ballet",
+   "mode": "edit",
+   "inputs": [
+    "art-src/template/template_v1.png"
+   ],
+   "seeds": [
+    1,
+    2
+   ],
+   "kind": "clothes",
+   "base": "art-src/template/template_v1.png",
+   "name": "Ballet Tutu Dress",
+   "tags": "western,dance,sparkle",
+   "prompt": "Dress this exact girl in a child's ballet tutu dress: pale pink leotard-style bodice with short sleeves and a fluffy layered pink tulle tutu skirt to the knees, worn over pink tights. Modest round neckline, no bare midriff, child-appropriate. Keep her pose, body, face, hair, skin and the white background exactly the same. Same illustration style."
+  },
+  {
+   "id": "we_dress_velvet_red",
+   "mode": "edit",
+   "inputs": [
+    "art-src/template/template_v1.png"
+   ],
+   "seeds": [
+    1,
+    2
+   ],
+   "kind": "clothes",
+   "base": "art-src/template/template_v1.png",
+   "name": "Red Velvet Dress",
+   "tags": "western,party,winter",
+   "prompt": "Dress this exact girl in a child's party dress: deep red velvet with long sleeves, a white lace collar, a satin waist ribbon and a full skirt just below the knee. Modest round neckline, no bare midriff, child-appropriate. Keep her pose, body, face, hair, skin and the white background exactly the same. Same illustration style."
+  },
+  {
+   "id": "cn_dress_qipao_red",
+   "mode": "edit",
+   "inputs": [
+    "art-src/template/template_v1.png"
+   ],
+   "seeds": [
+    1,
+    2
+   ],
+   "kind": "clothes",
+   "base": "art-src/template/template_v1.png",
+   "name": "Red Peony Qipao",
+   "tags": "chinese,cultural,festive",
+   "prompt": "Dress this exact girl in a child's Chinese qipao (cheongsam): red silk with gold peony embroidery, mandarin collar, frog-knot buttons along the diagonal front opening, short cap sleeves, ankle length with a modest low side slit. Modest round neckline, no bare midriff, child-appropriate. Keep her pose, body, face, hair, skin and the white background exactly the same. Same illustration style."
+  },
+  {
+   "id": "cn_dress_qipao_jade",
+   "mode": "edit",
+   "inputs": [
+    "art-src/template/template_v1.png"
+   ],
+   "seeds": [
+    1,
+    2
+   ],
+   "kind": "clothes",
+   "base": "art-src/template/template_v1.png",
+   "name": "Jade Blossom Qipao",
+   "tags": "chinese,cultural",
+   "prompt": "Dress this exact girl in a child's Chinese qipao (cheongsam): jade-green silk with pink plum-blossom embroidery, mandarin collar, frog-knot buttons, short sleeves, ankle length. Modest round neckline, no bare midriff, child-appropriate. Keep her pose, body, face, hair, skin and the white background exactly the same. Same illustration style."
+  },
+  {
+   "id": "cn_dress_hanfu_peach",
+   "mode": "edit",
+   "inputs": [
+    "art-src/template/template_v1.png"
+   ],
+   "seeds": [
+    1,
+    2
+   ],
+   "kind": "clothes",
+   "base": "art-src/template/template_v1.png",
+   "name": "Peach Hanfu",
+   "tags": "chinese,cultural,traditional",
+   "prompt": "Dress this exact girl in a child's Chinese hanfu (ruqun): a peach cross-collar top with wide flowing sleeves and a long pleated pale-pink skirt tied high at the waist with a ribbon sash. Modest round neckline, no bare midriff, child-appropriate. The robe is wrapped with the wearer's left side over the right side. Keep her pose, body, face, hair, skin and the white background exactly the same. Same illustration style."
+  },
+  {
+   "id": "jp_dress_kimono_sakura",
+   "mode": "edit",
+   "inputs": [
+    "art-src/template/template_v1.png"
+   ],
+   "seeds": [
+    1,
+    2
+   ],
+   "kind": "clothes",
+   "base": "art-src/template/template_v1.png",
+   "name": "Sakura Kimono",
+   "tags": "japanese,cultural,festive",
+   "prompt": "Dress this exact girl in a child's Japanese furisode-style kimono for a child: pink silk with cherry-blossom pattern, long swinging sleeves, a red and gold obi with a bow at the back, ankle length. Modest round neckline, no bare midriff, child-appropriate. The robe is wrapped with the wearer's left side over the right side. Keep her pose, body, face, hair, skin and the white background exactly the same. Same illustration style."
+  },
+  {
+   "id": "jp_dress_kimono_temari",
+   "mode": "edit",
+   "inputs": [
+    "art-src/template/template_v1.png"
+   ],
+   "seeds": [
+    1,
+    2
+   ],
+   "kind": "clothes",
+   "base": "art-src/template/template_v1.png",
+   "name": "Temari Kimono",
+   "tags": "japanese,cultural,festive",
+   "prompt": "Dress this exact girl in a child's Japanese kimono for a child: red silk with colourful temari ball and plum blossom patterns, wide sleeves, a gold obi, ankle length. Modest round neckline, no bare midriff, child-appropriate. The robe is wrapped with the wearer's left side over the right side. Keep her pose, body, face, hair, skin and the white background exactly the same. Same illustration style."
+  },
+  {
+   "id": "jp_dress_yukata_asagao",
+   "mode": "edit",
+   "inputs": [
+    "art-src/template/template_v1.png"
+   ],
+   "seeds": [
+    1,
+    2
+   ],
+   "kind": "clothes",
+   "base": "art-src/template/template_v1.png",
+   "name": "Morning Glory Yukata",
+   "tags": "japanese,cultural,summer",
+   "prompt": "Dress this exact girl in a child's Japanese summer yukata: navy cotton with big pink and white morning-glory flowers, a soft pink heko obi tied in a bow, ankle length. Modest round neckline, no bare midriff, child-appropriate. The robe is wrapped with the wearer's left side over the right side. Keep her pose, body, face, hair, skin and the white background exactly the same. Same illustration style."
+  },
+  {
+   "id": "jp_dress_yukata_hydrangea",
+   "mode": "edit",
+   "inputs": [
+    "art-src/template/template_v1.png"
+   ],
+   "seeds": [
+    1,
+    2
+   ],
+   "kind": "clothes",
+   "base": "art-src/template/template_v1.png",
+   "name": "Hydrangea Yukata",
+   "tags": "japanese,cultural,summer",
+   "prompt": "Dress this exact girl in a child's Japanese summer yukata: white cotton with blue and purple hydrangea print, a yellow obi, ankle length. Modest round neckline, no bare midriff, child-appropriate. The robe is wrapped with the wearer's left side over the right side. Keep her pose, body, face, hair, skin and the white background exactly the same. Same illustration style."
+  },
+  {
+   "id": "ev_dress_fairy_garden",
+   "mode": "edit",
+   "inputs": [
+    "art-src/template/template_v1.png"
+   ],
+   "seeds": [
+    1,
+    2
+   ],
+   "kind": "clothes",
+   "base": "art-src/template/template_v1.png",
+   "name": "Garden Fairy Dress",
+   "tags": "fantasy,fairy,sparkle",
+   "prompt": "Dress this exact girl in a child's fairy costume dress: soft green petal-layered skirt to the knees like flower petals, a leafy bodice with short sleeves, small translucent sparkly wings on her back. Modest round neckline, no bare midriff, child-appropriate. Keep her pose, body, face, hair, skin and the white background exactly the same. Same illustration style."
+  },
+  {
+   "id": "ev_dress_mermaid",
+   "mode": "edit",
+   "inputs": [
+    "art-src/template/template_v1.png"
+   ],
+   "seeds": [
+    1,
+    2
+   ],
+   "kind": "clothes",
+   "base": "art-src/template/template_v1.png",
+   "name": "Mermaid Dress",
+   "tags": "fantasy,mermaid,sparkle",
+   "prompt": "Dress this exact girl in a child's mermaid-themed dress: aqua top with short ruffle sleeves and a shell trim, ankle-length shimmering scale-patterned skirt in teal and purple that flares like a fin at the hem (her feet still free). Modest round neckline, no bare midriff, child-appropriate. Keep her pose, body, face, hair, skin and the white background exactly the same. Same illustration style."
+  },
+  {
+   "id": "ev_dress_winter_coat",
+   "mode": "edit",
+   "inputs": [
+    "art-src/template/template_v1.png"
+   ],
+   "seeds": [
+    1,
+    2
+   ],
+   "kind": "clothes",
+   "base": "art-src/template/template_v1.png",
+   "name": "Winter Coat Dress",
+   "tags": "winter,cosy",
+   "prompt": "Dress this exact girl in a child's cosy winter coat dress: a plum wool coat dress to the knees with big buttons, fluffy white faux-fur collar and cuffs, worn over warm white tights. Modest round neckline, no bare midriff, child-appropriate. Keep her pose, body, face, hair, skin and the white background exactly the same. Same illustration style."
+  },
+  {
+   "id": "ev_dress_rainbow",
+   "mode": "edit",
+   "inputs": [
+    "art-src/template/template_v1.png"
+   ],
+   "seeds": [
+    1,
+    2
+   ],
+   "kind": "clothes",
+   "base": "art-src/template/template_v1.png",
+   "name": "Rainbow Dress",
+   "tags": "fantasy,rainbow,party",
+   "prompt": "Dress this exact girl in a child's rainbow party dress: tiered skirt to the knees with one tulle layer of each rainbow colour, white bodice with flutter sleeves and a little cloud print. Modest round neckline, no bare midriff, child-appropriate. Keep her pose, body, face, hair, skin and the white background exactly the same. Same illustration style."
+  }
+ ]
+}

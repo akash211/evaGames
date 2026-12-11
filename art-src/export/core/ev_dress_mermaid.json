@@ -1,0 +1,28 @@
+{
+  "id": "ev_dress_mermaid",
+  "collection": "ev",
+  "slot": "dress",
+  "name": "Mermaid Dress",
+  "parts": [
+    {
+      "part": "main",
+      "file": "wardrobe/ev/ev_dress_mermaid__main.webp",
+      "offset": [
+        84,
+        739
+      ],
+      "size": [
+        865,
+        1162
+      ],
+      "z": 322,
+      "group": "body"
+    }
+  ],
+  "thumb": "wardrobe/ev/ev_dress_mermaid__thumb.webp",
+  "tags": [
+    "fantasy",
+    "mermaid",
+    "sparkle"
+  ]
+}

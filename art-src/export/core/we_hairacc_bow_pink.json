@@ -1,0 +1,26 @@
+{
+  "id": "we_hairacc_bow_pink",
+  "collection": "we",
+  "slot": "hairAcc",
+  "name": "Big Pink Bow",
+  "parts": [
+    {
+      "part": "main",
+      "file": "wardrobe/we/we_hairacc_bow_pink__main.webp",
+      "offset": [
+        147,
+        3
+      ],
+      "size": [
+        375,
+        412
+      ],
+      "z": 615,
+      "group": "head"
+    }
+  ],
+  "thumb": "wardrobe/we/we_hairacc_bow_pink__thumb.webp",
+  "tags": [
+    "cute"
+  ]
+}

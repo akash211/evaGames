@@ -1,0 +1,27 @@
+{
+  "id": "we_hairacc_flower_crown",
+  "collection": "we",
+  "slot": "hairAcc",
+  "name": "Flower Crown",
+  "parts": [
+    {
+      "part": "main",
+      "file": "wardrobe/we/we_hairacc_flower_crown__main.webp",
+      "offset": [
+        159,
+        89
+      ],
+      "size": [
+        716,
+        326
+      ],
+      "z": 615,
+      "group": "head"
+    }
+  ],
+  "thumb": "wardrobe/we/we_hairacc_flower_crown__thumb.webp",
+  "tags": [
+    "flowers",
+    "fairy"
+  ]
+}

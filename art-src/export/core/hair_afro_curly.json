@@ -1,0 +1,42 @@
+{
+  "id": "hair_afro_curly",
+  "collection": "core",
+  "slot": "hair",
+  "name": "Curly Afro",
+  "parts": [
+    {
+      "part": "back",
+      "file": "hair/core_hair_afro_curly__back.webp",
+      "offset": [
+        180,
+        759
+      ],
+      "size": [
+        698,
+        73
+      ],
+      "z": 102,
+      "group": "head"
+    },
+    {
+      "part": "front",
+      "file": "hair/core_hair_afro_curly__front.webp",
+      "offset": [
+        37,
+        18
+      ],
+      "size": [
+        975,
+        745
+      ],
+      "z": 602,
+      "group": "head"
+    }
+  ],
+  "thumb": "hair/core_hair_afro_curly__thumb.webp",
+  "tags": [
+    "curly",
+    "afro",
+    "volume"
+  ]
+}

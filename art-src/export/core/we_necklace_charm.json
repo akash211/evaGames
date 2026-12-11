@@ -1,0 +1,27 @@
+{
+  "id": "we_necklace_charm",
+  "collection": "we",
+  "slot": "necklace",
+  "name": "Charm Necklace",
+  "parts": [
+    {
+      "part": "main",
+      "file": "wardrobe/we/we_necklace_charm__main.webp",
+      "offset": [
+        326,
+        467
+      ],
+      "size": [
+        395,
+        316
+      ],
+      "z": 362,
+      "group": "body"
+    }
+  ],
+  "thumb": "wardrobe/we/we_necklace_charm__thumb.webp",
+  "tags": [
+    "western",
+    "jewellery"
+  ]
+}

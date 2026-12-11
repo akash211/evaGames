@@ -1,0 +1,29 @@
+{
+  "id": "in_dress_anarkali_red",
+  "collection": "in",
+  "slot": "dress",
+  "name": "Red & Gold Anarkali",
+  "parts": [
+    {
+      "part": "main",
+      "file": "wardrobe/in/in_dress_anarkali_red__main.webp",
+      "offset": [
+        52,
+        746
+      ],
+      "size": [
+        951,
+        1202
+      ],
+      "z": 322,
+      "group": "body"
+    }
+  ],
+  "thumb": "wardrobe/in/in_dress_anarkali_red__thumb.webp",
+  "tags": [
+    "indian",
+    "cultural",
+    "festive",
+    "royal"
+  ]
+}

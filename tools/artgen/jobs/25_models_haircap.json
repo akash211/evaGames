@@ -1,0 +1,132 @@
+{
+ "name": "25_models_haircap",
+ "notes": "0.3: hair caps for the new models; waits until base_v1.png is picked.",
+ "jobs": [
+  {
+   "id": "model_girl11_haircap",
+   "mode": "edit",
+   "inputs": [
+    "art-src/template/models/girl11/base_v1.png"
+   ],
+   "seeds": [
+    1,
+    2,
+    3,
+    4
+   ],
+   "kind": "model",
+   "base": "art-src/template/models/girl11/base_v1.png",
+   "name": "girl11",
+   "tags": "model",
+   "bodies": [
+    "girl11"
+   ],
+   "prompt": "Replace her hair with a smooth, tight, plain hair cap that follows the shape of her head, like hair slicked flat and hidden, so other hairstyles can be added later. Change nothing else: same pose, face, body, underwear and white background. Same style."
+  },
+  {
+   "id": "model_boy7_haircap",
+   "mode": "edit",
+   "inputs": [
+    "art-src/template/models/boy7/base_v1.png"
+   ],
+   "seeds": [
+    1,
+    2,
+    3,
+    4
+   ],
+   "kind": "model",
+   "base": "art-src/template/models/boy7/base_v1.png",
+   "name": "boy7",
+   "tags": "model",
+   "bodies": [
+    "boy7"
+   ],
+   "prompt": "Replace his hair with a smooth, tight, plain hair cap that follows the shape of his head, like very short hair slicked flat, so other hairstyles can be added later. Change nothing else: same pose, face, body, underwear and white background. Same style."
+  },
+  {
+   "id": "model_dad_haircap",
+   "mode": "edit",
+   "inputs": [
+    "art-src/template/models/dad/base_v1.png"
+   ],
+   "seeds": [
+    1,
+    2,
+    3,
+    4
+   ],
+   "kind": "model",
+   "base": "art-src/template/models/dad/base_v1.png",
+   "name": "dad",
+   "tags": "model",
+   "bodies": [
+    "dad"
+   ],
+   "prompt": "Replace his hair with a smooth, tight, plain hair cap that follows the shape of his head, like very short hair slicked flat, so other hairstyles can be added later. Change nothing else: same pose, face, body, underwear and white background. Same style."
+  },
+  {
+   "id": "model_woman20_haircap",
+   "mode": "edit",
+   "inputs": [
+    "art-src/template/models/woman20/base_v1.png"
+   ],
+   "seeds": [
+    1,
+    2,
+    3,
+    4
+   ],
+   "kind": "model",
+   "base": "art-src/template/models/woman20/base_v1.png",
+   "name": "woman20",
+   "tags": "model",
+   "bodies": [
+    "woman20"
+   ],
+   "prompt": "Replace her hair with a smooth, tight, plain hair cap that follows the shape of her head, like hair slicked flat and hidden, so other hairstyles can be added later. Change nothing else: same pose, face, body, underwear and white background. Same style."
+  },
+  {
+   "id": "model_girl6_haircap",
+   "mode": "edit",
+   "inputs": [
+    "art-src/template/models/girl6/base_v1.png"
+   ],
+   "seeds": [
+    1,
+    2,
+    3,
+    4
+   ],
+   "kind": "model",
+   "base": "art-src/template/models/girl6/base_v1.png",
+   "name": "girl6",
+   "tags": "model",
+   "bodies": [
+    "girl6"
+   ],
+   "prompt": "Replace her hair with a smooth, tight, plain hair cap that follows the shape of her head, like hair slicked flat and hidden, so other hairstyles can be added later. Change nothing else: same pose, face, body, underwear and white background. Same style."
+  },
+  {
+   "id": "model_bunny_haircap",
+   "mode": "edit",
+   "inputs": [
+    "art-src/template/models/bunny/base_v1.png"
+   ],
+   "seeds": [
+    1,
+    2,
+    3,
+    4
+   ],
+   "kind": "model",
+   "base": "art-src/template/models/bunny/base_v1.png",
+   "name": "bunny",
+   "tags": "model",
+   "bodies": [
+    "bunny"
+   ],
+   "prompt": "Replace the fur tuft on top of the bunny's head with smooth plain fur, keeping the ears, so hair tufts and bows can be added later. Change nothing else: same pose, face, body, underwear and white background. Same style."
+  }
+ ]
+}

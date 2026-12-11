@@ -1,0 +1,28 @@
+{
+  "id": "kr_top_jeogori_pink",
+  "collection": "kr",
+  "slot": "top",
+  "name": "Hanbok Jeogori",
+  "parts": [
+    {
+      "part": "main",
+      "file": "wardrobe/kr/kr_top_jeogori_pink__main.webp",
+      "offset": [
+        98,
+        684
+      ],
+      "size": [
+        847,
+        740
+      ],
+      "z": 312,
+      "group": "body"
+    }
+  ],
+  "thumb": "wardrobe/kr/kr_top_jeogori_pink__thumb.webp",
+  "tags": [
+    "korean",
+    "cultural",
+    "festive"
+  ]
+}

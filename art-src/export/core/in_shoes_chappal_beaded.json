@@ -1,0 +1,28 @@
+{
+  "id": "in_shoes_chappal_beaded",
+  "collection": "in",
+  "slot": "shoes",
+  "name": "Beaded Chappals",
+  "parts": [
+    {
+      "part": "main",
+      "file": "wardrobe/in/in_shoes_chappal_beaded__main.webp",
+      "offset": [
+        338,
+        1869
+      ],
+      "size": [
+        394,
+        159
+      ],
+      "z": 232,
+      "group": "body"
+    }
+  ],
+  "thumb": "wardrobe/in/in_shoes_chappal_beaded__thumb.webp",
+  "tags": [
+    "indian",
+    "cultural",
+    "festive"
+  ]
+}

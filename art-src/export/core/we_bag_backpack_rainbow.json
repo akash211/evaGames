@@ -1,0 +1,28 @@
+{
+  "id": "we_bag_backpack_rainbow",
+  "collection": "we",
+  "slot": "handheld",
+  "name": "Rainbow Backpack",
+  "parts": [
+    {
+      "part": "main",
+      "file": "wardrobe/we/we_bag_backpack_rainbow__main.webp",
+      "offset": [
+        67,
+        688
+      ],
+      "size": [
+        732,
+        956
+      ],
+      "z": 382,
+      "group": "body"
+    }
+  ],
+  "thumb": "wardrobe/we/we_bag_backpack_rainbow__thumb.webp",
+  "tags": [
+    "western",
+    "school",
+    "rainbow"
+  ]
+}

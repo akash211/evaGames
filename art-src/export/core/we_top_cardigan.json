@@ -1,0 +1,27 @@
+{
+  "id": "we_top_cardigan",
+  "collection": "we",
+  "slot": "top",
+  "name": "Button Cardigan",
+  "parts": [
+    {
+      "part": "main",
+      "file": "wardrobe/we/we_top_cardigan__main.webp",
+      "offset": [
+        130,
+        732
+      ],
+      "size": [
+        786,
+        641
+      ],
+      "z": 312,
+      "group": "body"
+    }
+  ],
+  "thumb": "wardrobe/we/we_top_cardigan__thumb.webp",
+  "tags": [
+    "western",
+    "cosy"
+  ]
+}

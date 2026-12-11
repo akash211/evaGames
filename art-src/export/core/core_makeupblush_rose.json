@@ -1,0 +1,27 @@
+{
+  "id": "core_makeupblush_rose",
+  "collection": "core",
+  "slot": "makeupBlush",
+  "name": "Rosy Blush",
+  "parts": [
+    {
+      "part": "main",
+      "file": "wardrobe/core/core_makeupblush_rose__main.webp",
+      "offset": [
+        350,
+        523
+      ],
+      "size": [
+        369,
+        127
+      ],
+      "z": 530,
+      "group": "head"
+    }
+  ],
+  "thumb": "wardrobe/core/core_makeupblush_rose__thumb.webp",
+  "tags": [
+    "makeup"
+  ],
+  "hideInViews": true
+}

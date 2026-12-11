@@ -1,0 +1,42 @@
+{
+  "id": "hair_straight_bangs",
+  "collection": "core",
+  "slot": "hair",
+  "name": "Long & Bangs",
+  "parts": [
+    {
+      "part": "back",
+      "file": "hair/core_hair_straight_bangs__back.webp",
+      "offset": [
+        136,
+        759
+      ],
+      "size": [
+        706,
+        439
+      ],
+      "z": 102,
+      "group": "head"
+    },
+    {
+      "part": "front",
+      "file": "hair/core_hair_straight_bangs__front.webp",
+      "offset": [
+        214,
+        95
+      ],
+      "size": [
+        628,
+        668
+      ],
+      "z": 602,
+      "group": "head"
+    }
+  ],
+  "thumb": "hair/core_hair_straight_bangs__thumb.webp",
+  "tags": [
+    "long",
+    "straight",
+    "bangs"
+  ]
+}

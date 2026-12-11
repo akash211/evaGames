@@ -1,0 +1,355 @@
+{
+ "kr_top_jeogori_pink": {
+  "seed": 2,
+  "penalty": 0.6468,
+  "notes": [
+   "drift 0.065",
+   "midriff 1.00"
+  ],
+  "source": "art-src/gen/19_tops/kr_top_jeogori_pink_s2.png",
+  "job": {
+   "kind": "clothes",
+   "name": "Hanbok Jeogori",
+   "tags": "korean,cultural,festive",
+   "base": "art-src/template/base_haircap_v1.png"
+  }
+ },
+ "mx_top_blouse_embroidered": {
+  "seed": 3,
+  "penalty": 0.653,
+  "notes": [
+   "drift 0.065",
+   "midriff 1.00"
+  ],
+  "source": "art-src/gen/19_tops/mx_top_blouse_embroidered_s3.png",
+  "job": {
+   "kind": "clothes",
+   "name": "Embroidered Blouse",
+   "tags": "mexican,cultural",
+   "base": "art-src/template/base_haircap_v1.png"
+  }
+ },
+ "no_top_sweater_knit": {
+  "seed": 3,
+  "penalty": 0.7014,
+  "notes": [
+   "drift 0.070",
+   "midriff 0.99"
+  ],
+  "source": "art-src/gen/19_tops/no_top_sweater_knit_s3.png",
+  "job": {
+   "kind": "clothes",
+   "name": "Nordic Knit Sweater",
+   "tags": "scandinavian,winter,cosy",
+   "base": "art-src/template/base_haircap_v1.png"
+  }
+ },
+ "in_top_kurti_mirror": {
+  "seed": 2,
+  "penalty": 0.8091,
+  "notes": [
+   "drift 0.081",
+   "midriff 1.00"
+  ],
+  "source": "art-src/gen/19_tops/in_top_kurti_mirror_s2.png",
+  "job": {
+   "kind": "clothes",
+   "name": "Mirror-Work Kurti",
+   "tags": "indian,cultural,festive",
+   "base": "art-src/template/base_haircap_v1.png"
+  }
+ },
+ "pk_top_kurta_short": {
+  "seed": 2,
+  "penalty": 0.763,
+  "notes": [
+   "drift 0.076",
+   "midriff 1.00"
+  ],
+  "source": "art-src/gen/19_tops/pk_top_kurta_short_s2.png",
+  "job": {
+   "kind": "clothes",
+   "name": "Short Kurta",
+   "tags": "pakistani,cultural,everyday",
+   "base": "art-src/template/base_haircap_v1.png"
+  }
+ },
+ "jp_top_haori_crane": {
+  "seed": 2,
+  "penalty": 0.6242,
+  "notes": [
+   "drift 0.062",
+   "midriff 1.00"
+  ],
+  "source": "art-src/gen/19_tops/jp_top_haori_crane_s2.png",
+  "job": {
+   "kind": "clothes",
+   "name": "Haori Jacket",
+   "tags": "japanese,cultural",
+   "base": "art-src/template/base_haircap_v1.png"
+  }
+ },
+ "cn_top_silk_frog": {
+  "seed": 3,
+  "penalty": 0.6103,
+  "notes": [
+   "drift 0.061",
+   "midriff 0.89"
+  ],
+  "source": "art-src/gen/19_tops/cn_top_silk_frog_s3.png",
+  "job": {
+   "kind": "clothes",
+   "name": "Silk Frog-Button Blouse",
+   "tags": "chinese,cultural,festive",
+   "base": "art-src/template/base_haircap_v1.png"
+  }
+ },
+ "we_top_peterpan": {
+  "seed": 3,
+  "penalty": 0.8821,
+  "notes": [
+   "drift 0.088",
+   "midriff 1.00"
+  ],
+  "source": "art-src/gen/19_tops/we_top_peterpan_s3.png",
+  "job": {
+   "kind": "clothes",
+   "name": "Peter Pan Blouse",
+   "tags": "western,school",
+   "base": "art-src/template/base_haircap_v1.png"
+  }
+ },
+ "we_top_ruffle": {
+  "seed": null,
+  "notes": "no usable seed"
+ },
+ "we_top_sailor": {
+  "seed": 3,
+  "penalty": 0.9971,
+  "notes": [
+   "drift 0.100",
+   "midriff 1.00"
+  ],
+  "source": "art-src/gen/19_tops/we_top_sailor_s3.png",
+  "job": {
+   "kind": "clothes",
+   "name": "Sailor Top",
+   "tags": "western,summer",
+   "base": "art-src/template/base_haircap_v1.png"
+  }
+ },
+ "we_top_hoodie_star": {
+  "seed": 3,
+  "penalty": 5.3609,
+  "notes": [
+   "drift 0.036",
+   "area 0.2291 outside 0.02-0.2",
+   "midriff 1.00"
+  ],
+  "source": "art-src/gen/19_tops/we_top_hoodie_star_s3.png",
+  "job": {
+   "kind": "clothes",
+   "name": "Star Hoodie",
+   "tags": "western,everyday,sporty",
+   "base": "art-src/template/base_haircap_v1.png"
+  }
+ },
+ "we_top_tee_puff": {
+  "seed": 2,
+  "penalty": 0.9388,
+  "notes": [
+   "drift 0.094",
+   "midriff 1.00"
+  ],
+  "source": "art-src/gen/19_tops/we_top_tee_puff_s2.png",
+  "job": {
+   "kind": "clothes",
+   "name": "Puff-Sleeve Tee",
+   "tags": "western,everyday",
+   "base": "art-src/template/base_haircap_v1.png"
+  }
+ },
+ "we_top_cardigan": {
+  "seed": 3,
+  "penalty": 0.8955,
+  "notes": [
+   "drift 0.090",
+   "midriff 1.00"
+  ],
+  "source": "art-src/gen/19_tops/we_top_cardigan_s3.png",
+  "job": {
+   "kind": "clothes",
+   "name": "Button Cardigan",
+   "tags": "western,cosy",
+   "base": "art-src/template/base_haircap_v1.png"
+  }
+ },
+ "we_top_denim_jacket": {
+  "seed": 2,
+  "penalty": 0.9251,
+  "notes": [
+   "drift 0.093",
+   "midriff 1.00"
+  ],
+  "source": "art-src/gen/19_tops/we_top_denim_jacket_s2.png",
+  "job": {
+   "kind": "clothes",
+   "name": "Denim Jacket",
+   "tags": "western,everyday",
+   "base": "art-src/template/base_haircap_v1.png"
+  }
+ },
+ "gh_top_kente": {
+  "seed": 3,
+  "penalty": 0.6641,
+  "notes": [
+   "drift 0.066",
+   "midriff 1.00"
+  ],
+  "source": "art-src/gen/19_tops/gh_top_kente_s3.png",
+  "job": {
+   "kind": "clothes",
+   "name": "Kente-Print Top",
+   "tags": "ghanaian,african,cultural",
+   "base": "art-src/template/base_haircap_v1.png"
+  }
+ },
+ "ma_top_kaftan": {
+  "seed": 3,
+  "penalty": 5.8424,
+  "notes": [
+   "drift 0.084",
+   "area 0.2544 outside 0.02-0.2",
+   "midriff 1.00"
+  ],
+  "source": "art-src/gen/19_tops/ma_top_kaftan_s3.png",
+  "job": {
+   "kind": "clothes",
+   "name": "Kaftan Top",
+   "tags": "moroccan,cultural",
+   "base": "art-src/template/base_haircap_v1.png"
+  }
+ },
+ "us_top_hawaiian": {
+  "seed": 3,
+  "penalty": 0.7447,
+  "notes": [
+   "drift 0.074",
+   "midriff 1.00"
+  ],
+  "source": "art-src/gen/19_tops/us_top_hawaiian_s3.png",
+  "job": {
+   "kind": "clothes",
+   "name": "Hawaiian Shirt",
+   "tags": "hawaiian,summer",
+   "base": "art-src/template/base_haircap_v1.png"
+  }
+ },
+ "nl_top_bodice": {
+  "seed": 3,
+  "penalty": 0.8914,
+  "notes": [
+   "drift 0.089",
+   "midriff 1.00"
+  ],
+  "source": "art-src/gen/19_tops/nl_top_bodice_s3.png",
+  "job": {
+   "kind": "clothes",
+   "name": "Dutch Embroidered Bodice",
+   "tags": "dutch,cultural",
+   "base": "art-src/template/base_haircap_v1.png"
+  }
+ },
+ "ru_top_folk_blouse": {
+  "seed": 3,
+  "penalty": 5.7385,
+  "notes": [
+   "drift 0.074",
+   "area 0.2210 outside 0.02-0.2",
+   "midriff 1.00"
+  ],
+  "source": "art-src/gen/19_tops/ru_top_folk_blouse_s3.png",
+  "job": {
+   "kind": "clothes",
+   "name": "Russian Folk Blouse",
+   "tags": "russian,cultural",
+   "base": "art-src/template/base_haircap_v1.png"
+  }
+ },
+ "we_top_peasant": {
+  "seed": 3,
+  "penalty": 0.8112,
+  "notes": [
+   "drift 0.081",
+   "midriff 1.00"
+  ],
+  "source": "art-src/gen/19_tops/we_top_peasant_s3.png",
+  "job": {
+   "kind": "clothes",
+   "name": "Peasant Blouse",
+   "tags": "western,boho,summer",
+   "base": "art-src/template/base_haircap_v1.png"
+  }
+ },
+ "we_top_tee_polka": {
+  "seed": 3,
+  "penalty": 0.9479,
+  "notes": [
+   "drift 0.095",
+   "midriff 1.00"
+  ],
+  "source": "art-src/gen/19_tops/we_top_tee_polka_s3.png",
+  "job": {
+   "kind": "clothes",
+   "name": "Polka-Dot Tee",
+   "tags": "western,everyday",
+   "base": "art-src/template/base_haircap_v1.png"
+  }
+ },
+ "we_top_sweater_rainbow": {
+  "seed": 3,
+  "penalty": 0.8964,
+  "notes": [
+   "drift 0.090",
+   "midriff 1.00"
+  ],
+  "source": "art-src/gen/19_tops/we_top_sweater_rainbow_s3.png",
+  "job": {
+   "kind": "clothes",
+   "name": "Rainbow Sweater",
+   "tags": "western,winter,rainbow",
+   "base": "art-src/template/base_haircap_v1.png"
+  }
+ },
+ "ua_top_vyshyvanka": {
+  "seed": 3,
+  "penalty": 0.7748,
+  "notes": [
+   "drift 0.077",
+   "midriff 1.00"
+  ],
+  "source": "art-src/gen/19_tops/ua_top_vyshyvanka_s3.png",
+  "job": {
+   "kind": "clothes",
+   "name": "Vyshyvanka Blouse",
+   "tags": "ukrainian,cultural",
+   "base": "art-src/template/base_haircap_v1.png"
+  }
+ },
+ "vn_top_ao_ba_ba": {
+  "seed": 3,
+  "penalty": 5.8462,
+  "notes": [
+   "drift 0.085",
+   "area 0.2487 outside 0.02-0.2",
+   "midriff 1.00"
+  ],
+  "source": "art-src/gen/19_tops/vn_top_ao_ba_ba_s3.png",
+  "job": {
+   "kind": "clothes",
+   "name": "\u00c1o B\u00e0 Ba Top",
+   "tags": "vietnamese,cultural",
+   "base": "art-src/template/base_haircap_v1.png"
+  }
+ }
+}

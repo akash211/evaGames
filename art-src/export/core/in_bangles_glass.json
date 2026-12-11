@@ -1,0 +1,27 @@
+{
+  "id": "in_bangles_glass",
+  "collection": "in",
+  "slot": "bangles",
+  "name": "Glass Bangles",
+  "parts": [
+    {
+      "part": "main",
+      "file": "wardrobe/in/in_bangles_glass__main.webp",
+      "offset": [
+        112,
+        1079
+      ],
+      "size": [
+        821,
+        196
+      ],
+      "z": 352,
+      "group": "body"
+    }
+  ],
+  "thumb": "wardrobe/in/in_bangles_glass__thumb.webp",
+  "tags": [
+    "indian",
+    "jewellery"
+  ]
+}

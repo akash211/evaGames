@@ -1,0 +1,30 @@
+{
+  "id": "we_bottom_jeans_wide_girl11",
+  "collection": "we",
+  "slot": "bottom",
+  "name": "Wide Jeans",
+  "parts": [
+    {
+      "part": "main",
+      "file": "wardrobe/we/we_bottom_jeans_wide_girl11__main.webp",
+      "offset": [
+        263,
+        1016
+      ],
+      "size": [
+        522,
+        932
+      ],
+      "z": 302,
+      "group": "body"
+    }
+  ],
+  "thumb": "wardrobe/we/we_bottom_jeans_wide_girl11__thumb.webp",
+  "tags": [
+    "western",
+    "everyday"
+  ],
+  "bodies": [
+    "girl11"
+  ]
+}

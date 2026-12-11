@@ -1,0 +1,27 @@
+{
+  "id": "we_shoes_block_maryjane",
+  "collection": "we",
+  "slot": "shoes",
+  "name": "Block-Heel Mary-Janes",
+  "parts": [
+    {
+      "part": "main",
+      "file": "wardrobe/we/we_shoes_block_maryjane__main.webp",
+      "offset": [
+        330,
+        1741
+      ],
+      "size": [
+        402,
+        295
+      ],
+      "z": 232,
+      "group": "body"
+    }
+  ],
+  "thumb": "wardrobe/we/we_shoes_block_maryjane__thumb.webp",
+  "tags": [
+    "western",
+    "party"
+  ]
+}

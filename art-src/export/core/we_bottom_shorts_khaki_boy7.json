@@ -1,0 +1,30 @@
+{
+  "id": "we_bottom_shorts_khaki_boy7",
+  "collection": "we",
+  "slot": "bottom",
+  "name": "Khaki Shorts",
+  "parts": [
+    {
+      "part": "main",
+      "file": "wardrobe/we/we_bottom_shorts_khaki_boy7__main.webp",
+      "offset": [
+        301,
+        1215
+      ],
+      "size": [
+        464,
+        378
+      ],
+      "z": 302,
+      "group": "body"
+    }
+  ],
+  "thumb": "wardrobe/we/we_bottom_shorts_khaki_boy7__thumb.webp",
+  "tags": [
+    "western",
+    "summer"
+  ],
+  "bodies": [
+    "boy7"
+  ]
+}

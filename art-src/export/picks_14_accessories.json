@@ -1,0 +1,507 @@
+{
+ "we_top_tee_star": {
+  "seed": 1,
+  "penalty": 0.0371,
+  "notes": [
+   "drift 0.004",
+   "midriff 1.00"
+  ],
+  "source": "art-src/gen/14_accessories/we_top_tee_star_s1.png",
+  "job": {
+   "kind": "clothes",
+   "name": "Star Tee",
+   "tags": "western,everyday",
+   "base": "art-src/template/template_v1.png"
+  }
+ },
+ "we_top_blouse_frill": {
+  "seed": 1,
+  "penalty": 0.0404,
+  "notes": [
+   "drift 0.004",
+   "midriff 1.00"
+  ],
+  "source": "art-src/gen/14_accessories/we_top_blouse_frill_s1.png",
+  "job": {
+   "kind": "clothes",
+   "name": "Frilly Blouse",
+   "tags": "western,party",
+   "base": "art-src/template/template_v1.png"
+  }
+ },
+ "we_top_sweater_heart": {
+  "seed": 1,
+  "penalty": 0.193,
+  "notes": [
+   "drift 0.019",
+   "midriff 1.00"
+  ],
+  "source": "art-src/gen/14_accessories/we_top_sweater_heart_s1.png",
+  "job": {
+   "kind": "clothes",
+   "name": "Heart Sweater",
+   "tags": "western,winter",
+   "base": "art-src/template/template_v1.png"
+  }
+ },
+ "we_top_hoodie_bunny": {
+  "seed": 2,
+  "penalty": 5.0527,
+  "notes": [
+   "drift 0.005",
+   "area 0.2035 outside 0.02-0.2",
+   "midriff 1.00"
+  ],
+  "source": "art-src/gen/14_accessories/we_top_hoodie_bunny_s2.png",
+  "job": {
+   "kind": "clothes",
+   "name": "Bunny Hoodie",
+   "tags": "western,everyday,playful",
+   "base": "art-src/template/template_v1.png"
+  }
+ },
+ "in_top_kurti_print": {
+  "seed": 1,
+  "penalty": 0.0477,
+  "notes": [
+   "drift 0.005",
+   "midriff 1.00"
+  ],
+  "source": "art-src/gen/14_accessories/in_top_kurti_print_s1.png",
+  "job": {
+   "kind": "clothes",
+   "name": "Block-Print Kurti",
+   "tags": "indian,everyday",
+   "base": "art-src/template/template_v1.png"
+  }
+ },
+ "pk_top_kurta_embroidered": {
+  "seed": 1,
+  "penalty": 0.074,
+  "notes": [
+   "drift 0.007",
+   "midriff 1.00"
+  ],
+  "source": "art-src/gen/14_accessories/pk_top_kurta_embroidered_s1.png",
+  "job": {
+   "kind": "clothes",
+   "name": "Embroidered Kurta",
+   "tags": "pakistani,everyday",
+   "base": "art-src/template/template_v1.png"
+  }
+ },
+ "we_bottom_jeans_blue": {
+  "seed": 2,
+  "penalty": 0.0383,
+  "notes": [
+   "drift 0.004"
+  ],
+  "source": "art-src/gen/14_accessories/we_bottom_jeans_blue_s2.png",
+  "job": {
+   "kind": "clothes",
+   "name": "Blue Jeans",
+   "tags": "western,everyday",
+   "base": "art-src/template/template_v1.png"
+  }
+ },
+ "we_bottom_culottes_denim": {
+  "seed": 1,
+  "penalty": 0.0281,
+  "notes": [
+   "drift 0.003"
+  ],
+  "source": "art-src/gen/14_accessories/we_bottom_culottes_denim_s1.png",
+  "job": {
+   "kind": "clothes",
+   "name": "Denim Culottes",
+   "tags": "western,summer",
+   "base": "art-src/template/template_v1.png"
+  }
+ },
+ "we_bottom_skirt_pleated": {
+  "seed": 1,
+  "penalty": 0.0564,
+  "notes": [
+   "drift 0.006"
+  ],
+  "source": "art-src/gen/14_accessories/we_bottom_skirt_pleated_s1.png",
+  "job": {
+   "kind": "clothes",
+   "name": "Plaid Pleated Skirt",
+   "tags": "western,school",
+   "base": "art-src/template/template_v1.png"
+  }
+ },
+ "we_bottom_skirt_twirl": {
+  "seed": 1,
+  "penalty": 0.069,
+  "notes": [
+   "drift 0.007"
+  ],
+  "source": "art-src/gen/14_accessories/we_bottom_skirt_twirl_s1.png",
+  "job": {
+   "kind": "clothes",
+   "name": "Twirly Floral Skirt",
+   "tags": "western,party",
+   "base": "art-src/template/template_v1.png"
+  }
+ },
+ "in_bottom_salwar_patiala": {
+  "seed": 2,
+  "penalty": 0.0359,
+  "notes": [
+   "drift 0.004"
+  ],
+  "source": "art-src/gen/14_accessories/in_bottom_salwar_patiala_s2.png",
+  "job": {
+   "kind": "clothes",
+   "name": "Patiala Salwar",
+   "tags": "indian,cultural",
+   "base": "art-src/template/template_v1.png"
+  }
+ },
+ "pk_bottom_shalwar_mint": {
+  "seed": 1,
+  "penalty": 0.0523,
+  "notes": [
+   "drift 0.005"
+  ],
+  "source": "art-src/gen/14_accessories/pk_bottom_shalwar_mint_s1.png",
+  "job": {
+   "kind": "clothes",
+   "name": "Mint Shalwar",
+   "tags": "pakistani,cultural",
+   "base": "art-src/template/template_v1.png"
+  }
+ },
+ "we_shoes_sneakers_pink": {
+  "seed": 1,
+  "penalty": 0.0463,
+  "notes": [
+   "drift 0.005"
+  ],
+  "source": "art-src/gen/14_accessories/we_shoes_sneakers_pink_s1.png",
+  "job": {
+   "kind": "clothes",
+   "name": "Pink Sneakers",
+   "tags": "western,sporty",
+   "base": "art-src/template/template_v1.png"
+  }
+ },
+ "we_shoes_maryjane_red": {
+  "seed": 1,
+  "penalty": 0.0449,
+  "notes": [
+   "drift 0.004"
+  ],
+  "source": "art-src/gen/14_accessories/we_shoes_maryjane_red_s1.png",
+  "job": {
+   "kind": "clothes",
+   "name": "Red Mary-Janes",
+   "tags": "western,party",
+   "base": "art-src/template/template_v1.png"
+  }
+ },
+ "we_shoes_boots_brown": {
+  "seed": 1,
+  "penalty": 0.1089,
+  "notes": [
+   "drift 0.011"
+  ],
+  "source": "art-src/gen/14_accessories/we_shoes_boots_brown_s1.png",
+  "job": {
+   "kind": "clothes",
+   "name": "Ankle Boots",
+   "tags": "western,winter",
+   "base": "art-src/template/template_v1.png"
+  }
+ },
+ "we_shoes_flats_sparkly": {
+  "seed": 1,
+  "penalty": 0.0783,
+  "notes": [
+   "drift 0.008"
+  ],
+  "source": "art-src/gen/14_accessories/we_shoes_flats_sparkly_s1.png",
+  "job": {
+   "kind": "clothes",
+   "name": "Sparkly Flats",
+   "tags": "western,party,sparkle",
+   "base": "art-src/template/template_v1.png"
+  }
+ },
+ "in_shoes_jutti_gold": {
+  "seed": 1,
+  "penalty": 0.0635,
+  "notes": [
+   "drift 0.006"
+  ],
+  "source": "art-src/gen/14_accessories/in_shoes_jutti_gold_s1.png",
+  "job": {
+   "kind": "clothes",
+   "name": "Gold Juttis",
+   "tags": "indian,cultural",
+   "base": "art-src/template/template_v1.png"
+  }
+ },
+ "pk_shoes_khussa_emerald": {
+  "seed": 1,
+  "penalty": 0.0555,
+  "notes": [
+   "drift 0.006"
+  ],
+  "source": "art-src/gen/14_accessories/pk_shoes_khussa_emerald_s1.png",
+  "job": {
+   "kind": "clothes",
+   "name": "Emerald Khussas",
+   "tags": "pakistani,cultural",
+   "base": "art-src/template/template_v1.png"
+  }
+ },
+ "jp_shoes_geta_red": {
+  "seed": 1,
+  "penalty": 0.0659,
+  "notes": [
+   "drift 0.007"
+  ],
+  "source": "art-src/gen/14_accessories/jp_shoes_geta_red_s1.png",
+  "job": {
+   "kind": "clothes",
+   "name": "Geta Sandals",
+   "tags": "japanese,cultural",
+   "base": "art-src/template/template_v1.png"
+  }
+ },
+ "cn_shoes_slippers_silk": {
+  "seed": null,
+  "notes": "no usable seed: model added pyjamas; shoe cut unusable"
+ },
+ "in_earrings_jhumka_gold": {
+  "seed": 1,
+  "notes": [
+   "clean cut, area 0.0041"
+  ],
+  "source": "art-src/gen/14_accessories/in_earrings_jhumka_gold_s1.png",
+  "job": {
+   "kind": "diff",
+   "name": "Gold Jhumkas",
+   "tags": "indian,jewellery",
+   "base": "art-src/template/template_v1.png"
+  }
+ },
+ "in_earrings_jhumka_pearl": {
+  "seed": 1,
+  "notes": [
+   "clean cut, area 0.0020"
+  ],
+  "source": "art-src/gen/14_accessories/in_earrings_jhumka_pearl_s1.png",
+  "job": {
+   "kind": "diff",
+   "name": "Pearl Jhumkas",
+   "tags": "indian,jewellery",
+   "base": "art-src/template/template_v1.png"
+  }
+ },
+ "we_earrings_star": {
+  "seed": 1,
+  "notes": [
+   "clean cut, area 0.0037"
+  ],
+  "source": "art-src/gen/14_accessories/we_earrings_star_s1.png",
+  "job": {
+   "kind": "diff",
+   "name": "Star Studs",
+   "tags": "western,jewellery",
+   "base": "art-src/template/template_v1.png"
+  }
+ },
+ "we_necklace_pearls": {
+  "seed": 1,
+  "notes": [
+   "clean cut, area 0.0023"
+  ],
+  "source": "art-src/gen/14_accessories/we_necklace_pearls_s1.png",
+  "job": {
+   "kind": "diff",
+   "name": "Pearl Necklace",
+   "tags": "western,jewellery",
+   "base": "art-src/template/template_v1.png"
+  }
+ },
+ "we_necklace_locket": {
+  "seed": 1,
+  "notes": [
+   "clean cut, area 0.0019"
+  ],
+  "source": "art-src/gen/14_accessories/we_necklace_locket_s1.png",
+  "job": {
+   "kind": "diff",
+   "name": "Heart Locket",
+   "tags": "western,jewellery",
+   "base": "art-src/template/template_v1.png"
+  }
+ },
+ "in_necklace_kundan": {
+  "seed": 1,
+  "notes": [
+   "clean cut, area 0.0059"
+  ],
+  "source": "art-src/gen/14_accessories/in_necklace_kundan_s1.png",
+  "job": {
+   "kind": "diff",
+   "name": "Kundan Necklace",
+   "tags": "indian,jewellery,festive",
+   "base": "art-src/template/template_v1.png"
+  }
+ },
+ "in_bangles_glass": {
+  "seed": 1,
+  "notes": [
+   "clean cut, area 0.0210"
+  ],
+  "source": "art-src/gen/14_accessories/in_bangles_glass_s1.png",
+  "job": {
+   "kind": "diff",
+   "name": "Glass Bangles",
+   "tags": "indian,jewellery",
+   "base": "art-src/template/template_v1.png"
+  }
+ },
+ "we_bangles_charm": {
+  "seed": 1,
+  "notes": [
+   "clean cut, area 0.0058"
+  ],
+  "source": "art-src/gen/14_accessories/we_bangles_charm_s1.png",
+  "job": {
+   "kind": "diff",
+   "name": "Charm Bracelets",
+   "tags": "western,jewellery",
+   "base": "art-src/template/template_v1.png"
+  }
+ },
+ "we_hairacc_tiara_silver": {
+  "seed": 1,
+  "notes": [
+   "clean cut, area 0.0218"
+  ],
+  "source": "art-src/gen/14_accessories/we_hairacc_tiara_silver_s1.png",
+  "job": {
+   "kind": "diff",
+   "name": "Silver Tiara",
+   "tags": "princess,sparkle",
+   "base": "art-src/template/template_v1.png"
+  }
+ },
+ "we_hairacc_tiara_rose": {
+  "seed": 1,
+  "notes": [
+   "clean cut, area 0.0204"
+  ],
+  "source": "art-src/gen/14_accessories/we_hairacc_tiara_rose_s1.png",
+  "job": {
+   "kind": "diff",
+   "name": "Rose Gold Tiara",
+   "tags": "princess,sparkle",
+   "base": "art-src/template/template_v1.png"
+  }
+ },
+ "we_hairacc_bow_pink": {
+  "seed": 1,
+  "notes": [
+   "clean cut, area 0.0364"
+  ],
+  "source": "art-src/gen/14_accessories/we_hairacc_bow_pink_s1.png",
+  "job": {
+   "kind": "diff",
+   "name": "Big Pink Bow",
+   "tags": "cute",
+   "base": "art-src/template/template_v1.png"
+  }
+ },
+ "we_hairacc_bow_polka": {
+  "seed": 1,
+  "notes": [
+   "clean cut, area 0.0244"
+  ],
+  "source": "art-src/gen/14_accessories/we_hairacc_bow_polka_s1.png",
+  "job": {
+   "kind": "diff",
+   "name": "Polka Dot Bow",
+   "tags": "cute",
+   "base": "art-src/template/template_v1.png"
+  }
+ },
+ "jp_hairacc_kanzashi_sakura": {
+  "seed": 1,
+  "notes": [
+   "clean cut, area 0.0255"
+  ],
+  "source": "art-src/gen/14_accessories/jp_hairacc_kanzashi_sakura_s1.png",
+  "job": {
+   "kind": "diff",
+   "name": "Sakura Kanzashi",
+   "tags": "japanese,cultural",
+   "base": "art-src/template/template_v1.png"
+  }
+ },
+ "we_hairacc_pins_daisy": {
+  "seed": 1,
+  "notes": [
+   "clean cut, area 0.0062"
+  ],
+  "source": "art-src/gen/14_accessories/we_hairacc_pins_daisy_s1.png",
+  "job": {
+   "kind": "diff",
+   "name": "Daisy Pins",
+   "tags": "cute,flowers",
+   "base": "art-src/template/template_v1.png"
+  }
+ },
+ "we_hairacc_flower_crown": {
+  "seed": 1,
+  "notes": [
+   "clean cut, area 0.0535"
+  ],
+  "source": "art-src/gen/14_accessories/we_hairacc_flower_crown_s1.png",
+  "job": {
+   "kind": "diff",
+   "name": "Flower Crown",
+   "tags": "flowers,fairy",
+   "base": "art-src/template/template_v1.png"
+  }
+ },
+ "in_hairacc_maang_tikka": {
+  "seed": 1,
+  "notes": [
+   "clean cut, area 0.0079"
+  ],
+  "source": "art-src/gen/14_accessories/in_hairacc_maang_tikka_s1.png",
+  "job": {
+   "kind": "diff",
+   "name": "Maang Tikka",
+   "tags": "indian,jewellery,festive",
+   "base": "art-src/template/template_v1.png"
+  }
+ },
+ "we_handheld_purse_heart": {
+  "seed": null,
+  "notes": "no usable seed: arm pose changed (raised arm would double the base arm)"
+ },
+ "in_handheld_potli": {
+  "seed": null,
+  "notes": "no usable seed: arm pose changed (raised arm would double the base arm)"
+ },
+ "cn_handheld_fan_silk": {
+  "seed": null,
+  "notes": "no usable seed: arm pose changed (raised arm would double the base arm)"
+ },
+ "jp_handheld_uchiwa": {
+  "seed": null,
+  "notes": "no usable seed: arm pose changed (raised arm would double the base arm)"
+ },
+ "we_handheld_basket": {
+  "seed": null,
+  "notes": "no usable seed: arm pose changed (raised arm would double the base arm)"
+ }
+}

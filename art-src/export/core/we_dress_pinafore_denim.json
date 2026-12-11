@@ -1,0 +1,27 @@
+{
+  "id": "we_dress_pinafore_denim",
+  "collection": "we",
+  "slot": "dress",
+  "name": "Denim Pinafore",
+  "parts": [
+    {
+      "part": "main",
+      "file": "wardrobe/we/we_dress_pinafore_denim__main.webp",
+      "offset": [
+        234,
+        718
+      ],
+      "size": [
+        583,
+        955
+      ],
+      "z": 322,
+      "group": "body"
+    }
+  ],
+  "thumb": "wardrobe/we/we_dress_pinafore_denim__thumb.webp",
+  "tags": [
+    "western",
+    "everyday"
+  ]
+}

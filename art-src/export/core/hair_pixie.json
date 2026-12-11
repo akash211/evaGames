@@ -1,0 +1,27 @@
+{
+  "id": "hair_pixie",
+  "collection": "core",
+  "slot": "hair",
+  "name": "Pixie Cut",
+  "parts": [
+    {
+      "part": "front",
+      "file": "hair/core_hair_pixie__front.webp",
+      "offset": [
+        224,
+        83
+      ],
+      "size": [
+        600,
+        475
+      ],
+      "z": 602,
+      "group": "head"
+    }
+  ],
+  "thumb": "hair/core_hair_pixie__thumb.webp",
+  "tags": [
+    "short",
+    "pixie"
+  ]
+}

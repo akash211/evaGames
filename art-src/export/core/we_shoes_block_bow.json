@@ -1,0 +1,27 @@
+{
+  "id": "we_shoes_block_bow",
+  "collection": "we",
+  "slot": "shoes",
+  "name": "Bow Block Heels",
+  "parts": [
+    {
+      "part": "main",
+      "file": "wardrobe/we/we_shoes_block_bow__main.webp",
+      "offset": [
+        334,
+        1838
+      ],
+      "size": [
+        481,
+        178
+      ],
+      "z": 232,
+      "group": "body"
+    }
+  ],
+  "thumb": "wardrobe/we/we_shoes_block_bow__thumb.webp",
+  "tags": [
+    "western",
+    "party"
+  ]
+}

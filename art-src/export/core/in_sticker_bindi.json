@@ -1,0 +1,28 @@
+{
+  "id": "in_sticker_bindi",
+  "collection": "in",
+  "slot": "sticker",
+  "name": "Bindi Gem",
+  "parts": [
+    {
+      "part": "main",
+      "file": "wardrobe/in/in_sticker_bindi__main.webp",
+      "offset": [
+        500,
+        373
+      ],
+      "size": [
+        53,
+        54
+      ],
+      "z": 562,
+      "group": "head"
+    }
+  ],
+  "thumb": "wardrobe/in/in_sticker_bindi__thumb.webp",
+  "tags": [
+    "indian",
+    "sticker"
+  ],
+  "hideInViews": true
+}

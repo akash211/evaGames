@@ -1,0 +1,27 @@
+{
+  "id": "we_shoes_sneakers_pink",
+  "collection": "we",
+  "slot": "shoes",
+  "name": "Pink Sneakers",
+  "parts": [
+    {
+      "part": "main",
+      "file": "wardrobe/we/we_shoes_sneakers_pink__main.webp",
+      "offset": [
+        364,
+        1759
+      ],
+      "size": [
+        340,
+        249
+      ],
+      "z": 232,
+      "group": "body"
+    }
+  ],
+  "thumb": "wardrobe/we/we_shoes_sneakers_pink__thumb.webp",
+  "tags": [
+    "western",
+    "sporty"
+  ]
+}

@@ -1,0 +1,28 @@
+{
+  "id": "we_bottom_skirt_sequin",
+  "collection": "we",
+  "slot": "bottom",
+  "name": "Sequin Skirt",
+  "parts": [
+    {
+      "part": "main",
+      "file": "wardrobe/we/we_bottom_skirt_sequin__main.webp",
+      "offset": [
+        163,
+        984
+      ],
+      "size": [
+        712,
+        677
+      ],
+      "z": 302,
+      "group": "body"
+    }
+  ],
+  "thumb": "wardrobe/we/we_bottom_skirt_sequin__thumb.webp",
+  "tags": [
+    "western",
+    "party",
+    "sparkle"
+  ]
+}

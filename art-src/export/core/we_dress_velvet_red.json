@@ -1,0 +1,28 @@
+{
+  "id": "we_dress_velvet_red",
+  "collection": "we",
+  "slot": "dress",
+  "name": "Red Velvet Dress",
+  "parts": [
+    {
+      "part": "main",
+      "file": "wardrobe/we/we_dress_velvet_red__main.webp",
+      "offset": [
+        96,
+        715
+      ],
+      "size": [
+        859,
+        993
+      ],
+      "z": 322,
+      "group": "body"
+    }
+  ],
+  "thumb": "wardrobe/we/we_dress_velvet_red__thumb.webp",
+  "tags": [
+    "western",
+    "party",
+    "winter"
+  ]
+}

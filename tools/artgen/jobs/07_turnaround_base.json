@@ -1,0 +1,16 @@
+{
+  "name": "07_turnaround_base",
+  "notes": "360 turnaround (ARCHITECTURE 4.8): the non-front views of the locked base (base_haircap_v1). fr and r use the multiple-angles LoRA, br and b use plain edit (the LoRA cannot turn past 90 deg), as in 03_turnaround_test. The base is symmetric, so fl, l and bl are mirrored from fr, r and br by the asset tool (ASSET_MANIFEST 5, mirrorable).",
+  "jobs": [
+    {"id": "base_view_fr", "mode": "angle", "style": false, "inputs": ["art-src/template/base_haircap_v1.png"], "seeds": [1, 2, 3, 4],
+     "prompt": "将镜头向右旋转45度. Rotate the camera 45 degrees to the right: same girl with the same smooth brown hair cap, same lilac camisole and shorts, same arms-out pose, same full-body framing and size, plain white background, same illustration style."},
+    {"id": "base_view_r", "mode": "angle", "style": false, "inputs": ["art-src/template/base_haircap_v1.png"], "seeds": [1, 2, 3, 4],
+     "prompt": "将镜头向右旋转90度. Rotate the camera 90 degrees to the right, side profile view: same girl with the same smooth brown hair cap, same lilac camisole and shorts, same full-body framing and size, plain white background, same illustration style."},
+    {"id": "base_view_br", "mode": "edit", "style": false, "inputs": ["art-src/template/base_haircap_v1.png"], "seeds": [1, 2, 3, 4],
+     "prompt": "Show this exact same girl from behind and to one side (three-quarter back view, camera 135 degrees around): mostly the back of her head with the same smooth brown hair cap, a glimpse of one cheek and ear, the back of the lilac camisole and lilac shorts, arms slightly out. Same proportions, same size, same full-body framing, plain white background, same illustration style.",
+     "negative": "front view, face visible, long hair, hair strands, ponytail, photo, 3d render, adult, black outlines, blurry, lowres, text, watermark, cropped feet, cropped head"},
+    {"id": "base_view_b", "mode": "edit", "style": false, "inputs": ["art-src/template/base_haircap_v1.png"], "seeds": [1, 2, 3, 4],
+     "prompt": "Show this exact same girl from directly behind (back view): the back of her head with the same smooth brown hair cap and the backs of her ears, the back of the lilac camisole and lilac shorts, her heels, arms slightly out in the same position. Same proportions, same size, same full-body framing, plain white background, same illustration style.",
+     "negative": "front view, face visible, long hair, hair strands, ponytail, photo, 3d render, adult, black outlines, blurry, lowres, text, watermark, cropped feet, cropped head"}
+  ]
+}

@@ -1,0 +1,32 @@
+{
+  "id": "in_dress_sherwani_boy7",
+  "collection": "in",
+  "slot": "dress",
+  "name": "Mini Sherwani",
+  "parts": [
+    {
+      "part": "main",
+      "file": "wardrobe/in/in_dress_sherwani_boy7__main.webp",
+      "offset": [
+        186,
+        684
+      ],
+      "size": [
+        688,
+        1204
+      ],
+      "z": 322,
+      "group": "body"
+    }
+  ],
+  "thumb": "wardrobe/in/in_dress_sherwani_boy7__thumb.webp",
+  "tags": [
+    "indian",
+    "pakistani",
+    "cultural",
+    "festive"
+  ],
+  "bodies": [
+    "boy7"
+  ]
+}

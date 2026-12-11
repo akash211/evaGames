@@ -1,0 +1,27 @@
+{
+  "id": "pk_top_kurta_embroidered",
+  "collection": "pk",
+  "slot": "top",
+  "name": "Embroidered Kurta",
+  "parts": [
+    {
+      "part": "main",
+      "file": "wardrobe/pk/pk_top_kurta_embroidered__main.webp",
+      "offset": [
+        231,
+        736
+      ],
+      "size": [
+        588,
+        870
+      ],
+      "z": 312,
+      "group": "body"
+    }
+  ],
+  "thumb": "wardrobe/pk/pk_top_kurta_embroidered__thumb.webp",
+  "tags": [
+    "pakistani",
+    "everyday"
+  ]
+}

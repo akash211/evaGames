@@ -1,0 +1,30 @@
+{
+  "id": "we_dress_maxi_floral_woman20",
+  "collection": "we",
+  "slot": "dress",
+  "name": "Floral Maxi",
+  "parts": [
+    {
+      "part": "main",
+      "file": "wardrobe/we/we_dress_maxi_floral_woman20__main.webp",
+      "offset": [
+        207,
+        510
+      ],
+      "size": [
+        625,
+        1400
+      ],
+      "z": 322,
+      "group": "body"
+    }
+  ],
+  "thumb": "wardrobe/we/we_dress_maxi_floral_woman20__thumb.webp",
+  "tags": [
+    "western",
+    "summer"
+  ],
+  "bodies": [
+    "woman20"
+  ]
+}

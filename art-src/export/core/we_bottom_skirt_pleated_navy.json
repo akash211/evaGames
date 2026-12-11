@@ -1,0 +1,27 @@
+{
+  "id": "we_bottom_skirt_pleated_navy",
+  "collection": "we",
+  "slot": "bottom",
+  "name": "Pleated Skirt",
+  "parts": [
+    {
+      "part": "main",
+      "file": "wardrobe/we/we_bottom_skirt_pleated_navy__main.webp",
+      "offset": [
+        180,
+        1063
+      ],
+      "size": [
+        682,
+        568
+      ],
+      "z": 302,
+      "group": "body"
+    }
+  ],
+  "thumb": "wardrobe/we/we_bottom_skirt_pleated_navy__thumb.webp",
+  "tags": [
+    "western",
+    "school"
+  ]
+}

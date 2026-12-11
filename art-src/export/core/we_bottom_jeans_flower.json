@@ -1,0 +1,27 @@
+{
+  "id": "we_bottom_jeans_flower",
+  "collection": "we",
+  "slot": "bottom",
+  "name": "Flower Jeans",
+  "parts": [
+    {
+      "part": "main",
+      "file": "wardrobe/we/we_bottom_jeans_flower__main.webp",
+      "offset": [
+        315,
+        1214
+      ],
+      "size": [
+        424,
+        695
+      ],
+      "z": 302,
+      "group": "body"
+    }
+  ],
+  "thumb": "wardrobe/we/we_bottom_jeans_flower__thumb.webp",
+  "tags": [
+    "western",
+    "everyday"
+  ]
+}

@@ -1,0 +1,330 @@
+{
+ "name": "22_bags",
+ "notes": "0.3: 12 bags that must not move her arm (autopick armcheck), fronts, 3 seeds.",
+ "jobs": [
+  {
+   "id": "we_bag_crossbody_heart",
+   "mode": "edit",
+   "inputs": [
+    "art-src/template/base_haircap_v1.png"
+   ],
+   "seeds": [
+    1,
+    2,
+    3
+   ],
+   "kind": "diff",
+   "base": "art-src/template/base_haircap_v1.png",
+   "region": [
+    0.0,
+    0.15,
+    1.0,
+    0.8
+   ],
+   "name": "Heart Crossbody",
+   "tags": "western,cute",
+   "bodies": [
+    "girl"
+   ],
+   "prompt": "Give this exact girl a small red heart-shaped bag on a thin strap worn across her body from her left shoulder, the bag resting against her right hip. Both of her arms and hands stay exactly where they are: do not move, bend or raise either arm, and do not draw a second arm or hand. Change nothing else: keep her pose, arms, hands, body, face, hair cap, skin and the white background exactly the same. Same illustration style.",
+   "armcheck": true
+  },
+  {
+   "id": "we_bag_crossbody_bunny",
+   "mode": "edit",
+   "inputs": [
+    "art-src/template/base_haircap_v1.png"
+   ],
+   "seeds": [
+    1,
+    2,
+    3
+   ],
+   "kind": "diff",
+   "base": "art-src/template/base_haircap_v1.png",
+   "region": [
+    0.0,
+    0.15,
+    1.0,
+    0.8
+   ],
+   "name": "Bunny Bag",
+   "tags": "western,cute,playful",
+   "bodies": [
+    "girl"
+   ],
+   "prompt": "Give this exact girl a small fluffy white bunny-face bag on a pink strap worn across her body, the bag resting against her left hip. Both of her arms and hands stay exactly where they are: do not move, bend or raise either arm, and do not draw a second arm or hand. Change nothing else: keep her pose, arms, hands, body, face, hair cap, skin and the white background exactly the same. Same illustration style.",
+   "armcheck": true
+  },
+  {
+   "id": "we_bag_shoulder_straw",
+   "mode": "edit",
+   "inputs": [
+    "art-src/template/base_haircap_v1.png"
+   ],
+   "seeds": [
+    1,
+    2,
+    3
+   ],
+   "kind": "diff",
+   "base": "art-src/template/base_haircap_v1.png",
+   "region": [
+    0.0,
+    0.15,
+    1.0,
+    0.8
+   ],
+   "name": "Straw Bag",
+   "tags": "western,summer",
+   "bodies": [
+    "girl"
+   ],
+   "prompt": "Give this exact girl a small round woven straw bag with a daisy, hanging from her right shoulder on a short strap so it rests at her side by her hip. Both of her arms and hands stay exactly where they are: do not move, bend or raise either arm, and do not draw a second arm or hand. Change nothing else: keep her pose, arms, hands, body, face, hair cap, skin and the white background exactly the same. Same illustration style.",
+   "armcheck": true
+  },
+  {
+   "id": "we_bag_shoulder_denim",
+   "mode": "edit",
+   "inputs": [
+    "art-src/template/base_haircap_v1.png"
+   ],
+   "seeds": [
+    1,
+    2,
+    3
+   ],
+   "kind": "diff",
+   "base": "art-src/template/base_haircap_v1.png",
+   "region": [
+    0.0,
+    0.15,
+    1.0,
+    0.8
+   ],
+   "name": "Denim Shoulder Bag",
+   "tags": "western,everyday",
+   "bodies": [
+    "girl"
+   ],
+   "prompt": "Give this exact girl a small denim bag with a patch pocket, hanging from her left shoulder on a strap so it rests at her side by her hip. Both of her arms and hands stay exactly where they are: do not move, bend or raise either arm, and do not draw a second arm or hand. Change nothing else: keep her pose, arms, hands, body, face, hair cap, skin and the white background exactly the same. Same illustration style.",
+   "armcheck": true
+  },
+  {
+   "id": "we_bag_handbag_bow",
+   "mode": "edit",
+   "inputs": [
+    "art-src/template/base_haircap_v1.png"
+   ],
+   "seeds": [
+    1,
+    2,
+    3
+   ],
+   "kind": "diff",
+   "base": "art-src/template/base_haircap_v1.png",
+   "region": [
+    0.0,
+    0.15,
+    1.0,
+    0.8
+   ],
+   "name": "Bow Handbag",
+   "tags": "western,party",
+   "bodies": [
+    "girl"
+   ],
+   "prompt": "Give this exact girl a small pink handbag with a bow, its short handle hooked over the fingers of her right hand exactly where her hand already is, the bag hanging straight down. Both of her arms and hands stay exactly where they are: do not move, bend or raise either arm, and do not draw a second arm or hand. Change nothing else: keep her pose, arms, hands, body, face, hair cap, skin and the white background exactly the same. Same illustration style.",
+   "armcheck": true
+  },
+  {
+   "id": "we_bag_backpack_star",
+   "mode": "edit",
+   "inputs": [
+    "art-src/template/base_haircap_v1.png"
+   ],
+   "seeds": [
+    1,
+    2,
+    3
+   ],
+   "kind": "diff",
+   "base": "art-src/template/base_haircap_v1.png",
+   "region": [
+    0.0,
+    0.15,
+    1.0,
+    0.8
+   ],
+   "name": "Star Backpack",
+   "tags": "western,school",
+   "bodies": [
+    "girl"
+   ],
+   "prompt": "Give this exact girl a backpack seen from the front: only its two yellow shoulder straps with little stars go over her shoulders and down her chest, the bag itself is hidden behind her. Both of her arms and hands stay exactly where they are: do not move, bend or raise either arm, and do not draw a second arm or hand. Change nothing else: keep her pose, arms, hands, body, face, hair cap, skin and the white background exactly the same. Same illustration style.",
+   "armcheck": true
+  },
+  {
+   "id": "we_bag_backpack_rainbow",
+   "mode": "edit",
+   "inputs": [
+    "art-src/template/base_haircap_v1.png"
+   ],
+   "seeds": [
+    1,
+    2,
+    3
+   ],
+   "kind": "diff",
+   "base": "art-src/template/base_haircap_v1.png",
+   "region": [
+    0.0,
+    0.15,
+    1.0,
+    0.8
+   ],
+   "name": "Rainbow Backpack",
+   "tags": "western,school,rainbow",
+   "bodies": [
+    "girl"
+   ],
+   "prompt": "Give this exact girl a backpack seen from the front: only its two rainbow-striped shoulder straps go over her shoulders, joined by a small clip across her chest, the bag itself is hidden behind her. Both of her arms and hands stay exactly where they are: do not move, bend or raise either arm, and do not draw a second arm or hand. Change nothing else: keep her pose, arms, hands, body, face, hair cap, skin and the white background exactly the same. Same illustration style.",
+   "armcheck": true
+  },
+  {
+   "id": "in_bag_potli_gold",
+   "mode": "edit",
+   "inputs": [
+    "art-src/template/base_haircap_v1.png"
+   ],
+   "seeds": [
+    1,
+    2,
+    3
+   ],
+   "kind": "diff",
+   "base": "art-src/template/base_haircap_v1.png",
+   "region": [
+    0.0,
+    0.15,
+    1.0,
+    0.8
+   ],
+   "name": "Potli Bag",
+   "tags": "indian,cultural,festive",
+   "bodies": [
+    "girl"
+   ],
+   "prompt": "Give this exact girl a small pink and gold embroidered Indian potli drawstring bag, its cord looped over the wrist of her right hand exactly where her hand already is, the bag hanging straight down. Both of her arms and hands stay exactly where they are: do not move, bend or raise either arm, and do not draw a second arm or hand. Change nothing else: keep her pose, arms, hands, body, face, hair cap, skin and the white background exactly the same. Same illustration style.",
+   "armcheck": true
+  },
+  {
+   "id": "we_bag_basket_flowers",
+   "mode": "edit",
+   "inputs": [
+    "art-src/template/base_haircap_v1.png"
+   ],
+   "seeds": [
+    1,
+    2,
+    3
+   ],
+   "kind": "diff",
+   "base": "art-src/template/base_haircap_v1.png",
+   "region": [
+    0.0,
+    0.15,
+    1.0,
+    0.8
+   ],
+   "name": "Flower Basket",
+   "tags": "western,flowers",
+   "bodies": [
+    "girl"
+   ],
+   "prompt": "Give this exact girl a small wicker basket full of flowers, its handle hooked over the fingers of her left hand exactly where her hand already is, the basket hanging straight down. Both of her arms and hands stay exactly where they are: do not move, bend or raise either arm, and do not draw a second arm or hand. Change nothing else: keep her pose, arms, hands, body, face, hair cap, skin and the white background exactly the same. Same illustration style.",
+   "armcheck": true
+  },
+  {
+   "id": "ke_bag_beaded",
+   "mode": "edit",
+   "inputs": [
+    "art-src/template/base_haircap_v1.png"
+   ],
+   "seeds": [
+    1,
+    2,
+    3
+   ],
+   "kind": "diff",
+   "base": "art-src/template/base_haircap_v1.png",
+   "region": [
+    0.0,
+    0.15,
+    1.0,
+    0.8
+   ],
+   "name": "Beaded Purse",
+   "tags": "kenyan,african,cultural",
+   "bodies": [
+    "girl"
+   ],
+   "prompt": "Give this exact girl a small purse covered in bright beadwork in red, blue, white and yellow rows, on a beaded strap across her body, the purse resting at her hip. Both of her arms and hands stay exactly where they are: do not move, bend or raise either arm, and do not draw a second arm or hand. Change nothing else: keep her pose, arms, hands, body, face, hair cap, skin and the white background exactly the same. Same illustration style.",
+   "armcheck": true
+  },
+  {
+   "id": "we_bag_sling",
+   "mode": "edit",
+   "inputs": [
+    "art-src/template/base_haircap_v1.png"
+   ],
+   "seeds": [
+    1,
+    2,
+    3
+   ],
+   "kind": "diff",
+   "base": "art-src/template/base_haircap_v1.png",
+   "region": [
+    0.0,
+    0.15,
+    1.0,
+    0.8
+   ],
+   "name": "Sling Bag",
+   "tags": "western,sporty",
+   "bodies": [
+    "girl"
+   ],
+   "prompt": "Give this exact girl a small teal sling bag worn across her chest on a wide strap over one shoulder. Both of her arms and hands stay exactly where they are: do not move, bend or raise either arm, and do not draw a second arm or hand. Change nothing else: keep her pose, arms, hands, body, face, hair cap, skin and the white background exactly the same. Same illustration style.",
+   "armcheck": true
+  },
+  {
+   "id": "jp_bag_kinchaku",
+   "mode": "edit",
+   "inputs": [
+    "art-src/template/base_haircap_v1.png"
+   ],
+   "seeds": [
+    1,
+    2,
+    3
+   ],
+   "kind": "diff",
+   "base": "art-src/template/base_haircap_v1.png",
+   "region": [
+    0.0,
+    0.15,
+    1.0,
+    0.8
+   ],
+   "name": "Kinchaku Pouch",
+   "tags": "japanese,cultural",
+   "bodies": [
+    "girl"
+   ],
+   "prompt": "Give this exact girl a small Japanese kinchaku drawstring pouch in red silk with white plum blossoms, its cord looped over the wrist of her left hand exactly where her hand already is, hanging straight down. Both of her arms and hands stay exactly where they are: do not move, bend or raise either arm, and do not draw a second arm or hand. Change nothing else: keep her pose, arms, hands, body, face, hair cap, skin and the white background exactly the same. Same illustration style.",
+   "armcheck": true
+  }
+ ]
+}

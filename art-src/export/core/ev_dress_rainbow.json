@@ -1,0 +1,28 @@
+{
+  "id": "ev_dress_rainbow",
+  "collection": "ev",
+  "slot": "dress",
+  "name": "Rainbow Dress",
+  "parts": [
+    {
+      "part": "main",
+      "file": "wardrobe/ev/ev_dress_rainbow__main.webp",
+      "offset": [
+        58,
+        732
+      ],
+      "size": [
+        924,
+        977
+      ],
+      "z": 322,
+      "group": "body"
+    }
+  ],
+  "thumb": "wardrobe/ev/ev_dress_rainbow__thumb.webp",
+  "tags": [
+    "fantasy",
+    "rainbow",
+    "party"
+  ]
+}

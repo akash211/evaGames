@@ -1,0 +1,28 @@
+{
+  "id": "in_necklace_kundan",
+  "collection": "in",
+  "slot": "necklace",
+  "name": "Kundan Necklace",
+  "parts": [
+    {
+      "part": "main",
+      "file": "wardrobe/in/in_necklace_kundan__main.webp",
+      "offset": [
+        431,
+        713
+      ],
+      "size": [
+        207,
+        153
+      ],
+      "z": 362,
+      "group": "body"
+    }
+  ],
+  "thumb": "wardrobe/in/in_necklace_kundan__thumb.webp",
+  "tags": [
+    "indian",
+    "jewellery",
+    "festive"
+  ]
+}

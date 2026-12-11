@@ -1,0 +1,214 @@
+{
+ "name": "23_jewellery",
+ "notes": "0.3: 8 jewellery pieces, fronts, 3 seeds, cut by difference.",
+ "jobs": [
+  {
+   "id": "in_anklet_payal",
+   "mode": "edit",
+   "inputs": [
+    "art-src/template/base_haircap_v1.png"
+   ],
+   "seeds": [
+    1,
+    2,
+    3
+   ],
+   "kind": "diff",
+   "base": "art-src/template/base_haircap_v1.png",
+   "region": [
+    0.15,
+    0.8,
+    0.85,
+    1.0
+   ],
+   "name": "Payal Anklets",
+   "tags": "indian,jewellery",
+   "bodies": [
+    "girl"
+   ],
+   "prompt": "Give this exact girl thin silver payal anklets with tiny bells around both ankles. Small, delicate and child-sized. Change nothing else: keep her pose, arms, hands, body, face, hair cap, skin and the white background exactly the same. Same illustration style."
+  },
+  {
+   "id": "in_hairacc_tikka_pearl",
+   "mode": "edit",
+   "inputs": [
+    "art-src/template/base_haircap_v1.png"
+   ],
+   "seeds": [
+    1,
+    2,
+    3
+   ],
+   "kind": "diff",
+   "base": "art-src/template/base_haircap_v1.png",
+   "region": [
+    0.15,
+    0.0,
+    0.85,
+    0.2
+   ],
+   "name": "Pearl Maang Tikka",
+   "tags": "indian,jewellery,festive",
+   "bodies": [
+    "girl"
+   ],
+   "prompt": "Give this exact girl a pearl maang tikka: a thin strand of tiny pearls along her centre parting with a small pearl drop resting at the top of her forehead (no nose ornaments). Small, delicate and child-sized. Change nothing else: keep her pose, arms, hands, body, face, hair cap, skin and the white background exactly the same. Same illustration style."
+  },
+  {
+   "id": "pk_hairacc_tikka_flower",
+   "mode": "edit",
+   "inputs": [
+    "art-src/template/base_haircap_v1.png"
+   ],
+   "seeds": [
+    1,
+    2,
+    3
+   ],
+   "kind": "diff",
+   "base": "art-src/template/base_haircap_v1.png",
+   "region": [
+    0.15,
+    0.0,
+    0.85,
+    0.2
+   ],
+   "name": "Flower Tikka",
+   "tags": "pakistani,indian,jewellery,festive",
+   "bodies": [
+    "girl"
+   ],
+   "prompt": "Give this exact girl a small gold flower-shaped tikka with a pink stone on a fine gold chain along her centre parting, resting at the top of her forehead (no nose ornaments). Small, delicate and child-sized. Change nothing else: keep her pose, arms, hands, body, face, hair cap, skin and the white background exactly the same. Same illustration style."
+  },
+  {
+   "id": "we_necklace_pearl_set",
+   "mode": "edit",
+   "inputs": [
+    "art-src/template/base_haircap_v1.png"
+   ],
+   "seeds": [
+    1,
+    2,
+    3
+   ],
+   "kind": "diff",
+   "base": "art-src/template/base_haircap_v1.png",
+   "region": [
+    0.2,
+    0.12,
+    0.8,
+    0.38
+   ],
+   "name": "Pearl Set",
+   "tags": "western,jewellery,party",
+   "bodies": [
+    "girl"
+   ],
+   "prompt": "Give this exact girl a matching pearl set: a short strand of small white pearls around her neck and a tiny pearl stud on each earlobe. Small, delicate and child-sized. Change nothing else: keep her pose, arms, hands, body, face, hair cap, skin and the white background exactly the same. Same illustration style."
+  },
+  {
+   "id": "we_bangles_friendship",
+   "mode": "edit",
+   "inputs": [
+    "art-src/template/base_haircap_v1.png"
+   ],
+   "seeds": [
+    1,
+    2,
+    3
+   ],
+   "kind": "diff",
+   "base": "art-src/template/base_haircap_v1.png",
+   "region": [
+    0.0,
+    0.3,
+    1.0,
+    0.62
+   ],
+   "name": "Friendship Bracelets",
+   "tags": "western,jewellery,playful",
+   "bodies": [
+    "girl"
+   ],
+   "prompt": "Give this exact girl colourful woven friendship bracelets in rainbow threads, two on each wrist. Small, delicate and child-sized. Change nothing else: keep her pose, arms, hands, body, face, hair cap, skin and the white background exactly the same. Same illustration style."
+  },
+  {
+   "id": "we_bangles_watch",
+   "mode": "edit",
+   "inputs": [
+    "art-src/template/base_haircap_v1.png"
+   ],
+   "seeds": [
+    1,
+    2,
+    3
+   ],
+   "kind": "diff",
+   "base": "art-src/template/base_haircap_v1.png",
+   "region": [
+    0.0,
+    0.3,
+    1.0,
+    0.62
+   ],
+   "name": "Kids' Watch",
+   "tags": "western,everyday",
+   "bodies": [
+    "girl"
+   ],
+   "prompt": "Give this exact girl a cheerful children's wristwatch with a purple strap and a round face with a little cat on it, on her left wrist. Small, delicate and child-sized. Change nothing else: keep her pose, arms, hands, body, face, hair cap, skin and the white background exactly the same. Same illustration style."
+  },
+  {
+   "id": "we_necklace_charm",
+   "mode": "edit",
+   "inputs": [
+    "art-src/template/base_haircap_v1.png"
+   ],
+   "seeds": [
+    1,
+    2,
+    3
+   ],
+   "kind": "diff",
+   "base": "art-src/template/base_haircap_v1.png",
+   "region": [
+    0.3,
+    0.17,
+    0.7,
+    0.38
+   ],
+   "name": "Charm Necklace",
+   "tags": "western,jewellery",
+   "bodies": [
+    "girl"
+   ],
+   "prompt": "Give this exact girl a thin silver chain necklace with little charms: a star, a moon and a heart. Small, delicate and child-sized. Change nothing else: keep her pose, arms, hands, body, face, hair cap, skin and the white background exactly the same. Same illustration style."
+  },
+  {
+   "id": "in_hairacc_hairchain",
+   "mode": "edit",
+   "inputs": [
+    "art-src/template/base_haircap_v1.png"
+   ],
+   "seeds": [
+    1,
+    2,
+    3
+   ],
+   "kind": "diff",
+   "base": "art-src/template/base_haircap_v1.png",
+   "region": [
+    0.15,
+    0.0,
+    0.85,
+    0.2
+   ],
+   "name": "Hair Chain",
+   "tags": "indian,jewellery,festive",
+   "bodies": [
+    "girl"
+   ],
+   "prompt": "Give this exact girl a delicate gold hair chain that runs across the top of her head from one side to the other with tiny flower studs. Small, delicate and child-sized. Change nothing else: keep her pose, arms, hands, body, face, hair cap, skin and the white background exactly the same. Same illustration style."
+  }
+ ]
+}

@@ -1,0 +1,28 @@
+{
+  "id": "we_shoes_sandals_flower",
+  "collection": "we",
+  "slot": "shoes",
+  "name": "Flower Sandals",
+  "parts": [
+    {
+      "part": "main",
+      "file": "wardrobe/we/we_shoes_sandals_flower__main.webp",
+      "offset": [
+        340,
+        1841
+      ],
+      "size": [
+        397,
+        171
+      ],
+      "z": 232,
+      "group": "body"
+    }
+  ],
+  "thumb": "wardrobe/we/we_shoes_sandals_flower__thumb.webp",
+  "tags": [
+    "western",
+    "summer",
+    "flowers"
+  ]
+}

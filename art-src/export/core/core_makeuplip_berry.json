@@ -1,0 +1,27 @@
+{
+  "id": "core_makeuplip_berry",
+  "collection": "core",
+  "slot": "makeupLip",
+  "name": "Berry Gloss",
+  "parts": [
+    {
+      "part": "main",
+      "file": "wardrobe/core/core_makeuplip_berry__main.webp",
+      "offset": [
+        485,
+        594
+      ],
+      "size": [
+        96,
+        68
+      ],
+      "z": 534,
+      "group": "head"
+    }
+  ],
+  "thumb": "wardrobe/core/core_makeuplip_berry__thumb.webp",
+  "tags": [
+    "makeup"
+  ],
+  "hideInViews": true
+}

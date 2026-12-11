@@ -1,0 +1,28 @@
+{
+  "id": "we_top_peasant",
+  "collection": "we",
+  "slot": "top",
+  "name": "Peasant Blouse",
+  "parts": [
+    {
+      "part": "main",
+      "file": "wardrobe/we/we_top_peasant__main.webp",
+      "offset": [
+        168,
+        739
+      ],
+      "size": [
+        717,
+        714
+      ],
+      "z": 312,
+      "group": "body"
+    }
+  ],
+  "thumb": "wardrobe/we/we_top_peasant__thumb.webp",
+  "tags": [
+    "western",
+    "boho",
+    "summer"
+  ]
+}

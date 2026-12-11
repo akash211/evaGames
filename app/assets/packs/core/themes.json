@@ -1,0 +1,30 @@
+{
+  "version": 1,
+  "rival": "Mimi",
+  "themes": [
+    {"id": "royal_party", "name": "Royal Party", "icon": "crown", "backdrop": "castle",
+     "tags": {"princess": 3, "royal": 3, "party": 2, "sparkle": 2, "festive": 1, "jewellery": 1},
+     "colours": ["#E8457A", "#F9B934", "#9B5DE5", "#FFFFFF"]},
+    {"id": "festival_glam", "name": "Festival Glam", "icon": "festival", "backdrop": "night",
+     "tags": {"festive": 3, "indian": 2, "pakistani": 2, "sparkle": 2, "jewellery": 2, "cultural": 1},
+     "colours": ["#D01050", "#F0B010", "#10B0B0", "#F070B0"]},
+    {"id": "cultural_runway", "name": "Cultural Runway", "icon": "public", "backdrop": "runway",
+     "tags": {"cultural": 3, "indian": 2, "japanese": 2, "chinese": 2, "pakistani": 2, "traditional": 2},
+     "colours": ["#D01010", "#F0B010", "#1070B0", "#F0F0D0"]},
+    {"id": "sunny_day", "name": "Sunny Day", "icon": "sunny", "backdrop": "beach",
+     "tags": {"summer": 3, "everyday": 2, "playful": 2, "flowers": 1, "cute": 1, "sporty": 1},
+     "colours": ["#FFD43B", "#4DABF7", "#69DB7C", "#FF8FB8"]},
+    {"id": "winter_wonderland", "name": "Winter Wonderland", "icon": "ac_unit", "backdrop": "snow",
+     "tags": {"winter": 3, "cosy": 3, "sparkle": 1, "fairy": 1, "long": 1},
+     "colours": ["#FFFFFF", "#9FD3F0", "#B0B0F0", "#D01050"]},
+    {"id": "fairy_garden", "name": "Fairy Garden", "icon": "local_florist", "backdrop": "garden",
+     "tags": {"fairy": 3, "flowers": 3, "fantasy": 2, "princess": 1, "cute": 1, "mermaid": 1},
+     "colours": ["#90F0D0", "#F0B0D0", "#D0B0F0", "#FFFFFF"]},
+    {"id": "party_star", "name": "Party Star", "icon": "star", "backdrop": "studio",
+     "tags": {"party": 3, "sparkle": 3, "dance": 2, "western": 1, "rainbow": 1},
+     "colours": ["#9B5DE5", "#E8457A", "#F9B934", "#4361EE"]},
+    {"id": "candy_cute", "name": "Candy Cute", "icon": "icecream", "backdrop": "candy",
+     "tags": {"cute": 3, "playful": 3, "rainbow": 2, "everyday": 1, "school": 1},
+     "colours": ["#FF8FB8", "#FFD3E4", "#7FD6E8", "#B38CFF"]}
+  ]
+}

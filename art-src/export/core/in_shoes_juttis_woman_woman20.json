@@ -1,0 +1,30 @@
+{
+  "id": "in_shoes_juttis_woman_woman20",
+  "collection": "in",
+  "slot": "shoes",
+  "name": "Juttis",
+  "parts": [
+    {
+      "part": "main",
+      "file": "wardrobe/in/in_shoes_juttis_woman_woman20__main.webp",
+      "offset": [
+        326,
+        1862
+      ],
+      "size": [
+        698,
+        186
+      ],
+      "z": 232,
+      "group": "body"
+    }
+  ],
+  "thumb": "wardrobe/in/in_shoes_juttis_woman_woman20__thumb.webp",
+  "tags": [
+    "indian",
+    "festive"
+  ],
+  "bodies": [
+    "woman20"
+  ]
+}

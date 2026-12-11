@@ -1,0 +1,29 @@
+{
+  "id": "pk_dress_gharara_maroon",
+  "collection": "pk",
+  "slot": "dress",
+  "name": "Maroon Gharara",
+  "parts": [
+    {
+      "part": "main",
+      "file": "wardrobe/pk/pk_dress_gharara_maroon__main.webp",
+      "offset": [
+        155,
+        743
+      ],
+      "size": [
+        813,
+        1145
+      ],
+      "z": 322,
+      "group": "body"
+    }
+  ],
+  "thumb": "wardrobe/pk/pk_dress_gharara_maroon__thumb.webp",
+  "tags": [
+    "pakistani",
+    "cultural",
+    "festive",
+    "royal"
+  ]
+}

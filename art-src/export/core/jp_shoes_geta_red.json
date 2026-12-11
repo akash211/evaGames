@@ -1,0 +1,27 @@
+{
+  "id": "jp_shoes_geta_red",
+  "collection": "jp",
+  "slot": "shoes",
+  "name": "Geta Sandals",
+  "parts": [
+    {
+      "part": "main",
+      "file": "wardrobe/jp/jp_shoes_geta_red__main.webp",
+      "offset": [
+        360,
+        1759
+      ],
+      "size": [
+        350,
+        254
+      ],
+      "z": 232,
+      "group": "body"
+    }
+  ],
+  "thumb": "wardrobe/jp/jp_shoes_geta_red__thumb.webp",
+  "tags": [
+    "japanese",
+    "cultural"
+  ]
+}

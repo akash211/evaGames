@@ -1,0 +1,28 @@
+{
+  "id": "in_dress_lehenga_mint",
+  "collection": "in",
+  "slot": "dress",
+  "name": "Mint Floral Lehenga",
+  "parts": [
+    {
+      "part": "main",
+      "file": "wardrobe/in/in_dress_lehenga_mint__main.webp",
+      "offset": [
+        104,
+        743
+      ],
+      "size": [
+        845,
+        1212
+      ],
+      "z": 322,
+      "group": "body"
+    }
+  ],
+  "thumb": "wardrobe/in/in_dress_lehenga_mint__thumb.webp",
+  "tags": [
+    "indian",
+    "cultural",
+    "festive"
+  ]
+}

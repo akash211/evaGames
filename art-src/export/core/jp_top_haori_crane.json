@@ -1,0 +1,27 @@
+{
+  "id": "jp_top_haori_crane",
+  "collection": "jp",
+  "slot": "top",
+  "name": "Haori Jacket",
+  "parts": [
+    {
+      "part": "main",
+      "file": "wardrobe/jp/jp_top_haori_crane__main.webp",
+      "offset": [
+        108,
+        688
+      ],
+      "size": [
+        841,
+        838
+      ],
+      "z": 312,
+      "group": "body"
+    }
+  ],
+  "thumb": "wardrobe/jp/jp_top_haori_crane__thumb.webp",
+  "tags": [
+    "japanese",
+    "cultural"
+  ]
+}

@@ -1,0 +1,30 @@
+{
+  "id": "we_dress_pinafore_yellow_girl6",
+  "collection": "we",
+  "slot": "dress",
+  "name": "Yellow Pinafore",
+  "parts": [
+    {
+      "part": "main",
+      "file": "wardrobe/we/we_dress_pinafore_yellow_girl6__main.webp",
+      "offset": [
+        239,
+        728
+      ],
+      "size": [
+        570,
+        880
+      ],
+      "z": 322,
+      "group": "body"
+    }
+  ],
+  "thumb": "wardrobe/we/we_dress_pinafore_yellow_girl6__thumb.webp",
+  "tags": [
+    "western",
+    "everyday"
+  ],
+  "bodies": [
+    "girl6"
+  ]
+}

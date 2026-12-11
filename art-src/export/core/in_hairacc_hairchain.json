@@ -1,0 +1,28 @@
+{
+  "id": "in_hairacc_hairchain",
+  "collection": "in",
+  "slot": "hairAcc",
+  "name": "Hair Chain",
+  "parts": [
+    {
+      "part": "main",
+      "file": "wardrobe/in/in_hairacc_hairchain__main.webp",
+      "offset": [
+        257,
+        83
+      ],
+      "size": [
+        544,
+        332
+      ],
+      "z": 615,
+      "group": "head"
+    }
+  ],
+  "thumb": "wardrobe/in/in_hairacc_hairchain__thumb.webp",
+  "tags": [
+    "indian",
+    "jewellery",
+    "festive"
+  ]
+}

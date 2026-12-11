@@ -1,0 +1,28 @@
+{
+  "id": "kr_bottom_chima",
+  "collection": "kr",
+  "slot": "bottom",
+  "name": "Hanbok Chima",
+  "parts": [
+    {
+      "part": "main",
+      "file": "wardrobe/kr/kr_bottom_chima__main.webp",
+      "offset": [
+        102,
+        916
+      ],
+      "size": [
+        845,
+        1016
+      ],
+      "z": 302,
+      "group": "body"
+    }
+  ],
+  "thumb": "wardrobe/kr/kr_bottom_chima__thumb.webp",
+  "tags": [
+    "korean",
+    "cultural",
+    "festive"
+  ]
+}

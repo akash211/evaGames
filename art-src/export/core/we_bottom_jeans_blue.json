@@ -1,0 +1,27 @@
+{
+  "id": "we_bottom_jeans_blue",
+  "collection": "we",
+  "slot": "bottom",
+  "name": "Blue Jeans",
+  "parts": [
+    {
+      "part": "main",
+      "file": "wardrobe/we/we_bottom_jeans_blue__main.webp",
+      "offset": [
+        318,
+        1191
+      ],
+      "size": [
+        422,
+        727
+      ],
+      "z": 302,
+      "group": "body"
+    }
+  ],
+  "thumb": "wardrobe/we/we_bottom_jeans_blue__thumb.webp",
+  "tags": [
+    "western",
+    "everyday"
+  ]
+}

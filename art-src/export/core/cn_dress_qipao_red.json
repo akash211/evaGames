@@ -1,0 +1,28 @@
+{
+  "id": "cn_dress_qipao_red",
+  "collection": "cn",
+  "slot": "dress",
+  "name": "Red Peony Qipao",
+  "parts": [
+    {
+      "part": "main",
+      "file": "wardrobe/cn/cn_dress_qipao_red__main.webp",
+      "offset": [
+        266,
+        668
+      ],
+      "size": [
+        518,
+        1070
+      ],
+      "z": 322,
+      "group": "body"
+    }
+  ],
+  "thumb": "wardrobe/cn/cn_dress_qipao_red__thumb.webp",
+  "tags": [
+    "chinese",
+    "cultural",
+    "festive"
+  ]
+}

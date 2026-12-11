@@ -1,0 +1,27 @@
+{
+  "id": "we_bangles_watch",
+  "collection": "we",
+  "slot": "bangles",
+  "name": "Kids' Watch",
+  "parts": [
+    {
+      "part": "main",
+      "file": "wardrobe/we/we_bangles_watch__main.webp",
+      "offset": [
+        316,
+        688
+      ],
+      "size": [
+        582,
+        585
+      ],
+      "z": 352,
+      "group": "body"
+    }
+  ],
+  "thumb": "wardrobe/we/we_bangles_watch__thumb.webp",
+  "tags": [
+    "western",
+    "everyday"
+  ]
+}

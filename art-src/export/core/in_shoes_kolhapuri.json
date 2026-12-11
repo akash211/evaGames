@@ -1,0 +1,27 @@
+{
+  "id": "in_shoes_kolhapuri",
+  "collection": "in",
+  "slot": "shoes",
+  "name": "Kolhapuri Chappals",
+  "parts": [
+    {
+      "part": "main",
+      "file": "wardrobe/in/in_shoes_kolhapuri__main.webp",
+      "offset": [
+        313,
+        1868
+      ],
+      "size": [
+        444,
+        160
+      ],
+      "z": 232,
+      "group": "body"
+    }
+  ],
+  "thumb": "wardrobe/in/in_shoes_kolhapuri__thumb.webp",
+  "tags": [
+    "indian",
+    "cultural"
+  ]
+}

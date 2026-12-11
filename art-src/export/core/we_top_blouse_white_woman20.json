@@ -1,0 +1,30 @@
+{
+  "id": "we_top_blouse_white_woman20",
+  "collection": "we",
+  "slot": "top",
+  "name": "White Blouse",
+  "parts": [
+    {
+      "part": "main",
+      "file": "wardrobe/we/we_top_blouse_white_woman20__main.webp",
+      "offset": [
+        249,
+        537
+      ],
+      "size": [
+        545,
+        769
+      ],
+      "z": 312,
+      "group": "body"
+    }
+  ],
+  "thumb": "wardrobe/we/we_top_blouse_white_woman20__thumb.webp",
+  "tags": [
+    "western",
+    "smart"
+  ],
+  "bodies": [
+    "woman20"
+  ]
+}

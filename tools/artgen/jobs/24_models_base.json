@@ -1,0 +1,202 @@
+{
+ "name": "24_models_base",
+ "notes": "0.3: new model bases (girl11, boy7, dad, bunny) as edits of template_v1, 8 seeds each.",
+ "jobs": [
+  {
+   "id": "model_girl11_base",
+   "mode": "edit",
+   "inputs": [
+    "art-src/template/template_v1.png"
+   ],
+   "seeds": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8
+   ],
+   "kind": "model",
+   "base": "art-src/template/template_v1.png",
+   "name": "girl11",
+   "tags": "model",
+   "bodies": [
+    "girl11"
+   ],
+   "prompt": "Redraw this as an older girl of about eleven with a healthy, fuller build: rounder face, soft fuller arms and tummy, wider hips, a bit taller with slightly longer legs. She wears the same plain camisole and shorts underwear layer, barefoot, with a short neat bob. Keep the same pose: standing straight facing forward, both arms held slightly away from the body, hands relaxed. Same soft storybook illustration style, same line weight and shading, plain white background, full body from head to feet, centred."
+  },
+  {
+   "id": "model_boy7_base",
+   "mode": "edit",
+   "inputs": [
+    "art-src/template/template_v1.png"
+   ],
+   "seeds": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8
+   ],
+   "kind": "model",
+   "base": "art-src/template/template_v1.png",
+   "name": "boy7",
+   "tags": "model",
+   "bodies": [
+    "boy7"
+   ],
+   "prompt": "Redraw this as a cheerful boy of about seven: short neat hair, a boy's face with the same big friendly eyes, wearing a plain white vest and plain knee-length shorts as the underwear layer, barefoot. Keep the same pose: standing straight facing forward, both arms held slightly away from the body, hands relaxed. Same soft storybook illustration style, same line weight and shading, plain white background, full body from head to feet, centred."
+  },
+  {
+   "id": "model_dad_base",
+   "mode": "edit",
+   "inputs": [
+    "art-src/template/template_v1.png"
+   ],
+   "seeds": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8
+   ],
+   "kind": "model",
+   "base": "art-src/template/template_v1.png",
+   "name": "dad",
+   "tags": "model",
+   "bodies": [
+    "dad"
+   ],
+   "prompt": "Redraw this as a friendly young dad in his thirties with a warm smile: short hair, a man's build in child-friendly cartoon proportions, wearing a plain white vest and plain knee-length shorts as the underwear layer, barefoot. Keep the same pose: standing straight facing forward, both arms held slightly away from the body, hands relaxed. Same soft storybook illustration style, same line weight and shading, plain white background, full body from head to feet, centred."
+  },
+  {
+   "id": "model_woman20_base",
+   "mode": "edit",
+   "inputs": [
+    "art-src/template/template_v1.png"
+   ],
+   "seeds": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8
+   ],
+   "kind": "model",
+   "base": "art-src/template/template_v1.png",
+   "name": "woman20",
+   "tags": "model",
+   "bodies": [
+    "woman20"
+   ],
+   "prompt": "Redraw this as a friendly young woman of about twenty: an adult woman's height and gentle, natural proportions in the same child-friendly cartoon style, a kind smile, the same big friendly eyes, long dark hair tied in a low ponytail. She wears a modest plain white t-shirt with short sleeves and plain knee-length shorts as the underwear layer, barefoot. Wholesome and modest, like a big cousin in a children's picture book. Keep the same pose: standing straight facing forward, both arms held slightly away from the body, hands relaxed. Same soft storybook illustration style, same line weight and shading, plain white background, full body from head to feet, centred."
+  },
+  {
+   "id": "model_bunny_base",
+   "mode": "edit",
+   "inputs": [
+    "art-src/template/template_v1.png"
+   ],
+   "seeds": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8
+   ],
+   "kind": "model",
+   "base": "art-src/template/template_v1.png",
+   "name": "bunny",
+   "tags": "model",
+   "bodies": [
+    "bunny"
+   ],
+   "prompt": "Redraw this as a cute cartoon bunny standing upright like a child: soft white fur, long ears with pink insides, big friendly eyes, a small pink nose, little paws for hands and feet, a fluffy round tail. No clothes, just fur. Keep the same pose: standing straight facing forward, both arms held slightly away from the body, hands relaxed. Same soft storybook illustration style, same line weight and shading, plain white background, full body from head to feet, centred."
+  },
+  {
+   "id": "model_boy7v2_base",
+   "mode": "edit",
+   "inputs": [
+    "art-src/template/template_v1.png"
+   ],
+   "seeds": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8
+   ],
+   "kind": "model",
+   "base": "art-src/template/template_v1.png",
+   "name": "boy7",
+   "tags": "model",
+   "bodies": [
+    "boy7"
+   ],
+   "prompt": "Turn this girl into a BOY of about seven. Give him a short boy's haircut: very short on the sides and back, a little longer on top, ears fully visible, no bob, no fringe over the eyes, no long hair. A boy's face with the same big friendly eyes, slightly thicker eyebrows. He wears a plain white vest and plain knee-length shorts as the underwear layer, barefoot. Keep the same pose: standing straight facing forward, both arms held slightly away from the body, hands relaxed. Same soft storybook illustration style, same line weight and shading, plain white background, full body from head to feet, centred."
+  },
+  {
+   "id": "model_woman20fromdad_base",
+   "mode": "edit",
+   "inputs": [
+    "art-src/template/models/dad/base_v1.png"
+   ],
+   "seeds": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8
+   ],
+   "kind": "model",
+   "base": "art-src/template/models/dad/base_v1.png",
+   "name": "woman20",
+   "tags": "model",
+   "bodies": [
+    "woman20"
+   ],
+   "prompt": "Turn this man into a friendly YOUNG WOMAN of about twenty. Keep the adult height and adult proportions: a small head compared with the body, a long neck, long arms and long legs, slim shoulders. A gentle woman's face with a kind smile and the same big friendly eyes, no beard, soft eyebrows, long dark hair tied in a low ponytail. She wears a modest plain white t-shirt with short sleeves and plain knee-length shorts as the underwear layer, barefoot. Wholesome and modest, like a big cousin in a children's picture book. Keep the same pose: standing straight facing forward, both arms held slightly away from the body, hands relaxed. Same soft storybook illustration style, same line weight and shading, plain white background, full body from head to feet, centred."
+  },
+  {
+   "id": "model_woman20v2_base",
+   "mode": "edit",
+   "inputs": [
+    "art-src/template/template_v1.png"
+   ],
+   "seeds": [
+    1,
+    2,
+    3,
+    4
+   ],
+   "kind": "model",
+   "base": "art-src/template/template_v1.png",
+   "name": "woman20",
+   "tags": "model",
+   "bodies": [
+    "woman20"
+   ],
+   "prompt": "Turn this little girl into a YOUNG ADULT WOMAN of about twenty, NOT a child: she is much taller, with adult proportions (the head is about one seventh of her height), a long neck, a slim adult figure, long arms and long legs, an adult face with a gentle smile. Long dark hair in a low ponytail. She wears a modest plain white t-shirt with short sleeves and plain knee-length shorts, barefoot. Wholesome and modest, like a big cousin in a children's picture book. Keep the same pose: standing straight facing forward, both arms held slightly away from the body, hands relaxed. Same soft storybook illustration style, same line weight and shading, plain white background, full body from head to feet, centred."
+  }
+ ]
+}

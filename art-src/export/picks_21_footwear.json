@@ -1,0 +1,200 @@
+{
+ "we_shoes_sandals_strappy": {
+  "seed": 3,
+  "penalty": 0.7762,
+  "notes": [
+   "drift 0.078"
+  ],
+  "source": "art-src/gen/21_footwear/we_shoes_sandals_strappy_s3.png",
+  "job": {
+   "kind": "clothes",
+   "name": "Strappy Sandals",
+   "tags": "western,summer",
+   "base": "art-src/template/base_haircap_v1.png"
+  }
+ },
+ "we_shoes_sandals_flower": {
+  "seed": 3,
+  "penalty": 0.6656,
+  "notes": [
+   "drift 0.067"
+  ],
+  "source": "art-src/gen/21_footwear/we_shoes_sandals_flower_s3.png",
+  "job": {
+   "kind": "clothes",
+   "name": "Flower Sandals",
+   "tags": "western,summer,flowers",
+   "base": "art-src/template/base_haircap_v1.png"
+  }
+ },
+ "we_shoes_sandals_sport": {
+  "seed": 3,
+  "penalty": 0.696,
+  "notes": [
+   "drift 0.070"
+  ],
+  "source": "art-src/gen/21_footwear/we_shoes_sandals_sport_s3.png",
+  "job": {
+   "kind": "clothes",
+   "name": "Sport Sandals",
+   "tags": "western,sporty,summer",
+   "base": "art-src/template/base_haircap_v1.png"
+  }
+ },
+ "in_shoes_kolhapuri": {
+  "seed": 3,
+  "penalty": 0.7146,
+  "notes": [
+   "drift 0.071"
+  ],
+  "source": "art-src/gen/21_footwear/in_shoes_kolhapuri_s3.png",
+  "job": {
+   "kind": "clothes",
+   "name": "Kolhapuri Chappals",
+   "tags": "indian,cultural",
+   "base": "art-src/template/base_haircap_v1.png"
+  }
+ },
+ "in_shoes_chappal_beaded": {
+  "seed": 3,
+  "penalty": 0.9073,
+  "notes": [
+   "drift 0.091"
+  ],
+  "source": "art-src/gen/21_footwear/in_shoes_chappal_beaded_s3.png",
+  "job": {
+   "kind": "clothes",
+   "name": "Beaded Chappals",
+   "tags": "indian,cultural,festive",
+   "base": "art-src/template/base_haircap_v1.png"
+  }
+ },
+ "we_shoes_block_maryjane": {
+  "seed": 3,
+  "penalty": 0.7449,
+  "notes": [
+   "drift 0.074"
+  ],
+  "source": "art-src/gen/21_footwear/we_shoes_block_maryjane_s3.png",
+  "job": {
+   "kind": "clothes",
+   "name": "Block-Heel Mary-Janes",
+   "tags": "western,party",
+   "base": "art-src/template/base_haircap_v1.png"
+  }
+ },
+ "we_shoes_block_bow": {
+  "seed": 3,
+  "penalty": 0.6216,
+  "notes": [
+   "drift 0.062"
+  ],
+  "source": "art-src/gen/21_footwear/we_shoes_block_bow_s3.png",
+  "job": {
+   "kind": "clothes",
+   "name": "Bow Block Heels",
+   "tags": "western,party",
+   "base": "art-src/template/base_haircap_v1.png"
+  }
+ },
+ "we_shoes_block_tbar": {
+  "seed": 3,
+  "penalty": 0.9809,
+  "notes": [
+   "drift 0.098"
+  ],
+  "source": "art-src/gen/21_footwear/we_shoes_block_tbar_s3.png",
+  "job": {
+   "kind": "clothes",
+   "name": "T-Bar Party Shoes",
+   "tags": "western,party",
+   "base": "art-src/template/base_haircap_v1.png"
+  }
+ },
+ "we_shoes_wellies": {
+  "seed": 3,
+  "penalty": 5.7416,
+  "notes": [
+   "drift 0.074",
+   "area 0.0378 outside 0.001-0.03"
+  ],
+  "source": "art-src/gen/21_footwear/we_shoes_wellies_s3.png",
+  "job": {
+   "kind": "clothes",
+   "name": "Ladybird Wellies",
+   "tags": "western,rain,playful",
+   "base": "art-src/template/base_haircap_v1.png"
+  }
+ },
+ "we_shoes_ballet_flats": {
+  "seed": 2,
+  "penalty": 0.6948,
+  "notes": [
+   "drift 0.069"
+  ],
+  "source": "art-src/gen/21_footwear/we_shoes_ballet_flats_s2.png",
+  "job": {
+   "kind": "clothes",
+   "name": "Ballet Flats",
+   "tags": "western,dance",
+   "base": "art-src/template/base_haircap_v1.png"
+  }
+ },
+ "we_shoes_jelly": {
+  "seed": 3,
+  "penalty": 0.8921,
+  "notes": [
+   "drift 0.089"
+  ],
+  "source": "art-src/gen/21_footwear/we_shoes_jelly_s3.png",
+  "job": {
+   "kind": "clothes",
+   "name": "Jelly Sandals",
+   "tags": "western,summer,sparkle",
+   "base": "art-src/template/base_haircap_v1.png"
+  }
+ },
+ "in_shoes_mojari": {
+  "seed": 3,
+  "penalty": 0.6777,
+  "notes": [
+   "drift 0.068"
+  ],
+  "source": "art-src/gen/21_footwear/in_shoes_mojari_s3.png",
+  "job": {
+   "kind": "clothes",
+   "name": "Mojari",
+   "tags": "indian,cultural,festive",
+   "base": "art-src/template/base_haircap_v1.png"
+  }
+ },
+ "we_shoes_lightup": {
+  "seed": 3,
+  "penalty": 0.8822,
+  "notes": [
+   "drift 0.088"
+  ],
+  "source": "art-src/gen/21_footwear/we_shoes_lightup_s3.png",
+  "job": {
+   "kind": "clothes",
+   "name": "Light-Up Sneakers",
+   "tags": "western,sporty,sparkle",
+   "base": "art-src/template/base_haircap_v1.png"
+  }
+ },
+ "we_shoes_winter_boots": {
+  "seed": 3,
+  "penalty": 5.9353,
+  "notes": [
+   "drift 0.094",
+   "area 0.0530 outside 0.001-0.03"
+  ],
+  "source": "art-src/gen/21_footwear/we_shoes_winter_boots_s3.png",
+  "job": {
+   "kind": "clothes",
+   "name": "Snow Boots",
+   "tags": "western,winter",
+   "base": "art-src/template/base_haircap_v1.png"
+  }
+ }
+}

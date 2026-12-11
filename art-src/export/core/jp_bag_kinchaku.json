@@ -1,0 +1,27 @@
+{
+  "id": "jp_bag_kinchaku",
+  "collection": "jp",
+  "slot": "handheld",
+  "name": "Kinchaku Pouch",
+  "parts": [
+    {
+      "part": "main",
+      "file": "wardrobe/jp/jp_bag_kinchaku__main.webp",
+      "offset": [
+        60,
+        775
+      ],
+      "size": [
+        628,
+        860
+      ],
+      "z": 382,
+      "group": "body"
+    }
+  ],
+  "thumb": "wardrobe/jp/jp_bag_kinchaku__thumb.webp",
+  "tags": [
+    "japanese",
+    "cultural"
+  ]
+}

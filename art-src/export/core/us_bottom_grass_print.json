@@ -1,0 +1,27 @@
+{
+  "id": "us_bottom_grass_print",
+  "collection": "us",
+  "slot": "bottom",
+  "name": "Island Print Skirt",
+  "parts": [
+    {
+      "part": "main",
+      "file": "wardrobe/us/us_bottom_grass_print__main.webp",
+      "offset": [
+        172,
+        1032
+      ],
+      "size": [
+        703,
+        698
+      ],
+      "z": 302,
+      "group": "body"
+    }
+  ],
+  "thumb": "wardrobe/us/us_bottom_grass_print__thumb.webp",
+  "tags": [
+    "hawaiian",
+    "summer"
+  ]
+}

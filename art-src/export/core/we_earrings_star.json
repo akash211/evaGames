@@ -1,0 +1,28 @@
+{
+  "id": "we_earrings_star",
+  "collection": "we",
+  "slot": "earrings",
+  "name": "Star Studs",
+  "parts": [
+    {
+      "part": "main",
+      "file": "wardrobe/we/we_earrings_star__main.webp",
+      "offset": [
+        288,
+        550
+      ],
+      "size": [
+        490,
+        107
+      ],
+      "z": 612,
+      "group": "head"
+    }
+  ],
+  "thumb": "wardrobe/we/we_earrings_star__thumb.webp",
+  "tags": [
+    "western",
+    "jewellery"
+  ],
+  "hideInViews": true
+}

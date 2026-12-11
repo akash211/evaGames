@@ -1,0 +1,28 @@
+{
+  "id": "pk_top_kurta_short",
+  "collection": "pk",
+  "slot": "top",
+  "name": "Short Kurta",
+  "parts": [
+    {
+      "part": "main",
+      "file": "wardrobe/pk/pk_top_kurta_short__main.webp",
+      "offset": [
+        197,
+        734
+      ],
+      "size": [
+        662,
+        975
+      ],
+      "z": 312,
+      "group": "body"
+    }
+  ],
+  "thumb": "wardrobe/pk/pk_top_kurta_short__thumb.webp",
+  "tags": [
+    "pakistani",
+    "cultural",
+    "everyday"
+  ]
+}

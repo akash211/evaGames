@@ -1,0 +1,143 @@
+{
+ "version": 1,
+ "notes": "0.3 model picker. A model becomes choosable when its art is exported: tools/assets export sets ready, base (file/offset/size/region) and starter. Item 'bodies' fields pick which models an item is drawn for.",
+ "models": [
+  {
+   "id": "girl",
+   "name": "Eva",
+   "icon": "face",
+   "ready": true,
+   "defaultHair": "hair_bob_wavy"
+  },
+  {
+   "id": "girl11",
+   "name": "Big Sister",
+   "icon": "face_3",
+   "ready": true,
+   "starter": [
+    "we_top_tee_rainbow_girl11",
+    "we_bottom_jeans_wide_girl11",
+    "we_shoes_sneakers_white_girl11"
+   ],
+   "base": {
+    "file": "avatar/model_girl11__base.webp",
+    "offset": [
+     147,
+     72
+    ],
+    "size": [
+     748,
+     1925
+    ]
+   }
+  },
+  {
+   "id": "boy7",
+   "name": "Little Brother",
+   "icon": "face_6",
+   "ready": true,
+   "starter": [
+    "we_top_tee_dino_boy7",
+    "we_bottom_shorts_khaki_boy7",
+    "we_shoes_sneakers_blue_boy7"
+   ],
+   "base": {
+    "file": "avatar/model_boy7__base.webp",
+    "offset": [
+     207,
+     90
+    ],
+    "size": [
+     636,
+     1902
+    ]
+   }
+  },
+  {
+   "id": "dad",
+   "name": "Dad",
+   "icon": "man",
+   "ready": true,
+   "base": {
+    "file": "avatar/model_dad__base.webp",
+    "offset": [
+     182,
+     86
+    ],
+    "size": [
+     684,
+     1903
+    ]
+   },
+   "starter": [
+    "we_top_shirt_check_dad",
+    "we_bottom_jeans_dad_dad",
+    "we_shoes_sneakers_dad_dad"
+   ]
+  },
+  {
+   "id": "bunny",
+   "name": "Bunny",
+   "icon": "cruelty_free",
+   "ready": true,
+   "base": {
+    "file": "avatar/model_bunny__base.webp",
+    "offset": [
+     133,
+     97
+    ],
+    "size": [
+     776,
+     1874
+    ]
+   },
+   "starter": [
+    "we_top_bunny_tee_bunny",
+    "we_bottom_bunny_skirt_bunny"
+   ]
+  },
+  {
+   "id": "girl6",
+   "name": "Little Sister",
+   "icon": "face_4",
+   "ready": true,
+   "base": {
+    "file": "avatar/model_girl6__base.webp",
+    "offset": [
+     75,
+     109
+    ],
+    "size": [
+     892,
+     1887
+    ]
+   },
+   "starter": [
+    "we_top_tee_stars_girl6",
+    "we_bottom_leggings_pink_girl6",
+    "we_shoes_sneakers_purple_girl6"
+   ]
+  },
+  {
+   "id": "woman20",
+   "name": "Young Woman",
+   "icon": "woman",
+   "ready": true,
+   "base": {
+    "file": "avatar/model_woman20__base.webp",
+    "offset": [
+     249,
+     73
+    ],
+    "size": [
+     533,
+     1927
+    ]
+   },
+   "starter": [
+    "we_bottom_jeans_woman_woman20",
+    "we_shoes_flats_woman_woman20"
+   ]
+  }
+ ]
+}

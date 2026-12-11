@@ -1,0 +1,27 @@
+{
+  "id": "id_bottom_batik_sarong",
+  "collection": "id",
+  "slot": "bottom",
+  "name": "Batik Wrap Skirt",
+  "parts": [
+    {
+      "part": "main",
+      "file": "wardrobe/id/id_bottom_batik_sarong__main.webp",
+      "offset": [
+        300,
+        993
+      ],
+      "size": [
+        448,
+        905
+      ],
+      "z": 302,
+      "group": "body"
+    }
+  ],
+  "thumb": "wardrobe/id/id_bottom_batik_sarong__thumb.webp",
+  "tags": [
+    "indonesian",
+    "cultural"
+  ]
+}

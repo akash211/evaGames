@@ -1,0 +1,27 @@
+{
+  "id": "pk_shoes_khussa_emerald",
+  "collection": "pk",
+  "slot": "shoes",
+  "name": "Emerald Khussas",
+  "parts": [
+    {
+      "part": "main",
+      "file": "wardrobe/pk/pk_shoes_khussa_emerald__main.webp",
+      "offset": [
+        367,
+        1833
+      ],
+      "size": [
+        343,
+        185
+      ],
+      "z": 232,
+      "group": "body"
+    }
+  ],
+  "thumb": "wardrobe/pk/pk_shoes_khussa_emerald__thumb.webp",
+  "tags": [
+    "pakistani",
+    "cultural"
+  ]
+}

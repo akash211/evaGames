@@ -1,0 +1,630 @@
+{
+ "name": "19_tops",
+ "notes": "0.3: 24 tops from cultures around the world, fronts on the hair-cap base, 3 seeds.",
+ "jobs": [
+  {
+   "id": "kr_top_jeogori_pink",
+   "mode": "edit",
+   "inputs": [
+    "art-src/template/base_haircap_v1.png"
+   ],
+   "seeds": [
+    1,
+    2,
+    3
+   ],
+   "kind": "clothes",
+   "base": "art-src/template/base_haircap_v1.png",
+   "region": [
+    0.1,
+    0.17,
+    0.9,
+    0.52
+   ],
+   "name": "Hanbok Jeogori",
+   "tags": "korean,cultural,festive",
+   "bodies": [
+    "girl"
+   ],
+   "prompt": "Put a child's Korean hanbok jeogori jacket in soft pink silk with rainbow-striped saekdong sleeves and a long red goreum ribbon tied in a bow on the chest, worn over a plain white long under-top on this exact girl. It covers her camisole completely and reaches at least her hips. Modest and child-appropriate: no bare midriff, no bare shoulders. Change nothing else: keep her pose, arms, hands, body, face, hair cap, skin and the white background exactly the same. Same illustration style."
+  },
+  {
+   "id": "mx_top_blouse_embroidered",
+   "mode": "edit",
+   "inputs": [
+    "art-src/template/base_haircap_v1.png"
+   ],
+   "seeds": [
+    1,
+    2,
+    3
+   ],
+   "kind": "clothes",
+   "base": "art-src/template/base_haircap_v1.png",
+   "region": [
+    0.1,
+    0.17,
+    0.9,
+    0.52
+   ],
+   "name": "Embroidered Blouse",
+   "tags": "mexican,cultural",
+   "bodies": [
+    "girl"
+   ],
+   "prompt": "Put a child's white Mexican cotton blouse with bright embroidered flowers in pink, orange and blue around the square neckline and on the short puffed sleeves on this exact girl. It covers her camisole completely and reaches at least her hips. Modest and child-appropriate: no bare midriff, no bare shoulders. Change nothing else: keep her pose, arms, hands, body, face, hair cap, skin and the white background exactly the same. Same illustration style."
+  },
+  {
+   "id": "no_top_sweater_knit",
+   "mode": "edit",
+   "inputs": [
+    "art-src/template/base_haircap_v1.png"
+   ],
+   "seeds": [
+    1,
+    2,
+    3
+   ],
+   "kind": "clothes",
+   "base": "art-src/template/base_haircap_v1.png",
+   "region": [
+    0.1,
+    0.17,
+    0.9,
+    0.52
+   ],
+   "name": "Nordic Knit Sweater",
+   "tags": "scandinavian,winter,cosy",
+   "bodies": [
+    "girl"
+   ],
+   "prompt": "Put a child's cream Scandinavian knitted sweater with a red and navy snowflake yoke pattern around the neck and long sleeves on this exact girl. It covers her camisole completely and reaches at least her hips. Modest and child-appropriate: no bare midriff, no bare shoulders. Change nothing else: keep her pose, arms, hands, body, face, hair cap, skin and the white background exactly the same. Same illustration style."
+  },
+  {
+   "id": "in_top_kurti_mirror",
+   "mode": "edit",
+   "inputs": [
+    "art-src/template/base_haircap_v1.png"
+   ],
+   "seeds": [
+    1,
+    2,
+    3
+   ],
+   "kind": "clothes",
+   "base": "art-src/template/base_haircap_v1.png",
+   "region": [
+    0.1,
+    0.17,
+    0.9,
+    0.52
+   ],
+   "name": "Mirror-Work Kurti",
+   "tags": "indian,cultural,festive",
+   "bodies": [
+    "girl"
+   ],
+   "prompt": "Put a child's short Indian kurti in turquoise cotton with little round mirror work and pink thread embroidery at the neckline, three-quarter sleeves, mid-thigh length on this exact girl. It covers her camisole completely and reaches at least her hips. Modest and child-appropriate: no bare midriff, no bare shoulders. Change nothing else: keep her pose, arms, hands, body, face, hair cap, skin and the white background exactly the same. Same illustration style."
+  },
+  {
+   "id": "pk_top_kurta_short",
+   "mode": "edit",
+   "inputs": [
+    "art-src/template/base_haircap_v1.png"
+   ],
+   "seeds": [
+    1,
+    2,
+    3
+   ],
+   "kind": "clothes",
+   "base": "art-src/template/base_haircap_v1.png",
+   "region": [
+    0.1,
+    0.17,
+    0.9,
+    0.52
+   ],
+   "name": "Short Kurta",
+   "tags": "pakistani,cultural,everyday",
+   "bodies": [
+    "girl"
+   ],
+   "prompt": "Put a child's short Pakistani kurta in lilac lawn cotton with white lace at the cuffs and a small embroidered neckline, elbow sleeves, mid-thigh length on this exact girl. It covers her camisole completely and reaches at least her hips. Modest and child-appropriate: no bare midriff, no bare shoulders. Change nothing else: keep her pose, arms, hands, body, face, hair cap, skin and the white background exactly the same. Same illustration style."
+  },
+  {
+   "id": "jp_top_haori_crane",
+   "mode": "edit",
+   "inputs": [
+    "art-src/template/base_haircap_v1.png"
+   ],
+   "seeds": [
+    1,
+    2,
+    3
+   ],
+   "kind": "clothes",
+   "base": "art-src/template/base_haircap_v1.png",
+   "region": [
+    0.1,
+    0.17,
+    0.9,
+    0.52
+   ],
+   "name": "Haori Jacket",
+   "tags": "japanese,cultural",
+   "bodies": [
+    "girl"
+   ],
+   "prompt": "Put a child's Japanese haori jacket in indigo with white crane and wave patterns, open at the front with a small cord tie, worn over a plain white long-sleeved under-top on this exact girl. It covers her camisole completely and reaches at least her hips. Modest and child-appropriate: no bare midriff, no bare shoulders. Change nothing else: keep her pose, arms, hands, body, face, hair cap, skin and the white background exactly the same. Same illustration style."
+  },
+  {
+   "id": "cn_top_silk_frog",
+   "mode": "edit",
+   "inputs": [
+    "art-src/template/base_haircap_v1.png"
+   ],
+   "seeds": [
+    1,
+    2,
+    3
+   ],
+   "kind": "clothes",
+   "base": "art-src/template/base_haircap_v1.png",
+   "region": [
+    0.1,
+    0.17,
+    0.9,
+    0.52
+   ],
+   "name": "Silk Frog-Button Blouse",
+   "tags": "chinese,cultural,festive",
+   "bodies": [
+    "girl"
+   ],
+   "prompt": "Put a child's Chinese red silk blouse with a mandarin collar, gold cloud embroidery and frog-knot (pankou) buttons along a curved front opening, short sleeves on this exact girl. It covers her camisole completely and reaches at least her hips. Modest and child-appropriate: no bare midriff, no bare shoulders. Change nothing else: keep her pose, arms, hands, body, face, hair cap, skin and the white background exactly the same. Same illustration style."
+  },
+  {
+   "id": "we_top_peterpan",
+   "mode": "edit",
+   "inputs": [
+    "art-src/template/base_haircap_v1.png"
+   ],
+   "seeds": [
+    1,
+    2,
+    3
+   ],
+   "kind": "clothes",
+   "base": "art-src/template/base_haircap_v1.png",
+   "region": [
+    0.1,
+    0.17,
+    0.9,
+    0.52
+   ],
+   "name": "Peter Pan Blouse",
+   "tags": "western,school",
+   "bodies": [
+    "girl"
+   ],
+   "prompt": "Put a child's white cotton blouse with a round Peter Pan collar edged in navy, small pearl buttons and short sleeves on this exact girl. It covers her camisole completely and reaches at least her hips. Modest and child-appropriate: no bare midriff, no bare shoulders. Change nothing else: keep her pose, arms, hands, body, face, hair cap, skin and the white background exactly the same. Same illustration style."
+  },
+  {
+   "id": "we_top_ruffle",
+   "mode": "edit",
+   "inputs": [
+    "art-src/template/base_haircap_v1.png"
+   ],
+   "seeds": [
+    1,
+    2,
+    3
+   ],
+   "kind": "clothes",
+   "base": "art-src/template/base_haircap_v1.png",
+   "region": [
+    0.1,
+    0.17,
+    0.9,
+    0.52
+   ],
+   "name": "Ruffle Top",
+   "tags": "western,party",
+   "bodies": [
+    "girl"
+   ],
+   "prompt": "Put a child's peach top with soft tiered ruffles down the front and flutter sleeves on this exact girl. It covers her camisole completely and reaches at least her hips. Modest and child-appropriate: no bare midriff, no bare shoulders. Change nothing else: keep her pose, arms, hands, body, face, hair cap, skin and the white background exactly the same. Same illustration style."
+  },
+  {
+   "id": "we_top_sailor",
+   "mode": "edit",
+   "inputs": [
+    "art-src/template/base_haircap_v1.png"
+   ],
+   "seeds": [
+    1,
+    2,
+    3
+   ],
+   "kind": "clothes",
+   "base": "art-src/template/base_haircap_v1.png",
+   "region": [
+    0.1,
+    0.17,
+    0.9,
+    0.52
+   ],
+   "name": "Sailor Top",
+   "tags": "western,summer",
+   "bodies": [
+    "girl"
+   ],
+   "prompt": "Put a child's navy and white sailor top with a square sailor collar, a red ribbon tie and short sleeves on this exact girl. It covers her camisole completely and reaches at least her hips. Modest and child-appropriate: no bare midriff, no bare shoulders. Change nothing else: keep her pose, arms, hands, body, face, hair cap, skin and the white background exactly the same. Same illustration style."
+  },
+  {
+   "id": "we_top_hoodie_star",
+   "mode": "edit",
+   "inputs": [
+    "art-src/template/base_haircap_v1.png"
+   ],
+   "seeds": [
+    1,
+    2,
+    3
+   ],
+   "kind": "clothes",
+   "base": "art-src/template/base_haircap_v1.png",
+   "region": [
+    0.1,
+    0.17,
+    0.9,
+    0.52
+   ],
+   "name": "Star Hoodie",
+   "tags": "western,everyday,sporty",
+   "bodies": [
+    "girl"
+   ],
+   "prompt": "Put a child's sky-blue hoodie with a white star print, long sleeves, a front pocket and the hood down on this exact girl. It covers her camisole completely and reaches at least her hips. Modest and child-appropriate: no bare midriff, no bare shoulders. Change nothing else: keep her pose, arms, hands, body, face, hair cap, skin and the white background exactly the same. Same illustration style."
+  },
+  {
+   "id": "we_top_tee_puff",
+   "mode": "edit",
+   "inputs": [
+    "art-src/template/base_haircap_v1.png"
+   ],
+   "seeds": [
+    1,
+    2,
+    3
+   ],
+   "kind": "clothes",
+   "base": "art-src/template/base_haircap_v1.png",
+   "region": [
+    0.1,
+    0.17,
+    0.9,
+    0.52
+   ],
+   "name": "Puff-Sleeve Tee",
+   "tags": "western,everyday",
+   "bodies": [
+    "girl"
+   ],
+   "prompt": "Put a child's lemon-yellow t-shirt with short puff sleeves and a little daisy embroidered on the chest on this exact girl. It covers her camisole completely and reaches at least her hips. Modest and child-appropriate: no bare midriff, no bare shoulders. Change nothing else: keep her pose, arms, hands, body, face, hair cap, skin and the white background exactly the same. Same illustration style."
+  },
+  {
+   "id": "we_top_cardigan",
+   "mode": "edit",
+   "inputs": [
+    "art-src/template/base_haircap_v1.png"
+   ],
+   "seeds": [
+    1,
+    2,
+    3
+   ],
+   "kind": "clothes",
+   "base": "art-src/template/base_haircap_v1.png",
+   "region": [
+    0.1,
+    0.17,
+    0.9,
+    0.52
+   ],
+   "name": "Button Cardigan",
+   "tags": "western,cosy",
+   "bodies": [
+    "girl"
+   ],
+   "prompt": "Put a child's soft pink knitted cardigan buttoned all the way down, with long sleeves and little heart buttons on this exact girl. It covers her camisole completely and reaches at least her hips. Modest and child-appropriate: no bare midriff, no bare shoulders. Change nothing else: keep her pose, arms, hands, body, face, hair cap, skin and the white background exactly the same. Same illustration style."
+  },
+  {
+   "id": "we_top_denim_jacket",
+   "mode": "edit",
+   "inputs": [
+    "art-src/template/base_haircap_v1.png"
+   ],
+   "seeds": [
+    1,
+    2,
+    3
+   ],
+   "kind": "clothes",
+   "base": "art-src/template/base_haircap_v1.png",
+   "region": [
+    0.1,
+    0.17,
+    0.9,
+    0.52
+   ],
+   "name": "Denim Jacket",
+   "tags": "western,everyday",
+   "bodies": [
+    "girl"
+   ],
+   "prompt": "Put a child's light-blue denim jacket with sleeves rolled to the elbow, buttoned closed, with two chest pockets and a flower patch on this exact girl. It covers her camisole completely and reaches at least her hips. Modest and child-appropriate: no bare midriff, no bare shoulders. Change nothing else: keep her pose, arms, hands, body, face, hair cap, skin and the white background exactly the same. Same illustration style."
+  },
+  {
+   "id": "gh_top_kente",
+   "mode": "edit",
+   "inputs": [
+    "art-src/template/base_haircap_v1.png"
+   ],
+   "seeds": [
+    1,
+    2,
+    3
+   ],
+   "kind": "clothes",
+   "base": "art-src/template/base_haircap_v1.png",
+   "region": [
+    0.1,
+    0.17,
+    0.9,
+    0.52
+   ],
+   "name": "Kente-Print Top",
+   "tags": "ghanaian,african,cultural",
+   "bodies": [
+    "girl"
+   ],
+   "prompt": "Put a child's loose top in a bright Ghanaian kente-style woven pattern of gold, green, red and black stripes and blocks, with short sleeves and a round neck on this exact girl. It covers her camisole completely and reaches at least her hips. Modest and child-appropriate: no bare midriff, no bare shoulders. Change nothing else: keep her pose, arms, hands, body, face, hair cap, skin and the white background exactly the same. Same illustration style."
+  },
+  {
+   "id": "ma_top_kaftan",
+   "mode": "edit",
+   "inputs": [
+    "art-src/template/base_haircap_v1.png"
+   ],
+   "seeds": [
+    1,
+    2,
+    3
+   ],
+   "kind": "clothes",
+   "base": "art-src/template/base_haircap_v1.png",
+   "region": [
+    0.1,
+    0.17,
+    0.9,
+    0.52
+   ],
+   "name": "Kaftan Top",
+   "tags": "moroccan,cultural",
+   "bodies": [
+    "girl"
+   ],
+   "prompt": "Put a child's Moroccan kaftan-style top in teal with gold sfifa braid trim down the front, little knot buttons and wide three-quarter sleeves, hip length on this exact girl. It covers her camisole completely and reaches at least her hips. Modest and child-appropriate: no bare midriff, no bare shoulders. Change nothing else: keep her pose, arms, hands, body, face, hair cap, skin and the white background exactly the same. Same illustration style."
+  },
+  {
+   "id": "us_top_hawaiian",
+   "mode": "edit",
+   "inputs": [
+    "art-src/template/base_haircap_v1.png"
+   ],
+   "seeds": [
+    1,
+    2,
+    3
+   ],
+   "kind": "clothes",
+   "base": "art-src/template/base_haircap_v1.png",
+   "region": [
+    0.1,
+    0.17,
+    0.9,
+    0.52
+   ],
+   "name": "Hawaiian Shirt",
+   "tags": "hawaiian,summer",
+   "bodies": [
+    "girl"
+   ],
+   "prompt": "Put a child's short-sleeved Hawaiian aloha shirt with big pink hibiscus flowers and green leaves on a white background, buttoned closed on this exact girl. It covers her camisole completely and reaches at least her hips. Modest and child-appropriate: no bare midriff, no bare shoulders. Change nothing else: keep her pose, arms, hands, body, face, hair cap, skin and the white background exactly the same. Same illustration style."
+  },
+  {
+   "id": "nl_top_bodice",
+   "mode": "edit",
+   "inputs": [
+    "art-src/template/base_haircap_v1.png"
+   ],
+   "seeds": [
+    1,
+    2,
+    3
+   ],
+   "kind": "clothes",
+   "base": "art-src/template/base_haircap_v1.png",
+   "region": [
+    0.1,
+    0.17,
+    0.9,
+    0.52
+   ],
+   "name": "Dutch Embroidered Bodice",
+   "tags": "dutch,cultural",
+   "bodies": [
+    "girl"
+   ],
+   "prompt": "Put a child's Dutch folk outfit top: a white blouse with short sleeves under a red bodice with colourful embroidered flowers across the front on this exact girl. It covers her camisole completely and reaches at least her hips. Modest and child-appropriate: no bare midriff, no bare shoulders. Change nothing else: keep her pose, arms, hands, body, face, hair cap, skin and the white background exactly the same. Same illustration style."
+  },
+  {
+   "id": "ru_top_folk_blouse",
+   "mode": "edit",
+   "inputs": [
+    "art-src/template/base_haircap_v1.png"
+   ],
+   "seeds": [
+    1,
+    2,
+    3
+   ],
+   "kind": "clothes",
+   "base": "art-src/template/base_haircap_v1.png",
+   "region": [
+    0.1,
+    0.17,
+    0.9,
+    0.52
+   ],
+   "name": "Russian Folk Blouse",
+   "tags": "russian,cultural",
+   "bodies": [
+    "girl"
+   ],
+   "prompt": "Put a child's Russian folk blouse in white linen with red cross-stitch embroidery on the wide puffed sleeves and the round neckline, worn under a short red sarafan bodice with straps on this exact girl. It covers her camisole completely and reaches at least her hips. Modest and child-appropriate: no bare midriff, no bare shoulders. Change nothing else: keep her pose, arms, hands, body, face, hair cap, skin and the white background exactly the same. Same illustration style."
+  },
+  {
+   "id": "we_top_peasant",
+   "mode": "edit",
+   "inputs": [
+    "art-src/template/base_haircap_v1.png"
+   ],
+   "seeds": [
+    1,
+    2,
+    3
+   ],
+   "kind": "clothes",
+   "base": "art-src/template/base_haircap_v1.png",
+   "region": [
+    0.1,
+    0.17,
+    0.9,
+    0.52
+   ],
+   "name": "Peasant Blouse",
+   "tags": "western,boho,summer",
+   "bodies": [
+    "girl"
+   ],
+   "prompt": "Put a child's white peasant blouse with a gathered round neckline, little blue flower embroidery and three-quarter balloon sleeves on this exact girl. It covers her camisole completely and reaches at least her hips. Modest and child-appropriate: no bare midriff, no bare shoulders. Change nothing else: keep her pose, arms, hands, body, face, hair cap, skin and the white background exactly the same. Same illustration style."
+  },
+  {
+   "id": "we_top_tee_polka",
+   "mode": "edit",
+   "inputs": [
+    "art-src/template/base_haircap_v1.png"
+   ],
+   "seeds": [
+    1,
+    2,
+    3
+   ],
+   "kind": "clothes",
+   "base": "art-src/template/base_haircap_v1.png",
+   "region": [
+    0.1,
+    0.17,
+    0.9,
+    0.52
+   ],
+   "name": "Polka-Dot Tee",
+   "tags": "western,everyday",
+   "bodies": [
+    "girl"
+   ],
+   "prompt": "Put a child's red t-shirt with white polka dots and short sleeves on this exact girl. It covers her camisole completely and reaches at least her hips. Modest and child-appropriate: no bare midriff, no bare shoulders. Change nothing else: keep her pose, arms, hands, body, face, hair cap, skin and the white background exactly the same. Same illustration style."
+  },
+  {
+   "id": "we_top_sweater_rainbow",
+   "mode": "edit",
+   "inputs": [
+    "art-src/template/base_haircap_v1.png"
+   ],
+   "seeds": [
+    1,
+    2,
+    3
+   ],
+   "kind": "clothes",
+   "base": "art-src/template/base_haircap_v1.png",
+   "region": [
+    0.1,
+    0.17,
+    0.9,
+    0.52
+   ],
+   "name": "Rainbow Sweater",
+   "tags": "western,winter,rainbow",
+   "bodies": [
+    "girl"
+   ],
+   "prompt": "Put a child's white knitted sweater with a big rainbow and little clouds on the front and long sleeves on this exact girl. It covers her camisole completely and reaches at least her hips. Modest and child-appropriate: no bare midriff, no bare shoulders. Change nothing else: keep her pose, arms, hands, body, face, hair cap, skin and the white background exactly the same. Same illustration style."
+  },
+  {
+   "id": "ua_top_vyshyvanka",
+   "mode": "edit",
+   "inputs": [
+    "art-src/template/base_haircap_v1.png"
+   ],
+   "seeds": [
+    1,
+    2,
+    3
+   ],
+   "kind": "clothes",
+   "base": "art-src/template/base_haircap_v1.png",
+   "region": [
+    0.1,
+    0.17,
+    0.9,
+    0.52
+   ],
+   "name": "Vyshyvanka Blouse",
+   "tags": "ukrainian,cultural",
+   "bodies": [
+    "girl"
+   ],
+   "prompt": "Put a child's Ukrainian vyshyvanka: a white linen blouse with red and black geometric cross-stitch embroidery on the sleeves and a slit neckline tied with red tassels on this exact girl. It covers her camisole completely and reaches at least her hips. Modest and child-appropriate: no bare midriff, no bare shoulders. Change nothing else: keep her pose, arms, hands, body, face, hair cap, skin and the white background exactly the same. Same illustration style."
+  },
+  {
+   "id": "vn_top_ao_ba_ba",
+   "mode": "edit",
+   "inputs": [
+    "art-src/template/base_haircap_v1.png"
+   ],
+   "seeds": [
+    1,
+    2,
+    3
+   ],
+   "kind": "clothes",
+   "base": "art-src/template/base_haircap_v1.png",
+   "region": [
+    0.1,
+    0.17,
+    0.9,
+    0.52
+   ],
+   "name": "Áo Bà Ba Top",
+   "tags": "vietnamese,cultural",
+   "bodies": [
+    "girl"
+   ],
+   "prompt": "Put a child's Vietnamese áo bà ba top in pale yellow silk with a round collarless neck, buttons down the front and long sleeves, hip length on this exact girl. It covers her camisole completely and reaches at least her hips. Modest and child-appropriate: no bare midriff, no bare shoulders. Change nothing else: keep her pose, arms, hands, body, face, hair cap, skin and the white background exactly the same. Same illustration style."
+  }
+ ]
+}

@@ -1,0 +1,28 @@
+{
+  "id": "in_top_kurti_mirror",
+  "collection": "in",
+  "slot": "top",
+  "name": "Mirror-Work Kurti",
+  "parts": [
+    {
+      "part": "main",
+      "file": "wardrobe/in/in_top_kurti_mirror__main.webp",
+      "offset": [
+        196,
+        736
+      ],
+      "size": [
+        657,
+        883
+      ],
+      "z": 312,
+      "group": "body"
+    }
+  ],
+  "thumb": "wardrobe/in/in_top_kurti_mirror__thumb.webp",
+  "tags": [
+    "indian",
+    "cultural",
+    "festive"
+  ]
+}

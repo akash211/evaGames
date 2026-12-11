@@ -1,0 +1,158 @@
+{
+ "core_makeuplid_pink": {
+  "seed": 1,
+  "notes": [
+   "clean cut, area 0.0097"
+  ],
+  "source": "art-src/gen/15_makeup/core_makeuplid_pink_s1.png",
+  "job": {
+   "kind": "diff",
+   "name": "Pink Eyeshadow",
+   "tags": "makeup",
+   "base": "art-src/template/base_haircap_v1.png"
+  }
+ },
+ "core_makeuplid_lilac": {
+  "seed": 1,
+  "notes": [
+   "clean cut, area 0.0096"
+  ],
+  "source": "art-src/gen/15_makeup/core_makeuplid_lilac_s1.png",
+  "job": {
+   "kind": "diff",
+   "name": "Lilac Eyeshadow",
+   "tags": "makeup",
+   "base": "art-src/template/base_haircap_v1.png"
+  }
+ },
+ "core_makeuplid_gold": {
+  "seed": 2,
+  "notes": [
+   "clean cut, area 0.0053"
+  ],
+  "source": "art-src/gen/15_makeup/core_makeuplid_gold_s2.png",
+  "job": {
+   "kind": "diff",
+   "name": "Gold Shimmer",
+   "tags": "makeup,sparkle",
+   "base": "art-src/template/base_haircap_v1.png"
+  }
+ },
+ "core_makeupblush_peach": {
+  "seed": 1,
+  "notes": [
+   "clean cut, area 0.0057"
+  ],
+  "source": "art-src/gen/15_makeup/core_makeupblush_peach_s1.png",
+  "job": {
+   "kind": "diff",
+   "name": "Peach Blush",
+   "tags": "makeup",
+   "base": "art-src/template/base_haircap_v1.png"
+  }
+ },
+ "core_makeupblush_rose": {
+  "seed": 1,
+  "notes": [
+   "clean cut, area 0.0066"
+  ],
+  "source": "art-src/gen/15_makeup/core_makeupblush_rose_s1.png",
+  "job": {
+   "kind": "diff",
+   "name": "Rosy Blush",
+   "tags": "makeup",
+   "base": "art-src/template/base_haircap_v1.png"
+  }
+ },
+ "core_makeuplip_cherry": {
+  "seed": 2,
+  "notes": [
+   "clean cut, area 0.0017"
+  ],
+  "source": "art-src/gen/15_makeup/core_makeuplip_cherry_s2.png",
+  "job": {
+   "kind": "diff",
+   "name": "Cherry Gloss",
+   "tags": "makeup",
+   "base": "art-src/template/base_haircap_v1.png"
+  }
+ },
+ "core_makeuplip_coral": {
+  "seed": 2,
+  "notes": [
+   "clean cut, area 0.0014"
+  ],
+  "source": "art-src/gen/15_makeup/core_makeuplip_coral_s2.png",
+  "job": {
+   "kind": "diff",
+   "name": "Coral Tint",
+   "tags": "makeup",
+   "base": "art-src/template/base_haircap_v1.png"
+  }
+ },
+ "core_makeuplip_berry": {
+  "seed": 2,
+  "notes": [
+   "clean cut, area 0.0017"
+  ],
+  "source": "art-src/gen/15_makeup/core_makeuplip_berry_s2.png",
+  "job": {
+   "kind": "diff",
+   "name": "Berry Gloss",
+   "tags": "makeup",
+   "base": "art-src/template/base_haircap_v1.png"
+  }
+ },
+ "core_sticker_heart": {
+  "seed": 1,
+  "notes": [
+   "clean cut, area 0.0017"
+  ],
+  "source": "art-src/gen/15_makeup/core_sticker_heart_s1.png",
+  "job": {
+   "kind": "diff",
+   "name": "Heart Gem",
+   "tags": "sticker,sparkle",
+   "base": "art-src/template/base_haircap_v1.png"
+  }
+ },
+ "core_sticker_star": {
+  "seed": 1,
+  "notes": [
+   "clean cut, area 0.0018"
+  ],
+  "source": "art-src/gen/15_makeup/core_sticker_star_s1.png",
+  "job": {
+   "kind": "diff",
+   "name": "Star Gem",
+   "tags": "sticker,sparkle",
+   "base": "art-src/template/base_haircap_v1.png"
+  }
+ },
+ "core_sticker_butterfly": {
+  "seed": 1,
+  "notes": [
+   "clean cut, area 0.0054"
+  ],
+  "source": "art-src/gen/15_makeup/core_sticker_butterfly_s1.png",
+  "job": {
+   "kind": "diff",
+   "name": "Butterfly",
+   "tags": "sticker,facepaint",
+   "base": "art-src/template/base_haircap_v1.png"
+  }
+ },
+ "in_sticker_bindi": {
+  "seed": 1,
+  "notes": [
+   "clean cut, area 0.0006"
+  ],
+  "source": "art-src/gen/15_makeup/in_sticker_bindi_s1.png",
+  "job": {
+   "kind": "diff",
+   "name": "Bindi Gem",
+   "tags": "indian,sticker",
+   "base": "art-src/template/base_haircap_v1.png"
+  }
+ }
+}

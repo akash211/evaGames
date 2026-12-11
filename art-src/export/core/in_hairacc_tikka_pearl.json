@@ -1,0 +1,28 @@
+{
+  "id": "in_hairacc_tikka_pearl",
+  "collection": "in",
+  "slot": "hairAcc",
+  "name": "Pearl Maang Tikka",
+  "parts": [
+    {
+      "part": "main",
+      "file": "wardrobe/in/in_hairacc_tikka_pearl__main.webp",
+      "offset": [
+        254,
+        85
+      ],
+      "size": [
+        547,
+        330
+      ],
+      "z": 615,
+      "group": "head"
+    }
+  ],
+  "thumb": "wardrobe/in/in_hairacc_tikka_pearl__thumb.webp",
+  "tags": [
+    "indian",
+    "jewellery",
+    "festive"
+  ]
+}

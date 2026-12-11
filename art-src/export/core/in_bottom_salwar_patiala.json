@@ -1,0 +1,27 @@
+{
+  "id": "in_bottom_salwar_patiala",
+  "collection": "in",
+  "slot": "bottom",
+  "name": "Patiala Salwar",
+  "parts": [
+    {
+      "part": "main",
+      "file": "wardrobe/in/in_bottom_salwar_patiala__main.webp",
+      "offset": [
+        269,
+        1191
+      ],
+      "size": [
+        504,
+        725
+      ],
+      "z": 302,
+      "group": "body"
+    }
+  ],
+  "thumb": "wardrobe/in/in_bottom_salwar_patiala__thumb.webp",
+  "tags": [
+    "indian",
+    "cultural"
+  ]
+}

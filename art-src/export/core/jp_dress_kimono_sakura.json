@@ -1,0 +1,28 @@
+{
+  "id": "jp_dress_kimono_sakura",
+  "collection": "jp",
+  "slot": "dress",
+  "name": "Sakura Kimono",
+  "parts": [
+    {
+      "part": "main",
+      "file": "wardrobe/jp/jp_dress_kimono_sakura__main.webp",
+      "offset": [
+        132,
+        691
+      ],
+      "size": [
+        808,
+        1193
+      ],
+      "z": 322,
+      "group": "body"
+    }
+  ],
+  "thumb": "wardrobe/jp/jp_dress_kimono_sakura__thumb.webp",
+  "tags": [
+    "japanese",
+    "cultural",
+    "festive"
+  ]
+}

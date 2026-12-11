@@ -1,0 +1,30 @@
+{
+  "id": "we_top_hoodie_lilac_girl11",
+  "collection": "we",
+  "slot": "top",
+  "name": "Lilac Hoodie",
+  "parts": [
+    {
+      "part": "main",
+      "file": "wardrobe/we/we_top_hoodie_lilac_girl11__main.webp",
+      "offset": [
+        126,
+        627
+      ],
+      "size": [
+        788,
+        943
+      ],
+      "z": 312,
+      "group": "body"
+    }
+  ],
+  "thumb": "wardrobe/we/we_top_hoodie_lilac_girl11__thumb.webp",
+  "tags": [
+    "western",
+    "sporty"
+  ],
+  "bodies": [
+    "girl11"
+  ]
+}

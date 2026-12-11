@@ -1,0 +1,27 @@
+{
+  "id": "in_top_kurti_print",
+  "collection": "in",
+  "slot": "top",
+  "name": "Block-Print Kurti",
+  "parts": [
+    {
+      "part": "main",
+      "file": "wardrobe/in/in_top_kurti_print__main.webp",
+      "offset": [
+        196,
+        743
+      ],
+      "size": [
+        649,
+        862
+      ],
+      "z": 312,
+      "group": "body"
+    }
+  ],
+  "thumb": "wardrobe/in/in_top_kurti_print__thumb.webp",
+  "tags": [
+    "indian",
+    "everyday"
+  ]
+}

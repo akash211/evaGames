@@ -1,0 +1,28 @@
+{
+  "id": "we_bag_crossbody_bunny",
+  "collection": "we",
+  "slot": "handheld",
+  "name": "Bunny Bag",
+  "parts": [
+    {
+      "part": "main",
+      "file": "wardrobe/we/we_bag_crossbody_bunny__main.webp",
+      "offset": [
+        67,
+        740
+      ],
+      "size": [
+        902,
+        903
+      ],
+      "z": 382,
+      "group": "body"
+    }
+  ],
+  "thumb": "wardrobe/we/we_bag_crossbody_bunny__thumb.webp",
+  "tags": [
+    "western",
+    "cute",
+    "playful"
+  ]
+}

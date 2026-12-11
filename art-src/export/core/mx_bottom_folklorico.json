@@ -1,0 +1,28 @@
+{
+  "id": "mx_bottom_folklorico",
+  "collection": "mx",
+  "slot": "bottom",
+  "name": "Folkl\u00f3rico Skirt",
+  "parts": [
+    {
+      "part": "main",
+      "file": "wardrobe/mx/mx_bottom_folklorico__main.webp",
+      "offset": [
+        2,
+        916
+      ],
+      "size": [
+        1022,
+        951
+      ],
+      "z": 302,
+      "group": "body"
+    }
+  ],
+  "thumb": "wardrobe/mx/mx_bottom_folklorico__thumb.webp",
+  "tags": [
+    "mexican",
+    "cultural",
+    "dance"
+  ]
+}

@@ -1,0 +1,117 @@
+{
+  "name": "03_turnaround_test",
+  "notes": "8-view (every 45 deg) feasibility test on the bare template. Pass if face, hair, proportions and innerwear stay consistent across views.",
+  "jobs": [
+    {
+      "id": "tpl_view_fr",
+      "mode": "angle",
+      "style": false,
+      "inputs": [
+        "art-src/template/template_v1.png"
+      ],
+      "seeds": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "prompt": "将镜头向右旋转45度. Rotate the camera 45 degrees to the right: same girl, same outfit, same full-body framing, plain white background, same illustration style."
+    },
+    {
+      "id": "tpl_view_fl",
+      "mode": "angle",
+      "style": false,
+      "inputs": [
+        "art-src/template/template_v1.png"
+      ],
+      "seeds": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "prompt": "将镜头向左旋转45度. Rotate the camera 45 degrees to the left: same girl, same outfit, same full-body framing, plain white background, same illustration style."
+    },
+    {
+      "id": "tpl_view_r",
+      "mode": "angle",
+      "style": false,
+      "inputs": [
+        "art-src/template/template_v1.png"
+      ],
+      "seeds": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "prompt": "将镜头向右旋转90度. Rotate the camera 90 degrees to the right, side profile view: same girl, same outfit, same full-body framing, plain white background, same illustration style."
+    },
+    {
+      "id": "tpl_view_l",
+      "mode": "angle",
+      "style": false,
+      "inputs": [
+        "art-src/template/template_v1.png"
+      ],
+      "seeds": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "prompt": "将镜头向左旋转90度. Rotate the camera 90 degrees to the left, side profile view: same girl, same outfit, same full-body framing, plain white background, same illustration style."
+    },
+    {
+      "id": "tpl_view_b",
+      "mode": "edit",
+      "style": false,
+      "inputs": [
+        "art-src/template/template_v1.png"
+      ],
+      "seeds": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "prompt": "Show this exact same girl from directly behind (back view): the back of her head and short wavy chestnut bob, the back of the lilac camisole and lilac shorts, her heels, arms in the same position. Same proportions, same full-body framing, plain white background, same illustration style."
+    },
+    {
+      "id": "tpl_view_br",
+      "mode": "edit",
+      "style": false,
+      "inputs": [
+        "art-src/template/template_v1.png"
+      ],
+      "seeds": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "prompt": "Show this exact same girl from behind and to her right (three-quarter back view, camera 135 degrees around): mostly the back of her head and bob with a glimpse of her right cheek, the back of the lilac camisole and shorts. Same proportions, same full-body framing, plain white background, same illustration style."
+    },
+    {
+      "id": "tpl_view_bl",
+      "mode": "edit",
+      "style": false,
+      "inputs": [
+        "art-src/template/template_v1.png"
+      ],
+      "seeds": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "prompt": "Show this exact same girl from behind and to her left (three-quarter back view, camera 135 degrees around the other way): mostly the back of her head and bob with a glimpse of her left cheek, the back of the lilac camisole and shorts. Same proportions, same full-body framing, plain white background, same illustration style."
+    }
+  ]
+}

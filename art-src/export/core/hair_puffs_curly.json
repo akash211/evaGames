@@ -1,0 +1,27 @@
+{
+  "id": "hair_puffs_curly",
+  "collection": "core",
+  "slot": "hair",
+  "name": "Curly Puffs",
+  "parts": [
+    {
+      "part": "front",
+      "file": "hair/core_hair_puffs_curly__front.webp",
+      "offset": [
+        60,
+        30
+      ],
+      "size": [
+        930,
+        640
+      ],
+      "z": 602,
+      "group": "head"
+    }
+  ],
+  "thumb": "hair/core_hair_puffs_curly__thumb.webp",
+  "tags": [
+    "updo",
+    "curly"
+  ]
+}

@@ -1,0 +1,12 @@
+{
+  "name": "05_haircap_v2",
+  "notes": "Hair-cap base v2: the 04 caps all put a bun on top of the head, which shows through every hairstyle. Two wordings, 6 seeds each; pick one with nothing above the skull outline.",
+  "jobs": [
+    {"id": "base_haircap_v2", "mode": "edit", "inputs": ["art-src/template/template_v1.png"], "seeds": [1, 2, 3, 4, 5, 6],
+     "prompt": "Change only her hair: all of her hair is slicked down smooth and flat into a close-fitting cap that hugs her scalp, following the round outline of her skull, with a visible hairline on her forehead. No bun, no ponytail, no braids, no hair tie, nothing sticking up above or behind her head. Her ears, neck and shoulders are fully visible and no hair falls below her ears. Keep her face, pose, body, clothes and the white background exactly the same. Same illustration style.",
+     "negative": "bun, top knot, ponytail, braid, pigtails, hair tie, scrunchie, hair accessory, long hair, hair on shoulders, photo, 3d render, adult, black outlines, blurry, lowres, extra fingers, text, watermark"},
+    {"id": "base_haircap_v3", "mode": "edit", "inputs": ["art-src/template/template_v1.png"], "seeds": [1, 2, 3, 4, 5, 6],
+     "prompt": "Change only her hair to a very short pixie crop, hair under 1 cm long, lying close to the scalp like a smooth swim cap, following the round outline of her skull, with a visible hairline. No bun, no ponytail, nothing on top of her head. Her ears, neck and shoulders are fully visible. Keep her face, pose, body, clothes and the white background exactly the same. Same illustration style.",
+     "negative": "bun, top knot, ponytail, braid, pigtails, hair tie, scrunchie, hair accessory, long hair, hair on shoulders, photo, 3d render, adult, black outlines, blurry, lowres, extra fingers, text, watermark"}
+  ]
+}

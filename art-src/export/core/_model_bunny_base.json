@@ -1,0 +1,15 @@
+{
+  "part": "base",
+  "file": "avatar/model_bunny__base.webp",
+  "offset": [
+    133,
+    97
+  ],
+  "size": [
+    776,
+    1874
+  ],
+  "z": 200,
+  "group": "body",
+  "includesInnerwear": true
+}

@@ -1,0 +1,411 @@
+{
+ "name": "11_turnaround_items_v2",
+ "notes": "Second pass of 09 after the back views turned to face the viewer: back views say 'keep her facing away' (test 10, variant A), front views forbid lilac/purple bleeding from the innerwear (variant E). Ballgown b and fr reuse the test-10 images.",
+ "jobs": [
+  {
+   "id": "we_dress_ballgown_rose__fr",
+   "mode": "edit",
+   "style": false,
+   "inputs": [
+    "art-src/template/views/base_fr.png",
+    "art-src/gen/02_spike_items/we_dress_ballgown_rose_s3.png"
+   ],
+   "seeds": [
+    1,
+    2
+   ],
+   "prompt": "Image 1 shows a little girl seen from a three-quarter front view, her face turned to the right. Image 2 shows the same girl from the front wearing a pink ballgown. Keep image 1's camera angle, face, pose, body, skin, smooth brown hair cap, size, position and plain white background exactly the same. Put the dress from image 2 on her: exactly the same garment with exactly the same colours (no new colours), pattern, trims, sleeves and length, as it looks from the angle of image 1. The dress fully covers her lilac camisole and shorts; none of the lilac shows. Do not copy the hairstyle from image 2. One girl only, same illustration style.",
+   "negative": "purple skirt, lavender, ombre, changed pose, changed camera angle, different girl, two girls, photo, 3d render, adult, black outlines, blurry, lowres, text, watermark, cropped feet, cropped head"
+  },
+  {
+   "id": "we_dress_ballgown_rose__r",
+   "mode": "edit",
+   "style": false,
+   "inputs": [
+    "art-src/template/views/base_r.png",
+    "art-src/gen/02_spike_items/we_dress_ballgown_rose_s3.png"
+   ],
+   "seeds": [
+    1,
+    2
+   ],
+   "prompt": "Image 1 shows a little girl seen from side profile, facing right. Image 2 shows the same girl from the front wearing a pink ballgown. Keep image 1's camera angle, face, pose, body, skin, smooth brown hair cap, size, position and plain white background exactly the same. Put the dress from image 2 on her: exactly the same garment with exactly the same colours (no new colours), pattern, trims, sleeves and length, as it looks from the angle of image 1. The dress fully covers her lilac camisole and shorts; none of the lilac shows. Do not copy the hairstyle from image 2. One girl only, same illustration style.",
+   "negative": "purple skirt, lavender, ombre, changed pose, changed camera angle, different girl, two girls, photo, 3d render, adult, black outlines, blurry, lowres, text, watermark, cropped feet, cropped head"
+  },
+  {
+   "id": "we_dress_ballgown_rose__br",
+   "mode": "edit",
+   "style": false,
+   "inputs": [
+    "art-src/template/views/base_br.png",
+    "art-src/gen/02_spike_items/we_dress_ballgown_rose_s3.png"
+   ],
+   "seeds": [
+    1,
+    2
+   ],
+   "prompt": "Image 1 shows a little girl seen from a three-quarter back view from behind and to the right: mostly her back, only a glimpse of her right cheek and ear. Image 2 shows the same girl from the front wearing a pink ballgown. Keep her facing away from the viewer exactly as in image 1, pose, body, skin, smooth brown hair cap, size, position and plain white background exactly the same. Put the dress from image 2 on her: exactly the same garment with exactly the same colours (no new colours), pattern, trims, sleeves and length, as it looks from the angle of image 1, seen from the back. The dress fully covers her lilac camisole and shorts; none of the lilac shows. Do not copy the hairstyle from image 2. One girl only, same illustration style.",
+   "negative": "face visible, front view, girl facing the viewer, turned around, changed pose, different girl, two girls, photo, 3d render, adult, black outlines, blurry, lowres, text, watermark, cropped feet, cropped head"
+  },
+  {
+   "id": "we_dress_ballgown_rose__b",
+   "mode": "edit",
+   "style": false,
+   "inputs": [
+    "art-src/template/views/base_b.png",
+    "art-src/gen/02_spike_items/we_dress_ballgown_rose_s3.png"
+   ],
+   "seeds": [
+    1,
+    2
+   ],
+   "prompt": "Image 1 shows a little girl seen from directly behind: we see her back, the back of her head and her heels, and her face is not visible. Image 2 shows the same girl from the front wearing a pink ballgown. Keep her facing away from the viewer exactly as in image 1, pose, body, skin, smooth brown hair cap, size, position and plain white background exactly the same. Put the dress from image 2 on her: exactly the same garment with exactly the same colours (no new colours), pattern, trims, sleeves and length, as it looks from the angle of image 1, seen from the back. The dress fully covers her lilac camisole and shorts; none of the lilac shows. Do not copy the hairstyle from image 2. One girl only, same illustration style.",
+   "negative": "face visible, front view, girl facing the viewer, turned around, changed pose, different girl, two girls, photo, 3d render, adult, black outlines, blurry, lowres, text, watermark, cropped feet, cropped head"
+  },
+  {
+   "id": "jp_dress_yukata_goldfish__fr",
+   "mode": "edit",
+   "style": false,
+   "inputs": [
+    "art-src/template/views/base_fr.png",
+    "art-src/gen/02_spike_items/jp_dress_yukata_goldfish_s4.png"
+   ],
+   "seeds": [
+    1,
+    2
+   ],
+   "prompt": "Image 1 shows a little girl seen from a three-quarter front view, her face turned to the right. Image 2 shows the same girl from the front wearing a yukata with its obi sash. Keep image 1's camera angle, face, pose, body, skin, smooth brown hair cap, size, position and plain white background exactly the same. Put the dress from image 2 on her: exactly the same garment with exactly the same colours (no new colours), pattern, trims, sleeves and length, as it looks from the angle of image 1. The dress fully covers her lilac camisole and shorts; none of the lilac shows. Do not copy the hairstyle from image 2. One girl only, same illustration style.",
+   "negative": "purple skirt, lavender, ombre, changed pose, changed camera angle, different girl, two girls, photo, 3d render, adult, black outlines, blurry, lowres, text, watermark, cropped feet, cropped head"
+  },
+  {
+   "id": "jp_dress_yukata_goldfish__r",
+   "mode": "edit",
+   "style": false,
+   "inputs": [
+    "art-src/template/views/base_r.png",
+    "art-src/gen/02_spike_items/jp_dress_yukata_goldfish_s4.png"
+   ],
+   "seeds": [
+    1,
+    2
+   ],
+   "prompt": "Image 1 shows a little girl seen from side profile, facing right. Image 2 shows the same girl from the front wearing a yukata with its obi sash. Keep image 1's camera angle, face, pose, body, skin, smooth brown hair cap, size, position and plain white background exactly the same. Put the dress from image 2 on her: exactly the same garment with exactly the same colours (no new colours), pattern, trims, sleeves and length, as it looks from the angle of image 1. The dress fully covers her lilac camisole and shorts; none of the lilac shows. Do not copy the hairstyle from image 2. One girl only, same illustration style.",
+   "negative": "purple skirt, lavender, ombre, changed pose, changed camera angle, different girl, two girls, photo, 3d render, adult, black outlines, blurry, lowres, text, watermark, cropped feet, cropped head"
+  },
+  {
+   "id": "jp_dress_yukata_goldfish__br",
+   "mode": "edit",
+   "style": false,
+   "inputs": [
+    "art-src/template/views/base_br.png",
+    "art-src/gen/02_spike_items/jp_dress_yukata_goldfish_s4.png"
+   ],
+   "seeds": [
+    1,
+    2
+   ],
+   "prompt": "Image 1 shows a little girl seen from a three-quarter back view from behind and to the right: mostly her back, only a glimpse of her right cheek and ear. Image 2 shows the same girl from the front wearing a yukata with its obi sash. Keep her facing away from the viewer exactly as in image 1, pose, body, skin, smooth brown hair cap, size, position and plain white background exactly the same. Put the dress from image 2 on her: exactly the same garment with exactly the same colours (no new colours), pattern, trims, sleeves and length, as it looks from the angle of image 1, seen from the back. The dress fully covers her lilac camisole and shorts; none of the lilac shows. Do not copy the hairstyle from image 2. One girl only, same illustration style.",
+   "negative": "face visible, front view, girl facing the viewer, turned around, changed pose, different girl, two girls, photo, 3d render, adult, black outlines, blurry, lowres, text, watermark, cropped feet, cropped head"
+  },
+  {
+   "id": "jp_dress_yukata_goldfish__b",
+   "mode": "edit",
+   "style": false,
+   "inputs": [
+    "art-src/template/views/base_b.png",
+    "art-src/gen/02_spike_items/jp_dress_yukata_goldfish_s4.png"
+   ],
+   "seeds": [
+    1,
+    2
+   ],
+   "prompt": "Image 1 shows a little girl seen from directly behind: we see her back, the back of her head and her heels, and her face is not visible. Image 2 shows the same girl from the front wearing a yukata with its obi sash. Keep her facing away from the viewer exactly as in image 1, pose, body, skin, smooth brown hair cap, size, position and plain white background exactly the same. Put the dress from image 2 on her: exactly the same garment with exactly the same colours (no new colours), pattern, trims, sleeves and length, as it looks from the angle of image 1, seen from the back. The dress fully covers her lilac camisole and shorts; none of the lilac shows. Do not copy the hairstyle from image 2. One girl only, same illustration style.",
+   "negative": "face visible, front view, girl facing the viewer, turned around, changed pose, different girl, two girls, photo, 3d render, adult, black outlines, blurry, lowres, text, watermark, cropped feet, cropped head"
+  },
+  {
+   "id": "jp_dress_yukata_goldfish__bl",
+   "mode": "edit",
+   "style": false,
+   "inputs": [
+    "art-src/template/views/base_bl.png",
+    "art-src/gen/02_spike_items/jp_dress_yukata_goldfish_s4.png"
+   ],
+   "seeds": [
+    1,
+    2
+   ],
+   "prompt": "Image 1 shows a little girl seen from a three-quarter back view from behind and to the left: mostly her back, only a glimpse of her left cheek and ear. Image 2 shows the same girl from the front wearing a yukata with its obi sash. Keep her facing away from the viewer exactly as in image 1, pose, body, skin, smooth brown hair cap, size, position and plain white background exactly the same. Put the dress from image 2 on her: exactly the same garment with exactly the same colours (no new colours), pattern, trims, sleeves and length, as it looks from the angle of image 1, seen from the back. The dress fully covers her lilac camisole and shorts; none of the lilac shows. Do not copy the hairstyle from image 2. One girl only, same illustration style.",
+   "negative": "face visible, front view, girl facing the viewer, turned around, changed pose, different girl, two girls, photo, 3d render, adult, black outlines, blurry, lowres, text, watermark, cropped feet, cropped head"
+  },
+  {
+   "id": "jp_dress_yukata_goldfish__l",
+   "mode": "edit",
+   "style": false,
+   "inputs": [
+    "art-src/template/views/base_l.png",
+    "art-src/gen/02_spike_items/jp_dress_yukata_goldfish_s4.png"
+   ],
+   "seeds": [
+    1,
+    2
+   ],
+   "prompt": "Image 1 shows a little girl seen from side profile, facing left. Image 2 shows the same girl from the front wearing a yukata with its obi sash. Keep image 1's camera angle, face, pose, body, skin, smooth brown hair cap, size, position and plain white background exactly the same. Put the dress from image 2 on her: exactly the same garment with exactly the same colours (no new colours), pattern, trims, sleeves and length, as it looks from the angle of image 1. The dress fully covers her lilac camisole and shorts; none of the lilac shows. Do not copy the hairstyle from image 2. One girl only, same illustration style.",
+   "negative": "purple skirt, lavender, ombre, changed pose, changed camera angle, different girl, two girls, photo, 3d render, adult, black outlines, blurry, lowres, text, watermark, cropped feet, cropped head"
+  },
+  {
+   "id": "jp_dress_yukata_goldfish__fl",
+   "mode": "edit",
+   "style": false,
+   "inputs": [
+    "art-src/template/views/base_fl.png",
+    "art-src/gen/02_spike_items/jp_dress_yukata_goldfish_s4.png"
+   ],
+   "seeds": [
+    1,
+    2
+   ],
+   "prompt": "Image 1 shows a little girl seen from a three-quarter front view, her face turned to the left. Image 2 shows the same girl from the front wearing a yukata with its obi sash. Keep image 1's camera angle, face, pose, body, skin, smooth brown hair cap, size, position and plain white background exactly the same. Put the dress from image 2 on her: exactly the same garment with exactly the same colours (no new colours), pattern, trims, sleeves and length, as it looks from the angle of image 1. The dress fully covers her lilac camisole and shorts; none of the lilac shows. Do not copy the hairstyle from image 2. One girl only, same illustration style.",
+   "negative": "purple skirt, lavender, ombre, changed pose, changed camera angle, different girl, two girls, photo, 3d render, adult, black outlines, blurry, lowres, text, watermark, cropped feet, cropped head"
+  },
+  {
+   "id": "in_dress_lehenga_peacock__fr",
+   "mode": "edit",
+   "style": false,
+   "inputs": [
+    "art-src/template/views/base_fr.png",
+    "art-src/gen/04_spike_fixes/in_dress_lehenga_peacock_v2_s3.png"
+   ],
+   "seeds": [
+    1,
+    2
+   ],
+   "prompt": "Image 1 shows a little girl seen from a three-quarter front view, her face turned to the right. Image 2 shows the same girl from the front wearing a lehenga choli. Keep image 1's camera angle, face, pose, body, skin, smooth brown hair cap, size, position and plain white background exactly the same. Put the dress from image 2 on her: exactly the same garment with exactly the same colours (no new colours), pattern, trims, sleeves and length, as it looks from the angle of image 1. The dress fully covers her lilac camisole and shorts; none of the lilac shows. Do not copy the hairstyle from image 2. One girl only, same illustration style.",
+   "negative": "purple skirt, lavender, ombre, changed pose, changed camera angle, different girl, two girls, photo, 3d render, adult, black outlines, blurry, lowres, text, watermark, cropped feet, cropped head"
+  },
+  {
+   "id": "in_dress_lehenga_peacock__r",
+   "mode": "edit",
+   "style": false,
+   "inputs": [
+    "art-src/template/views/base_r.png",
+    "art-src/gen/04_spike_fixes/in_dress_lehenga_peacock_v2_s3.png"
+   ],
+   "seeds": [
+    1,
+    2
+   ],
+   "prompt": "Image 1 shows a little girl seen from side profile, facing right. Image 2 shows the same girl from the front wearing a lehenga choli. Keep image 1's camera angle, face, pose, body, skin, smooth brown hair cap, size, position and plain white background exactly the same. Put the dress from image 2 on her: exactly the same garment with exactly the same colours (no new colours), pattern, trims, sleeves and length, as it looks from the angle of image 1. The dress fully covers her lilac camisole and shorts; none of the lilac shows. Do not copy the hairstyle from image 2. One girl only, same illustration style.",
+   "negative": "purple skirt, lavender, ombre, changed pose, changed camera angle, different girl, two girls, photo, 3d render, adult, black outlines, blurry, lowres, text, watermark, cropped feet, cropped head"
+  },
+  {
+   "id": "in_dress_lehenga_peacock__br",
+   "mode": "edit",
+   "style": false,
+   "inputs": [
+    "art-src/template/views/base_br.png",
+    "art-src/gen/04_spike_fixes/in_dress_lehenga_peacock_v2_s3.png"
+   ],
+   "seeds": [
+    1,
+    2
+   ],
+   "prompt": "Image 1 shows a little girl seen from a three-quarter back view from behind and to the right: mostly her back, only a glimpse of her right cheek and ear. Image 2 shows the same girl from the front wearing a lehenga choli. Keep her facing away from the viewer exactly as in image 1, pose, body, skin, smooth brown hair cap, size, position and plain white background exactly the same. Put the dress from image 2 on her: exactly the same garment with exactly the same colours (no new colours), pattern, trims, sleeves and length, as it looks from the angle of image 1, seen from the back. The dress fully covers her lilac camisole and shorts; none of the lilac shows. Do not copy the hairstyle from image 2. One girl only, same illustration style.",
+   "negative": "face visible, front view, girl facing the viewer, turned around, changed pose, different girl, two girls, photo, 3d render, adult, black outlines, blurry, lowres, text, watermark, cropped feet, cropped head"
+  },
+  {
+   "id": "in_dress_lehenga_peacock__b",
+   "mode": "edit",
+   "style": false,
+   "inputs": [
+    "art-src/template/views/base_b.png",
+    "art-src/gen/04_spike_fixes/in_dress_lehenga_peacock_v2_s3.png"
+   ],
+   "seeds": [
+    1,
+    2
+   ],
+   "prompt": "Image 1 shows a little girl seen from directly behind: we see her back, the back of her head and her heels, and her face is not visible. Image 2 shows the same girl from the front wearing a lehenga choli. Keep her facing away from the viewer exactly as in image 1, pose, body, skin, smooth brown hair cap, size, position and plain white background exactly the same. Put the dress from image 2 on her: exactly the same garment with exactly the same colours (no new colours), pattern, trims, sleeves and length, as it looks from the angle of image 1, seen from the back. The dress fully covers her lilac camisole and shorts; none of the lilac shows. Do not copy the hairstyle from image 2. One girl only, same illustration style.",
+   "negative": "face visible, front view, girl facing the viewer, turned around, changed pose, different girl, two girls, photo, 3d render, adult, black outlines, blurry, lowres, text, watermark, cropped feet, cropped head"
+  },
+  {
+   "id": "hair_bob_wavy__fr",
+   "mode": "edit",
+   "style": false,
+   "inputs": [
+    "art-src/template/views/base_fr.png",
+    "art-src/template/template_v1.png"
+   ],
+   "seeds": [
+    1,
+    2
+   ],
+   "prompt": "Image 1 shows a little girl seen from a three-quarter front view, her face turned to the right. Image 2 shows the same girl from the front with wavy bob. Keep image 1's camera angle, face, pose, body, skin, lilac camisole and shorts, size, position and plain white background exactly the same. Give her exactly the same hairstyle as in image 2: the same cut, length, curls, volume, bangs, parting and brown hair colour, as it looks from the angle of image 1. Do not copy anything else from image 2. One girl only, same illustration style.",
+   "negative": "purple skirt, lavender, ombre, changed pose, changed camera angle, different girl, two girls, photo, 3d render, adult, black outlines, blurry, lowres, text, watermark, cropped feet, cropped head"
+  },
+  {
+   "id": "hair_bob_wavy__r",
+   "mode": "edit",
+   "style": false,
+   "inputs": [
+    "art-src/template/views/base_r.png",
+    "art-src/template/template_v1.png"
+   ],
+   "seeds": [
+    1,
+    2
+   ],
+   "prompt": "Image 1 shows a little girl seen from side profile, facing right. Image 2 shows the same girl from the front with wavy bob. Keep image 1's camera angle, face, pose, body, skin, lilac camisole and shorts, size, position and plain white background exactly the same. Give her exactly the same hairstyle as in image 2: the same cut, length, curls, volume, bangs, parting and brown hair colour, as it looks from the angle of image 1. Do not copy anything else from image 2. One girl only, same illustration style.",
+   "negative": "purple skirt, lavender, ombre, changed pose, changed camera angle, different girl, two girls, photo, 3d render, adult, black outlines, blurry, lowres, text, watermark, cropped feet, cropped head"
+  },
+  {
+   "id": "hair_bob_wavy__br",
+   "mode": "edit",
+   "style": false,
+   "inputs": [
+    "art-src/template/views/base_br.png",
+    "art-src/template/template_v1.png"
+   ],
+   "seeds": [
+    1,
+    2
+   ],
+   "prompt": "Image 1 shows a little girl seen from a three-quarter back view from behind and to the right: mostly her back, only a glimpse of her right cheek and ear. Image 2 shows the same girl from the front with wavy bob. Keep her facing away from the viewer exactly as in image 1, pose, body, skin, lilac camisole and shorts, size, position and plain white background exactly the same. Give her exactly the same hairstyle as in image 2: the same cut, length, curls, volume, bangs, parting and brown hair colour, as it looks from the angle of image 1, seen from behind. Do not copy anything else from image 2. One girl only, same illustration style.",
+   "negative": "face visible, front view, girl facing the viewer, turned around, changed pose, different girl, two girls, photo, 3d render, adult, black outlines, blurry, lowres, text, watermark, cropped feet, cropped head"
+  },
+  {
+   "id": "hair_bob_wavy__b",
+   "mode": "edit",
+   "style": false,
+   "inputs": [
+    "art-src/template/views/base_b.png",
+    "art-src/template/template_v1.png"
+   ],
+   "seeds": [
+    1,
+    2
+   ],
+   "prompt": "Image 1 shows a little girl seen from directly behind: we see her back, the back of her head and her heels, and her face is not visible. Image 2 shows the same girl from the front with wavy bob. Keep her facing away from the viewer exactly as in image 1, pose, body, skin, lilac camisole and shorts, size, position and plain white background exactly the same. Give her exactly the same hairstyle as in image 2: the same cut, length, curls, volume, bangs, parting and brown hair colour, as it looks from the angle of image 1, seen from behind. Do not copy anything else from image 2. One girl only, same illustration style.",
+   "negative": "face visible, front view, girl facing the viewer, turned around, changed pose, different girl, two girls, photo, 3d render, adult, black outlines, blurry, lowres, text, watermark, cropped feet, cropped head"
+  },
+  {
+   "id": "hair_puffs_curly__fr",
+   "mode": "edit",
+   "style": false,
+   "inputs": [
+    "art-src/template/views/base_fr.png",
+    "art-src/gen/02_spike_items/hair_puffs_curly_s1.png"
+   ],
+   "seeds": [
+    1,
+    2
+   ],
+   "prompt": "Image 1 shows a little girl seen from a three-quarter front view, her face turned to the right. Image 2 shows the same girl from the front with curly puffs. Keep image 1's camera angle, face, pose, body, skin, lilac camisole and shorts, size, position and plain white background exactly the same. Give her exactly the same hairstyle as in image 2: the same cut, length, curls, volume, bangs, parting and brown hair colour, as it looks from the angle of image 1. Do not copy anything else from image 2. One girl only, same illustration style.",
+   "negative": "purple skirt, lavender, ombre, changed pose, changed camera angle, different girl, two girls, photo, 3d render, adult, black outlines, blurry, lowres, text, watermark, cropped feet, cropped head"
+  },
+  {
+   "id": "hair_puffs_curly__r",
+   "mode": "edit",
+   "style": false,
+   "inputs": [
+    "art-src/template/views/base_r.png",
+    "art-src/gen/02_spike_items/hair_puffs_curly_s1.png"
+   ],
+   "seeds": [
+    1,
+    2
+   ],
+   "prompt": "Image 1 shows a little girl seen from side profile, facing right. Image 2 shows the same girl from the front with curly puffs. Keep image 1's camera angle, face, pose, body, skin, lilac camisole and shorts, size, position and plain white background exactly the same. Give her exactly the same hairstyle as in image 2: the same cut, length, curls, volume, bangs, parting and brown hair colour, as it looks from the angle of image 1. Do not copy anything else from image 2. One girl only, same illustration style.",
+   "negative": "purple skirt, lavender, ombre, changed pose, changed camera angle, different girl, two girls, photo, 3d render, adult, black outlines, blurry, lowres, text, watermark, cropped feet, cropped head"
+  },
+  {
+   "id": "hair_puffs_curly__br",
+   "mode": "edit",
+   "style": false,
+   "inputs": [
+    "art-src/template/views/base_br.png",
+    "art-src/gen/02_spike_items/hair_puffs_curly_s1.png"
+   ],
+   "seeds": [
+    1,
+    2
+   ],
+   "prompt": "Image 1 shows a little girl seen from a three-quarter back view from behind and to the right: mostly her back, only a glimpse of her right cheek and ear. Image 2 shows the same girl from the front with curly puffs. Keep her facing away from the viewer exactly as in image 1, pose, body, skin, lilac camisole and shorts, size, position and plain white background exactly the same. Give her exactly the same hairstyle as in image 2: the same cut, length, curls, volume, bangs, parting and brown hair colour, as it looks from the angle of image 1, seen from behind. Do not copy anything else from image 2. One girl only, same illustration style.",
+   "negative": "face visible, front view, girl facing the viewer, turned around, changed pose, different girl, two girls, photo, 3d render, adult, black outlines, blurry, lowres, text, watermark, cropped feet, cropped head"
+  },
+  {
+   "id": "hair_puffs_curly__b",
+   "mode": "edit",
+   "style": false,
+   "inputs": [
+    "art-src/template/views/base_b.png",
+    "art-src/gen/02_spike_items/hair_puffs_curly_s1.png"
+   ],
+   "seeds": [
+    1,
+    2
+   ],
+   "prompt": "Image 1 shows a little girl seen from directly behind: we see her back, the back of her head and her heels, and her face is not visible. Image 2 shows the same girl from the front with curly puffs. Keep her facing away from the viewer exactly as in image 1, pose, body, skin, lilac camisole and shorts, size, position and plain white background exactly the same. Give her exactly the same hairstyle as in image 2: the same cut, length, curls, volume, bangs, parting and brown hair colour, as it looks from the angle of image 1, seen from behind. Do not copy anything else from image 2. One girl only, same illustration style.",
+   "negative": "face visible, front view, girl facing the viewer, turned around, changed pose, different girl, two girls, photo, 3d render, adult, black outlines, blurry, lowres, text, watermark, cropped feet, cropped head"
+  },
+  {
+   "id": "hair_long_wavy__fr",
+   "mode": "edit",
+   "style": false,
+   "inputs": [
+    "art-src/template/views/base_fr.png",
+    "art-src/gen/02_spike_items/hair_long_wavy_s2.png"
+   ],
+   "seeds": [
+    1,
+    2
+   ],
+   "prompt": "Image 1 shows a little girl seen from a three-quarter front view, her face turned to the right. Image 2 shows the same girl from the front with long wavy hair. Keep image 1's camera angle, face, pose, body, skin, lilac camisole and shorts, size, position and plain white background exactly the same. Give her exactly the same hairstyle as in image 2: the same cut, length, curls, volume, bangs, parting and brown hair colour, as it looks from the angle of image 1. Do not copy anything else from image 2. One girl only, same illustration style.",
+   "negative": "purple skirt, lavender, ombre, changed pose, changed camera angle, different girl, two girls, photo, 3d render, adult, black outlines, blurry, lowres, text, watermark, cropped feet, cropped head"
+  },
+  {
+   "id": "hair_long_wavy__r",
+   "mode": "edit",
+   "style": false,
+   "inputs": [
+    "art-src/template/views/base_r.png",
+    "art-src/gen/02_spike_items/hair_long_wavy_s2.png"
+   ],
+   "seeds": [
+    1,
+    2
+   ],
+   "prompt": "Image 1 shows a little girl seen from side profile, facing right. Image 2 shows the same girl from the front with long wavy hair. Keep image 1's camera angle, face, pose, body, skin, lilac camisole and shorts, size, position and plain white background exactly the same. Give her exactly the same hairstyle as in image 2: the same cut, length, curls, volume, bangs, parting and brown hair colour, as it looks from the angle of image 1. Do not copy anything else from image 2. One girl only, same illustration style.",
+   "negative": "purple skirt, lavender, ombre, changed pose, changed camera angle, different girl, two girls, photo, 3d render, adult, black outlines, blurry, lowres, text, watermark, cropped feet, cropped head"
+  },
+  {
+   "id": "hair_long_wavy__br",
+   "mode": "edit",
+   "style": false,
+   "inputs": [
+    "art-src/template/views/base_br.png",
+    "art-src/gen/02_spike_items/hair_long_wavy_s2.png"
+   ],
+   "seeds": [
+    1,
+    2
+   ],
+   "prompt": "Image 1 shows a little girl seen from a three-quarter back view from behind and to the right: mostly her back, only a glimpse of her right cheek and ear. Image 2 shows the same girl from the front with long wavy hair. Keep her facing away from the viewer exactly as in image 1, pose, body, skin, lilac camisole and shorts, size, position and plain white background exactly the same. Give her exactly the same hairstyle as in image 2: the same cut, length, curls, volume, bangs, parting and brown hair colour, as it looks from the angle of image 1, seen from behind. Do not copy anything else from image 2. One girl only, same illustration style.",
+   "negative": "face visible, front view, girl facing the viewer, turned around, changed pose, different girl, two girls, photo, 3d render, adult, black outlines, blurry, lowres, text, watermark, cropped feet, cropped head"
+  },
+  {
+   "id": "hair_long_wavy__b",
+   "mode": "edit",
+   "style": false,
+   "inputs": [
+    "art-src/template/views/base_b.png",
+    "art-src/gen/02_spike_items/hair_long_wavy_s2.png"
+   ],
+   "seeds": [
+    1,
+    2
+   ],
+   "prompt": "Image 1 shows a little girl seen from directly behind: we see her back, the back of her head and her heels, and her face is not visible. Image 2 shows the same girl from the front with long wavy hair. Keep her facing away from the viewer exactly as in image 1, pose, body, skin, lilac camisole and shorts, size, position and plain white background exactly the same. Give her exactly the same hairstyle as in image 2: the same cut, length, curls, volume, bangs, parting and brown hair colour, as it looks from the angle of image 1, seen from behind. Do not copy anything else from image 2. One girl only, same illustration style.",
+   "negative": "face visible, front view, girl facing the viewer, turned around, changed pose, different girl, two girls, photo, 3d render, adult, black outlines, blurry, lowres, text, watermark, cropped feet, cropped head"
+  }
+ ]
+}

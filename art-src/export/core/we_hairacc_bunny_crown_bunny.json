@@ -1,0 +1,29 @@
+{
+  "id": "we_hairacc_bunny_crown_bunny",
+  "collection": "we",
+  "slot": "hairAcc",
+  "name": "Flower Crown",
+  "parts": [
+    {
+      "part": "main",
+      "file": "wardrobe/we/we_hairacc_bunny_crown_bunny__main.webp",
+      "offset": [
+        176,
+        109
+      ],
+      "size": [
+        678,
+        305
+      ],
+      "z": 615,
+      "group": "head"
+    }
+  ],
+  "thumb": "wardrobe/we/we_hairacc_bunny_crown_bunny__thumb.webp",
+  "tags": [
+    "flowers"
+  ],
+  "bodies": [
+    "bunny"
+  ]
+}

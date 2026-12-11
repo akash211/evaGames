@@ -1,0 +1,15 @@
+{
+  "part": "base",
+  "file": "avatar/model_boy7__base.webp",
+  "offset": [
+    207,
+    90
+  ],
+  "size": [
+    636,
+    1902
+  ],
+  "z": 200,
+  "group": "body",
+  "includesInnerwear": true
+}

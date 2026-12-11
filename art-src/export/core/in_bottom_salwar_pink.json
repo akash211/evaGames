@@ -1,0 +1,27 @@
+{
+  "id": "in_bottom_salwar_pink",
+  "collection": "in",
+  "slot": "bottom",
+  "name": "Salwar",
+  "parts": [
+    {
+      "part": "main",
+      "file": "wardrobe/in/in_bottom_salwar_pink__main.webp",
+      "offset": [
+        297,
+        916
+      ],
+      "size": [
+        462,
+        974
+      ],
+      "z": 302,
+      "group": "body"
+    }
+  ],
+  "thumb": "wardrobe/in/in_bottom_salwar_pink__thumb.webp",
+  "tags": [
+    "indian",
+    "cultural"
+  ]
+}

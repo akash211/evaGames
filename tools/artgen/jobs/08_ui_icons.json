@@ -1,0 +1,198 @@
+{
+ "name": "08_ui_icons",
+ "notes": "Painted category icons for the studio rail (ART_DIRECTION: painted UI, no Material icons).",
+ "jobs": [
+  {
+   "id": "icon_dresses",
+   "mode": "t2i",
+   "style": false,
+   "size": [
+    768,
+    768
+   ],
+   "steps": 32,
+   "seeds": [
+    1,
+    2
+   ],
+   "prompt": "a pink party dress with a little bow and a sparkly tulle skirt on a tiny golden hanger, single cute game UI icon, soft painted 2D storybook illustration, glossy jewel-like shading, gentle gradients, coloured lineart (not black), light from the upper left, pastel and jewel colours, one object centred with generous empty margin, plain pure white background, no text, no letters, no frame, no shadow box",
+   "negative": "text, letters, words, watermark, logo, frame, border, multiple objects, person, child, face, hands, photo, 3d render, black outlines, flat vector, clipart, blurry, lowres, busy background, cropped"
+  },
+  {
+   "id": "icon_hairstyles",
+   "mode": "t2i",
+   "style": false,
+   "size": [
+    768,
+    768
+   ],
+   "steps": 32,
+   "seeds": [
+    1,
+    2
+   ],
+   "prompt": "a cute wavy brown hair wig shape with a pink bow, like a doll's hairstyle, no face, single cute game UI icon, soft painted 2D storybook illustration, glossy jewel-like shading, gentle gradients, coloured lineart (not black), light from the upper left, pastel and jewel colours, one object centred with generous empty margin, plain pure white background, no text, no letters, no frame, no shadow box",
+   "negative": "text, letters, words, watermark, logo, frame, border, multiple objects, person, child, face, hands, photo, 3d render, black outlines, flat vector, clipart, blurry, lowres, busy background, cropped"
+  },
+  {
+   "id": "icon_haircolour",
+   "mode": "t2i",
+   "style": false,
+   "size": [
+    768,
+    768
+   ],
+   "steps": 32,
+   "seeds": [
+    1,
+    2
+   ],
+   "prompt": "three glossy hair-dye paint drops in chestnut brown, honey blonde and lavender beside a small round paint palette, single cute game UI icon, soft painted 2D storybook illustration, glossy jewel-like shading, gentle gradients, coloured lineart (not black), light from the upper left, pastel and jewel colours, one object centred with generous empty margin, plain pure white background, no text, no letters, no frame, no shadow box",
+   "negative": "text, letters, words, watermark, logo, frame, border, multiple objects, person, child, face, hands, photo, 3d render, black outlines, flat vector, clipart, blurry, lowres, busy background, cropped"
+  },
+  {
+   "id": "icon_skintone",
+   "mode": "t2i",
+   "style": false,
+   "size": [
+    768,
+    768
+   ],
+   "steps": 32,
+   "seeds": [
+    1,
+    2
+   ],
+   "prompt": "a round painter's palette with six warm skin-tone paint blobs from light peach to deep brown and a small brush, single cute game UI icon, soft painted 2D storybook illustration, glossy jewel-like shading, gentle gradients, coloured lineart (not black), light from the upper left, pastel and jewel colours, one object centred with generous empty margin, plain pure white background, no text, no letters, no frame, no shadow box",
+   "negative": "text, letters, words, watermark, logo, frame, border, multiple objects, person, child, face, hands, photo, 3d render, black outlines, flat vector, clipart, blurry, lowres, busy background, cropped"
+  },
+  {
+   "id": "icon_tops",
+   "mode": "t2i",
+   "style": false,
+   "size": [
+    768,
+    768
+   ],
+   "steps": 32,
+   "seeds": [
+    1,
+    2
+   ],
+   "prompt": "a cute pastel blue t-shirt with a little heart print, single cute game UI icon, soft painted 2D storybook illustration, glossy jewel-like shading, gentle gradients, coloured lineart (not black), light from the upper left, pastel and jewel colours, one object centred with generous empty margin, plain pure white background, no text, no letters, no frame, no shadow box",
+   "negative": "text, letters, words, watermark, logo, frame, border, multiple objects, person, child, face, hands, photo, 3d render, black outlines, flat vector, clipart, blurry, lowres, busy background, cropped"
+  },
+  {
+   "id": "icon_bottoms",
+   "mode": "t2i",
+   "style": false,
+   "size": [
+    768,
+    768
+   ],
+   "steps": 32,
+   "seeds": [
+    1,
+    2
+   ],
+   "prompt": "a cute denim skirt with two buttons, single cute game UI icon, soft painted 2D storybook illustration, glossy jewel-like shading, gentle gradients, coloured lineart (not black), light from the upper left, pastel and jewel colours, one object centred with generous empty margin, plain pure white background, no text, no letters, no frame, no shadow box",
+   "negative": "text, letters, words, watermark, logo, frame, border, multiple objects, person, child, face, hands, photo, 3d render, black outlines, flat vector, clipart, blurry, lowres, busy background, cropped"
+  },
+  {
+   "id": "icon_shoes",
+   "mode": "t2i",
+   "style": false,
+   "size": [
+    768,
+    768
+   ],
+   "steps": 32,
+   "seeds": [
+    1,
+    2
+   ],
+   "prompt": "a pair of cute pink ballet flats with small bows, single cute game UI icon, soft painted 2D storybook illustration, glossy jewel-like shading, gentle gradients, coloured lineart (not black), light from the upper left, pastel and jewel colours, one object centred with generous empty margin, plain pure white background, no text, no letters, no frame, no shadow box",
+   "negative": "text, letters, words, watermark, logo, frame, border, multiple objects, person, child, face, hands, photo, 3d render, black outlines, flat vector, clipart, blurry, lowres, busy background, cropped"
+  },
+  {
+   "id": "icon_jewellery",
+   "mode": "t2i",
+   "style": false,
+   "size": [
+    768,
+    768
+   ],
+   "steps": 32,
+   "seeds": [
+    1,
+    2
+   ],
+   "prompt": "a sparkly gold necklace with a pink heart gem pendant, single cute game UI icon, soft painted 2D storybook illustration, glossy jewel-like shading, gentle gradients, coloured lineart (not black), light from the upper left, pastel and jewel colours, one object centred with generous empty margin, plain pure white background, no text, no letters, no frame, no shadow box",
+   "negative": "text, letters, words, watermark, logo, frame, border, multiple objects, person, child, face, hands, photo, 3d render, black outlines, flat vector, clipart, blurry, lowres, busy background, cropped"
+  },
+  {
+   "id": "icon_hairacc",
+   "mode": "t2i",
+   "style": false,
+   "size": [
+    768,
+    768
+   ],
+   "steps": 32,
+   "seeds": [
+    1,
+    2
+   ],
+   "prompt": "a cute pink hair bow clip and a small flower hair clip, single cute game UI icon, soft painted 2D storybook illustration, glossy jewel-like shading, gentle gradients, coloured lineart (not black), light from the upper left, pastel and jewel colours, one object centred with generous empty margin, plain pure white background, no text, no letters, no frame, no shadow box",
+   "negative": "text, letters, words, watermark, logo, frame, border, multiple objects, person, child, face, hands, photo, 3d render, black outlines, flat vector, clipart, blurry, lowres, busy background, cropped"
+  },
+  {
+   "id": "icon_bags",
+   "mode": "t2i",
+   "style": false,
+   "size": [
+    768,
+    768
+   ],
+   "steps": 32,
+   "seeds": [
+    1,
+    2
+   ],
+   "prompt": "a small cute purple handbag with a heart clasp, single cute game UI icon, soft painted 2D storybook illustration, glossy jewel-like shading, gentle gradients, coloured lineart (not black), light from the upper left, pastel and jewel colours, one object centred with generous empty margin, plain pure white background, no text, no letters, no frame, no shadow box",
+   "negative": "text, letters, words, watermark, logo, frame, border, multiple objects, person, child, face, hands, photo, 3d render, black outlines, flat vector, clipart, blurry, lowres, busy background, cropped"
+  },
+  {
+   "id": "icon_makeup",
+   "mode": "t2i",
+   "style": false,
+   "size": [
+    768,
+    768
+   ],
+   "steps": 32,
+   "seeds": [
+    1,
+    2
+   ],
+   "prompt": "a pink lip balm tube and a round blush compact with a soft brush, child-friendly play makeup, single cute game UI icon, soft painted 2D storybook illustration, glossy jewel-like shading, gentle gradients, coloured lineart (not black), light from the upper left, pastel and jewel colours, one object centred with generous empty margin, plain pure white background, no text, no letters, no frame, no shadow box",
+   "negative": "text, letters, words, watermark, logo, frame, border, multiple objects, person, child, face, hands, photo, 3d render, black outlines, flat vector, clipart, blurry, lowres, busy background, cropped"
+  },
+  {
+   "id": "icon_stickers",
+   "mode": "t2i",
+   "style": false,
+   "size": [
+    768,
+    768
+   ],
+   "steps": 32,
+   "seeds": [
+    1,
+    2
+   ],
+   "prompt": "three cute puffy stickers: a star, a heart and a rainbow, single cute game UI icon, soft painted 2D storybook illustration, glossy jewel-like shading, gentle gradients, coloured lineart (not black), light from the upper left, pastel and jewel colours, one object centred with generous empty margin, plain pure white background, no text, no letters, no frame, no shadow box",
+   "negative": "text, letters, words, watermark, logo, frame, border, multiple objects, person, child, face, hands, photo, 3d render, black outlines, flat vector, clipart, blurry, lowres, busy background, cropped"
+  }
+ ]
+}

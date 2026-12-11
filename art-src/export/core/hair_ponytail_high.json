@@ -1,0 +1,41 @@
+{
+  "id": "hair_ponytail_high",
+  "collection": "core",
+  "slot": "hair",
+  "name": "High Ponytail",
+  "parts": [
+    {
+      "part": "back",
+      "file": "hair/core_hair_ponytail_high__back.webp",
+      "offset": [
+        118,
+        759
+      ],
+      "size": [
+        208,
+        136
+      ],
+      "z": 102,
+      "group": "head"
+    },
+    {
+      "part": "front",
+      "file": "hair/core_hair_ponytail_high__front.webp",
+      "offset": [
+        86,
+        31
+      ],
+      "size": [
+        706,
+        732
+      ],
+      "z": 602,
+      "group": "head"
+    }
+  ],
+  "thumb": "hair/core_hair_ponytail_high__thumb.webp",
+  "tags": [
+    "ponytail",
+    "sporty"
+  ]
+}

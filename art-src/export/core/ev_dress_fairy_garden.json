@@ -1,0 +1,28 @@
+{
+  "id": "ev_dress_fairy_garden",
+  "collection": "ev",
+  "slot": "dress",
+  "name": "Garden Fairy Dress",
+  "parts": [
+    {
+      "part": "main",
+      "file": "wardrobe/ev/ev_dress_fairy_garden__main.webp",
+      "offset": [
+        76,
+        667
+      ],
+      "size": [
+        908,
+        1037
+      ],
+      "z": 322,
+      "group": "body"
+    }
+  ],
+  "thumb": "wardrobe/ev/ev_dress_fairy_garden__thumb.webp",
+  "tags": [
+    "fantasy",
+    "fairy",
+    "sparkle"
+  ]
+}

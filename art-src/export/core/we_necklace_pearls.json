@@ -1,0 +1,27 @@
+{
+  "id": "we_necklace_pearls",
+  "collection": "we",
+  "slot": "necklace",
+  "name": "Pearl Necklace",
+  "parts": [
+    {
+      "part": "main",
+      "file": "wardrobe/we/we_necklace_pearls__main.webp",
+      "offset": [
+        430,
+        716
+      ],
+      "size": [
+        206,
+        98
+      ],
+      "z": 362,
+      "group": "body"
+    }
+  ],
+  "thumb": "wardrobe/we/we_necklace_pearls__thumb.webp",
+  "tags": [
+    "western",
+    "jewellery"
+  ]
+}

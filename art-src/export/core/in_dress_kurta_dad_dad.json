@@ -1,0 +1,31 @@
+{
+  "id": "in_dress_kurta_dad_dad",
+  "collection": "in",
+  "slot": "dress",
+  "name": "Festive Kurta",
+  "parts": [
+    {
+      "part": "main",
+      "file": "wardrobe/in/in_dress_kurta_dad_dad__main.webp",
+      "offset": [
+        148,
+        667
+      ],
+      "size": [
+        751,
+        1230
+      ],
+      "z": 322,
+      "group": "body"
+    }
+  ],
+  "thumb": "wardrobe/in/in_dress_kurta_dad_dad__thumb.webp",
+  "tags": [
+    "indian",
+    "cultural",
+    "festive"
+  ],
+  "bodies": [
+    "dad"
+  ]
+}

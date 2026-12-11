@@ -1,0 +1,27 @@
+{
+  "id": "we_bottom_culottes_denim",
+  "collection": "we",
+  "slot": "bottom",
+  "name": "Denim Culottes",
+  "parts": [
+    {
+      "part": "main",
+      "file": "wardrobe/we/we_bottom_culottes_denim__main.webp",
+      "offset": [
+        211,
+        742
+      ],
+      "size": [
+        639,
+        1087
+      ],
+      "z": 302,
+      "group": "body"
+    }
+  ],
+  "thumb": "wardrobe/we/we_bottom_culottes_denim__thumb.webp",
+  "tags": [
+    "western",
+    "summer"
+  ]
+}

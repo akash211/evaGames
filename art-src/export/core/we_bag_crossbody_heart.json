@@ -1,0 +1,27 @@
+{
+  "id": "we_bag_crossbody_heart",
+  "collection": "we",
+  "slot": "handheld",
+  "name": "Heart Crossbody",
+  "parts": [
+    {
+      "part": "main",
+      "file": "wardrobe/we/we_bag_crossbody_heart__main.webp",
+      "offset": [
+        385,
+        742
+      ],
+      "size": [
+        410,
+        615
+      ],
+      "z": 382,
+      "group": "body"
+    }
+  ],
+  "thumb": "wardrobe/we/we_bag_crossbody_heart__thumb.webp",
+  "tags": [
+    "western",
+    "cute"
+  ]
+}

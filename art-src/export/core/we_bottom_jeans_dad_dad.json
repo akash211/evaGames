@@ -1,0 +1,30 @@
+{
+  "id": "we_bottom_jeans_dad_dad",
+  "collection": "we",
+  "slot": "bottom",
+  "name": "Jeans",
+  "parts": [
+    {
+      "part": "main",
+      "file": "wardrobe/we/we_bottom_jeans_dad_dad__main.webp",
+      "offset": [
+        309,
+        1209
+      ],
+      "size": [
+        431,
+        707
+      ],
+      "z": 302,
+      "group": "body"
+    }
+  ],
+  "thumb": "wardrobe/we/we_bottom_jeans_dad_dad__thumb.webp",
+  "tags": [
+    "western",
+    "everyday"
+  ],
+  "bodies": [
+    "dad"
+  ]
+}

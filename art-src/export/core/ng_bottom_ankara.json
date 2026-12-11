@@ -1,0 +1,28 @@
+{
+  "id": "ng_bottom_ankara",
+  "collection": "ng",
+  "slot": "bottom",
+  "name": "Ankara Skirt",
+  "parts": [
+    {
+      "part": "main",
+      "file": "wardrobe/ng/ng_bottom_ankara__main.webp",
+      "offset": [
+        88,
+        1009
+      ],
+      "size": [
+        870,
+        804
+      ],
+      "z": 302,
+      "group": "body"
+    }
+  ],
+  "thumb": "wardrobe/ng/ng_bottom_ankara__thumb.webp",
+  "tags": [
+    "nigerian",
+    "african",
+    "cultural"
+  ]
+}

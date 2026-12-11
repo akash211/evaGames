@@ -1,0 +1,30 @@
+{
+  "id": "we_bottom_bunny_skirt_bunny",
+  "collection": "we",
+  "slot": "bottom",
+  "name": "Polka Skirt",
+  "parts": [
+    {
+      "part": "main",
+      "file": "wardrobe/we/we_bottom_bunny_skirt_bunny__main.webp",
+      "offset": [
+        207,
+        1335
+      ],
+      "size": [
+        646,
+        474
+      ],
+      "z": 302,
+      "group": "body"
+    }
+  ],
+  "thumb": "wardrobe/we/we_bottom_bunny_skirt_bunny__thumb.webp",
+  "tags": [
+    "western",
+    "cute"
+  ],
+  "bodies": [
+    "bunny"
+  ]
+}

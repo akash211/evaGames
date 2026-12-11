@@ -1,0 +1,99 @@
+{
+  "version": 2,
+  "greeting": [
+    "Hi {name}! Let's dress up!",
+    "Hello {name}! What shall we wear today?",
+    "{name} is here! Yay! Let's play dress up!",
+    "Welcome back, {name}! Ready to make something pretty?",
+    "Hello hello, {name}! Let's pick a lovely outfit!"
+  ],
+  "equip": [
+    "Beautiful choice, {name}!",
+    "{name}, that's gorgeous!",
+    "Ooh, so sparkly, {name}!",
+    "You look amazing, {name}!",
+    "What a lovely look, {name}!",
+    "Wow, {name}, I love it!",
+    "{name}, you look like a princess!",
+    "That colour is perfect, {name}!",
+    "{name} has the best style!",
+    "Oh my, {name}, how pretty!",
+    "So fancy, {name}!",
+    "{name}, you're a star!",
+    "Twirl time, {name}!",
+    "I love this one, {name}!",
+    "{name}, that's so stylish!",
+    "Ta-da! Looking lovely, {name}!",
+    "What a dazzling outfit, {name}!",
+    "{name}, you're shining like the sun!",
+    "Super cute, {name}!",
+    "{name}, that's a winner!",
+    "Pretty as a flower, {name}!",
+    "Yay {name}! Gorgeous!",
+    "{name}, you have such great ideas!",
+    "This looks magical, {name}!",
+    "{name}, I'm so proud of you!",
+    "Fabulous look, {name}!",
+    "So elegant, {name}!",
+    "{name}, you're a fashion superstar!",
+    "Sparkle sparkle, {name}!",
+    "You did it, {name}! So pretty!",
+    "{name}, that's just perfect!",
+    "How wonderful, {name}!",
+    "Lovely lovely, {name}!",
+    "{name}, everyone will say wow!",
+    "Party ready, {name}!",
+    "That's my favourite, {name}!",
+    "{name}, what a happy colour!",
+    "Ooh la la, {name}!",
+    "Pretty as a picture, {name}!",
+    "{name}, you're amazing at this!",
+    "Bright and beautiful, {name}!",
+    "{name}, high five! Great choice!",
+    "Simply stunning, {name}!",
+    "{name}, that looks so lovely on her!",
+    "Ready for the party, {name}!",
+    "{name}, you picked the prettiest one!"
+  ],
+  "photo_open": [
+    "Photo shoot time, {name}! Pick a pretty place!",
+    "Strike a pose, {name}!",
+    "Lights, camera, {name}!"
+  ],
+  "photo": [
+    "Click! What a gorgeous photo, {name}!",
+    "Say cheese, {name}! Perfect!",
+    "{name}, you're a superstar model!",
+    "That picture is so pretty, {name}!",
+    "Snap! Beautiful, {name}!"
+  ],
+  "photo_saved": [
+    "Saved! Look in My Looks, {name}!",
+    "All saved, {name}! You can show everyone!"
+  ],
+  "challenge_pick": [
+    "Pick a theme, {name}! {rival} is ready to play!",
+    "Style challenge time, {name}! Choose a theme!"
+  ],
+  "challenge_intro": [
+    "The theme is {theme}! Let's go, {name}!",
+    "{theme}! Show me your best look, {name}!",
+    "Today's theme is {theme}. You can do it, {name}!"
+  ],
+  "challenge_ready": [
+    "Ready, {name}? Let's walk the runway!",
+    "Here we go, {name}! Runway time!"
+  ],
+  "challenge_reveal": [
+    "Here comes {name} on the runway!",
+    "Lights on! Wave hello, {name}!"
+  ],
+  "challenge_win": [
+    "{name} wins! What a superstar look!",
+    "Wow, {name}! That look is the winner!"
+  ],
+  "challenge_kind": [
+    "{name}, your look is so creative! Let's play again!",
+    "{name}, you and {rival} both look amazing! Let's play again!"
+  ]
+}

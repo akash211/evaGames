@@ -1,0 +1,1228 @@
+{
+ "name": "26_models_starter",
+ "notes": "0.3: starter wardrobes for the new models; waits until haircap_v1.png is picked.",
+ "jobs": [
+  {
+   "id": "girl11__we_top_tee_rainbow",
+   "mode": "edit",
+   "inputs": [
+    "art-src/template/models/girl11/haircap_v1.png"
+   ],
+   "seeds": [
+    1,
+    2,
+    3
+   ],
+   "kind": "clothes",
+   "base": "art-src/template/models/girl11/haircap_v1.png",
+   "region": [
+    0.1,
+    0.17,
+    0.9,
+    0.52
+   ],
+   "name": "Rainbow Tee",
+   "tags": "western,everyday",
+   "bodies": [
+    "girl11"
+   ],
+   "prompt": "Put a loose white t-shirt with a rainbow print, hip length on this exact girl. Modest and age-appropriate. Change nothing else: keep the pose, arms, hands, body, face, hair cap, skin and the white background exactly the same. Same illustration style."
+  },
+  {
+   "id": "girl11__we_top_hoodie_lilac",
+   "mode": "edit",
+   "inputs": [
+    "art-src/template/models/girl11/haircap_v1.png"
+   ],
+   "seeds": [
+    1,
+    2,
+    3
+   ],
+   "kind": "clothes",
+   "base": "art-src/template/models/girl11/haircap_v1.png",
+   "region": [
+    0.1,
+    0.17,
+    0.9,
+    0.52
+   ],
+   "name": "Lilac Hoodie",
+   "tags": "western,sporty",
+   "bodies": [
+    "girl11"
+   ],
+   "prompt": "Put a lilac hoodie with long sleeves, hip length, hood down on this exact girl. Modest and age-appropriate. Change nothing else: keep the pose, arms, hands, body, face, hair cap, skin and the white background exactly the same. Same illustration style."
+  },
+  {
+   "id": "girl11__we_bottom_jeans_wide",
+   "mode": "edit",
+   "inputs": [
+    "art-src/template/models/girl11/haircap_v1.png"
+   ],
+   "seeds": [
+    1,
+    2,
+    3
+   ],
+   "kind": "clothes",
+   "base": "art-src/template/models/girl11/haircap_v1.png",
+   "region": [
+    0.1,
+    0.38,
+    0.9,
+    0.95
+   ],
+   "name": "Wide Jeans",
+   "tags": "western,everyday",
+   "bodies": [
+    "girl11"
+   ],
+   "prompt": "Put full-length wide-leg blue jeans on this exact girl. Modest and age-appropriate. Change nothing else: keep the pose, arms, hands, body, face, hair cap, skin and the white background exactly the same. Same illustration style."
+  },
+  {
+   "id": "girl11__we_bottom_skirt_midi",
+   "mode": "edit",
+   "inputs": [
+    "art-src/template/models/girl11/haircap_v1.png"
+   ],
+   "seeds": [
+    1,
+    2,
+    3
+   ],
+   "kind": "clothes",
+   "base": "art-src/template/models/girl11/haircap_v1.png",
+   "region": [
+    0.1,
+    0.38,
+    0.9,
+    0.95
+   ],
+   "name": "Midi Skirt",
+   "tags": "western,party",
+   "bodies": [
+    "girl11"
+   ],
+   "prompt": "Put a flowing floral midi skirt to mid-calf on this exact girl. Modest and age-appropriate. Change nothing else: keep the pose, arms, hands, body, face, hair cap, skin and the white background exactly the same. Same illustration style."
+  },
+  {
+   "id": "girl11__we_dress_sundress_mint",
+   "mode": "edit",
+   "inputs": [
+    "art-src/template/models/girl11/haircap_v1.png"
+   ],
+   "seeds": [
+    1,
+    2,
+    3
+   ],
+   "kind": "clothes",
+   "base": "art-src/template/models/girl11/haircap_v1.png",
+   "region": [
+    0.05,
+    0.17,
+    0.95,
+    0.97
+   ],
+   "name": "Mint Sundress",
+   "tags": "western,summer",
+   "bodies": [
+    "girl11"
+   ],
+   "prompt": "Put a mint cotton sundress with wide straps over a white tee, to mid-calf on this exact girl. Modest and age-appropriate. Change nothing else: keep the pose, arms, hands, body, face, hair cap, skin and the white background exactly the same. Same illustration style."
+  },
+  {
+   "id": "girl11__in_dress_salwar_coral",
+   "mode": "edit",
+   "inputs": [
+    "art-src/template/models/girl11/haircap_v1.png"
+   ],
+   "seeds": [
+    1,
+    2,
+    3
+   ],
+   "kind": "clothes",
+   "base": "art-src/template/models/girl11/haircap_v1.png",
+   "region": [
+    0.05,
+    0.17,
+    0.95,
+    0.97
+   ],
+   "name": "Coral Salwar Suit",
+   "tags": "indian,cultural",
+   "bodies": [
+    "girl11"
+   ],
+   "prompt": "Put a coral salwar kameez with a knee-length kameez, gold embroidered neckline and a light dupatta on this exact girl. Modest and age-appropriate. Change nothing else: keep the pose, arms, hands, body, face, hair cap, skin and the white background exactly the same. Same illustration style."
+  },
+  {
+   "id": "girl11__cn_dress_qipao_blue",
+   "mode": "edit",
+   "inputs": [
+    "art-src/template/models/girl11/haircap_v1.png"
+   ],
+   "seeds": [
+    1,
+    2,
+    3
+   ],
+   "kind": "clothes",
+   "base": "art-src/template/models/girl11/haircap_v1.png",
+   "region": [
+    0.05,
+    0.17,
+    0.95,
+    0.97
+   ],
+   "name": "Blue Qipao",
+   "tags": "chinese,cultural",
+   "bodies": [
+    "girl11"
+   ],
+   "prompt": "Put a blue silk qipao with white plum blossoms, mandarin collar, frog buttons, short sleeves, mid-calf length on this exact girl. Modest and age-appropriate. Change nothing else: keep the pose, arms, hands, body, face, hair cap, skin and the white background exactly the same. Same illustration style."
+  },
+  {
+   "id": "girl11__we_shoes_sneakers_white",
+   "mode": "edit",
+   "inputs": [
+    "art-src/template/models/girl11/haircap_v1.png"
+   ],
+   "seeds": [
+    1,
+    2,
+    3
+   ],
+   "kind": "clothes",
+   "base": "art-src/template/models/girl11/haircap_v1.png",
+   "region": [
+    0.15,
+    0.85,
+    0.85,
+    1.0
+   ],
+   "name": "White Sneakers",
+   "tags": "western,sporty",
+   "bodies": [
+    "girl11"
+   ],
+   "prompt": "Put white sneakers with lilac laces on this exact girl. Modest and age-appropriate. Change nothing else: keep the pose, arms, hands, body, face, hair cap, skin and the white background exactly the same. Same illustration style."
+  },
+  {
+   "id": "girl11__we_shoes_flats_gold",
+   "mode": "edit",
+   "inputs": [
+    "art-src/template/models/girl11/haircap_v1.png"
+   ],
+   "seeds": [
+    1,
+    2,
+    3
+   ],
+   "kind": "clothes",
+   "base": "art-src/template/models/girl11/haircap_v1.png",
+   "region": [
+    0.15,
+    0.85,
+    0.85,
+    1.0
+   ],
+   "name": "Gold Flats",
+   "tags": "western,party",
+   "bodies": [
+    "girl11"
+   ],
+   "prompt": "Put gold ballet flats on this exact girl. Modest and age-appropriate. Change nothing else: keep the pose, arms, hands, body, face, hair cap, skin and the white background exactly the same. Same illustration style."
+  },
+  {
+   "id": "boy7__we_top_tee_dino",
+   "mode": "edit",
+   "inputs": [
+    "art-src/template/models/boy7/haircap_v1.png"
+   ],
+   "seeds": [
+    1,
+    2,
+    3
+   ],
+   "kind": "clothes",
+   "base": "art-src/template/models/boy7/haircap_v1.png",
+   "region": [
+    0.1,
+    0.17,
+    0.9,
+    0.52
+   ],
+   "name": "Dino Tee",
+   "tags": "western,everyday",
+   "bodies": [
+    "boy7"
+   ],
+   "prompt": "Put a green t-shirt with a friendly dinosaur print on this exact boy. Modest and age-appropriate. Change nothing else: keep the pose, arms, hands, body, face, hair cap, skin and the white background exactly the same. Same illustration style."
+  },
+  {
+   "id": "boy7__we_top_hoodie_navy",
+   "mode": "edit",
+   "inputs": [
+    "art-src/template/models/boy7/haircap_v1.png"
+   ],
+   "seeds": [
+    1,
+    2,
+    3
+   ],
+   "kind": "clothes",
+   "base": "art-src/template/models/boy7/haircap_v1.png",
+   "region": [
+    0.1,
+    0.17,
+    0.9,
+    0.52
+   ],
+   "name": "Navy Hoodie",
+   "tags": "western,sporty",
+   "bodies": [
+    "boy7"
+   ],
+   "prompt": "Put a navy hoodie with long sleeves, hood down on this exact boy. Modest and age-appropriate. Change nothing else: keep the pose, arms, hands, body, face, hair cap, skin and the white background exactly the same. Same illustration style."
+  },
+  {
+   "id": "boy7__we_bottom_shorts_khaki",
+   "mode": "edit",
+   "inputs": [
+    "art-src/template/models/boy7/haircap_v1.png"
+   ],
+   "seeds": [
+    1,
+    2,
+    3
+   ],
+   "kind": "clothes",
+   "base": "art-src/template/models/boy7/haircap_v1.png",
+   "region": [
+    0.1,
+    0.38,
+    0.9,
+    0.95
+   ],
+   "name": "Khaki Shorts",
+   "tags": "western,summer",
+   "bodies": [
+    "boy7"
+   ],
+   "prompt": "Put knee-length khaki shorts on this exact boy. Modest and age-appropriate. Change nothing else: keep the pose, arms, hands, body, face, hair cap, skin and the white background exactly the same. Same illustration style."
+  },
+  {
+   "id": "boy7__we_bottom_jeans_boy",
+   "mode": "edit",
+   "inputs": [
+    "art-src/template/models/boy7/haircap_v1.png"
+   ],
+   "seeds": [
+    1,
+    2,
+    3
+   ],
+   "kind": "clothes",
+   "base": "art-src/template/models/boy7/haircap_v1.png",
+   "region": [
+    0.1,
+    0.38,
+    0.9,
+    0.95
+   ],
+   "name": "Jeans",
+   "tags": "western,everyday",
+   "bodies": [
+    "boy7"
+   ],
+   "prompt": "Put full-length blue jeans on this exact boy. Modest and age-appropriate. Change nothing else: keep the pose, arms, hands, body, face, hair cap, skin and the white background exactly the same. Same illustration style."
+  },
+  {
+   "id": "boy7__in_dress_kurta_pajama",
+   "mode": "edit",
+   "inputs": [
+    "art-src/template/models/boy7/haircap_v1.png"
+   ],
+   "seeds": [
+    1,
+    2,
+    3
+   ],
+   "kind": "clothes",
+   "base": "art-src/template/models/boy7/haircap_v1.png",
+   "region": [
+    0.05,
+    0.17,
+    0.95,
+    0.97
+   ],
+   "name": "Kurta Pajama",
+   "tags": "indian,cultural,festive",
+   "bodies": [
+    "boy7"
+   ],
+   "prompt": "Put an Indian kurta pajama: a cream knee-length kurta with gold buttons and white pajama trousers on this exact boy. Modest and age-appropriate. Change nothing else: keep the pose, arms, hands, body, face, hair cap, skin and the white background exactly the same. Same illustration style."
+  },
+  {
+   "id": "boy7__in_dress_sherwani",
+   "mode": "edit",
+   "inputs": [
+    "art-src/template/models/boy7/haircap_v1.png"
+   ],
+   "seeds": [
+    1,
+    2,
+    3
+   ],
+   "kind": "clothes",
+   "base": "art-src/template/models/boy7/haircap_v1.png",
+   "region": [
+    0.05,
+    0.17,
+    0.95,
+    0.97
+   ],
+   "name": "Mini Sherwani",
+   "tags": "indian,pakistani,cultural,festive",
+   "bodies": [
+    "boy7"
+   ],
+   "prompt": "Put a child's maroon sherwani with gold buttons and embroidery, knee length, with cream churidar trousers on this exact boy. Modest and age-appropriate. Change nothing else: keep the pose, arms, hands, body, face, hair cap, skin and the white background exactly the same. Same illustration style."
+  },
+  {
+   "id": "boy7__kr_dress_hanbok_boy",
+   "mode": "edit",
+   "inputs": [
+    "art-src/template/models/boy7/haircap_v1.png"
+   ],
+   "seeds": [
+    1,
+    2,
+    3
+   ],
+   "kind": "clothes",
+   "base": "art-src/template/models/boy7/haircap_v1.png",
+   "region": [
+    0.05,
+    0.17,
+    0.95,
+    0.97
+   ],
+   "name": "Boy's Hanbok",
+   "tags": "korean,cultural,festive",
+   "bodies": [
+    "boy7"
+   ],
+   "prompt": "Put a boy's Korean hanbok: a blue jeogori jacket with a ribbon tie and loose white baji trousers tied at the ankles on this exact boy. Modest and age-appropriate. Change nothing else: keep the pose, arms, hands, body, face, hair cap, skin and the white background exactly the same. Same illustration style."
+  },
+  {
+   "id": "boy7__we_shoes_sneakers_blue",
+   "mode": "edit",
+   "inputs": [
+    "art-src/template/models/boy7/haircap_v1.png"
+   ],
+   "seeds": [
+    1,
+    2,
+    3
+   ],
+   "kind": "clothes",
+   "base": "art-src/template/models/boy7/haircap_v1.png",
+   "region": [
+    0.15,
+    0.85,
+    0.85,
+    1.0
+   ],
+   "name": "Blue Sneakers",
+   "tags": "western,sporty",
+   "bodies": [
+    "boy7"
+   ],
+   "prompt": "Put blue sneakers with white soles on this exact boy. Modest and age-appropriate. Change nothing else: keep the pose, arms, hands, body, face, hair cap, skin and the white background exactly the same. Same illustration style."
+  },
+  {
+   "id": "boy7__we_shoes_sandals_boy",
+   "mode": "edit",
+   "inputs": [
+    "art-src/template/models/boy7/haircap_v1.png"
+   ],
+   "seeds": [
+    1,
+    2,
+    3
+   ],
+   "kind": "clothes",
+   "base": "art-src/template/models/boy7/haircap_v1.png",
+   "region": [
+    0.15,
+    0.85,
+    0.85,
+    1.0
+   ],
+   "name": "Sandals",
+   "tags": "western,summer",
+   "bodies": [
+    "boy7"
+   ],
+   "prompt": "Put brown sandals with velcro straps on this exact boy. Modest and age-appropriate. Change nothing else: keep the pose, arms, hands, body, face, hair cap, skin and the white background exactly the same. Same illustration style."
+  },
+  {
+   "id": "dad__we_top_shirt_check",
+   "mode": "edit",
+   "inputs": [
+    "art-src/template/models/dad/haircap_v1.png"
+   ],
+   "seeds": [
+    1,
+    2,
+    3
+   ],
+   "kind": "clothes",
+   "base": "art-src/template/models/dad/haircap_v1.png",
+   "region": [
+    0.1,
+    0.17,
+    0.9,
+    0.52
+   ],
+   "name": "Check Shirt",
+   "tags": "western,everyday",
+   "bodies": [
+    "dad"
+   ],
+   "prompt": "Put a blue and white checked shirt with short sleeves, buttoned on this exact man. Modest and age-appropriate. Change nothing else: keep the pose, arms, hands, body, face, hair cap, skin and the white background exactly the same. Same illustration style."
+  },
+  {
+   "id": "dad__we_top_polo",
+   "mode": "edit",
+   "inputs": [
+    "art-src/template/models/dad/haircap_v1.png"
+   ],
+   "seeds": [
+    1,
+    2,
+    3
+   ],
+   "kind": "clothes",
+   "base": "art-src/template/models/dad/haircap_v1.png",
+   "region": [
+    0.1,
+    0.17,
+    0.9,
+    0.52
+   ],
+   "name": "Polo Shirt",
+   "tags": "western,sporty",
+   "bodies": [
+    "dad"
+   ],
+   "prompt": "Put a green polo shirt on this exact man. Modest and age-appropriate. Change nothing else: keep the pose, arms, hands, body, face, hair cap, skin and the white background exactly the same. Same illustration style."
+  },
+  {
+   "id": "dad__we_bottom_jeans_dad",
+   "mode": "edit",
+   "inputs": [
+    "art-src/template/models/dad/haircap_v1.png"
+   ],
+   "seeds": [
+    1,
+    2,
+    3
+   ],
+   "kind": "clothes",
+   "base": "art-src/template/models/dad/haircap_v1.png",
+   "region": [
+    0.1,
+    0.38,
+    0.9,
+    0.95
+   ],
+   "name": "Jeans",
+   "tags": "western,everyday",
+   "bodies": [
+    "dad"
+   ],
+   "prompt": "Put full-length dark blue jeans on this exact man. Modest and age-appropriate. Change nothing else: keep the pose, arms, hands, body, face, hair cap, skin and the white background exactly the same. Same illustration style."
+  },
+  {
+   "id": "dad__we_bottom_chinos",
+   "mode": "edit",
+   "inputs": [
+    "art-src/template/models/dad/haircap_v1.png"
+   ],
+   "seeds": [
+    1,
+    2,
+    3
+   ],
+   "kind": "clothes",
+   "base": "art-src/template/models/dad/haircap_v1.png",
+   "region": [
+    0.1,
+    0.38,
+    0.9,
+    0.95
+   ],
+   "name": "Chinos",
+   "tags": "western,smart",
+   "bodies": [
+    "dad"
+   ],
+   "prompt": "Put full-length beige chino trousers on this exact man. Modest and age-appropriate. Change nothing else: keep the pose, arms, hands, body, face, hair cap, skin and the white background exactly the same. Same illustration style."
+  },
+  {
+   "id": "dad__in_dress_kurta_dad",
+   "mode": "edit",
+   "inputs": [
+    "art-src/template/models/dad/haircap_v1.png"
+   ],
+   "seeds": [
+    1,
+    2,
+    3
+   ],
+   "kind": "clothes",
+   "base": "art-src/template/models/dad/haircap_v1.png",
+   "region": [
+    0.05,
+    0.17,
+    0.95,
+    0.97
+   ],
+   "name": "Festive Kurta",
+   "tags": "indian,cultural,festive",
+   "bodies": [
+    "dad"
+   ],
+   "prompt": "Put an Indian festive kurta in mustard silk to the knees with white churidar trousers on this exact man. Modest and age-appropriate. Change nothing else: keep the pose, arms, hands, body, face, hair cap, skin and the white background exactly the same. Same illustration style."
+  },
+  {
+   "id": "dad__we_dress_suit",
+   "mode": "edit",
+   "inputs": [
+    "art-src/template/models/dad/haircap_v1.png"
+   ],
+   "seeds": [
+    1,
+    2,
+    3
+   ],
+   "kind": "clothes",
+   "base": "art-src/template/models/dad/haircap_v1.png",
+   "region": [
+    0.05,
+    0.17,
+    0.95,
+    0.97
+   ],
+   "name": "Smart Suit",
+   "tags": "western,party",
+   "bodies": [
+    "dad"
+   ],
+   "prompt": "Put a navy suit jacket and matching trousers over a white shirt, no tie on this exact man. Modest and age-appropriate. Change nothing else: keep the pose, arms, hands, body, face, hair cap, skin and the white background exactly the same. Same illustration style."
+  },
+  {
+   "id": "dad__we_top_sweater_dad",
+   "mode": "edit",
+   "inputs": [
+    "art-src/template/models/dad/haircap_v1.png"
+   ],
+   "seeds": [
+    1,
+    2,
+    3
+   ],
+   "kind": "clothes",
+   "base": "art-src/template/models/dad/haircap_v1.png",
+   "region": [
+    0.1,
+    0.17,
+    0.9,
+    0.52
+   ],
+   "name": "Cosy Jumper",
+   "tags": "western,winter",
+   "bodies": [
+    "dad"
+   ],
+   "prompt": "Put a grey knitted jumper with a red stripe across the chest on this exact man. Modest and age-appropriate. Change nothing else: keep the pose, arms, hands, body, face, hair cap, skin and the white background exactly the same. Same illustration style."
+  },
+  {
+   "id": "dad__we_shoes_sneakers_dad",
+   "mode": "edit",
+   "inputs": [
+    "art-src/template/models/dad/haircap_v1.png"
+   ],
+   "seeds": [
+    1,
+    2,
+    3
+   ],
+   "kind": "clothes",
+   "base": "art-src/template/models/dad/haircap_v1.png",
+   "region": [
+    0.15,
+    0.85,
+    0.85,
+    1.0
+   ],
+   "name": "Sneakers",
+   "tags": "western,sporty",
+   "bodies": [
+    "dad"
+   ],
+   "prompt": "Put white and grey sneakers on this exact man. Modest and age-appropriate. Change nothing else: keep the pose, arms, hands, body, face, hair cap, skin and the white background exactly the same. Same illustration style."
+  },
+  {
+   "id": "dad__we_shoes_loafers",
+   "mode": "edit",
+   "inputs": [
+    "art-src/template/models/dad/haircap_v1.png"
+   ],
+   "seeds": [
+    1,
+    2,
+    3
+   ],
+   "kind": "clothes",
+   "base": "art-src/template/models/dad/haircap_v1.png",
+   "region": [
+    0.15,
+    0.85,
+    0.85,
+    1.0
+   ],
+   "name": "Loafers",
+   "tags": "western,smart",
+   "bodies": [
+    "dad"
+   ],
+   "prompt": "Put brown leather loafers on this exact man. Modest and age-appropriate. Change nothing else: keep the pose, arms, hands, body, face, hair cap, skin and the white background exactly the same. Same illustration style."
+  },
+  {
+   "id": "woman20__in_dress_kurti_teal",
+   "mode": "edit",
+   "inputs": [
+    "art-src/template/models/woman20/haircap_v1.png"
+   ],
+   "seeds": [
+    1,
+    2,
+    3
+   ],
+   "kind": "clothes",
+   "base": "art-src/template/models/woman20/haircap_v1.png",
+   "region": [
+    0.05,
+    0.17,
+    0.95,
+    0.97
+   ],
+   "name": "Teal Kurti",
+   "tags": "indian,everyday",
+   "bodies": [
+    "woman20"
+   ],
+   "prompt": "Put a teal cotton kurti with a small white print, long sleeves, to the knees, over white straight trousers to the ankles on this exact young woman. Modest and age-appropriate. Change nothing else: keep the pose, arms, hands, body, face, hair cap, skin and the white background exactly the same. Same illustration style."
+  },
+  {
+   "id": "woman20__we_dress_maxi_floral",
+   "mode": "edit",
+   "inputs": [
+    "art-src/template/models/woman20/haircap_v1.png"
+   ],
+   "seeds": [
+    1,
+    2,
+    3
+   ],
+   "kind": "clothes",
+   "base": "art-src/template/models/woman20/haircap_v1.png",
+   "region": [
+    0.05,
+    0.17,
+    0.95,
+    0.97
+   ],
+   "name": "Floral Maxi",
+   "tags": "western,summer",
+   "bodies": [
+    "woman20"
+   ],
+   "prompt": "Put a modest yellow floral maxi dress with elbow sleeves and a round neck, to the ankles on this exact young woman. Modest and age-appropriate. Change nothing else: keep the pose, arms, hands, body, face, hair cap, skin and the white background exactly the same. Same illustration style."
+  },
+  {
+   "id": "woman20__we_top_blouse_white",
+   "mode": "edit",
+   "inputs": [
+    "art-src/template/models/woman20/haircap_v1.png"
+   ],
+   "seeds": [
+    1,
+    2,
+    3
+   ],
+   "kind": "clothes",
+   "base": "art-src/template/models/woman20/haircap_v1.png",
+   "region": [
+    0.1,
+    0.17,
+    0.9,
+    0.52
+   ],
+   "name": "White Blouse",
+   "tags": "western,smart",
+   "bodies": [
+    "woman20"
+   ],
+   "prompt": "Put a white blouse with elbow sleeves and a round collar, tucked in on this exact young woman. Modest and age-appropriate. Change nothing else: keep the pose, arms, hands, body, face, hair cap, skin and the white background exactly the same. Same illustration style."
+  },
+  {
+   "id": "woman20__we_bottom_jeans_woman",
+   "mode": "edit",
+   "inputs": [
+    "art-src/template/models/woman20/haircap_v1.png"
+   ],
+   "seeds": [
+    1,
+    2,
+    3
+   ],
+   "kind": "clothes",
+   "base": "art-src/template/models/woman20/haircap_v1.png",
+   "region": [
+    0.1,
+    0.38,
+    0.9,
+    0.95
+   ],
+   "name": "Jeans",
+   "tags": "western,everyday",
+   "bodies": [
+    "woman20"
+   ],
+   "prompt": "Put full-length straight blue jeans on this exact young woman. Modest and age-appropriate. Change nothing else: keep the pose, arms, hands, body, face, hair cap, skin and the white background exactly the same. Same illustration style."
+  },
+  {
+   "id": "woman20__we_shoes_flats_woman",
+   "mode": "edit",
+   "inputs": [
+    "art-src/template/models/woman20/haircap_v1.png"
+   ],
+   "seeds": [
+    1,
+    2,
+    3
+   ],
+   "kind": "clothes",
+   "base": "art-src/template/models/woman20/haircap_v1.png",
+   "region": [
+    0.15,
+    0.85,
+    0.85,
+    1.0
+   ],
+   "name": "Flats",
+   "tags": "western,everyday",
+   "bodies": [
+    "woman20"
+   ],
+   "prompt": "Put tan ballet flats on this exact young woman. Modest and age-appropriate. Change nothing else: keep the pose, arms, hands, body, face, hair cap, skin and the white background exactly the same. Same illustration style."
+  },
+  {
+   "id": "woman20__in_shoes_juttis_woman",
+   "mode": "edit",
+   "inputs": [
+    "art-src/template/models/woman20/haircap_v1.png"
+   ],
+   "seeds": [
+    1,
+    2,
+    3
+   ],
+   "kind": "clothes",
+   "base": "art-src/template/models/woman20/haircap_v1.png",
+   "region": [
+    0.15,
+    0.85,
+    0.85,
+    1.0
+   ],
+   "name": "Juttis",
+   "tags": "indian,festive",
+   "bodies": [
+    "woman20"
+   ],
+   "prompt": "Put embroidered gold juttis on this exact young woman. Modest and age-appropriate. Change nothing else: keep the pose, arms, hands, body, face, hair cap, skin and the white background exactly the same. Same illustration style."
+  },
+  {
+   "id": "girl6__we_dress_pinafore_yellow",
+   "mode": "edit",
+   "inputs": [
+    "art-src/template/models/girl6/haircap_v1.png"
+   ],
+   "seeds": [
+    1,
+    2,
+    3
+   ],
+   "kind": "clothes",
+   "base": "art-src/template/models/girl6/haircap_v1.png",
+   "region": [
+    0.05,
+    0.17,
+    0.95,
+    0.97
+   ],
+   "name": "Yellow Pinafore",
+   "tags": "western,everyday",
+   "bodies": [
+    "girl6"
+   ],
+   "prompt": "Put a yellow corduroy pinafore dress over a white tee, to the knees on this exact girl. Modest and age-appropriate. Change nothing else: keep the pose, arms, hands, body, face, hair cap, skin and the white background exactly the same. Same illustration style."
+  },
+  {
+   "id": "girl6__in_dress_lehenga_mini",
+   "mode": "edit",
+   "inputs": [
+    "art-src/template/models/girl6/haircap_v1.png"
+   ],
+   "seeds": [
+    1,
+    2,
+    3
+   ],
+   "kind": "clothes",
+   "base": "art-src/template/models/girl6/haircap_v1.png",
+   "region": [
+    0.05,
+    0.17,
+    0.95,
+    0.97
+   ],
+   "name": "Mini Lehenga",
+   "tags": "indian,festive",
+   "bodies": [
+    "girl6"
+   ],
+   "prompt": "Put a pink and gold child's lehenga choli with a long skirt to the ankles and a short-sleeved choli on this exact girl. Modest and age-appropriate. Change nothing else: keep the pose, arms, hands, body, face, hair cap, skin and the white background exactly the same. Same illustration style."
+  },
+  {
+   "id": "girl6__we_top_tee_stars",
+   "mode": "edit",
+   "inputs": [
+    "art-src/template/models/girl6/haircap_v1.png"
+   ],
+   "seeds": [
+    1,
+    2,
+    3
+   ],
+   "kind": "clothes",
+   "base": "art-src/template/models/girl6/haircap_v1.png",
+   "region": [
+    0.1,
+    0.17,
+    0.9,
+    0.52
+   ],
+   "name": "Star Tee",
+   "tags": "western,everyday",
+   "bodies": [
+    "girl6"
+   ],
+   "prompt": "Put a light blue t-shirt with little white stars on this exact girl. Modest and age-appropriate. Change nothing else: keep the pose, arms, hands, body, face, hair cap, skin and the white background exactly the same. Same illustration style."
+  },
+  {
+   "id": "girl6__we_bottom_leggings_pink",
+   "mode": "edit",
+   "inputs": [
+    "art-src/template/models/girl6/haircap_v1.png"
+   ],
+   "seeds": [
+    1,
+    2,
+    3
+   ],
+   "kind": "clothes",
+   "base": "art-src/template/models/girl6/haircap_v1.png",
+   "region": [
+    0.1,
+    0.38,
+    0.9,
+    0.95
+   ],
+   "name": "Pink Leggings",
+   "tags": "western,sporty",
+   "bodies": [
+    "girl6"
+   ],
+   "prompt": "Put full-length pink leggings on this exact girl. Modest and age-appropriate. Change nothing else: keep the pose, arms, hands, body, face, hair cap, skin and the white background exactly the same. Same illustration style."
+  },
+  {
+   "id": "girl6__we_shoes_sneakers_purple",
+   "mode": "edit",
+   "inputs": [
+    "art-src/template/models/girl6/haircap_v1.png"
+   ],
+   "seeds": [
+    1,
+    2,
+    3
+   ],
+   "kind": "clothes",
+   "base": "art-src/template/models/girl6/haircap_v1.png",
+   "region": [
+    0.15,
+    0.85,
+    0.85,
+    1.0
+   ],
+   "name": "Purple Sneakers",
+   "tags": "western,sporty",
+   "bodies": [
+    "girl6"
+   ],
+   "prompt": "Put purple sneakers with white soles on this exact girl. Modest and age-appropriate. Change nothing else: keep the pose, arms, hands, body, face, hair cap, skin and the white background exactly the same. Same illustration style."
+  },
+  {
+   "id": "girl6__we_shoes_sandals_girl6",
+   "mode": "edit",
+   "inputs": [
+    "art-src/template/models/girl6/haircap_v1.png"
+   ],
+   "seeds": [
+    1,
+    2,
+    3
+   ],
+   "kind": "clothes",
+   "base": "art-src/template/models/girl6/haircap_v1.png",
+   "region": [
+    0.15,
+    0.85,
+    0.85,
+    1.0
+   ],
+   "name": "Sandals",
+   "tags": "western,summer",
+   "bodies": [
+    "girl6"
+   ],
+   "prompt": "Put red sandals with a buckle strap on this exact girl. Modest and age-appropriate. Change nothing else: keep the pose, arms, hands, body, face, hair cap, skin and the white background exactly the same. Same illustration style."
+  },
+  {
+   "id": "bunny__we_dress_bunny_floral",
+   "mode": "edit",
+   "inputs": [
+    "art-src/template/models/bunny/haircap_v1.png"
+   ],
+   "seeds": [
+    1,
+    2,
+    3
+   ],
+   "kind": "clothes",
+   "base": "art-src/template/models/bunny/haircap_v1.png",
+   "region": [
+    0.05,
+    0.17,
+    0.95,
+    0.97
+   ],
+   "name": "Flower Dress",
+   "tags": "western,cute",
+   "bodies": [
+    "bunny"
+   ],
+   "prompt": "Put a little pink dress with a white flower print and puff sleeves, knee length on this exact bunny. Modest and age-appropriate. Change nothing else: keep the pose, arms, hands, body, face, hair cap, skin and the white background exactly the same. Same illustration style."
+  },
+  {
+   "id": "bunny__we_dress_bunny_overalls",
+   "mode": "edit",
+   "inputs": [
+    "art-src/template/models/bunny/haircap_v1.png"
+   ],
+   "seeds": [
+    1,
+    2,
+    3
+   ],
+   "kind": "clothes",
+   "base": "art-src/template/models/bunny/haircap_v1.png",
+   "region": [
+    0.05,
+    0.17,
+    0.95,
+    0.97
+   ],
+   "name": "Overalls",
+   "tags": "western,playful",
+   "bodies": [
+    "bunny"
+   ],
+   "prompt": "Put blue denim dungarees with a carrot patch over a yellow tee on this exact bunny. Modest and age-appropriate. Change nothing else: keep the pose, arms, hands, body, face, hair cap, skin and the white background exactly the same. Same illustration style."
+  },
+  {
+   "id": "bunny__we_top_bunny_tee",
+   "mode": "edit",
+   "inputs": [
+    "art-src/template/models/bunny/haircap_v1.png"
+   ],
+   "seeds": [
+    1,
+    2,
+    3
+   ],
+   "kind": "clothes",
+   "base": "art-src/template/models/bunny/haircap_v1.png",
+   "region": [
+    0.1,
+    0.17,
+    0.9,
+    0.52
+   ],
+   "name": "Carrot Tee",
+   "tags": "western,everyday",
+   "bodies": [
+    "bunny"
+   ],
+   "prompt": "Put an orange t-shirt with a little carrot print on this exact bunny. Modest and age-appropriate. Change nothing else: keep the pose, arms, hands, body, face, hair cap, skin and the white background exactly the same. Same illustration style."
+  },
+  {
+   "id": "bunny__we_bottom_bunny_skirt",
+   "mode": "edit",
+   "inputs": [
+    "art-src/template/models/bunny/haircap_v1.png"
+   ],
+   "seeds": [
+    1,
+    2,
+    3
+   ],
+   "kind": "clothes",
+   "base": "art-src/template/models/bunny/haircap_v1.png",
+   "region": [
+    0.1,
+    0.38,
+    0.9,
+    0.95
+   ],
+   "name": "Polka Skirt",
+   "tags": "western,cute",
+   "bodies": [
+    "bunny"
+   ],
+   "prompt": "Put a mint skirt with white polka dots to the knees on this exact bunny. Modest and age-appropriate. Change nothing else: keep the pose, arms, hands, body, face, hair cap, skin and the white background exactly the same. Same illustration style."
+  },
+  {
+   "id": "bunny__we_hairacc_bunny_bow",
+   "mode": "edit",
+   "inputs": [
+    "art-src/template/models/bunny/haircap_v1.png"
+   ],
+   "seeds": [
+    1,
+    2,
+    3
+   ],
+   "kind": "diff",
+   "base": "art-src/template/models/bunny/haircap_v1.png",
+   "region": [
+    0.15,
+    0.0,
+    0.85,
+    0.2
+   ],
+   "name": "Ear Bow",
+   "tags": "cute",
+   "bodies": [
+    "bunny"
+   ],
+   "prompt": "Put a big red satin bow at the base of one ear on this exact bunny. Modest and age-appropriate. Change nothing else: keep the pose, arms, hands, body, face, hair cap, skin and the white background exactly the same. Same illustration style."
+  },
+  {
+   "id": "bunny__we_hairacc_bunny_crown",
+   "mode": "edit",
+   "inputs": [
+    "art-src/template/models/bunny/haircap_v1.png"
+   ],
+   "seeds": [
+    1,
+    2,
+    3
+   ],
+   "kind": "diff",
+   "base": "art-src/template/models/bunny/haircap_v1.png",
+   "region": [
+    0.15,
+    0.0,
+    0.85,
+    0.2
+   ],
+   "name": "Flower Crown",
+   "tags": "flowers",
+   "bodies": [
+    "bunny"
+   ],
+   "prompt": "Put a small flower crown of daisies between the ears on this exact bunny. Modest and age-appropriate. Change nothing else: keep the pose, arms, hands, body, face, hair cap, skin and the white background exactly the same. Same illustration style."
+  },
+  {
+   "id": "bunny__we_dress_bunny_raincoat",
+   "mode": "edit",
+   "inputs": [
+    "art-src/template/models/bunny/haircap_v1.png"
+   ],
+   "seeds": [
+    1,
+    2,
+    3
+   ],
+   "kind": "clothes",
+   "base": "art-src/template/models/bunny/haircap_v1.png",
+   "region": [
+    0.05,
+    0.17,
+    0.95,
+    0.97
+   ],
+   "name": "Raincoat",
+   "tags": "western,rain",
+   "bodies": [
+    "bunny"
+   ],
+   "prompt": "Put a yellow hooded raincoat buttoned to the knees, hood down on this exact bunny. Modest and age-appropriate. Change nothing else: keep the pose, arms, hands, body, face, hair cap, skin and the white background exactly the same. Same illustration style."
+  },
+  {
+   "id": "bunny__we_shoes_bunny_sneakers",
+   "mode": "edit",
+   "inputs": [
+    "art-src/template/models/bunny/haircap_v1.png"
+   ],
+   "seeds": [
+    1,
+    2,
+    3
+   ],
+   "kind": "clothes",
+   "base": "art-src/template/models/bunny/haircap_v1.png",
+   "region": [
+    0.15,
+    0.85,
+    0.85,
+    1.0
+   ],
+   "name": "Paw Sneakers",
+   "tags": "western,sporty",
+   "bodies": [
+    "bunny"
+   ],
+   "prompt": "Put tiny pink sneakers on the feet on this exact bunny. Modest and age-appropriate. Change nothing else: keep the pose, arms, hands, body, face, hair cap, skin and the white background exactly the same. Same illustration style."
+  }
+ ]
+}

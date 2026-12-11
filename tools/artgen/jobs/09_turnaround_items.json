@@ -1,0 +1,411 @@
+{
+ "name": "09_turnaround_items",
+ "notes": "360 turnaround: each item dressed onto each non-front base view (image 1) from its dressed front (image 2), multi-image Qwen edit. Mirrorable items get fr, r, br, b only (fl, l, bl are flipped); the asymmetric yukata gets all 7. Seeds 1-2 first; seed 3 only where needed.",
+ "jobs": [
+  {
+   "id": "we_dress_ballgown_rose__fr",
+   "mode": "edit",
+   "style": false,
+   "inputs": [
+    "art-src/template/views/base_fr.png",
+    "art-src/gen/02_spike_items/we_dress_ballgown_rose_s3.png"
+   ],
+   "seeds": [
+    1,
+    2
+   ],
+   "prompt": "Image 1 shows a little girl seen in a three-quarter front view, her face turned to the right. Image 2 shows the same girl from the front wearing a dress. Dress the girl in image 1 in exactly the same dress as in image 2: the same garment, colours, pattern, trims, sleeves and length, as it looks from the angle of image 1. Keep image 1's pose, camera angle, face, body proportions, skin, the smooth brown hair cap, size, position and the plain white background exactly the same. Do not copy the hairstyle from image 2. One girl only, same illustration style.",
+   "negative": "front view when image 1 is not a front view, changed pose, changed camera angle, different girl, extra people, two girls, side by side, photo, 3d render, adult, black outlines, blurry, lowres, text, watermark, cropped feet, cropped head"
+  },
+  {
+   "id": "we_dress_ballgown_rose__r",
+   "mode": "edit",
+   "style": false,
+   "inputs": [
+    "art-src/template/views/base_r.png",
+    "art-src/gen/02_spike_items/we_dress_ballgown_rose_s3.png"
+   ],
+   "seeds": [
+    1,
+    2
+   ],
+   "prompt": "Image 1 shows a little girl seen in side profile, facing right. Image 2 shows the same girl from the front wearing a dress. Dress the girl in image 1 in exactly the same dress as in image 2: the same garment, colours, pattern, trims, sleeves and length, as it looks from the angle of image 1. Keep image 1's pose, camera angle, face, body proportions, skin, the smooth brown hair cap, size, position and the plain white background exactly the same. Do not copy the hairstyle from image 2. One girl only, same illustration style.",
+   "negative": "front view when image 1 is not a front view, changed pose, changed camera angle, different girl, extra people, two girls, side by side, photo, 3d render, adult, black outlines, blurry, lowres, text, watermark, cropped feet, cropped head"
+  },
+  {
+   "id": "we_dress_ballgown_rose__br",
+   "mode": "edit",
+   "style": false,
+   "inputs": [
+    "art-src/template/views/base_br.png",
+    "art-src/gen/02_spike_items/we_dress_ballgown_rose_s3.png"
+   ],
+   "seeds": [
+    1,
+    2
+   ],
+   "prompt": "Image 1 shows a little girl seen in a three-quarter back view from behind and to the right, mostly her back. Image 2 shows the same girl from the front wearing a dress. Dress the girl in image 1 in exactly the same dress as in image 2: the same garment, colours, pattern, trims, sleeves and length, as it looks from the angle of image 1. Keep image 1's pose, camera angle, face, body proportions, skin, the smooth brown hair cap, size, position and the plain white background exactly the same. Do not copy the hairstyle from image 2. One girl only, same illustration style.",
+   "negative": "front view when image 1 is not a front view, changed pose, changed camera angle, different girl, extra people, two girls, side by side, photo, 3d render, adult, black outlines, blurry, lowres, text, watermark, cropped feet, cropped head"
+  },
+  {
+   "id": "we_dress_ballgown_rose__b",
+   "mode": "edit",
+   "style": false,
+   "inputs": [
+    "art-src/template/views/base_b.png",
+    "art-src/gen/02_spike_items/we_dress_ballgown_rose_s3.png"
+   ],
+   "seeds": [
+    1,
+    2
+   ],
+   "prompt": "Image 1 shows a little girl seen from directly behind (back view). Image 2 shows the same girl from the front wearing a dress. Dress the girl in image 1 in exactly the same dress as in image 2: the same garment, colours, pattern, trims, sleeves and length, as it looks from the angle of image 1. Keep image 1's pose, camera angle, face, body proportions, skin, the smooth brown hair cap, size, position and the plain white background exactly the same. Do not copy the hairstyle from image 2. One girl only, same illustration style.",
+   "negative": "front view when image 1 is not a front view, changed pose, changed camera angle, different girl, extra people, two girls, side by side, photo, 3d render, adult, black outlines, blurry, lowres, text, watermark, cropped feet, cropped head"
+  },
+  {
+   "id": "jp_dress_yukata_goldfish__fr",
+   "mode": "edit",
+   "style": false,
+   "inputs": [
+    "art-src/template/views/base_fr.png",
+    "art-src/gen/02_spike_items/jp_dress_yukata_goldfish_s4.png"
+   ],
+   "seeds": [
+    1,
+    2
+   ],
+   "prompt": "Image 1 shows a little girl seen in a three-quarter front view, her face turned to the right. Image 2 shows the same girl from the front wearing a dress. Dress the girl in image 1 in exactly the same dress as in image 2: the same garment, colours, pattern, trims, sleeves and length, as it looks from the angle of image 1. Keep image 1's pose, camera angle, face, body proportions, skin, the smooth brown hair cap, size, position and the plain white background exactly the same. Do not copy the hairstyle from image 2. One girl only, same illustration style.",
+   "negative": "front view when image 1 is not a front view, changed pose, changed camera angle, different girl, extra people, two girls, side by side, photo, 3d render, adult, black outlines, blurry, lowres, text, watermark, cropped feet, cropped head"
+  },
+  {
+   "id": "jp_dress_yukata_goldfish__r",
+   "mode": "edit",
+   "style": false,
+   "inputs": [
+    "art-src/template/views/base_r.png",
+    "art-src/gen/02_spike_items/jp_dress_yukata_goldfish_s4.png"
+   ],
+   "seeds": [
+    1,
+    2
+   ],
+   "prompt": "Image 1 shows a little girl seen in side profile, facing right. Image 2 shows the same girl from the front wearing a dress. Dress the girl in image 1 in exactly the same dress as in image 2: the same garment, colours, pattern, trims, sleeves and length, as it looks from the angle of image 1. Keep image 1's pose, camera angle, face, body proportions, skin, the smooth brown hair cap, size, position and the plain white background exactly the same. Do not copy the hairstyle from image 2. One girl only, same illustration style.",
+   "negative": "front view when image 1 is not a front view, changed pose, changed camera angle, different girl, extra people, two girls, side by side, photo, 3d render, adult, black outlines, blurry, lowres, text, watermark, cropped feet, cropped head"
+  },
+  {
+   "id": "jp_dress_yukata_goldfish__br",
+   "mode": "edit",
+   "style": false,
+   "inputs": [
+    "art-src/template/views/base_br.png",
+    "art-src/gen/02_spike_items/jp_dress_yukata_goldfish_s4.png"
+   ],
+   "seeds": [
+    1,
+    2
+   ],
+   "prompt": "Image 1 shows a little girl seen in a three-quarter back view from behind and to the right, mostly her back. Image 2 shows the same girl from the front wearing a dress. Dress the girl in image 1 in exactly the same dress as in image 2: the same garment, colours, pattern, trims, sleeves and length, as it looks from the angle of image 1. Keep image 1's pose, camera angle, face, body proportions, skin, the smooth brown hair cap, size, position and the plain white background exactly the same. Do not copy the hairstyle from image 2. One girl only, same illustration style.",
+   "negative": "front view when image 1 is not a front view, changed pose, changed camera angle, different girl, extra people, two girls, side by side, photo, 3d render, adult, black outlines, blurry, lowres, text, watermark, cropped feet, cropped head"
+  },
+  {
+   "id": "jp_dress_yukata_goldfish__b",
+   "mode": "edit",
+   "style": false,
+   "inputs": [
+    "art-src/template/views/base_b.png",
+    "art-src/gen/02_spike_items/jp_dress_yukata_goldfish_s4.png"
+   ],
+   "seeds": [
+    1,
+    2
+   ],
+   "prompt": "Image 1 shows a little girl seen from directly behind (back view). Image 2 shows the same girl from the front wearing a dress. Dress the girl in image 1 in exactly the same dress as in image 2: the same garment, colours, pattern, trims, sleeves and length, as it looks from the angle of image 1. Keep image 1's pose, camera angle, face, body proportions, skin, the smooth brown hair cap, size, position and the plain white background exactly the same. Do not copy the hairstyle from image 2. One girl only, same illustration style.",
+   "negative": "front view when image 1 is not a front view, changed pose, changed camera angle, different girl, extra people, two girls, side by side, photo, 3d render, adult, black outlines, blurry, lowres, text, watermark, cropped feet, cropped head"
+  },
+  {
+   "id": "jp_dress_yukata_goldfish__bl",
+   "mode": "edit",
+   "style": false,
+   "inputs": [
+    "art-src/template/views/base_bl.png",
+    "art-src/gen/02_spike_items/jp_dress_yukata_goldfish_s4.png"
+   ],
+   "seeds": [
+    1,
+    2
+   ],
+   "prompt": "Image 1 shows a little girl seen in a three-quarter back view from behind and to the left, mostly her back. Image 2 shows the same girl from the front wearing a dress. Dress the girl in image 1 in exactly the same dress as in image 2: the same garment, colours, pattern, trims, sleeves and length, as it looks from the angle of image 1. Keep image 1's pose, camera angle, face, body proportions, skin, the smooth brown hair cap, size, position and the plain white background exactly the same. Do not copy the hairstyle from image 2. One girl only, same illustration style.",
+   "negative": "front view when image 1 is not a front view, changed pose, changed camera angle, different girl, extra people, two girls, side by side, photo, 3d render, adult, black outlines, blurry, lowres, text, watermark, cropped feet, cropped head"
+  },
+  {
+   "id": "jp_dress_yukata_goldfish__l",
+   "mode": "edit",
+   "style": false,
+   "inputs": [
+    "art-src/template/views/base_l.png",
+    "art-src/gen/02_spike_items/jp_dress_yukata_goldfish_s4.png"
+   ],
+   "seeds": [
+    1,
+    2
+   ],
+   "prompt": "Image 1 shows a little girl seen in side profile, facing left. Image 2 shows the same girl from the front wearing a dress. Dress the girl in image 1 in exactly the same dress as in image 2: the same garment, colours, pattern, trims, sleeves and length, as it looks from the angle of image 1. Keep image 1's pose, camera angle, face, body proportions, skin, the smooth brown hair cap, size, position and the plain white background exactly the same. Do not copy the hairstyle from image 2. One girl only, same illustration style.",
+   "negative": "front view when image 1 is not a front view, changed pose, changed camera angle, different girl, extra people, two girls, side by side, photo, 3d render, adult, black outlines, blurry, lowres, text, watermark, cropped feet, cropped head"
+  },
+  {
+   "id": "jp_dress_yukata_goldfish__fl",
+   "mode": "edit",
+   "style": false,
+   "inputs": [
+    "art-src/template/views/base_fl.png",
+    "art-src/gen/02_spike_items/jp_dress_yukata_goldfish_s4.png"
+   ],
+   "seeds": [
+    1,
+    2
+   ],
+   "prompt": "Image 1 shows a little girl seen in a three-quarter front view, her face turned to the left. Image 2 shows the same girl from the front wearing a dress. Dress the girl in image 1 in exactly the same dress as in image 2: the same garment, colours, pattern, trims, sleeves and length, as it looks from the angle of image 1. Keep image 1's pose, camera angle, face, body proportions, skin, the smooth brown hair cap, size, position and the plain white background exactly the same. Do not copy the hairstyle from image 2. One girl only, same illustration style.",
+   "negative": "front view when image 1 is not a front view, changed pose, changed camera angle, different girl, extra people, two girls, side by side, photo, 3d render, adult, black outlines, blurry, lowres, text, watermark, cropped feet, cropped head"
+  },
+  {
+   "id": "in_dress_lehenga_peacock__fr",
+   "mode": "edit",
+   "style": false,
+   "inputs": [
+    "art-src/template/views/base_fr.png",
+    "art-src/gen/04_spike_fixes/in_dress_lehenga_peacock_v2_s3.png"
+   ],
+   "seeds": [
+    1,
+    2
+   ],
+   "prompt": "Image 1 shows a little girl seen in a three-quarter front view, her face turned to the right. Image 2 shows the same girl from the front wearing a dress. Dress the girl in image 1 in exactly the same dress as in image 2: the same garment, colours, pattern, trims, sleeves and length, as it looks from the angle of image 1. Keep image 1's pose, camera angle, face, body proportions, skin, the smooth brown hair cap, size, position and the plain white background exactly the same. Do not copy the hairstyle from image 2. One girl only, same illustration style.",
+   "negative": "front view when image 1 is not a front view, changed pose, changed camera angle, different girl, extra people, two girls, side by side, photo, 3d render, adult, black outlines, blurry, lowres, text, watermark, cropped feet, cropped head"
+  },
+  {
+   "id": "in_dress_lehenga_peacock__r",
+   "mode": "edit",
+   "style": false,
+   "inputs": [
+    "art-src/template/views/base_r.png",
+    "art-src/gen/04_spike_fixes/in_dress_lehenga_peacock_v2_s3.png"
+   ],
+   "seeds": [
+    1,
+    2
+   ],
+   "prompt": "Image 1 shows a little girl seen in side profile, facing right. Image 2 shows the same girl from the front wearing a dress. Dress the girl in image 1 in exactly the same dress as in image 2: the same garment, colours, pattern, trims, sleeves and length, as it looks from the angle of image 1. Keep image 1's pose, camera angle, face, body proportions, skin, the smooth brown hair cap, size, position and the plain white background exactly the same. Do not copy the hairstyle from image 2. One girl only, same illustration style.",
+   "negative": "front view when image 1 is not a front view, changed pose, changed camera angle, different girl, extra people, two girls, side by side, photo, 3d render, adult, black outlines, blurry, lowres, text, watermark, cropped feet, cropped head"
+  },
+  {
+   "id": "in_dress_lehenga_peacock__br",
+   "mode": "edit",
+   "style": false,
+   "inputs": [
+    "art-src/template/views/base_br.png",
+    "art-src/gen/04_spike_fixes/in_dress_lehenga_peacock_v2_s3.png"
+   ],
+   "seeds": [
+    1,
+    2
+   ],
+   "prompt": "Image 1 shows a little girl seen in a three-quarter back view from behind and to the right, mostly her back. Image 2 shows the same girl from the front wearing a dress. Dress the girl in image 1 in exactly the same dress as in image 2: the same garment, colours, pattern, trims, sleeves and length, as it looks from the angle of image 1. Keep image 1's pose, camera angle, face, body proportions, skin, the smooth brown hair cap, size, position and the plain white background exactly the same. Do not copy the hairstyle from image 2. One girl only, same illustration style.",
+   "negative": "front view when image 1 is not a front view, changed pose, changed camera angle, different girl, extra people, two girls, side by side, photo, 3d render, adult, black outlines, blurry, lowres, text, watermark, cropped feet, cropped head"
+  },
+  {
+   "id": "in_dress_lehenga_peacock__b",
+   "mode": "edit",
+   "style": false,
+   "inputs": [
+    "art-src/template/views/base_b.png",
+    "art-src/gen/04_spike_fixes/in_dress_lehenga_peacock_v2_s3.png"
+   ],
+   "seeds": [
+    1,
+    2
+   ],
+   "prompt": "Image 1 shows a little girl seen from directly behind (back view). Image 2 shows the same girl from the front wearing a dress. Dress the girl in image 1 in exactly the same dress as in image 2: the same garment, colours, pattern, trims, sleeves and length, as it looks from the angle of image 1. Keep image 1's pose, camera angle, face, body proportions, skin, the smooth brown hair cap, size, position and the plain white background exactly the same. Do not copy the hairstyle from image 2. One girl only, same illustration style.",
+   "negative": "front view when image 1 is not a front view, changed pose, changed camera angle, different girl, extra people, two girls, side by side, photo, 3d render, adult, black outlines, blurry, lowres, text, watermark, cropped feet, cropped head"
+  },
+  {
+   "id": "hair_bob_wavy__fr",
+   "mode": "edit",
+   "style": false,
+   "inputs": [
+    "art-src/template/views/base_fr.png",
+    "art-src/template/template_v1.png"
+   ],
+   "seeds": [
+    1,
+    2
+   ],
+   "prompt": "Image 1 shows a little girl seen in a three-quarter front view, her face turned to the right. Image 2 shows the same girl from the front with a hairstyle. Give the girl in image 1 exactly the same hairstyle as in image 2: the same cut, length, curls, volume, bangs, parting and brown hair colour, as it looks from the angle of image 1. Keep image 1's pose, camera angle, face, body, lilac camisole and shorts, size, position and the plain white background exactly the same. One girl only, same illustration style.",
+   "negative": "front view when image 1 is not a front view, changed pose, changed camera angle, different girl, extra people, two girls, side by side, photo, 3d render, adult, black outlines, blurry, lowres, text, watermark, cropped feet, cropped head"
+  },
+  {
+   "id": "hair_bob_wavy__r",
+   "mode": "edit",
+   "style": false,
+   "inputs": [
+    "art-src/template/views/base_r.png",
+    "art-src/template/template_v1.png"
+   ],
+   "seeds": [
+    1,
+    2
+   ],
+   "prompt": "Image 1 shows a little girl seen in side profile, facing right. Image 2 shows the same girl from the front with a hairstyle. Give the girl in image 1 exactly the same hairstyle as in image 2: the same cut, length, curls, volume, bangs, parting and brown hair colour, as it looks from the angle of image 1. Keep image 1's pose, camera angle, face, body, lilac camisole and shorts, size, position and the plain white background exactly the same. One girl only, same illustration style.",
+   "negative": "front view when image 1 is not a front view, changed pose, changed camera angle, different girl, extra people, two girls, side by side, photo, 3d render, adult, black outlines, blurry, lowres, text, watermark, cropped feet, cropped head"
+  },
+  {
+   "id": "hair_bob_wavy__br",
+   "mode": "edit",
+   "style": false,
+   "inputs": [
+    "art-src/template/views/base_br.png",
+    "art-src/template/template_v1.png"
+   ],
+   "seeds": [
+    1,
+    2
+   ],
+   "prompt": "Image 1 shows a little girl seen in a three-quarter back view from behind and to the right, mostly her back. Image 2 shows the same girl from the front with a hairstyle. Give the girl in image 1 exactly the same hairstyle as in image 2: the same cut, length, curls, volume, bangs, parting and brown hair colour, as it looks from the angle of image 1. Keep image 1's pose, camera angle, face, body, lilac camisole and shorts, size, position and the plain white background exactly the same. One girl only, same illustration style.",
+   "negative": "front view when image 1 is not a front view, changed pose, changed camera angle, different girl, extra people, two girls, side by side, photo, 3d render, adult, black outlines, blurry, lowres, text, watermark, cropped feet, cropped head"
+  },
+  {
+   "id": "hair_bob_wavy__b",
+   "mode": "edit",
+   "style": false,
+   "inputs": [
+    "art-src/template/views/base_b.png",
+    "art-src/template/template_v1.png"
+   ],
+   "seeds": [
+    1,
+    2
+   ],
+   "prompt": "Image 1 shows a little girl seen from directly behind (back view). Image 2 shows the same girl from the front with a hairstyle. Give the girl in image 1 exactly the same hairstyle as in image 2: the same cut, length, curls, volume, bangs, parting and brown hair colour, as it looks from the angle of image 1. Keep image 1's pose, camera angle, face, body, lilac camisole and shorts, size, position and the plain white background exactly the same. One girl only, same illustration style.",
+   "negative": "front view when image 1 is not a front view, changed pose, changed camera angle, different girl, extra people, two girls, side by side, photo, 3d render, adult, black outlines, blurry, lowres, text, watermark, cropped feet, cropped head"
+  },
+  {
+   "id": "hair_puffs_curly__fr",
+   "mode": "edit",
+   "style": false,
+   "inputs": [
+    "art-src/template/views/base_fr.png",
+    "art-src/gen/02_spike_items/hair_puffs_curly_s1.png"
+   ],
+   "seeds": [
+    1,
+    2
+   ],
+   "prompt": "Image 1 shows a little girl seen in a three-quarter front view, her face turned to the right. Image 2 shows the same girl from the front with a hairstyle. Give the girl in image 1 exactly the same hairstyle as in image 2: the same cut, length, curls, volume, bangs, parting and brown hair colour, as it looks from the angle of image 1. Keep image 1's pose, camera angle, face, body, lilac camisole and shorts, size, position and the plain white background exactly the same. One girl only, same illustration style.",
+   "negative": "front view when image 1 is not a front view, changed pose, changed camera angle, different girl, extra people, two girls, side by side, photo, 3d render, adult, black outlines, blurry, lowres, text, watermark, cropped feet, cropped head"
+  },
+  {
+   "id": "hair_puffs_curly__r",
+   "mode": "edit",
+   "style": false,
+   "inputs": [
+    "art-src/template/views/base_r.png",
+    "art-src/gen/02_spike_items/hair_puffs_curly_s1.png"
+   ],
+   "seeds": [
+    1,
+    2
+   ],
+   "prompt": "Image 1 shows a little girl seen in side profile, facing right. Image 2 shows the same girl from the front with a hairstyle. Give the girl in image 1 exactly the same hairstyle as in image 2: the same cut, length, curls, volume, bangs, parting and brown hair colour, as it looks from the angle of image 1. Keep image 1's pose, camera angle, face, body, lilac camisole and shorts, size, position and the plain white background exactly the same. One girl only, same illustration style.",
+   "negative": "front view when image 1 is not a front view, changed pose, changed camera angle, different girl, extra people, two girls, side by side, photo, 3d render, adult, black outlines, blurry, lowres, text, watermark, cropped feet, cropped head"
+  },
+  {
+   "id": "hair_puffs_curly__br",
+   "mode": "edit",
+   "style": false,
+   "inputs": [
+    "art-src/template/views/base_br.png",
+    "art-src/gen/02_spike_items/hair_puffs_curly_s1.png"
+   ],
+   "seeds": [
+    1,
+    2
+   ],
+   "prompt": "Image 1 shows a little girl seen in a three-quarter back view from behind and to the right, mostly her back. Image 2 shows the same girl from the front with a hairstyle. Give the girl in image 1 exactly the same hairstyle as in image 2: the same cut, length, curls, volume, bangs, parting and brown hair colour, as it looks from the angle of image 1. Keep image 1's pose, camera angle, face, body, lilac camisole and shorts, size, position and the plain white background exactly the same. One girl only, same illustration style.",
+   "negative": "front view when image 1 is not a front view, changed pose, changed camera angle, different girl, extra people, two girls, side by side, photo, 3d render, adult, black outlines, blurry, lowres, text, watermark, cropped feet, cropped head"
+  },
+  {
+   "id": "hair_puffs_curly__b",
+   "mode": "edit",
+   "style": false,
+   "inputs": [
+    "art-src/template/views/base_b.png",
+    "art-src/gen/02_spike_items/hair_puffs_curly_s1.png"
+   ],
+   "seeds": [
+    1,
+    2
+   ],
+   "prompt": "Image 1 shows a little girl seen from directly behind (back view). Image 2 shows the same girl from the front with a hairstyle. Give the girl in image 1 exactly the same hairstyle as in image 2: the same cut, length, curls, volume, bangs, parting and brown hair colour, as it looks from the angle of image 1. Keep image 1's pose, camera angle, face, body, lilac camisole and shorts, size, position and the plain white background exactly the same. One girl only, same illustration style.",
+   "negative": "front view when image 1 is not a front view, changed pose, changed camera angle, different girl, extra people, two girls, side by side, photo, 3d render, adult, black outlines, blurry, lowres, text, watermark, cropped feet, cropped head"
+  },
+  {
+   "id": "hair_long_wavy__fr",
+   "mode": "edit",
+   "style": false,
+   "inputs": [
+    "art-src/template/views/base_fr.png",
+    "art-src/gen/02_spike_items/hair_long_wavy_s2.png"
+   ],
+   "seeds": [
+    1,
+    2
+   ],
+   "prompt": "Image 1 shows a little girl seen in a three-quarter front view, her face turned to the right. Image 2 shows the same girl from the front with a hairstyle. Give the girl in image 1 exactly the same hairstyle as in image 2: the same cut, length, curls, volume, bangs, parting and brown hair colour, as it looks from the angle of image 1. Keep image 1's pose, camera angle, face, body, lilac camisole and shorts, size, position and the plain white background exactly the same. One girl only, same illustration style.",
+   "negative": "front view when image 1 is not a front view, changed pose, changed camera angle, different girl, extra people, two girls, side by side, photo, 3d render, adult, black outlines, blurry, lowres, text, watermark, cropped feet, cropped head"
+  },
+  {
+   "id": "hair_long_wavy__r",
+   "mode": "edit",
+   "style": false,
+   "inputs": [
+    "art-src/template/views/base_r.png",
+    "art-src/gen/02_spike_items/hair_long_wavy_s2.png"
+   ],
+   "seeds": [
+    1,
+    2
+   ],
+   "prompt": "Image 1 shows a little girl seen in side profile, facing right. Image 2 shows the same girl from the front with a hairstyle. Give the girl in image 1 exactly the same hairstyle as in image 2: the same cut, length, curls, volume, bangs, parting and brown hair colour, as it looks from the angle of image 1. Keep image 1's pose, camera angle, face, body, lilac camisole and shorts, size, position and the plain white background exactly the same. One girl only, same illustration style.",
+   "negative": "front view when image 1 is not a front view, changed pose, changed camera angle, different girl, extra people, two girls, side by side, photo, 3d render, adult, black outlines, blurry, lowres, text, watermark, cropped feet, cropped head"
+  },
+  {
+   "id": "hair_long_wavy__br",
+   "mode": "edit",
+   "style": false,
+   "inputs": [
+    "art-src/template/views/base_br.png",
+    "art-src/gen/02_spike_items/hair_long_wavy_s2.png"
+   ],
+   "seeds": [
+    1,
+    2
+   ],
+   "prompt": "Image 1 shows a little girl seen in a three-quarter back view from behind and to the right, mostly her back. Image 2 shows the same girl from the front with a hairstyle. Give the girl in image 1 exactly the same hairstyle as in image 2: the same cut, length, curls, volume, bangs, parting and brown hair colour, as it looks from the angle of image 1. Keep image 1's pose, camera angle, face, body, lilac camisole and shorts, size, position and the plain white background exactly the same. One girl only, same illustration style.",
+   "negative": "front view when image 1 is not a front view, changed pose, changed camera angle, different girl, extra people, two girls, side by side, photo, 3d render, adult, black outlines, blurry, lowres, text, watermark, cropped feet, cropped head"
+  },
+  {
+   "id": "hair_long_wavy__b",
+   "mode": "edit",
+   "style": false,
+   "inputs": [
+    "art-src/template/views/base_b.png",
+    "art-src/gen/02_spike_items/hair_long_wavy_s2.png"
+   ],
+   "seeds": [
+    1,
+    2
+   ],
+   "prompt": "Image 1 shows a little girl seen from directly behind (back view). Image 2 shows the same girl from the front with a hairstyle. Give the girl in image 1 exactly the same hairstyle as in image 2: the same cut, length, curls, volume, bangs, parting and brown hair colour, as it looks from the angle of image 1. Keep image 1's pose, camera angle, face, body, lilac camisole and shorts, size, position and the plain white background exactly the same. One girl only, same illustration style.",
+   "negative": "front view when image 1 is not a front view, changed pose, changed camera angle, different girl, extra people, two girls, side by side, photo, 3d render, adult, black outlines, blurry, lowres, text, watermark, cropped feet, cropped head"
+  }
+ ]
+}

@@ -1,0 +1,27 @@
+{
+  "id": "core_makeuplip_cherry",
+  "collection": "core",
+  "slot": "makeupLip",
+  "name": "Cherry Gloss",
+  "parts": [
+    {
+      "part": "main",
+      "file": "wardrobe/core/core_makeuplip_cherry__main.webp",
+      "offset": [
+        482,
+        591
+      ],
+      "size": [
+        99,
+        73
+      ],
+      "z": 534,
+      "group": "head"
+    }
+  ],
+  "thumb": "wardrobe/core/core_makeuplip_cherry__thumb.webp",
+  "tags": [
+    "makeup"
+  ],
+  "hideInViews": true
+}

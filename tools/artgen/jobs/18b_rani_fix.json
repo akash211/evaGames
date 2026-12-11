@@ -1,0 +1,22 @@
+{
+ "name": "12_dresses",
+ "notes": "0.2 fix 2: rani lehenga without the dupatta (the drape kept pulling the choli short).",
+ "jobs": [
+  {
+   "id": "in_dress_lehenga_rani",
+   "mode": "edit",
+   "inputs": [
+    "art-src/template/template_v1.png"
+   ],
+   "seeds": [
+    13,
+    14
+   ],
+   "kind": "clothes",
+   "base": "art-src/template/template_v1.png",
+   "name": "Rani Pink Lehenga",
+   "tags": "indian,cultural,festive",
+   "prompt": "Dress this exact girl in a child's Indian lehenga choli: rani-pink flared ankle-length skirt with gold gota border and tiny gold flowers, elbow-sleeved pink kurti-style choli, no dupatta. The choli is long: a kurti-length top that reaches well below the waist and overlaps the top of the skirt, so her tummy is completely covered by fabric and no skin shows between top and skirt. Modest round neckline, no bare midriff, child-appropriate. Keep her pose, body, face, hair, skin and the white background exactly the same. Same illustration style."
+  }
+ ]
+}

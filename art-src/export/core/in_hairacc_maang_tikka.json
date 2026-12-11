@@ -1,0 +1,28 @@
+{
+  "id": "in_hairacc_maang_tikka",
+  "collection": "in",
+  "slot": "hairAcc",
+  "name": "Maang Tikka",
+  "parts": [
+    {
+      "part": "main",
+      "file": "wardrobe/in/in_hairacc_maang_tikka__main.webp",
+      "offset": [
+        242,
+        94
+      ],
+      "size": [
+        576,
+        251
+      ],
+      "z": 615,
+      "group": "head"
+    }
+  ],
+  "thumb": "wardrobe/in/in_hairacc_maang_tikka__thumb.webp",
+  "tags": [
+    "indian",
+    "jewellery",
+    "festive"
+  ]
+}

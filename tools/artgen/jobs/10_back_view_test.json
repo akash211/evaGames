@@ -1,0 +1,65 @@
+{
+ "name": "10_back_view_test",
+ "notes": "Which prompt/input order keeps a back view when dressing from a front reference (09 back views turned to the front).",
+ "jobs": [
+  {
+   "id": "t_b_A",
+   "mode": "edit",
+   "style": false,
+   "inputs": [
+    "art-src/template/views/base_b.png",
+    "art-src/gen/02_spike_items/we_dress_ballgown_rose_s3.png"
+   ],
+   "seeds": [
+    1,
+    2
+   ],
+   "negative": "face visible, front view, girl facing the viewer, changed pose, different girl, two girls, photo, 3d render, adult, black outlines, blurry, lowres, text, watermark, cropped feet, cropped head",
+   "prompt": "Image 1 shows a little girl from directly behind: we see her back, the back of her head with a smooth brown hair cap, and her heels. Her face is not visible. Keep her facing away from the viewer exactly as in image 1, same pose, size and position, plain white background. Put the dress from image 2 on her (image 2 shows that dress from the front): the same pink ballgown, same colours, puff sleeves, bow and layered lace-trimmed skirt, now seen from the back. The dress fully covers her lilac camisole and shorts. Same illustration style."
+  },
+  {
+   "id": "t_b_B",
+   "mode": "edit",
+   "style": false,
+   "inputs": [
+    "art-src/gen/02_spike_items/we_dress_ballgown_rose_s3.png",
+    "art-src/template/views/base_b.png"
+   ],
+   "seeds": [
+    1,
+    2
+   ],
+   "negative": "face visible, front view, girl facing the viewer, changed pose, different girl, two girls, photo, 3d render, adult, black outlines, blurry, lowres, text, watermark, cropped feet, cropped head",
+   "prompt": "Image 2 shows a little girl from directly behind, facing away from the viewer. Redraw image 2 exactly (same back view, same pose, same hair cap, size, position and white background) but dressed in the dress that the girl in image 1 wears: the same pink ballgown with puff sleeves, bow and layered lace-trimmed skirt, seen from the back. The dress fully covers her lilac camisole and shorts. Her face is not visible. Same illustration style."
+  },
+  {
+   "id": "t_b_D",
+   "mode": "edit",
+   "style": false,
+   "inputs": [
+    "art-src/template/views/base_b.png"
+   ],
+   "seeds": [
+    1,
+    2
+   ],
+   "negative": "face visible, front view, girl facing the viewer, changed pose, different girl, two girls, photo, 3d render, adult, black outlines, blurry, lowres, text, watermark, cropped feet, cropped head",
+   "prompt": "Dress this girl, who is seen from directly behind, in a sweet pink princess ballgown seen from the back: short puffed satin sleeves with white lace cuffs, a fitted pink bodice, a big pink satin bow tied at the back of the waist, and a full ankle-length skirt of layered pink tulle with white lace trim and tiny sparkles. The dress fully covers the lilac camisole and shorts. Keep her back view, pose, hair cap, size, position and the plain white background exactly the same; her face is not visible. Same illustration style."
+  },
+  {
+   "id": "t_fr_E",
+   "mode": "edit",
+   "style": false,
+   "inputs": [
+    "art-src/template/views/base_fr.png",
+    "art-src/gen/02_spike_items/we_dress_ballgown_rose_s3.png"
+   ],
+   "seeds": [
+    1,
+    2
+   ],
+   "negative": "purple skirt, lavender, ombre, changed pose, changed camera angle, different girl, two girls, photo, 3d render, adult, black outlines, blurry, lowres, text, watermark",
+   "prompt": "Image 1 shows a little girl seen in a three-quarter front view, her face turned to the right. Image 2 shows the same girl from the front wearing a dress. Dress the girl in image 1 in exactly the same dress as in image 2: the same garment with exactly the same colours (no new colours), pattern, trims, sleeves and length, as it looks from the angle of image 1. The dress fully covers her lilac camisole and shorts; none of the lilac shows. Keep image 1's pose, camera angle, face, body, skin, smooth brown hair cap, size, position and plain white background exactly the same. Do not copy the hairstyle from image 2. One girl only, same illustration style."
+  }
+ ]
+}

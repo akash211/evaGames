@@ -1,0 +1,28 @@
+{
+  "id": "pk_bottom_sharara",
+  "collection": "pk",
+  "slot": "bottom",
+  "name": "Sharara Pants",
+  "parts": [
+    {
+      "part": "main",
+      "file": "wardrobe/pk/pk_bottom_sharara__main.webp",
+      "offset": [
+        156,
+        1195
+      ],
+      "size": [
+        732,
+        712
+      ],
+      "z": 302,
+      "group": "body"
+    }
+  ],
+  "thumb": "wardrobe/pk/pk_bottom_sharara__thumb.webp",
+  "tags": [
+    "pakistani",
+    "cultural",
+    "festive"
+  ]
+}

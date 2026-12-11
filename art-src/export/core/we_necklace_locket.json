@@ -1,0 +1,27 @@
+{
+  "id": "we_necklace_locket",
+  "collection": "we",
+  "slot": "necklace",
+  "name": "Heart Locket",
+  "parts": [
+    {
+      "part": "main",
+      "file": "wardrobe/we/we_necklace_locket__main.webp",
+      "offset": [
+        452,
+        768
+      ],
+      "size": [
+        158,
+        179
+      ],
+      "z": 362,
+      "group": "body"
+    }
+  ],
+  "thumb": "wardrobe/we/we_necklace_locket__thumb.webp",
+  "tags": [
+    "western",
+    "jewellery"
+  ]
+}

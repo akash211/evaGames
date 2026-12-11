@@ -1,0 +1,30 @@
+{
+  "id": "we_bottom_chinos_dad",
+  "collection": "we",
+  "slot": "bottom",
+  "name": "Chinos",
+  "parts": [
+    {
+      "part": "main",
+      "file": "wardrobe/we/we_bottom_chinos_dad__main.webp",
+      "offset": [
+        311,
+        1144
+      ],
+      "size": [
+        425,
+        741
+      ],
+      "z": 302,
+      "group": "body"
+    }
+  ],
+  "thumb": "wardrobe/we/we_bottom_chinos_dad__thumb.webp",
+  "tags": [
+    "western",
+    "smart"
+  ],
+  "bodies": [
+    "dad"
+  ]
+}

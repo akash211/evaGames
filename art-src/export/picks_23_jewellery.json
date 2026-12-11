@@ -1,0 +1,118 @@
+{
+ "in_anklet_payal": {
+  "seed": 2,
+  "penalty": 5.8189,
+  "notes": [
+   "drift 0.082",
+   "area 0.0276 outside 0.0002-0.006"
+  ],
+  "source": "art-src/gen/23_jewellery/in_anklet_payal_s2.png",
+  "job": {
+   "kind": "diff",
+   "name": "Payal Anklets",
+   "tags": "indian,jewellery",
+   "base": "art-src/template/base_haircap_v1.png"
+  }
+ },
+ "in_hairacc_tikka_pearl": {
+  "seed": 3,
+  "penalty": 5.38,
+  "notes": [
+   "drift 0.038",
+   "area 0.0524 outside 0.0005-0.03"
+  ],
+  "source": "art-src/gen/23_jewellery/in_hairacc_tikka_pearl_s3.png",
+  "job": {
+   "kind": "diff",
+   "name": "Pearl Maang Tikka",
+   "tags": "indian,jewellery,festive",
+   "base": "art-src/template/base_haircap_v1.png"
+  }
+ },
+ "pk_hairacc_tikka_flower": {
+  "seed": 3,
+  "penalty": 5.2894,
+  "notes": [
+   "drift 0.029",
+   "area 0.0474 outside 0.0005-0.03"
+  ],
+  "source": "art-src/gen/23_jewellery/pk_hairacc_tikka_flower_s3.png",
+  "job": {
+   "kind": "diff",
+   "name": "Flower Tikka",
+   "tags": "pakistani,indian,jewellery,festive",
+   "base": "art-src/template/base_haircap_v1.png"
+  }
+ },
+ "we_necklace_pearl_set": {
+  "seed": 3,
+  "penalty": 0.5212,
+  "notes": [
+   "drift 0.052"
+  ],
+  "source": "art-src/gen/23_jewellery/we_necklace_pearl_set_s3.png",
+  "job": {
+   "kind": "diff",
+   "name": "Pearl Set",
+   "tags": "western,jewellery,party",
+   "base": "art-src/template/base_haircap_v1.png"
+  }
+ },
+ "we_bangles_friendship": {
+  "seed": 3,
+  "penalty": 0.745,
+  "notes": [
+   "drift 0.075"
+  ],
+  "source": "art-src/gen/23_jewellery/we_bangles_friendship_s3.png",
+  "job": {
+   "kind": "diff",
+   "name": "Friendship Bracelets",
+   "tags": "western,jewellery,playful",
+   "base": "art-src/template/base_haircap_v1.png"
+  }
+ },
+ "we_bangles_watch": {
+  "seed": 3,
+  "penalty": 0.7596,
+  "notes": [
+   "drift 0.076"
+  ],
+  "source": "art-src/gen/23_jewellery/we_bangles_watch_s3.png",
+  "job": {
+   "kind": "diff",
+   "name": "Kids' Watch",
+   "tags": "western,everyday",
+   "base": "art-src/template/base_haircap_v1.png"
+  }
+ },
+ "we_necklace_charm": {
+  "seed": 3,
+  "penalty": 0.7113,
+  "notes": [
+   "drift 0.071"
+  ],
+  "source": "art-src/gen/23_jewellery/we_necklace_charm_s3.png",
+  "job": {
+   "kind": "diff",
+   "name": "Charm Necklace",
+   "tags": "western,jewellery",
+   "base": "art-src/template/base_haircap_v1.png"
+  }
+ },
+ "in_hairacc_hairchain": {
+  "seed": 3,
+  "penalty": 5.4382,
+  "notes": [
+   "drift 0.044",
+   "area 0.0532 outside 0.0005-0.03"
+  ],
+  "source": "art-src/gen/23_jewellery/in_hairacc_hairchain_s3.png",
+  "job": {
+   "kind": "diff",
+   "name": "Hair Chain",
+   "tags": "indian,jewellery,festive",
+   "base": "art-src/template/base_haircap_v1.png"
+  }
+ }
+}

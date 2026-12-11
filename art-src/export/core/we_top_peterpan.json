@@ -1,0 +1,27 @@
+{
+  "id": "we_top_peterpan",
+  "collection": "we",
+  "slot": "top",
+  "name": "Peter Pan Blouse",
+  "parts": [
+    {
+      "part": "main",
+      "file": "wardrobe/we/we_top_peterpan__main.webp",
+      "offset": [
+        242,
+        716
+      ],
+      "size": [
+        579,
+        737
+      ],
+      "z": 312,
+      "group": "body"
+    }
+  ],
+  "thumb": "wardrobe/we/we_top_peterpan__thumb.webp",
+  "tags": [
+    "western",
+    "school"
+  ]
+}

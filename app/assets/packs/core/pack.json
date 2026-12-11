@@ -1,0 +1,6959 @@
+{
+ "id": "core",
+ "version": "0.5.0",
+ "base": {
+  "part": "base",
+  "file": "avatar/core_body_template__base.webp",
+  "offset": [
+   73,
+   103
+  ],
+  "size": [
+   893,
+   1894
+  ],
+  "z": 200,
+  "group": "body",
+  "includesInnerwear": true,
+  "region": "avatar/core_body_template__base_region.webp",
+  "mirrorable": true,
+  "views": {
+   "fr": {
+    "file": "avatar/core_body_template__base_fr.webp",
+    "offset": [
+     96,
+     107
+    ],
+    "size": [
+     796,
+     1892
+    ],
+    "region": "avatar/core_body_template__base_fr_region.webp"
+   },
+   "r": {
+    "file": "avatar/core_body_template__base_r.webp",
+    "offset": [
+     181,
+     100
+    ],
+    "size": [
+     584,
+     1897
+    ],
+    "region": "avatar/core_body_template__base_r_region.webp"
+   },
+   "br": {
+    "file": "avatar/core_body_template__base_br.webp",
+    "offset": [
+     193,
+     108
+    ],
+    "size": [
+     673,
+     1887
+    ],
+    "region": "avatar/core_body_template__base_br_region.webp"
+   },
+   "b": {
+    "file": "avatar/core_body_template__base_b.webp",
+    "offset": [
+     117,
+     112
+    ],
+    "size": [
+     829,
+     1883
+    ],
+    "region": "avatar/core_body_template__base_b_region.webp"
+   }
+  }
+ },
+ "items": [
+  {
+   "id": "hair_bob_wavy",
+   "collection": "core",
+   "slot": "hair",
+   "name": "Wavy Bob",
+   "parts": [
+    {
+     "part": "front",
+     "file": "hair/core_hair_bob_wavy__front.webp",
+     "offset": [
+      131,
+      88
+     ],
+     "size": [
+      792,
+      675
+     ],
+     "z": 602,
+     "group": "head"
+    }
+   ],
+   "thumb": "hair/core_hair_bob_wavy__thumb.webp",
+   "tags": [
+    "short",
+    "wavy",
+    "bangs"
+   ],
+   "recolor": {
+    "kind": "hair",
+    "source": "palettes/palette_hairsrc_hair_bob_wavy.png"
+   },
+   "mirrorable": true,
+   "views": {
+    "fr": [
+     {
+      "part": "front",
+      "file": "hair/core_hair_bob_wavy__front_fr.webp",
+      "offset": [
+       117,
+       98
+      ],
+      "size": [
+       662,
+       671
+      ],
+      "z": 602,
+      "group": "head",
+      "source": "art-src/gen/11_turnaround_items_v2/jp_dress_yukata_goldfish__fr_s2.png"
+     }
+    ],
+    "r": [
+     {
+      "part": "front",
+      "file": "hair/core_hair_bob_wavy__front_r.webp",
+      "offset": [
+       107,
+       91
+      ],
+      "size": [
+       666,
+       614
+      ],
+      "z": 602,
+      "group": "head",
+      "source": "art-src/gen/11_turnaround_items_v2/jp_dress_yukata_goldfish__r_s2.png"
+     }
+    ],
+    "br": [
+     {
+      "part": "front",
+      "file": "hair/core_hair_bob_wavy__front_br.webp",
+      "offset": [
+       100,
+       111
+      ],
+      "size": [
+       819,
+       721
+      ],
+      "z": 602,
+      "group": "head",
+      "source": "art-src/gen/11_turnaround_items_v2/hair_bob_wavy__br_s1.png"
+     }
+    ],
+    "b": [
+     {
+      "part": "front",
+      "file": "hair/core_hair_bob_wavy__front_b.webp",
+      "offset": [
+       127,
+       101
+      ],
+      "size": [
+       811,
+       721
+      ],
+      "z": 602,
+      "group": "head",
+      "source": "art-src/gen/11_turnaround_items_v2/hair_bob_wavy__b_s1.png"
+     }
+    ]
+   }
+  },
+  {
+   "id": "hair_puffs_curly",
+   "collection": "core",
+   "slot": "hair",
+   "name": "Curly Puffs",
+   "parts": [
+    {
+     "part": "front",
+     "file": "hair/core_hair_puffs_curly__front.webp",
+     "offset": [
+      60,
+      30
+     ],
+     "size": [
+      930,
+      640
+     ],
+     "z": 602,
+     "group": "head"
+    }
+   ],
+   "thumb": "hair/core_hair_puffs_curly__thumb.webp",
+   "tags": [
+    "updo",
+    "curly"
+   ],
+   "recolor": {
+    "kind": "hair",
+    "source": "palettes/palette_hairsrc_hair_puffs_curly.png"
+   },
+   "mirrorable": true,
+   "views": {}
+  },
+  {
+   "id": "hair_long_wavy",
+   "collection": "core",
+   "slot": "hair",
+   "name": "Long Waves",
+   "parts": [
+    {
+     "part": "back",
+     "file": "hair/core_hair_long_wavy__back.webp",
+     "offset": [
+      66,
+      759
+     ],
+     "size": [
+      900,
+      586
+     ],
+     "z": 102,
+     "group": "head"
+    },
+    {
+     "part": "front",
+     "file": "hair/core_hair_long_wavy__front.webp",
+     "offset": [
+      120,
+      88
+     ],
+     "size": [
+      811,
+      675
+     ],
+     "z": 602,
+     "group": "head"
+    }
+   ],
+   "thumb": "hair/core_hair_long_wavy__thumb.webp",
+   "tags": [
+    "long",
+    "wavy"
+   ],
+   "recolor": {
+    "kind": "hair",
+    "source": "palettes/palette_hairsrc_hair_long_wavy.png"
+   },
+   "mirrorable": true,
+   "views": {
+    "fr": [
+     {
+      "part": "front",
+      "file": "hair/core_hair_long_wavy__front_fr.webp",
+      "offset": [
+       36,
+       92
+      ],
+      "size": [
+       877,
+       1276
+      ],
+      "z": 602,
+      "group": "head",
+      "source": "art-src/gen/11_turnaround_items_v2/hair_long_wavy__fr_s1.png"
+     }
+    ],
+    "b": [
+     {
+      "part": "front",
+      "file": "hair/core_hair_long_wavy__front_b.webp",
+      "offset": [
+       78,
+       101
+      ],
+      "size": [
+       889,
+       1234
+      ],
+      "z": 602,
+      "group": "head",
+      "source": "art-src/gen/11_turnaround_items_v2/hair_long_wavy__b_s1.png"
+     }
+    ]
+   }
+  },
+  {
+   "id": "we_dress_ballgown_rose",
+   "collection": "we",
+   "slot": "dress",
+   "name": "Rose Ballgown",
+   "parts": [
+    {
+     "part": "main",
+     "file": "wardrobe/we/we_dress_ballgown_rose__main.webp",
+     "offset": [
+      22,
+      742
+     ],
+     "size": [
+      996,
+      1178
+     ],
+     "z": 322,
+     "group": "body"
+    }
+   ],
+   "thumb": "wardrobe/we/we_dress_ballgown_rose__thumb.webp",
+   "tags": [
+    "western",
+    "princess",
+    "party",
+    "sparkle"
+   ],
+   "mirrorable": true,
+   "views": {
+    "fr": [
+     {
+      "part": "main",
+      "file": "wardrobe/we/we_dress_ballgown_rose__main_fr.webp",
+      "offset": [
+       85,
+       742
+      ],
+      "size": [
+       826,
+       1149
+      ],
+      "z": 322,
+      "group": "body",
+      "source": "art-src/gen/11_turnaround_items_v2/we_dress_ballgown_rose__fr_s2.png"
+     }
+    ],
+    "r": [
+     {
+      "part": "main",
+      "file": "wardrobe/we/we_dress_ballgown_rose__main_r.webp",
+      "offset": [
+       19,
+       725
+      ],
+      "size": [
+       1000,
+       1200
+      ],
+      "z": 322,
+      "group": "body",
+      "source": "art-src/gen/11_turnaround_items_v2/we_dress_ballgown_rose__r_s1.png"
+     }
+    ],
+    "br": [
+     {
+      "part": "main",
+      "file": "wardrobe/we/we_dress_ballgown_rose__main_br.webp",
+      "offset": [
+       21,
+       742
+      ],
+      "size": [
+       999,
+       1195
+      ],
+      "z": 322,
+      "group": "body",
+      "source": "art-src/gen/11_turnaround_items_v2/we_dress_ballgown_rose__br_s1.png"
+     }
+    ],
+    "b": [
+     {
+      "part": "main",
+      "file": "wardrobe/we/we_dress_ballgown_rose__main_b.webp",
+      "offset": [
+       28,
+       718
+      ],
+      "size": [
+       996,
+       1124
+      ],
+      "z": 322,
+      "group": "body",
+      "source": "art-src/gen/11_turnaround_items_v2/we_dress_ballgown_rose__b_s1.png"
+     }
+    ]
+   }
+  },
+  {
+   "id": "jp_dress_yukata_goldfish",
+   "collection": "jp",
+   "slot": "dress",
+   "name": "Goldfish Yukata",
+   "parts": [
+    {
+     "part": "main",
+     "file": "wardrobe/jp/jp_dress_yukata_goldfish__main.webp",
+     "offset": [
+      146,
+      700
+     ],
+     "size": [
+      778,
+      1162
+     ],
+     "z": 322,
+     "group": "body"
+    }
+   ],
+   "thumb": "wardrobe/jp/jp_dress_yukata_goldfish__thumb.webp",
+   "tags": [
+    "japanese",
+    "cultural",
+    "summer"
+   ],
+   "mirrorable": false,
+   "views": {
+    "fr": [
+     {
+      "part": "main",
+      "file": "wardrobe/jp/jp_dress_yukata_goldfish__main_fr.webp",
+      "offset": [
+       109,
+       691
+      ],
+      "size": [
+       771,
+       1175
+      ],
+      "z": 322,
+      "group": "body",
+      "source": "art-src/gen/11_turnaround_items_v2/jp_dress_yukata_goldfish__fr_s1.png"
+     }
+    ],
+    "r": [
+     {
+      "part": "main",
+      "file": "wardrobe/jp/jp_dress_yukata_goldfish__main_r.webp",
+      "offset": [
+       225,
+       688
+      ],
+      "size": [
+       508,
+       1172
+      ],
+      "z": 322,
+      "group": "body",
+      "source": "art-src/gen/11_turnaround_items_v2/jp_dress_yukata_goldfish__r_s1.png"
+     }
+    ],
+    "br": [
+     {
+      "part": "main",
+      "file": "wardrobe/jp/jp_dress_yukata_goldfish__main_br.webp",
+      "offset": [
+       175,
+       653
+      ],
+      "size": [
+       700,
+       883
+      ],
+      "z": 322,
+      "group": "body",
+      "source": "art-src/gen/11_turnaround_items_v2/jp_dress_yukata_goldfish__br_s1.png"
+     }
+    ],
+    "b": [
+     {
+      "part": "main",
+      "file": "wardrobe/jp/jp_dress_yukata_goldfish__main_b.webp",
+      "offset": [
+       138,
+       678
+      ],
+      "size": [
+       787,
+       1185
+      ],
+      "z": 322,
+      "group": "body",
+      "source": "art-src/gen/11_turnaround_items_v2/jp_dress_yukata_goldfish__b_s1.png"
+     }
+    ],
+    "bl": [
+     {
+      "part": "main",
+      "file": "wardrobe/jp/jp_dress_yukata_goldfish__main_bl.webp",
+      "offset": [
+       159,
+       695
+      ],
+      "size": [
+       723,
+       831
+      ],
+      "z": 322,
+      "group": "body",
+      "source": "art-src/gen/11_turnaround_items_v2/jp_dress_yukata_goldfish__bl_s1.png"
+     }
+    ],
+    "l": [
+     {
+      "part": "main",
+      "file": "wardrobe/jp/jp_dress_yukata_goldfish__main_l.webp",
+      "offset": [
+       328,
+       673
+      ],
+      "size": [
+       477,
+       850
+      ],
+      "z": 322,
+      "group": "body",
+      "source": "art-src/gen/11_turnaround_items_v2/jp_dress_yukata_goldfish__l_s1.png"
+     }
+    ],
+    "fl": [
+     {
+      "part": "main",
+      "file": "wardrobe/jp/jp_dress_yukata_goldfish__main_fl.webp",
+      "offset": [
+       147,
+       697
+      ],
+      "size": [
+       781,
+       1153
+      ],
+      "z": 322,
+      "group": "body",
+      "source": "art-src/gen/11_turnaround_items_v2/jp_dress_yukata_goldfish__fl_s1.png"
+     }
+    ]
+   }
+  },
+  {
+   "id": "in_dress_lehenga_peacock",
+   "collection": "in",
+   "slot": "dress",
+   "name": "Peacock Lehenga",
+   "parts": [
+    {
+     "part": "main",
+     "file": "wardrobe/in/in_dress_lehenga_peacock__main.webp",
+     "offset": [
+      45,
+      750
+     ],
+     "size": [
+      967,
+      1196
+     ],
+     "z": 322,
+     "group": "body"
+    }
+   ],
+   "thumb": "wardrobe/in/in_dress_lehenga_peacock__thumb.webp",
+   "tags": [
+    "indian",
+    "cultural",
+    "festive",
+    "royal"
+   ],
+   "mirrorable": true,
+   "views": {
+    "fr": [
+     {
+      "part": "main",
+      "file": "wardrobe/in/in_dress_lehenga_peacock__main_fr.webp",
+      "offset": [
+       60,
+       732
+      ],
+      "size": [
+       928,
+       1219
+      ],
+      "z": 322,
+      "group": "body",
+      "source": "art-src/gen/11_turnaround_items_v2/in_dress_lehenga_peacock__fr_s1.png"
+     }
+    ],
+    "r": [
+     {
+      "part": "main",
+      "file": "wardrobe/in/in_dress_lehenga_peacock__main_r.webp",
+      "offset": [
+       60,
+       740
+      ],
+      "size": [
+       899,
+       1232
+      ],
+      "z": 322,
+      "group": "body",
+      "source": "art-src/gen/11_turnaround_items_v2/in_dress_lehenga_peacock__r_s1.png"
+     }
+    ],
+    "br": [
+     {
+      "part": "main",
+      "file": "wardrobe/in/in_dress_lehenga_peacock__main_br.webp",
+      "offset": [
+       74,
+       730
+      ],
+      "size": [
+       882,
+       1242
+      ],
+      "z": 322,
+      "group": "body",
+      "source": "art-src/gen/11_turnaround_items_v2/in_dress_lehenga_peacock__br_s1.png"
+     }
+    ],
+    "b": [
+     {
+      "part": "main",
+      "file": "wardrobe/in/in_dress_lehenga_peacock__main_b.webp",
+      "offset": [
+       50,
+       750
+      ],
+      "size": [
+       968,
+       1236
+      ],
+      "z": 322,
+      "group": "body",
+      "source": "art-src/gen/11_turnaround_items_v2/in_dress_lehenga_peacock__b_s1.png"
+     }
+    ]
+   }
+  },
+  {
+   "id": "in_dress_lehenga_rani",
+   "collection": "in",
+   "slot": "dress",
+   "name": "Rani Pink Lehenga",
+   "parts": [
+    {
+     "part": "main",
+     "file": "wardrobe/in/in_dress_lehenga_rani__main.webp",
+     "offset": [
+      91,
+      750
+     ],
+     "size": [
+      864,
+      1200
+     ],
+     "z": 322,
+     "group": "body"
+    }
+   ],
+   "thumb": "wardrobe/in/in_dress_lehenga_rani__thumb.webp",
+   "tags": [
+    "indian",
+    "cultural",
+    "festive"
+   ]
+  },
+  {
+   "id": "in_dress_lehenga_mint",
+   "collection": "in",
+   "slot": "dress",
+   "name": "Mint Floral Lehenga",
+   "parts": [
+    {
+     "part": "main",
+     "file": "wardrobe/in/in_dress_lehenga_mint__main.webp",
+     "offset": [
+      104,
+      743
+     ],
+     "size": [
+      845,
+      1212
+     ],
+     "z": 322,
+     "group": "body"
+    }
+   ],
+   "thumb": "wardrobe/in/in_dress_lehenga_mint__thumb.webp",
+   "tags": [
+    "indian",
+    "cultural",
+    "festive"
+   ]
+  },
+  {
+   "id": "in_dress_lehenga_marigold",
+   "collection": "in",
+   "slot": "dress",
+   "name": "Marigold Lehenga",
+   "parts": [
+    {
+     "part": "main",
+     "file": "wardrobe/in/in_dress_lehenga_marigold__main.webp",
+     "offset": [
+      98,
+      747
+     ],
+     "size": [
+      838,
+      1189
+     ],
+     "z": 322,
+     "group": "body"
+    }
+   ],
+   "thumb": "wardrobe/in/in_dress_lehenga_marigold__thumb.webp",
+   "tags": [
+    "indian",
+    "cultural",
+    "festive"
+   ]
+  },
+  {
+   "id": "in_dress_anarkali_lilac",
+   "collection": "in",
+   "slot": "dress",
+   "name": "Lilac Anarkali",
+   "parts": [
+    {
+     "part": "main",
+     "file": "wardrobe/in/in_dress_anarkali_lilac__main.webp",
+     "offset": [
+      56,
+      742
+     ],
+     "size": [
+      936,
+      1154
+     ],
+     "z": 322,
+     "group": "body"
+    }
+   ],
+   "thumb": "wardrobe/in/in_dress_anarkali_lilac__thumb.webp",
+   "tags": [
+    "indian",
+    "cultural",
+    "party"
+   ]
+  },
+  {
+   "id": "in_dress_anarkali_red",
+   "collection": "in",
+   "slot": "dress",
+   "name": "Red & Gold Anarkali",
+   "parts": [
+    {
+     "part": "main",
+     "file": "wardrobe/in/in_dress_anarkali_red__main.webp",
+     "offset": [
+      52,
+      746
+     ],
+     "size": [
+      951,
+      1202
+     ],
+     "z": 322,
+     "group": "body"
+    }
+   ],
+   "thumb": "wardrobe/in/in_dress_anarkali_red__thumb.webp",
+   "tags": [
+    "indian",
+    "cultural",
+    "festive",
+    "royal"
+   ]
+  },
+  {
+   "id": "in_dress_salwar_teal",
+   "collection": "in",
+   "slot": "dress",
+   "name": "Festive Salwar Suit",
+   "parts": [
+    {
+     "part": "main",
+     "file": "wardrobe/in/in_dress_salwar_teal__main.webp",
+     "offset": [
+      165,
+      682
+     ],
+     "size": [
+      704,
+      1238
+     ],
+     "z": 322,
+     "group": "body"
+    }
+   ],
+   "thumb": "wardrobe/in/in_dress_salwar_teal__thumb.webp",
+   "tags": [
+    "indian",
+    "cultural",
+    "festive"
+   ]
+  },
+  {
+   "id": "pk_dress_sharara_emerald",
+   "collection": "pk",
+   "slot": "dress",
+   "name": "Emerald Sharara",
+   "parts": [
+    {
+     "part": "main",
+     "file": "wardrobe/pk/pk_dress_sharara_emerald__main.webp",
+     "offset": [
+      74,
+      746
+     ],
+     "size": [
+      874,
+      1194
+     ],
+     "z": 322,
+     "group": "body"
+    }
+   ],
+   "thumb": "wardrobe/pk/pk_dress_sharara_emerald__thumb.webp",
+   "tags": [
+    "pakistani",
+    "cultural",
+    "festive"
+   ]
+  },
+  {
+   "id": "pk_dress_sharara_peach",
+   "collection": "pk",
+   "slot": "dress",
+   "name": "Peach Sharara",
+   "parts": [
+    {
+     "part": "main",
+     "file": "wardrobe/pk/pk_dress_sharara_peach__main.webp",
+     "offset": [
+      62,
+      746
+     ],
+     "size": [
+      822,
+      1196
+     ],
+     "z": 322,
+     "group": "body"
+    }
+   ],
+   "thumb": "wardrobe/pk/pk_dress_sharara_peach__thumb.webp",
+   "tags": [
+    "pakistani",
+    "cultural",
+    "party"
+   ]
+  },
+  {
+   "id": "pk_dress_gharara_maroon",
+   "collection": "pk",
+   "slot": "dress",
+   "name": "Maroon Gharara",
+   "parts": [
+    {
+     "part": "main",
+     "file": "wardrobe/pk/pk_dress_gharara_maroon__main.webp",
+     "offset": [
+      155,
+      743
+     ],
+     "size": [
+      813,
+      1145
+     ],
+     "z": 322,
+     "group": "body"
+    }
+   ],
+   "thumb": "wardrobe/pk/pk_dress_gharara_maroon__thumb.webp",
+   "tags": [
+    "pakistani",
+    "cultural",
+    "festive",
+    "royal"
+   ]
+  },
+  {
+   "id": "pk_dress_shalwar_sky",
+   "collection": "pk",
+   "slot": "dress",
+   "name": "Sky Shalwar Kameez",
+   "parts": [
+    {
+     "part": "main",
+     "file": "wardrobe/pk/pk_dress_shalwar_sky__main.webp",
+     "offset": [
+      165,
+      718
+     ],
+     "size": [
+      723,
+      1188
+     ],
+     "z": 322,
+     "group": "body"
+    }
+   ],
+   "thumb": "wardrobe/pk/pk_dress_shalwar_sky__thumb.webp",
+   "tags": [
+    "pakistani",
+    "cultural",
+    "everyday"
+   ]
+  },
+  {
+   "id": "pk_dress_shalwar_rose",
+   "collection": "pk",
+   "slot": "dress",
+   "name": "Rose Shalwar Kameez",
+   "parts": [
+    {
+     "part": "main",
+     "file": "wardrobe/pk/pk_dress_shalwar_rose__main.webp",
+     "offset": [
+      140,
+      743
+     ],
+     "size": [
+      766,
+      1169
+     ],
+     "z": 322,
+     "group": "body"
+    }
+   ],
+   "thumb": "wardrobe/pk/pk_dress_shalwar_rose__thumb.webp",
+   "tags": [
+    "pakistani",
+    "cultural",
+    "everyday"
+   ]
+  },
+  {
+   "id": "we_dress_ballgown_lavender",
+   "collection": "we",
+   "slot": "dress",
+   "name": "Lavender Ballgown",
+   "parts": [
+    {
+     "part": "main",
+     "file": "wardrobe/we/we_dress_ballgown_lavender__main.webp",
+     "offset": [
+      23,
+      739
+     ],
+     "size": [
+      996,
+      1243
+     ],
+     "z": 322,
+     "group": "body"
+    }
+   ],
+   "thumb": "wardrobe/we/we_dress_ballgown_lavender__thumb.webp",
+   "tags": [
+    "western",
+    "princess",
+    "party",
+    "sparkle"
+   ]
+  },
+  {
+   "id": "we_dress_ballgown_ice",
+   "collection": "we",
+   "slot": "dress",
+   "name": "Ice Blue Ballgown",
+   "parts": [
+    {
+     "part": "main",
+     "file": "wardrobe/we/we_dress_ballgown_ice__main.webp",
+     "offset": [
+      24,
+      742
+     ],
+     "size": [
+      993,
+      1244
+     ],
+     "z": 322,
+     "group": "body"
+    }
+   ],
+   "thumb": "wardrobe/we/we_dress_ballgown_ice__thumb.webp",
+   "tags": [
+    "western",
+    "princess",
+    "party",
+    "sparkle"
+   ]
+  },
+  {
+   "id": "we_dress_party_polka",
+   "collection": "we",
+   "slot": "dress",
+   "name": "Polka Dot Party Dress",
+   "parts": [
+    {
+     "part": "main",
+     "file": "wardrobe/we/we_dress_party_polka__main.webp",
+     "offset": [
+      58,
+      731
+     ],
+     "size": [
+      920,
+      978
+     ],
+     "z": 322,
+     "group": "body"
+    }
+   ],
+   "thumb": "wardrobe/we/we_dress_party_polka__thumb.webp",
+   "tags": [
+    "western",
+    "party"
+   ]
+  },
+  {
+   "id": "we_dress_party_sequin",
+   "collection": "we",
+   "slot": "dress",
+   "name": "Gold Sequin Party Dress",
+   "parts": [
+    {
+     "part": "main",
+     "file": "wardrobe/we/we_dress_party_sequin__main.webp",
+     "offset": [
+      134,
+      734
+     ],
+     "size": [
+      775,
+      866
+     ],
+     "z": 322,
+     "group": "body"
+    }
+   ],
+   "thumb": "wardrobe/we/we_dress_party_sequin__thumb.webp",
+   "tags": [
+    "western",
+    "party",
+    "sparkle"
+   ]
+  },
+  {
+   "id": "we_dress_sundress_lemon",
+   "collection": "we",
+   "slot": "dress",
+   "name": "Lemon Sundress",
+   "parts": [
+    {
+     "part": "main",
+     "file": "wardrobe/we/we_dress_sundress_lemon__main.webp",
+     "offset": [
+      167,
+      734
+     ],
+     "size": [
+      694,
+      874
+     ],
+     "z": 322,
+     "group": "body"
+    }
+   ],
+   "thumb": "wardrobe/we/we_dress_sundress_lemon__thumb.webp",
+   "tags": [
+    "western",
+    "summer",
+    "everyday"
+   ]
+  },
+  {
+   "id": "we_dress_pinafore_denim",
+   "collection": "we",
+   "slot": "dress",
+   "name": "Denim Pinafore",
+   "parts": [
+    {
+     "part": "main",
+     "file": "wardrobe/we/we_dress_pinafore_denim__main.webp",
+     "offset": [
+      234,
+      718
+     ],
+     "size": [
+      583,
+      955
+     ],
+     "z": 322,
+     "group": "body"
+    }
+   ],
+   "thumb": "wardrobe/we/we_dress_pinafore_denim__thumb.webp",
+   "tags": [
+    "western",
+    "everyday"
+   ]
+  },
+  {
+   "id": "we_dress_tutu_ballet",
+   "collection": "we",
+   "slot": "dress",
+   "name": "Ballet Tutu Dress",
+   "parts": [
+    {
+     "part": "main",
+     "file": "wardrobe/we/we_dress_tutu_ballet__main.webp",
+     "offset": [
+      60,
+      747
+     ],
+     "size": [
+      932,
+      1239
+     ],
+     "z": 322,
+     "group": "body"
+    }
+   ],
+   "thumb": "wardrobe/we/we_dress_tutu_ballet__thumb.webp",
+   "tags": [
+    "western",
+    "dance",
+    "sparkle"
+   ]
+  },
+  {
+   "id": "we_dress_velvet_red",
+   "collection": "we",
+   "slot": "dress",
+   "name": "Red Velvet Dress",
+   "parts": [
+    {
+     "part": "main",
+     "file": "wardrobe/we/we_dress_velvet_red__main.webp",
+     "offset": [
+      96,
+      715
+     ],
+     "size": [
+      859,
+      993
+     ],
+     "z": 322,
+     "group": "body"
+    }
+   ],
+   "thumb": "wardrobe/we/we_dress_velvet_red__thumb.webp",
+   "tags": [
+    "western",
+    "party",
+    "winter"
+   ]
+  },
+  {
+   "id": "cn_dress_qipao_red",
+   "collection": "cn",
+   "slot": "dress",
+   "name": "Red Peony Qipao",
+   "parts": [
+    {
+     "part": "main",
+     "file": "wardrobe/cn/cn_dress_qipao_red__main.webp",
+     "offset": [
+      266,
+      668
+     ],
+     "size": [
+      518,
+      1070
+     ],
+     "z": 322,
+     "group": "body"
+    }
+   ],
+   "thumb": "wardrobe/cn/cn_dress_qipao_red__thumb.webp",
+   "tags": [
+    "chinese",
+    "cultural",
+    "festive"
+   ]
+  },
+  {
+   "id": "cn_dress_qipao_jade",
+   "collection": "cn",
+   "slot": "dress",
+   "name": "Jade Blossom Qipao",
+   "parts": [
+    {
+     "part": "main",
+     "file": "wardrobe/cn/cn_dress_qipao_jade__main.webp",
+     "offset": [
+      266,
+      677
+     ],
+     "size": [
+      524,
+      1119
+     ],
+     "z": 322,
+     "group": "body"
+    }
+   ],
+   "thumb": "wardrobe/cn/cn_dress_qipao_jade__thumb.webp",
+   "tags": [
+    "chinese",
+    "cultural"
+   ]
+  },
+  {
+   "id": "cn_dress_hanfu_peach",
+   "collection": "cn",
+   "slot": "dress",
+   "name": "Peach Hanfu",
+   "parts": [
+    {
+     "part": "main",
+     "file": "wardrobe/cn/cn_dress_hanfu_peach__main.webp",
+     "offset": [
+      119,
+      696
+     ],
+     "size": [
+      819,
+      1261
+     ],
+     "z": 322,
+     "group": "body"
+    }
+   ],
+   "thumb": "wardrobe/cn/cn_dress_hanfu_peach__thumb.webp",
+   "tags": [
+    "chinese",
+    "cultural",
+    "traditional"
+   ]
+  },
+  {
+   "id": "jp_dress_kimono_sakura",
+   "collection": "jp",
+   "slot": "dress",
+   "name": "Sakura Kimono",
+   "parts": [
+    {
+     "part": "main",
+     "file": "wardrobe/jp/jp_dress_kimono_sakura__main.webp",
+     "offset": [
+      132,
+      691
+     ],
+     "size": [
+      808,
+      1193
+     ],
+     "z": 322,
+     "group": "body"
+    }
+   ],
+   "thumb": "wardrobe/jp/jp_dress_kimono_sakura__thumb.webp",
+   "tags": [
+    "japanese",
+    "cultural",
+    "festive"
+   ]
+  },
+  {
+   "id": "jp_dress_kimono_temari",
+   "collection": "jp",
+   "slot": "dress",
+   "name": "Temari Kimono",
+   "parts": [
+    {
+     "part": "main",
+     "file": "wardrobe/jp/jp_dress_kimono_temari__main.webp",
+     "offset": [
+      119,
+      691
+     ],
+     "size": [
+      821,
+      1170
+     ],
+     "z": 322,
+     "group": "body"
+    }
+   ],
+   "thumb": "wardrobe/jp/jp_dress_kimono_temari__thumb.webp",
+   "tags": [
+    "japanese",
+    "cultural",
+    "festive"
+   ]
+  },
+  {
+   "id": "jp_dress_yukata_asagao",
+   "collection": "jp",
+   "slot": "dress",
+   "name": "Morning Glory Yukata",
+   "parts": [
+    {
+     "part": "main",
+     "file": "wardrobe/jp/jp_dress_yukata_asagao__main.webp",
+     "offset": [
+      157,
+      670
+     ],
+     "size": [
+      765,
+      1127
+     ],
+     "z": 322,
+     "group": "body"
+    }
+   ],
+   "thumb": "wardrobe/jp/jp_dress_yukata_asagao__thumb.webp",
+   "tags": [
+    "japanese",
+    "cultural",
+    "summer"
+   ]
+  },
+  {
+   "id": "jp_dress_yukata_hydrangea",
+   "collection": "jp",
+   "slot": "dress",
+   "name": "Hydrangea Yukata",
+   "parts": [
+    {
+     "part": "main",
+     "file": "wardrobe/jp/jp_dress_yukata_hydrangea__main.webp",
+     "offset": [
+      147,
+      671
+     ],
+     "size": [
+      776,
+      1126
+     ],
+     "z": 322,
+     "group": "body"
+    }
+   ],
+   "thumb": "wardrobe/jp/jp_dress_yukata_hydrangea__thumb.webp",
+   "tags": [
+    "japanese",
+    "cultural",
+    "summer"
+   ]
+  },
+  {
+   "id": "ev_dress_fairy_garden",
+   "collection": "ev",
+   "slot": "dress",
+   "name": "Garden Fairy Dress",
+   "parts": [
+    {
+     "part": "main",
+     "file": "wardrobe/ev/ev_dress_fairy_garden__main.webp",
+     "offset": [
+      76,
+      667
+     ],
+     "size": [
+      908,
+      1037
+     ],
+     "z": 322,
+     "group": "body"
+    }
+   ],
+   "thumb": "wardrobe/ev/ev_dress_fairy_garden__thumb.webp",
+   "tags": [
+    "fantasy",
+    "fairy",
+    "sparkle"
+   ]
+  },
+  {
+   "id": "ev_dress_mermaid",
+   "collection": "ev",
+   "slot": "dress",
+   "name": "Mermaid Dress",
+   "parts": [
+    {
+     "part": "main",
+     "file": "wardrobe/ev/ev_dress_mermaid__main.webp",
+     "offset": [
+      84,
+      739
+     ],
+     "size": [
+      865,
+      1162
+     ],
+     "z": 322,
+     "group": "body"
+    }
+   ],
+   "thumb": "wardrobe/ev/ev_dress_mermaid__thumb.webp",
+   "tags": [
+    "fantasy",
+    "mermaid",
+    "sparkle"
+   ]
+  },
+  {
+   "id": "ev_dress_winter_coat",
+   "collection": "ev",
+   "slot": "dress",
+   "name": "Winter Coat Dress",
+   "parts": [
+    {
+     "part": "main",
+     "file": "wardrobe/ev/ev_dress_winter_coat__main.webp",
+     "offset": [
+      168,
+      645
+     ],
+     "size": [
+      779,
+      1216
+     ],
+     "z": 322,
+     "group": "body"
+    }
+   ],
+   "thumb": "wardrobe/ev/ev_dress_winter_coat__thumb.webp",
+   "tags": [
+    "winter",
+    "cosy"
+   ]
+  },
+  {
+   "id": "ev_dress_rainbow",
+   "collection": "ev",
+   "slot": "dress",
+   "name": "Rainbow Dress",
+   "parts": [
+    {
+     "part": "main",
+     "file": "wardrobe/ev/ev_dress_rainbow__main.webp",
+     "offset": [
+      58,
+      732
+     ],
+     "size": [
+      924,
+      977
+     ],
+     "z": 322,
+     "group": "body"
+    }
+   ],
+   "thumb": "wardrobe/ev/ev_dress_rainbow__thumb.webp",
+   "tags": [
+    "fantasy",
+    "rainbow",
+    "party"
+   ]
+  },
+  {
+   "id": "hair_braid_long",
+   "collection": "core",
+   "slot": "hair",
+   "name": "Long Braid",
+   "parts": [
+    {
+     "part": "front",
+     "file": "hair/core_hair_braid_long__front.webp",
+     "offset": [
+      237,
+      109
+     ],
+     "size": [
+      594,
+      1565
+     ],
+     "z": 602,
+     "group": "head"
+    }
+   ],
+   "thumb": "hair/core_hair_braid_long__thumb.webp",
+   "tags": [
+    "long",
+    "braid"
+   ],
+   "recolor": {
+    "kind": "hair",
+    "source": "palettes/palette_hairsrc_hair_braid_long.png"
+   }
+  },
+  {
+   "id": "hair_braids_two",
+   "collection": "core",
+   "slot": "hair",
+   "name": "Two Braids",
+   "parts": [
+    {
+     "part": "front",
+     "file": "hair/core_hair_braids_two__front.webp",
+     "offset": [
+      237,
+      109
+     ],
+     "size": [
+      586,
+      1002
+     ],
+     "z": 602,
+     "group": "head"
+    }
+   ],
+   "thumb": "hair/core_hair_braids_two__thumb.webp",
+   "tags": [
+    "long",
+    "braid"
+   ],
+   "recolor": {
+    "kind": "hair",
+    "source": "palettes/palette_hairsrc_hair_braids_two.png"
+   }
+  },
+  {
+   "id": "hair_ponytail_high",
+   "collection": "core",
+   "slot": "hair",
+   "name": "High Ponytail",
+   "parts": [
+    {
+     "part": "back",
+     "file": "hair/core_hair_ponytail_high__back.webp",
+     "offset": [
+      118,
+      759
+     ],
+     "size": [
+      208,
+      136
+     ],
+     "z": 102,
+     "group": "head"
+    },
+    {
+     "part": "front",
+     "file": "hair/core_hair_ponytail_high__front.webp",
+     "offset": [
+      86,
+      31
+     ],
+     "size": [
+      706,
+      732
+     ],
+     "z": 602,
+     "group": "head"
+    }
+   ],
+   "thumb": "hair/core_hair_ponytail_high__thumb.webp",
+   "tags": [
+    "ponytail",
+    "sporty"
+   ],
+   "recolor": {
+    "kind": "hair",
+    "source": "palettes/palette_hairsrc_hair_ponytail_high.png"
+   }
+  },
+  {
+   "id": "hair_space_buns",
+   "collection": "core",
+   "slot": "hair",
+   "name": "Space Buns",
+   "parts": [
+    {
+     "part": "front",
+     "file": "hair/core_hair_space_buns__front.webp",
+     "offset": [
+      119,
+      31
+     ],
+     "size": [
+      812,
+      503
+     ],
+     "z": 602,
+     "group": "head"
+    }
+   ],
+   "thumb": "hair/core_hair_space_buns__thumb.webp",
+   "tags": [
+    "updo",
+    "buns",
+    "playful"
+   ],
+   "recolor": {
+    "kind": "hair",
+    "source": "palettes/palette_hairsrc_hair_space_buns.png"
+   }
+  },
+  {
+   "id": "hair_afro_curly",
+   "collection": "core",
+   "slot": "hair",
+   "name": "Curly Afro",
+   "parts": [
+    {
+     "part": "back",
+     "file": "hair/core_hair_afro_curly__back.webp",
+     "offset": [
+      180,
+      759
+     ],
+     "size": [
+      698,
+      73
+     ],
+     "z": 102,
+     "group": "head"
+    },
+    {
+     "part": "front",
+     "file": "hair/core_hair_afro_curly__front.webp",
+     "offset": [
+      37,
+      18
+     ],
+     "size": [
+      975,
+      745
+     ],
+     "z": 602,
+     "group": "head"
+    }
+   ],
+   "thumb": "hair/core_hair_afro_curly__thumb.webp",
+   "tags": [
+    "curly",
+    "afro",
+    "volume"
+   ],
+   "recolor": {
+    "kind": "hair",
+    "source": "palettes/palette_hairsrc_hair_afro_curly.png"
+   }
+  },
+  {
+   "id": "hair_straight_bangs",
+   "collection": "core",
+   "slot": "hair",
+   "name": "Long & Bangs",
+   "parts": [
+    {
+     "part": "back",
+     "file": "hair/core_hair_straight_bangs__back.webp",
+     "offset": [
+      136,
+      759
+     ],
+     "size": [
+      706,
+      439
+     ],
+     "z": 102,
+     "group": "head"
+    },
+    {
+     "part": "front",
+     "file": "hair/core_hair_straight_bangs__front.webp",
+     "offset": [
+      214,
+      95
+     ],
+     "size": [
+      628,
+      668
+     ],
+     "z": 602,
+     "group": "head"
+    }
+   ],
+   "thumb": "hair/core_hair_straight_bangs__thumb.webp",
+   "tags": [
+    "long",
+    "straight",
+    "bangs"
+   ],
+   "recolor": {
+    "kind": "hair",
+    "source": "palettes/palette_hairsrc_hair_straight_bangs.png"
+   }
+  },
+  {
+   "id": "hair_pixie",
+   "collection": "core",
+   "slot": "hair",
+   "name": "Pixie Cut",
+   "parts": [
+    {
+     "part": "front",
+     "file": "hair/core_hair_pixie__front.webp",
+     "offset": [
+      224,
+      83
+     ],
+     "size": [
+      600,
+      475
+     ],
+     "z": 602,
+     "group": "head"
+    }
+   ],
+   "thumb": "hair/core_hair_pixie__thumb.webp",
+   "tags": [
+    "short",
+    "pixie"
+   ],
+   "recolor": {
+    "kind": "hair",
+    "source": "palettes/palette_hairsrc_hair_pixie.png"
+   }
+  },
+  {
+   "id": "hair_ponytail_side",
+   "collection": "core",
+   "slot": "hair",
+   "name": "Side Ponytail",
+   "parts": [
+    {
+     "part": "front",
+     "file": "hair/core_hair_ponytail_side__front.webp",
+     "offset": [
+      32,
+      83
+     ],
+     "size": [
+      762,
+      970
+     ],
+     "z": 602,
+     "group": "head"
+    }
+   ],
+   "thumb": "hair/core_hair_ponytail_side__thumb.webp",
+   "tags": [
+    "ponytail",
+    "playful"
+   ],
+   "recolor": {
+    "kind": "hair",
+    "source": "palettes/palette_hairsrc_hair_ponytail_side.png"
+   }
+  },
+  {
+   "id": "hair_halfup_clip",
+   "collection": "core",
+   "slot": "hair",
+   "name": "Half-Up",
+   "parts": [
+    {
+     "part": "back",
+     "file": "hair/core_hair_halfup_clip__back.webp",
+     "offset": [
+      119,
+      759
+     ],
+     "size": [
+      808,
+      401
+     ],
+     "z": 102,
+     "group": "head"
+    },
+    {
+     "part": "front",
+     "file": "hair/core_hair_halfup_clip__front.webp",
+     "offset": [
+      172,
+      34
+     ],
+     "size": [
+      695,
+      729
+     ],
+     "z": 602,
+     "group": "head"
+    }
+   ],
+   "thumb": "hair/core_hair_halfup_clip__thumb.webp",
+   "tags": [
+    "long",
+    "halfup"
+   ],
+   "recolor": {
+    "kind": "hair",
+    "source": "palettes/palette_hairsrc_hair_halfup_clip.png"
+   }
+  },
+  {
+   "id": "hair_wavy_shoulder",
+   "collection": "core",
+   "slot": "hair",
+   "name": "Shoulder Waves",
+   "parts": [
+    {
+     "part": "back",
+     "file": "hair/core_hair_wavy_shoulder__back.webp",
+     "offset": [
+      89,
+      759
+     ],
+     "size": [
+      867,
+      241
+     ],
+     "z": 102,
+     "group": "head"
+    },
+    {
+     "part": "front",
+     "file": "hair/core_hair_wavy_shoulder__front.webp",
+     "offset": [
+      97,
+      95
+     ],
+     "size": [
+      865,
+      668
+     ],
+     "z": 602,
+     "group": "head"
+    }
+   ],
+   "thumb": "hair/core_hair_wavy_shoulder__thumb.webp",
+   "tags": [
+    "medium",
+    "wavy"
+   ],
+   "recolor": {
+    "kind": "hair",
+    "source": "palettes/palette_hairsrc_hair_wavy_shoulder.png"
+   }
+  },
+  {
+   "id": "we_top_tee_star",
+   "collection": "we",
+   "slot": "top",
+   "name": "Star Tee",
+   "parts": [
+    {
+     "part": "main",
+     "file": "wardrobe/we/we_top_tee_star__main.webp",
+     "offset": [
+      263,
+      742
+     ],
+     "size": [
+      532,
+      612
+     ],
+     "z": 312,
+     "group": "body"
+    }
+   ],
+   "thumb": "wardrobe/we/we_top_tee_star__thumb.webp",
+   "tags": [
+    "western",
+    "everyday"
+   ]
+  },
+  {
+   "id": "we_top_blouse_frill",
+   "collection": "we",
+   "slot": "top",
+   "name": "Frilly Blouse",
+   "parts": [
+    {
+     "part": "main",
+     "file": "wardrobe/we/we_top_blouse_frill__main.webp",
+     "offset": [
+      261,
+      715
+     ],
+     "size": [
+      541,
+      569
+     ],
+     "z": 312,
+     "group": "body"
+    }
+   ],
+   "thumb": "wardrobe/we/we_top_blouse_frill__thumb.webp",
+   "tags": [
+    "western",
+    "party"
+   ]
+  },
+  {
+   "id": "we_top_sweater_heart",
+   "collection": "we",
+   "slot": "top",
+   "name": "Heart Sweater",
+   "parts": [
+    {
+     "part": "main",
+     "file": "wardrobe/we/we_top_sweater_heart__main.webp",
+     "offset": [
+      142,
+      723
+     ],
+     "size": [
+      767,
+      679
+     ],
+     "z": 312,
+     "group": "body"
+    }
+   ],
+   "thumb": "wardrobe/we/we_top_sweater_heart__thumb.webp",
+   "tags": [
+    "western",
+    "winter"
+   ]
+  },
+  {
+   "id": "we_top_hoodie_bunny",
+   "collection": "we",
+   "slot": "top",
+   "name": "Bunny Hoodie",
+   "parts": [
+    {
+     "part": "main",
+     "file": "wardrobe/we/we_top_hoodie_bunny__main.webp",
+     "offset": [
+      133,
+      691
+     ],
+     "size": [
+      783,
+      759
+     ],
+     "z": 312,
+     "group": "body"
+    }
+   ],
+   "thumb": "wardrobe/we/we_top_hoodie_bunny__thumb.webp",
+   "tags": [
+    "western",
+    "everyday",
+    "playful"
+   ]
+  },
+  {
+   "id": "in_top_kurti_print",
+   "collection": "in",
+   "slot": "top",
+   "name": "Block-Print Kurti",
+   "parts": [
+    {
+     "part": "main",
+     "file": "wardrobe/in/in_top_kurti_print__main.webp",
+     "offset": [
+      196,
+      743
+     ],
+     "size": [
+      649,
+      862
+     ],
+     "z": 312,
+     "group": "body"
+    }
+   ],
+   "thumb": "wardrobe/in/in_top_kurti_print__thumb.webp",
+   "tags": [
+    "indian",
+    "everyday"
+   ]
+  },
+  {
+   "id": "pk_top_kurta_embroidered",
+   "collection": "pk",
+   "slot": "top",
+   "name": "Embroidered Kurta",
+   "parts": [
+    {
+     "part": "main",
+     "file": "wardrobe/pk/pk_top_kurta_embroidered__main.webp",
+     "offset": [
+      231,
+      736
+     ],
+     "size": [
+      588,
+      870
+     ],
+     "z": 312,
+     "group": "body"
+    }
+   ],
+   "thumb": "wardrobe/pk/pk_top_kurta_embroidered__thumb.webp",
+   "tags": [
+    "pakistani",
+    "everyday"
+   ]
+  },
+  {
+   "id": "we_bottom_jeans_blue",
+   "collection": "we",
+   "slot": "bottom",
+   "name": "Blue Jeans",
+   "parts": [
+    {
+     "part": "main",
+     "file": "wardrobe/we/we_bottom_jeans_blue__main.webp",
+     "offset": [
+      318,
+      1191
+     ],
+     "size": [
+      422,
+      727
+     ],
+     "z": 302,
+     "group": "body"
+    }
+   ],
+   "thumb": "wardrobe/we/we_bottom_jeans_blue__thumb.webp",
+   "tags": [
+    "western",
+    "everyday"
+   ]
+  },
+  {
+   "id": "we_bottom_culottes_denim",
+   "collection": "we",
+   "slot": "bottom",
+   "name": "Denim Culottes",
+   "parts": [
+    {
+     "part": "main",
+     "file": "wardrobe/we/we_bottom_culottes_denim__main.webp",
+     "offset": [
+      211,
+      742
+     ],
+     "size": [
+      639,
+      1087
+     ],
+     "z": 302,
+     "group": "body"
+    }
+   ],
+   "thumb": "wardrobe/we/we_bottom_culottes_denim__thumb.webp",
+   "tags": [
+    "western",
+    "summer"
+   ]
+  },
+  {
+   "id": "we_bottom_skirt_pleated",
+   "collection": "we",
+   "slot": "bottom",
+   "name": "Plaid Pleated Skirt",
+   "parts": [
+    {
+     "part": "main",
+     "file": "wardrobe/we/we_bottom_skirt_pleated__main.webp",
+     "offset": [
+      196,
+      1191
+     ],
+     "size": [
+      656,
+      444
+     ],
+     "z": 302,
+     "group": "body"
+    }
+   ],
+   "thumb": "wardrobe/we/we_bottom_skirt_pleated__thumb.webp",
+   "tags": [
+    "western",
+    "school"
+   ]
+  },
+  {
+   "id": "we_bottom_skirt_twirl",
+   "collection": "we",
+   "slot": "bottom",
+   "name": "Twirly Floral Skirt",
+   "parts": [
+    {
+     "part": "main",
+     "file": "wardrobe/we/we_bottom_skirt_twirl__main.webp",
+     "offset": [
+      101,
+      1199
+     ],
+     "size": [
+      855,
+      535
+     ],
+     "z": 302,
+     "group": "body"
+    }
+   ],
+   "thumb": "wardrobe/we/we_bottom_skirt_twirl__thumb.webp",
+   "tags": [
+    "western",
+    "party"
+   ]
+  },
+  {
+   "id": "in_bottom_salwar_patiala",
+   "collection": "in",
+   "slot": "bottom",
+   "name": "Patiala Salwar",
+   "parts": [
+    {
+     "part": "main",
+     "file": "wardrobe/in/in_bottom_salwar_patiala__main.webp",
+     "offset": [
+      269,
+      1191
+     ],
+     "size": [
+      504,
+      725
+     ],
+     "z": 302,
+     "group": "body"
+    }
+   ],
+   "thumb": "wardrobe/in/in_bottom_salwar_patiala__thumb.webp",
+   "tags": [
+    "indian",
+    "cultural"
+   ]
+  },
+  {
+   "id": "pk_bottom_shalwar_mint",
+   "collection": "pk",
+   "slot": "bottom",
+   "name": "Mint Shalwar",
+   "parts": [
+    {
+     "part": "main",
+     "file": "wardrobe/pk/pk_bottom_shalwar_mint__main.webp",
+     "offset": [
+      250,
+      1194
+     ],
+     "size": [
+      544,
+      726
+     ],
+     "z": 302,
+     "group": "body"
+    }
+   ],
+   "thumb": "wardrobe/pk/pk_bottom_shalwar_mint__thumb.webp",
+   "tags": [
+    "pakistani",
+    "cultural"
+   ]
+  },
+  {
+   "id": "we_shoes_sneakers_pink",
+   "collection": "we",
+   "slot": "shoes",
+   "name": "Pink Sneakers",
+   "parts": [
+    {
+     "part": "main",
+     "file": "wardrobe/we/we_shoes_sneakers_pink__main.webp",
+     "offset": [
+      364,
+      1759
+     ],
+     "size": [
+      340,
+      249
+     ],
+     "z": 232,
+     "group": "body"
+    }
+   ],
+   "thumb": "wardrobe/we/we_shoes_sneakers_pink__thumb.webp",
+   "tags": [
+    "western",
+    "sporty"
+   ]
+  },
+  {
+   "id": "we_shoes_maryjane_red",
+   "collection": "we",
+   "slot": "shoes",
+   "name": "Red Mary-Janes",
+   "parts": [
+    {
+     "part": "main",
+     "file": "wardrobe/we/we_shoes_maryjane_red__main.webp",
+     "offset": [
+      358,
+      1771
+     ],
+     "size": [
+      351,
+      249
+     ],
+     "z": 232,
+     "group": "body"
+    }
+   ],
+   "thumb": "wardrobe/we/we_shoes_maryjane_red__thumb.webp",
+   "tags": [
+    "western",
+    "party"
+   ]
+  },
+  {
+   "id": "we_shoes_boots_brown",
+   "collection": "we",
+   "slot": "shoes",
+   "name": "Ankle Boots",
+   "parts": [
+    {
+     "part": "main",
+     "file": "wardrobe/we/we_shoes_boots_brown__main.webp",
+     "offset": [
+      351,
+      1751
+     ],
+     "size": [
+      360,
+      258
+     ],
+     "z": 232,
+     "group": "body"
+    }
+   ],
+   "thumb": "wardrobe/we/we_shoes_boots_brown__thumb.webp",
+   "tags": [
+    "western",
+    "winter"
+   ]
+  },
+  {
+   "id": "we_shoes_flats_sparkly",
+   "collection": "we",
+   "slot": "shoes",
+   "name": "Sparkly Flats",
+   "parts": [
+    {
+     "part": "main",
+     "file": "wardrobe/we/we_shoes_flats_sparkly__main.webp",
+     "offset": [
+      361,
+      1774
+     ],
+     "size": [
+      343,
+      248
+     ],
+     "z": 232,
+     "group": "body"
+    }
+   ],
+   "thumb": "wardrobe/we/we_shoes_flats_sparkly__thumb.webp",
+   "tags": [
+    "western",
+    "party",
+    "sparkle"
+   ]
+  },
+  {
+   "id": "in_shoes_jutti_gold",
+   "collection": "in",
+   "slot": "shoes",
+   "name": "Gold Juttis",
+   "parts": [
+    {
+     "part": "main",
+     "file": "wardrobe/in/in_shoes_jutti_gold__main.webp",
+     "offset": [
+      360,
+      1854
+     ],
+     "size": [
+      350,
+      166
+     ],
+     "z": 232,
+     "group": "body"
+    }
+   ],
+   "thumb": "wardrobe/in/in_shoes_jutti_gold__thumb.webp",
+   "tags": [
+    "indian",
+    "cultural"
+   ]
+  },
+  {
+   "id": "pk_shoes_khussa_emerald",
+   "collection": "pk",
+   "slot": "shoes",
+   "name": "Emerald Khussas",
+   "parts": [
+    {
+     "part": "main",
+     "file": "wardrobe/pk/pk_shoes_khussa_emerald__main.webp",
+     "offset": [
+      367,
+      1833
+     ],
+     "size": [
+      343,
+      185
+     ],
+     "z": 232,
+     "group": "body"
+    }
+   ],
+   "thumb": "wardrobe/pk/pk_shoes_khussa_emerald__thumb.webp",
+   "tags": [
+    "pakistani",
+    "cultural"
+   ]
+  },
+  {
+   "id": "jp_shoes_geta_red",
+   "collection": "jp",
+   "slot": "shoes",
+   "name": "Geta Sandals",
+   "parts": [
+    {
+     "part": "main",
+     "file": "wardrobe/jp/jp_shoes_geta_red__main.webp",
+     "offset": [
+      360,
+      1759
+     ],
+     "size": [
+      350,
+      254
+     ],
+     "z": 232,
+     "group": "body"
+    }
+   ],
+   "thumb": "wardrobe/jp/jp_shoes_geta_red__thumb.webp",
+   "tags": [
+    "japanese",
+    "cultural"
+   ]
+  },
+  {
+   "id": "in_earrings_jhumka_gold",
+   "collection": "in",
+   "slot": "earrings",
+   "name": "Gold Jhumkas",
+   "parts": [
+    {
+     "part": "main",
+     "file": "wardrobe/in/in_earrings_jhumka_gold__main.webp",
+     "offset": [
+      289,
+      542
+     ],
+     "size": [
+      485,
+      146
+     ],
+     "z": 612,
+     "group": "head"
+    }
+   ],
+   "thumb": "wardrobe/in/in_earrings_jhumka_gold__thumb.webp",
+   "tags": [
+    "indian",
+    "jewellery"
+   ],
+   "hideInViews": true
+  },
+  {
+   "id": "in_earrings_jhumka_pearl",
+   "collection": "in",
+   "slot": "earrings",
+   "name": "Pearl Jhumkas",
+   "parts": [
+    {
+     "part": "main",
+     "file": "wardrobe/in/in_earrings_jhumka_pearl__main.webp",
+     "offset": [
+      302,
+      551
+     ],
+     "size": [
+      459,
+      111
+     ],
+     "z": 612,
+     "group": "head"
+    }
+   ],
+   "thumb": "wardrobe/in/in_earrings_jhumka_pearl__thumb.webp",
+   "tags": [
+    "indian",
+    "jewellery"
+   ],
+   "hideInViews": true
+  },
+  {
+   "id": "we_earrings_star",
+   "collection": "we",
+   "slot": "earrings",
+   "name": "Star Studs",
+   "parts": [
+    {
+     "part": "main",
+     "file": "wardrobe/we/we_earrings_star__main.webp",
+     "offset": [
+      288,
+      550
+     ],
+     "size": [
+      490,
+      107
+     ],
+     "z": 612,
+     "group": "head"
+    }
+   ],
+   "thumb": "wardrobe/we/we_earrings_star__thumb.webp",
+   "tags": [
+    "western",
+    "jewellery"
+   ],
+   "hideInViews": true
+  },
+  {
+   "id": "we_necklace_pearls",
+   "collection": "we",
+   "slot": "necklace",
+   "name": "Pearl Necklace",
+   "parts": [
+    {
+     "part": "main",
+     "file": "wardrobe/we/we_necklace_pearls__main.webp",
+     "offset": [
+      430,
+      716
+     ],
+     "size": [
+      206,
+      98
+     ],
+     "z": 362,
+     "group": "body"
+    }
+   ],
+   "thumb": "wardrobe/we/we_necklace_pearls__thumb.webp",
+   "tags": [
+    "western",
+    "jewellery"
+   ]
+  },
+  {
+   "id": "we_necklace_locket",
+   "collection": "we",
+   "slot": "necklace",
+   "name": "Heart Locket",
+   "parts": [
+    {
+     "part": "main",
+     "file": "wardrobe/we/we_necklace_locket__main.webp",
+     "offset": [
+      452,
+      768
+     ],
+     "size": [
+      158,
+      179
+     ],
+     "z": 362,
+     "group": "body"
+    }
+   ],
+   "thumb": "wardrobe/we/we_necklace_locket__thumb.webp",
+   "tags": [
+    "western",
+    "jewellery"
+   ]
+  },
+  {
+   "id": "in_necklace_kundan",
+   "collection": "in",
+   "slot": "necklace",
+   "name": "Kundan Necklace",
+   "parts": [
+    {
+     "part": "main",
+     "file": "wardrobe/in/in_necklace_kundan__main.webp",
+     "offset": [
+      431,
+      713
+     ],
+     "size": [
+      207,
+      153
+     ],
+     "z": 362,
+     "group": "body"
+    }
+   ],
+   "thumb": "wardrobe/in/in_necklace_kundan__thumb.webp",
+   "tags": [
+    "indian",
+    "jewellery",
+    "festive"
+   ]
+  },
+  {
+   "id": "in_bangles_glass",
+   "collection": "in",
+   "slot": "bangles",
+   "name": "Glass Bangles",
+   "parts": [
+    {
+     "part": "main",
+     "file": "wardrobe/in/in_bangles_glass__main.webp",
+     "offset": [
+      112,
+      1079
+     ],
+     "size": [
+      821,
+      196
+     ],
+     "z": 352,
+     "group": "body"
+    }
+   ],
+   "thumb": "wardrobe/in/in_bangles_glass__thumb.webp",
+   "tags": [
+    "indian",
+    "jewellery"
+   ]
+  },
+  {
+   "id": "we_bangles_charm",
+   "collection": "we",
+   "slot": "bangles",
+   "name": "Charm Bracelets",
+   "parts": [
+    {
+     "part": "main",
+     "file": "wardrobe/we/we_bangles_charm__main.webp",
+     "offset": [
+      140,
+      1144
+     ],
+     "size": [
+      758,
+      131
+     ],
+     "z": 352,
+     "group": "body"
+    }
+   ],
+   "thumb": "wardrobe/we/we_bangles_charm__thumb.webp",
+   "tags": [
+    "western",
+    "jewellery"
+   ]
+  },
+  {
+   "id": "we_hairacc_tiara_silver",
+   "collection": "we",
+   "slot": "hairAcc",
+   "name": "Silver Tiara",
+   "parts": [
+    {
+     "part": "main",
+     "file": "wardrobe/we/we_hairacc_tiara_silver__main.webp",
+     "offset": [
+      311,
+      18
+     ],
+     "size": [
+      447,
+      296
+     ],
+     "z": 615,
+     "group": "head"
+    }
+   ],
+   "thumb": "wardrobe/we/we_hairacc_tiara_silver__thumb.webp",
+   "tags": [
+    "princess",
+    "sparkle"
+   ]
+  },
+  {
+   "id": "we_hairacc_tiara_rose",
+   "collection": "we",
+   "slot": "hairAcc",
+   "name": "Rose Gold Tiara",
+   "parts": [
+    {
+     "part": "main",
+     "file": "wardrobe/we/we_hairacc_tiara_rose__main.webp",
+     "offset": [
+      306,
+      42
+     ],
+     "size": [
+      459,
+      273
+     ],
+     "z": 615,
+     "group": "head"
+    }
+   ],
+   "thumb": "wardrobe/we/we_hairacc_tiara_rose__thumb.webp",
+   "tags": [
+    "princess",
+    "sparkle"
+   ]
+  },
+  {
+   "id": "we_hairacc_bow_pink",
+   "collection": "we",
+   "slot": "hairAcc",
+   "name": "Big Pink Bow",
+   "parts": [
+    {
+     "part": "main",
+     "file": "wardrobe/we/we_hairacc_bow_pink__main.webp",
+     "offset": [
+      147,
+      3
+     ],
+     "size": [
+      375,
+      412
+     ],
+     "z": 615,
+     "group": "head"
+    }
+   ],
+   "thumb": "wardrobe/we/we_hairacc_bow_pink__thumb.webp",
+   "tags": [
+    "cute"
+   ]
+  },
+  {
+   "id": "we_hairacc_bow_polka",
+   "collection": "we",
+   "slot": "hairAcc",
+   "name": "Polka Dot Bow",
+   "parts": [
+    {
+     "part": "main",
+     "file": "wardrobe/we/we_hairacc_bow_polka__main.webp",
+     "offset": [
+      518,
+      23
+     ],
+     "size": [
+      357,
+      359
+     ],
+     "z": 615,
+     "group": "head"
+    }
+   ],
+   "thumb": "wardrobe/we/we_hairacc_bow_polka__thumb.webp",
+   "tags": [
+    "cute"
+   ]
+  },
+  {
+   "id": "jp_hairacc_kanzashi_sakura",
+   "collection": "jp",
+   "slot": "hairAcc",
+   "name": "Sakura Kanzashi",
+   "parts": [
+    {
+     "part": "main",
+     "file": "wardrobe/jp/jp_hairacc_kanzashi_sakura__main.webp",
+     "offset": [
+      166,
+      113
+     ],
+     "size": [
+      292,
+      302
+     ],
+     "z": 615,
+     "group": "head"
+    }
+   ],
+   "thumb": "wardrobe/jp/jp_hairacc_kanzashi_sakura__thumb.webp",
+   "tags": [
+    "japanese",
+    "cultural"
+   ]
+  },
+  {
+   "id": "we_hairacc_pins_daisy",
+   "collection": "we",
+   "slot": "hairAcc",
+   "name": "Daisy Pins",
+   "parts": [
+    {
+     "part": "main",
+     "file": "wardrobe/we/we_hairacc_pins_daisy__main.webp",
+     "offset": [
+      656,
+      218
+     ],
+     "size": [
+      170,
+      197
+     ],
+     "z": 615,
+     "group": "head"
+    }
+   ],
+   "thumb": "wardrobe/we/we_hairacc_pins_daisy__thumb.webp",
+   "tags": [
+    "cute",
+    "flowers"
+   ]
+  },
+  {
+   "id": "we_hairacc_flower_crown",
+   "collection": "we",
+   "slot": "hairAcc",
+   "name": "Flower Crown",
+   "parts": [
+    {
+     "part": "main",
+     "file": "wardrobe/we/we_hairacc_flower_crown__main.webp",
+     "offset": [
+      159,
+      89
+     ],
+     "size": [
+      716,
+      326
+     ],
+     "z": 615,
+     "group": "head"
+    }
+   ],
+   "thumb": "wardrobe/we/we_hairacc_flower_crown__thumb.webp",
+   "tags": [
+    "flowers",
+    "fairy"
+   ]
+  },
+  {
+   "id": "in_hairacc_maang_tikka",
+   "collection": "in",
+   "slot": "hairAcc",
+   "name": "Maang Tikka",
+   "parts": [
+    {
+     "part": "main",
+     "file": "wardrobe/in/in_hairacc_maang_tikka__main.webp",
+     "offset": [
+      242,
+      94
+     ],
+     "size": [
+      576,
+      251
+     ],
+     "z": 615,
+     "group": "head"
+    }
+   ],
+   "thumb": "wardrobe/in/in_hairacc_maang_tikka__thumb.webp",
+   "tags": [
+    "indian",
+    "jewellery",
+    "festive"
+   ]
+  },
+  {
+   "id": "core_makeuplid_pink",
+   "collection": "core",
+   "slot": "makeupLid",
+   "name": "Pink Eyeshadow",
+   "parts": [
+    {
+     "part": "main",
+     "file": "wardrobe/core/core_makeuplid_pink__main.webp",
+     "offset": [
+      335,
+      386
+     ],
+     "size": [
+      391,
+      104
+     ],
+     "z": 498,
+     "group": "head"
+    }
+   ],
+   "thumb": "wardrobe/core/core_makeuplid_pink__thumb.webp",
+   "tags": [
+    "makeup"
+   ],
+   "hideInViews": true
+  },
+  {
+   "id": "core_makeuplid_lilac",
+   "collection": "core",
+   "slot": "makeupLid",
+   "name": "Lilac Eyeshadow",
+   "parts": [
+    {
+     "part": "main",
+     "file": "wardrobe/core/core_makeuplid_lilac__main.webp",
+     "offset": [
+      336,
+      412
+     ],
+     "size": [
+      391,
+      78
+     ],
+     "z": 498,
+     "group": "head"
+    }
+   ],
+   "thumb": "wardrobe/core/core_makeuplid_lilac__thumb.webp",
+   "tags": [
+    "makeup"
+   ],
+   "hideInViews": true
+  },
+  {
+   "id": "core_makeuplid_gold",
+   "collection": "core",
+   "slot": "makeupLid",
+   "name": "Gold Shimmer",
+   "parts": [
+    {
+     "part": "main",
+     "file": "wardrobe/core/core_makeuplid_gold__main.webp",
+     "offset": [
+      354,
+      410
+     ],
+     "size": [
+      358,
+      79
+     ],
+     "z": 498,
+     "group": "head"
+    }
+   ],
+   "thumb": "wardrobe/core/core_makeuplid_gold__thumb.webp",
+   "tags": [
+    "makeup",
+    "sparkle"
+   ],
+   "hideInViews": true
+  },
+  {
+   "id": "core_makeupblush_peach",
+   "collection": "core",
+   "slot": "makeupBlush",
+   "name": "Peach Blush",
+   "parts": [
+    {
+     "part": "main",
+     "file": "wardrobe/core/core_makeupblush_peach__main.webp",
+     "offset": [
+      352,
+      537
+     ],
+     "size": [
+      356,
+      102
+     ],
+     "z": 530,
+     "group": "head"
+    }
+   ],
+   "thumb": "wardrobe/core/core_makeupblush_peach__thumb.webp",
+   "tags": [
+    "makeup"
+   ],
+   "hideInViews": true
+  },
+  {
+   "id": "core_makeupblush_rose",
+   "collection": "core",
+   "slot": "makeupBlush",
+   "name": "Rosy Blush",
+   "parts": [
+    {
+     "part": "main",
+     "file": "wardrobe/core/core_makeupblush_rose__main.webp",
+     "offset": [
+      350,
+      523
+     ],
+     "size": [
+      369,
+      127
+     ],
+     "z": 530,
+     "group": "head"
+    }
+   ],
+   "thumb": "wardrobe/core/core_makeupblush_rose__thumb.webp",
+   "tags": [
+    "makeup"
+   ],
+   "hideInViews": true
+  },
+  {
+   "id": "core_makeuplip_cherry",
+   "collection": "core",
+   "slot": "makeupLip",
+   "name": "Cherry Gloss",
+   "parts": [
+    {
+     "part": "main",
+     "file": "wardrobe/core/core_makeuplip_cherry__main.webp",
+     "offset": [
+      482,
+      591
+     ],
+     "size": [
+      99,
+      73
+     ],
+     "z": 534,
+     "group": "head"
+    }
+   ],
+   "thumb": "wardrobe/core/core_makeuplip_cherry__thumb.webp",
+   "tags": [
+    "makeup"
+   ],
+   "hideInViews": true
+  },
+  {
+   "id": "core_makeuplip_coral",
+   "collection": "core",
+   "slot": "makeupLip",
+   "name": "Coral Tint",
+   "parts": [
+    {
+     "part": "main",
+     "file": "wardrobe/core/core_makeuplip_coral__main.webp",
+     "offset": [
+      488,
+      594
+     ],
+     "size": [
+      87,
+      66
+     ],
+     "z": 534,
+     "group": "head"
+    }
+   ],
+   "thumb": "wardrobe/core/core_makeuplip_coral__thumb.webp",
+   "tags": [
+    "makeup"
+   ],
+   "hideInViews": true
+  },
+  {
+   "id": "core_makeuplip_berry",
+   "collection": "core",
+   "slot": "makeupLip",
+   "name": "Berry Gloss",
+   "parts": [
+    {
+     "part": "main",
+     "file": "wardrobe/core/core_makeuplip_berry__main.webp",
+     "offset": [
+      485,
+      594
+     ],
+     "size": [
+      96,
+      68
+     ],
+     "z": 534,
+     "group": "head"
+    }
+   ],
+   "thumb": "wardrobe/core/core_makeuplip_berry__thumb.webp",
+   "tags": [
+    "makeup"
+   ],
+   "hideInViews": true
+  },
+  {
+   "id": "core_sticker_heart",
+   "collection": "core",
+   "slot": "sticker",
+   "name": "Heart Gem",
+   "parts": [
+    {
+     "part": "main",
+     "file": "wardrobe/core/core_sticker_heart__main.webp",
+     "offset": [
+      361,
+      548
+     ],
+     "size": [
+      86,
+      84
+     ],
+     "z": 562,
+     "group": "head"
+    }
+   ],
+   "thumb": "wardrobe/core/core_sticker_heart__thumb.webp",
+   "tags": [
+    "sticker",
+    "sparkle"
+   ],
+   "hideInViews": true
+  },
+  {
+   "id": "core_sticker_star",
+   "collection": "core",
+   "slot": "sticker",
+   "name": "Star Gem",
+   "parts": [
+    {
+     "part": "main",
+     "file": "wardrobe/core/core_sticker_star__main.webp",
+     "offset": [
+      629,
+      514
+     ],
+     "size": [
+      94,
+      105
+     ],
+     "z": 562,
+     "group": "head"
+    }
+   ],
+   "thumb": "wardrobe/core/core_sticker_star__thumb.webp",
+   "tags": [
+    "sticker",
+    "sparkle"
+   ],
+   "hideInViews": true
+  },
+  {
+   "id": "core_sticker_butterfly",
+   "collection": "core",
+   "slot": "sticker",
+   "name": "Butterfly",
+   "parts": [
+    {
+     "part": "main",
+     "file": "wardrobe/core/core_sticker_butterfly__main.webp",
+     "offset": [
+      359,
+      528
+     ],
+     "size": [
+      350,
+      121
+     ],
+     "z": 562,
+     "group": "head"
+    }
+   ],
+   "thumb": "wardrobe/core/core_sticker_butterfly__thumb.webp",
+   "tags": [
+    "sticker",
+    "facepaint"
+   ],
+   "hideInViews": true
+  },
+  {
+   "id": "in_sticker_bindi",
+   "collection": "in",
+   "slot": "sticker",
+   "name": "Bindi Gem",
+   "parts": [
+    {
+     "part": "main",
+     "file": "wardrobe/in/in_sticker_bindi__main.webp",
+     "offset": [
+      500,
+      373
+     ],
+     "size": [
+      53,
+      54
+     ],
+     "z": 562,
+     "group": "head"
+    }
+   ],
+   "thumb": "wardrobe/in/in_sticker_bindi__thumb.webp",
+   "tags": [
+    "indian",
+    "sticker"
+   ],
+   "hideInViews": true
+  },
+  {
+   "id": "kr_top_jeogori_pink",
+   "collection": "kr",
+   "slot": "top",
+   "name": "Hanbok Jeogori",
+   "parts": [
+    {
+     "part": "main",
+     "file": "wardrobe/kr/kr_top_jeogori_pink__main.webp",
+     "offset": [
+      98,
+      684
+     ],
+     "size": [
+      847,
+      740
+     ],
+     "z": 312,
+     "group": "body"
+    }
+   ],
+   "thumb": "wardrobe/kr/kr_top_jeogori_pink__thumb.webp",
+   "tags": [
+    "korean",
+    "cultural",
+    "festive"
+   ]
+  },
+  {
+   "id": "mx_top_blouse_embroidered",
+   "collection": "mx",
+   "slot": "top",
+   "name": "Embroidered Blouse",
+   "parts": [
+    {
+     "part": "main",
+     "file": "wardrobe/mx/mx_top_blouse_embroidered__main.webp",
+     "offset": [
+      198,
+      736
+     ],
+     "size": [
+      654,
+      711
+     ],
+     "z": 312,
+     "group": "body"
+    }
+   ],
+   "thumb": "wardrobe/mx/mx_top_blouse_embroidered__thumb.webp",
+   "tags": [
+    "mexican",
+    "cultural"
+   ]
+  },
+  {
+   "id": "no_top_sweater_knit",
+   "collection": "no",
+   "slot": "top",
+   "name": "Nordic Knit Sweater",
+   "parts": [
+    {
+     "part": "main",
+     "file": "wardrobe/no/no_top_sweater_knit__main.webp",
+     "offset": [
+      129,
+      689
+     ],
+     "size": [
+      788,
+      762
+     ],
+     "z": 312,
+     "group": "body"
+    }
+   ],
+   "thumb": "wardrobe/no/no_top_sweater_knit__thumb.webp",
+   "tags": [
+    "scandinavian",
+    "winter",
+    "cosy"
+   ]
+  },
+  {
+   "id": "in_top_kurti_mirror",
+   "collection": "in",
+   "slot": "top",
+   "name": "Mirror-Work Kurti",
+   "parts": [
+    {
+     "part": "main",
+     "file": "wardrobe/in/in_top_kurti_mirror__main.webp",
+     "offset": [
+      196,
+      736
+     ],
+     "size": [
+      657,
+      883
+     ],
+     "z": 312,
+     "group": "body"
+    }
+   ],
+   "thumb": "wardrobe/in/in_top_kurti_mirror__thumb.webp",
+   "tags": [
+    "indian",
+    "cultural",
+    "festive"
+   ]
+  },
+  {
+   "id": "pk_top_kurta_short",
+   "collection": "pk",
+   "slot": "top",
+   "name": "Short Kurta",
+   "parts": [
+    {
+     "part": "main",
+     "file": "wardrobe/pk/pk_top_kurta_short__main.webp",
+     "offset": [
+      197,
+      734
+     ],
+     "size": [
+      662,
+      975
+     ],
+     "z": 312,
+     "group": "body"
+    }
+   ],
+   "thumb": "wardrobe/pk/pk_top_kurta_short__thumb.webp",
+   "tags": [
+    "pakistani",
+    "cultural",
+    "everyday"
+   ]
+  },
+  {
+   "id": "jp_top_haori_crane",
+   "collection": "jp",
+   "slot": "top",
+   "name": "Haori Jacket",
+   "parts": [
+    {
+     "part": "main",
+     "file": "wardrobe/jp/jp_top_haori_crane__main.webp",
+     "offset": [
+      108,
+      688
+     ],
+     "size": [
+      841,
+      838
+     ],
+     "z": 312,
+     "group": "body"
+    }
+   ],
+   "thumb": "wardrobe/jp/jp_top_haori_crane__thumb.webp",
+   "tags": [
+    "japanese",
+    "cultural"
+   ]
+  },
+  {
+   "id": "cn_top_silk_frog",
+   "collection": "cn",
+   "slot": "top",
+   "name": "Silk Frog-Button Blouse",
+   "parts": [
+    {
+     "part": "main",
+     "file": "wardrobe/cn/cn_top_silk_frog__main.webp",
+     "offset": [
+      251,
+      671
+     ],
+     "size": [
+      555,
+      742
+     ],
+     "z": 312,
+     "group": "body"
+    }
+   ],
+   "thumb": "wardrobe/cn/cn_top_silk_frog__thumb.webp",
+   "tags": [
+    "chinese",
+    "cultural",
+    "festive"
+   ]
+  },
+  {
+   "id": "we_top_peterpan",
+   "collection": "we",
+   "slot": "top",
+   "name": "Peter Pan Blouse",
+   "parts": [
+    {
+     "part": "main",
+     "file": "wardrobe/we/we_top_peterpan__main.webp",
+     "offset": [
+      242,
+      716
+     ],
+     "size": [
+      579,
+      737
+     ],
+     "z": 312,
+     "group": "body"
+    }
+   ],
+   "thumb": "wardrobe/we/we_top_peterpan__thumb.webp",
+   "tags": [
+    "western",
+    "school"
+   ]
+  },
+  {
+   "id": "we_top_sailor",
+   "collection": "we",
+   "slot": "top",
+   "name": "Sailor Top",
+   "parts": [
+    {
+     "part": "main",
+     "file": "wardrobe/we/we_top_sailor__main.webp",
+     "offset": [
+      236,
+      721
+     ],
+     "size": [
+      587,
+      713
+     ],
+     "z": 312,
+     "group": "body"
+    }
+   ],
+   "thumb": "wardrobe/we/we_top_sailor__thumb.webp",
+   "tags": [
+    "western",
+    "summer"
+   ]
+  },
+  {
+   "id": "we_top_hoodie_star",
+   "collection": "we",
+   "slot": "top",
+   "name": "Star Hoodie",
+   "parts": [
+    {
+     "part": "main",
+     "file": "wardrobe/we/we_top_hoodie_star__main.webp",
+     "offset": [
+      147,
+      93
+     ],
+     "size": [
+      762,
+      1341
+     ],
+     "z": 312,
+     "group": "body"
+    }
+   ],
+   "thumb": "wardrobe/we/we_top_hoodie_star__thumb.webp",
+   "tags": [
+    "western",
+    "everyday",
+    "sporty"
+   ]
+  },
+  {
+   "id": "we_top_tee_puff",
+   "collection": "we",
+   "slot": "top",
+   "name": "Puff-Sleeve Tee",
+   "parts": [
+    {
+     "part": "main",
+     "file": "wardrobe/we/we_top_tee_puff__main.webp",
+     "offset": [
+      235,
+      735
+     ],
+     "size": [
+      585,
+      633
+     ],
+     "z": 312,
+     "group": "body"
+    }
+   ],
+   "thumb": "wardrobe/we/we_top_tee_puff__thumb.webp",
+   "tags": [
+    "western",
+    "everyday"
+   ]
+  },
+  {
+   "id": "we_top_cardigan",
+   "collection": "we",
+   "slot": "top",
+   "name": "Button Cardigan",
+   "parts": [
+    {
+     "part": "main",
+     "file": "wardrobe/we/we_top_cardigan__main.webp",
+     "offset": [
+      130,
+      732
+     ],
+     "size": [
+      786,
+      641
+     ],
+     "z": 312,
+     "group": "body"
+    }
+   ],
+   "thumb": "wardrobe/we/we_top_cardigan__thumb.webp",
+   "tags": [
+    "western",
+    "cosy"
+   ]
+  },
+  {
+   "id": "we_top_denim_jacket",
+   "collection": "we",
+   "slot": "top",
+   "name": "Denim Jacket",
+   "parts": [
+    {
+     "part": "main",
+     "file": "wardrobe/we/we_top_denim_jacket__main.webp",
+     "offset": [
+      198,
+      677
+     ],
+     "size": [
+      657,
+      774
+     ],
+     "z": 312,
+     "group": "body"
+    }
+   ],
+   "thumb": "wardrobe/we/we_top_denim_jacket__thumb.webp",
+   "tags": [
+    "western",
+    "everyday"
+   ]
+  },
+  {
+   "id": "gh_top_kente",
+   "collection": "gh",
+   "slot": "top",
+   "name": "Kente-Print Top",
+   "parts": [
+    {
+     "part": "main",
+     "file": "wardrobe/gh/gh_top_kente__main.webp",
+     "offset": [
+      187,
+      739
+     ],
+     "size": [
+      675,
+      743
+     ],
+     "z": 312,
+     "group": "body"
+    }
+   ],
+   "thumb": "wardrobe/gh/gh_top_kente__thumb.webp",
+   "tags": [
+    "ghanaian",
+    "african",
+    "cultural"
+   ]
+  },
+  {
+   "id": "ma_top_kaftan",
+   "collection": "ma",
+   "slot": "top",
+   "name": "Kaftan Top",
+   "parts": [
+    {
+     "part": "main",
+     "file": "wardrobe/ma/ma_top_kaftan__main.webp",
+     "offset": [
+      132,
+      735
+     ],
+     "size": [
+      792,
+      1047
+     ],
+     "z": 312,
+     "group": "body"
+    }
+   ],
+   "thumb": "wardrobe/ma/ma_top_kaftan__thumb.webp",
+   "tags": [
+    "moroccan",
+    "cultural"
+   ]
+  },
+  {
+   "id": "us_top_hawaiian",
+   "collection": "us",
+   "slot": "top",
+   "name": "Hawaiian Shirt",
+   "parts": [
+    {
+     "part": "main",
+     "file": "wardrobe/us/us_top_hawaiian__main.webp",
+     "offset": [
+      233,
+      708
+     ],
+     "size": [
+      598,
+      740
+     ],
+     "z": 312,
+     "group": "body"
+    }
+   ],
+   "thumb": "wardrobe/us/us_top_hawaiian__thumb.webp",
+   "tags": [
+    "hawaiian",
+    "summer"
+   ]
+  },
+  {
+   "id": "nl_top_bodice",
+   "collection": "nl",
+   "slot": "top",
+   "name": "Dutch Embroidered Bodice",
+   "parts": [
+    {
+     "part": "main",
+     "file": "wardrobe/nl/nl_top_bodice__main.webp",
+     "offset": [
+      207,
+      702
+     ],
+     "size": [
+      637,
+      790
+     ],
+     "z": 312,
+     "group": "body"
+    }
+   ],
+   "thumb": "wardrobe/nl/nl_top_bodice__thumb.webp",
+   "tags": [
+    "dutch",
+    "cultural"
+   ]
+  },
+  {
+   "id": "ru_top_folk_blouse",
+   "collection": "ru",
+   "slot": "top",
+   "name": "Russian Folk Blouse",
+   "parts": [
+    {
+     "part": "main",
+     "file": "wardrobe/ru/ru_top_folk_blouse__main.webp",
+     "offset": [
+      122,
+      726
+     ],
+     "size": [
+      808,
+      869
+     ],
+     "z": 312,
+     "group": "body"
+    }
+   ],
+   "thumb": "wardrobe/ru/ru_top_folk_blouse__thumb.webp",
+   "tags": [
+    "russian",
+    "cultural"
+   ]
+  },
+  {
+   "id": "we_top_peasant",
+   "collection": "we",
+   "slot": "top",
+   "name": "Peasant Blouse",
+   "parts": [
+    {
+     "part": "main",
+     "file": "wardrobe/we/we_top_peasant__main.webp",
+     "offset": [
+      168,
+      739
+     ],
+     "size": [
+      717,
+      714
+     ],
+     "z": 312,
+     "group": "body"
+    }
+   ],
+   "thumb": "wardrobe/we/we_top_peasant__thumb.webp",
+   "tags": [
+    "western",
+    "boho",
+    "summer"
+   ]
+  },
+  {
+   "id": "we_top_tee_polka",
+   "collection": "we",
+   "slot": "top",
+   "name": "Polka-Dot Tee",
+   "parts": [
+    {
+     "part": "main",
+     "file": "wardrobe/we/we_top_tee_polka__main.webp",
+     "offset": [
+      258,
+      735
+     ],
+     "size": [
+      540,
+      597
+     ],
+     "z": 312,
+     "group": "body"
+    }
+   ],
+   "thumb": "wardrobe/we/we_top_tee_polka__thumb.webp",
+   "tags": [
+    "western",
+    "everyday"
+   ]
+  },
+  {
+   "id": "we_top_sweater_rainbow",
+   "collection": "we",
+   "slot": "top",
+   "name": "Rainbow Sweater",
+   "parts": [
+    {
+     "part": "main",
+     "file": "wardrobe/we/we_top_sweater_rainbow__main.webp",
+     "offset": [
+      128,
+      722
+     ],
+     "size": [
+      795,
+      705
+     ],
+     "z": 312,
+     "group": "body"
+    }
+   ],
+   "thumb": "wardrobe/we/we_top_sweater_rainbow__thumb.webp",
+   "tags": [
+    "western",
+    "winter",
+    "rainbow"
+   ]
+  },
+  {
+   "id": "ua_top_vyshyvanka",
+   "collection": "ua",
+   "slot": "top",
+   "name": "Vyshyvanka Blouse",
+   "parts": [
+    {
+     "part": "main",
+     "file": "wardrobe/ua/ua_top_vyshyvanka__main.webp",
+     "offset": [
+      136,
+      725
+     ],
+     "size": [
+      774,
+      773
+     ],
+     "z": 312,
+     "group": "body"
+    }
+   ],
+   "thumb": "wardrobe/ua/ua_top_vyshyvanka__thumb.webp",
+   "tags": [
+    "ukrainian",
+    "cultural"
+   ]
+  },
+  {
+   "id": "vn_top_ao_ba_ba",
+   "collection": "vn",
+   "slot": "top",
+   "name": "Áo Bà Ba Top",
+   "parts": [
+    {
+     "part": "main",
+     "file": "wardrobe/vn/vn_top_ao_ba_ba__main.webp",
+     "offset": [
+      153,
+      679
+     ],
+     "size": [
+      741,
+      1111
+     ],
+     "z": 312,
+     "group": "body"
+    }
+   ],
+   "thumb": "wardrobe/vn/vn_top_ao_ba_ba__thumb.webp",
+   "tags": [
+    "vietnamese",
+    "cultural"
+   ]
+  },
+  {
+   "id": "we_bottom_skirt_pleated_navy",
+   "collection": "we",
+   "slot": "bottom",
+   "name": "Pleated Skirt",
+   "parts": [
+    {
+     "part": "main",
+     "file": "wardrobe/we/we_bottom_skirt_pleated_navy__main.webp",
+     "offset": [
+      180,
+      1063
+     ],
+     "size": [
+      682,
+      568
+     ],
+     "z": 302,
+     "group": "body"
+    }
+   ],
+   "thumb": "wardrobe/we/we_bottom_skirt_pleated_navy__thumb.webp",
+   "tags": [
+    "western",
+    "school"
+   ]
+  },
+  {
+   "id": "we_bottom_skirt_tiered",
+   "collection": "we",
+   "slot": "bottom",
+   "name": "Tiered Skirt",
+   "parts": [
+    {
+     "part": "main",
+     "file": "wardrobe/we/we_bottom_skirt_tiered__main.webp",
+     "offset": [
+      131,
+      1018
+     ],
+     "size": [
+      788,
+      623
+     ],
+     "z": 302,
+     "group": "body"
+    }
+   ],
+   "thumb": "wardrobe/we/we_bottom_skirt_tiered__thumb.webp",
+   "tags": [
+    "western",
+    "boho"
+   ]
+  },
+  {
+   "id": "we_bottom_tutu",
+   "collection": "we",
+   "slot": "bottom",
+   "name": "Tutu Skirt",
+   "parts": [
+    {
+     "part": "main",
+     "file": "wardrobe/we/we_bottom_tutu__main.webp",
+     "offset": [
+      81,
+      916
+     ],
+     "size": [
+      884,
+      1006
+     ],
+     "z": 302,
+     "group": "body"
+    }
+   ],
+   "thumb": "wardrobe/we/we_bottom_tutu__thumb.webp",
+   "tags": [
+    "western",
+    "dance",
+    "party"
+   ]
+  },
+  {
+   "id": "we_bottom_skirt_denim",
+   "collection": "we",
+   "slot": "bottom",
+   "name": "Denim Skirt",
+   "parts": [
+    {
+     "part": "main",
+     "file": "wardrobe/we/we_bottom_skirt_denim__main.webp",
+     "offset": [
+      204,
+      1043
+     ],
+     "size": [
+      648,
+      852
+     ],
+     "z": 302,
+     "group": "body"
+    }
+   ],
+   "thumb": "wardrobe/we/we_bottom_skirt_denim__thumb.webp",
+   "tags": [
+    "western",
+    "everyday"
+   ]
+  },
+  {
+   "id": "we_bottom_jeans_flower",
+   "collection": "we",
+   "slot": "bottom",
+   "name": "Flower Jeans",
+   "parts": [
+    {
+     "part": "main",
+     "file": "wardrobe/we/we_bottom_jeans_flower__main.webp",
+     "offset": [
+      315,
+      1214
+     ],
+     "size": [
+      424,
+      695
+     ],
+     "z": 302,
+     "group": "body"
+    }
+   ],
+   "thumb": "wardrobe/we/we_bottom_jeans_flower__thumb.webp",
+   "tags": [
+    "western",
+    "everyday"
+   ]
+  },
+  {
+   "id": "we_bottom_leggings",
+   "collection": "we",
+   "slot": "bottom",
+   "name": "Leggings",
+   "parts": [
+    {
+     "part": "main",
+     "file": "wardrobe/we/we_bottom_leggings__main.webp",
+     "offset": [
+      326,
+      1218
+     ],
+     "size": [
+      404,
+      670
+     ],
+     "z": 302,
+     "group": "body"
+    }
+   ],
+   "thumb": "wardrobe/we/we_bottom_leggings__thumb.webp",
+   "tags": [
+    "western",
+    "sporty"
+   ]
+  },
+  {
+   "id": "in_bottom_palazzo",
+   "collection": "in",
+   "slot": "bottom",
+   "name": "Palazzo Pants",
+   "parts": [
+    {
+     "part": "main",
+     "file": "wardrobe/in/in_bottom_palazzo__main.webp",
+     "offset": [
+      191,
+      975
+     ],
+     "size": [
+      670,
+      913
+     ],
+     "z": 302,
+     "group": "body"
+    }
+   ],
+   "thumb": "wardrobe/in/in_bottom_palazzo__thumb.webp",
+   "tags": [
+    "indian",
+    "everyday"
+   ]
+  },
+  {
+   "id": "in_bottom_salwar_pink",
+   "collection": "in",
+   "slot": "bottom",
+   "name": "Salwar",
+   "parts": [
+    {
+     "part": "main",
+     "file": "wardrobe/in/in_bottom_salwar_pink__main.webp",
+     "offset": [
+      297,
+      916
+     ],
+     "size": [
+      462,
+      974
+     ],
+     "z": 302,
+     "group": "body"
+    }
+   ],
+   "thumb": "wardrobe/in/in_bottom_salwar_pink__thumb.webp",
+   "tags": [
+    "indian",
+    "cultural"
+   ]
+  },
+  {
+   "id": "in_bottom_churidar",
+   "collection": "in",
+   "slot": "bottom",
+   "name": "Churidar",
+   "parts": [
+    {
+     "part": "main",
+     "file": "wardrobe/in/in_bottom_churidar__main.webp",
+     "offset": [
+      300,
+      1204
+     ],
+     "size": [
+      459,
+      683
+     ],
+     "z": 302,
+     "group": "body"
+    }
+   ],
+   "thumb": "wardrobe/in/in_bottom_churidar__thumb.webp",
+   "tags": [
+    "indian",
+    "cultural"
+   ]
+  },
+  {
+   "id": "pk_bottom_sharara",
+   "collection": "pk",
+   "slot": "bottom",
+   "name": "Sharara Pants",
+   "parts": [
+    {
+     "part": "main",
+     "file": "wardrobe/pk/pk_bottom_sharara__main.webp",
+     "offset": [
+      156,
+      1195
+     ],
+     "size": [
+      732,
+      712
+     ],
+     "z": 302,
+     "group": "body"
+    }
+   ],
+   "thumb": "wardrobe/pk/pk_bottom_sharara__thumb.webp",
+   "tags": [
+    "pakistani",
+    "cultural",
+    "festive"
+   ]
+  },
+  {
+   "id": "kr_bottom_chima",
+   "collection": "kr",
+   "slot": "bottom",
+   "name": "Hanbok Chima",
+   "parts": [
+    {
+     "part": "main",
+     "file": "wardrobe/kr/kr_bottom_chima__main.webp",
+     "offset": [
+      102,
+      916
+     ],
+     "size": [
+      845,
+      1016
+     ],
+     "z": 302,
+     "group": "body"
+    }
+   ],
+   "thumb": "wardrobe/kr/kr_bottom_chima__thumb.webp",
+   "tags": [
+    "korean",
+    "cultural",
+    "festive"
+   ]
+  },
+  {
+   "id": "mx_bottom_folklorico",
+   "collection": "mx",
+   "slot": "bottom",
+   "name": "Folklórico Skirt",
+   "parts": [
+    {
+     "part": "main",
+     "file": "wardrobe/mx/mx_bottom_folklorico__main.webp",
+     "offset": [
+      2,
+      916
+     ],
+     "size": [
+      1022,
+      951
+     ],
+     "z": 302,
+     "group": "body"
+    }
+   ],
+   "thumb": "wardrobe/mx/mx_bottom_folklorico__thumb.webp",
+   "tags": [
+    "mexican",
+    "cultural",
+    "dance"
+   ]
+  },
+  {
+   "id": "sc_bottom_kilt_skirt",
+   "collection": "sc",
+   "slot": "bottom",
+   "name": "Tartan Kilt Skirt",
+   "parts": [
+    {
+     "part": "main",
+     "file": "wardrobe/sc/sc_bottom_kilt_skirt__main.webp",
+     "offset": [
+      240,
+      916
+     ],
+     "size": [
+      572,
+      662
+     ],
+     "z": 302,
+     "group": "body"
+    }
+   ],
+   "thumb": "wardrobe/sc/sc_bottom_kilt_skirt__thumb.webp",
+   "tags": [
+    "scottish",
+    "cultural"
+   ]
+  },
+  {
+   "id": "us_bottom_grass_print",
+   "collection": "us",
+   "slot": "bottom",
+   "name": "Island Print Skirt",
+   "parts": [
+    {
+     "part": "main",
+     "file": "wardrobe/us/us_bottom_grass_print__main.webp",
+     "offset": [
+      172,
+      1032
+     ],
+     "size": [
+      703,
+      698
+     ],
+     "z": 302,
+     "group": "body"
+    }
+   ],
+   "thumb": "wardrobe/us/us_bottom_grass_print__thumb.webp",
+   "tags": [
+    "hawaiian",
+    "summer"
+   ]
+  },
+  {
+   "id": "we_bottom_culottes_linen",
+   "collection": "we",
+   "slot": "bottom",
+   "name": "Linen Culottes",
+   "parts": [
+    {
+     "part": "main",
+     "file": "wardrobe/we/we_bottom_culottes_linen__main.webp",
+     "offset": [
+      234,
+      916
+     ],
+     "size": [
+      585,
+      864
+     ],
+     "z": 302,
+     "group": "body"
+    }
+   ],
+   "thumb": "wardrobe/we/we_bottom_culottes_linen__thumb.webp",
+   "tags": [
+    "western",
+    "summer"
+   ]
+  },
+  {
+   "id": "we_bottom_shorts_tights",
+   "collection": "we",
+   "slot": "bottom",
+   "name": "Shorts & Tights",
+   "parts": [
+    {
+     "part": "main",
+     "file": "wardrobe/we/we_bottom_shorts_tights__main.webp",
+     "offset": [
+      291,
+      1215
+     ],
+     "size": [
+      472,
+      770
+     ],
+     "z": 302,
+     "group": "body"
+    }
+   ],
+   "thumb": "wardrobe/we/we_bottom_shorts_tights__thumb.webp",
+   "tags": [
+    "western",
+    "everyday"
+   ]
+  },
+  {
+   "id": "we_bottom_harem",
+   "collection": "we",
+   "slot": "bottom",
+   "name": "Harem Pants",
+   "parts": [
+    {
+     "part": "main",
+     "file": "wardrobe/we/we_bottom_harem__main.webp",
+     "offset": [
+      273,
+      1006
+     ],
+     "size": [
+      511,
+      864
+     ],
+     "z": 302,
+     "group": "body"
+    }
+   ],
+   "thumb": "wardrobe/we/we_bottom_harem__thumb.webp",
+   "tags": [
+    "boho",
+    "everyday"
+   ]
+  },
+  {
+   "id": "in_bottom_ghagra",
+   "collection": "in",
+   "slot": "bottom",
+   "name": "Ghagra Skirt",
+   "parts": [
+    {
+     "part": "main",
+     "file": "wardrobe/in/in_bottom_ghagra__main.webp",
+     "offset": [
+      27,
+      916
+     ],
+     "size": [
+      980,
+      1043
+     ],
+     "z": 302,
+     "group": "body"
+    }
+   ],
+   "thumb": "wardrobe/in/in_bottom_ghagra__thumb.webp",
+   "tags": [
+    "indian",
+    "rajasthani",
+    "cultural",
+    "festive"
+   ]
+  },
+  {
+   "id": "in_bottom_dhoti_pants",
+   "collection": "in",
+   "slot": "bottom",
+   "name": "Dhoti Pants",
+   "parts": [
+    {
+     "part": "main",
+     "file": "wardrobe/in/in_bottom_dhoti_pants__main.webp",
+     "offset": [
+      300,
+      1079
+     ],
+     "size": [
+      466,
+      792
+     ],
+     "z": 302,
+     "group": "body"
+    }
+   ],
+   "thumb": "wardrobe/in/in_bottom_dhoti_pants__thumb.webp",
+   "tags": [
+    "indian",
+    "cultural"
+   ]
+  },
+  {
+   "id": "we_bottom_cargo",
+   "collection": "we",
+   "slot": "bottom",
+   "name": "Cargo Pants",
+   "parts": [
+    {
+     "part": "main",
+     "file": "wardrobe/we/we_bottom_cargo__main.webp",
+     "offset": [
+      283,
+      1111
+     ],
+     "size": [
+      485,
+      727
+     ],
+     "z": 302,
+     "group": "body"
+    }
+   ],
+   "thumb": "wardrobe/we/we_bottom_cargo__thumb.webp",
+   "tags": [
+    "western",
+    "sporty"
+   ]
+  },
+  {
+   "id": "we_bottom_skirt_sequin",
+   "collection": "we",
+   "slot": "bottom",
+   "name": "Sequin Skirt",
+   "parts": [
+    {
+     "part": "main",
+     "file": "wardrobe/we/we_bottom_skirt_sequin__main.webp",
+     "offset": [
+      163,
+      984
+     ],
+     "size": [
+      712,
+      677
+     ],
+     "z": 302,
+     "group": "body"
+    }
+   ],
+   "thumb": "wardrobe/we/we_bottom_skirt_sequin__thumb.webp",
+   "tags": [
+    "western",
+    "party",
+    "sparkle"
+   ]
+  },
+  {
+   "id": "we_bottom_skirt_flower",
+   "collection": "we",
+   "slot": "bottom",
+   "name": "Flower Skirt",
+   "parts": [
+    {
+     "part": "main",
+     "file": "wardrobe/we/we_bottom_skirt_flower__main.webp",
+     "offset": [
+      66,
+      919
+     ],
+     "size": [
+      916,
+      831
+     ],
+     "z": 302,
+     "group": "body"
+    }
+   ],
+   "thumb": "wardrobe/we/we_bottom_skirt_flower__thumb.webp",
+   "tags": [
+    "western",
+    "flowers",
+    "party"
+   ]
+  },
+  {
+   "id": "id_bottom_batik_sarong",
+   "collection": "id",
+   "slot": "bottom",
+   "name": "Batik Wrap Skirt",
+   "parts": [
+    {
+     "part": "main",
+     "file": "wardrobe/id/id_bottom_batik_sarong__main.webp",
+     "offset": [
+      300,
+      993
+     ],
+     "size": [
+      448,
+      905
+     ],
+     "z": 302,
+     "group": "body"
+    }
+   ],
+   "thumb": "wardrobe/id/id_bottom_batik_sarong__thumb.webp",
+   "tags": [
+    "indonesian",
+    "cultural"
+   ]
+  },
+  {
+   "id": "ng_bottom_ankara",
+   "collection": "ng",
+   "slot": "bottom",
+   "name": "Ankara Skirt",
+   "parts": [
+    {
+     "part": "main",
+     "file": "wardrobe/ng/ng_bottom_ankara__main.webp",
+     "offset": [
+      88,
+      1009
+     ],
+     "size": [
+      870,
+      804
+     ],
+     "z": 302,
+     "group": "body"
+    }
+   ],
+   "thumb": "wardrobe/ng/ng_bottom_ankara__thumb.webp",
+   "tags": [
+    "nigerian",
+    "african",
+    "cultural"
+   ]
+  },
+  {
+   "id": "we_shoes_sandals_strappy",
+   "collection": "we",
+   "slot": "shoes",
+   "name": "Strappy Sandals",
+   "parts": [
+    {
+     "part": "main",
+     "file": "wardrobe/we/we_shoes_sandals_strappy__main.webp",
+     "offset": [
+      354,
+      1795
+     ],
+     "size": [
+      383,
+      220
+     ],
+     "z": 232,
+     "group": "body"
+    }
+   ],
+   "thumb": "wardrobe/we/we_shoes_sandals_strappy__thumb.webp",
+   "tags": [
+    "western",
+    "summer"
+   ]
+  },
+  {
+   "id": "we_shoes_sandals_flower",
+   "collection": "we",
+   "slot": "shoes",
+   "name": "Flower Sandals",
+   "parts": [
+    {
+     "part": "main",
+     "file": "wardrobe/we/we_shoes_sandals_flower__main.webp",
+     "offset": [
+      340,
+      1841
+     ],
+     "size": [
+      397,
+      171
+     ],
+     "z": 232,
+     "group": "body"
+    }
+   ],
+   "thumb": "wardrobe/we/we_shoes_sandals_flower__thumb.webp",
+   "tags": [
+    "western",
+    "summer",
+    "flowers"
+   ]
+  },
+  {
+   "id": "we_shoes_sandals_sport",
+   "collection": "we",
+   "slot": "shoes",
+   "name": "Sport Sandals",
+   "parts": [
+    {
+     "part": "main",
+     "file": "wardrobe/we/we_shoes_sandals_sport__main.webp",
+     "offset": [
+      326,
+      1824
+     ],
+     "size": [
+      577,
+      224
+     ],
+     "z": 232,
+     "group": "body"
+    }
+   ],
+   "thumb": "wardrobe/we/we_shoes_sandals_sport__thumb.webp",
+   "tags": [
+    "western",
+    "sporty",
+    "summer"
+   ]
+  },
+  {
+   "id": "in_shoes_kolhapuri",
+   "collection": "in",
+   "slot": "shoes",
+   "name": "Kolhapuri Chappals",
+   "parts": [
+    {
+     "part": "main",
+     "file": "wardrobe/in/in_shoes_kolhapuri__main.webp",
+     "offset": [
+      313,
+      1868
+     ],
+     "size": [
+      444,
+      160
+     ],
+     "z": 232,
+     "group": "body"
+    }
+   ],
+   "thumb": "wardrobe/in/in_shoes_kolhapuri__thumb.webp",
+   "tags": [
+    "indian",
+    "cultural"
+   ]
+  },
+  {
+   "id": "in_shoes_chappal_beaded",
+   "collection": "in",
+   "slot": "shoes",
+   "name": "Beaded Chappals",
+   "parts": [
+    {
+     "part": "main",
+     "file": "wardrobe/in/in_shoes_chappal_beaded__main.webp",
+     "offset": [
+      338,
+      1869
+     ],
+     "size": [
+      394,
+      159
+     ],
+     "z": 232,
+     "group": "body"
+    }
+   ],
+   "thumb": "wardrobe/in/in_shoes_chappal_beaded__thumb.webp",
+   "tags": [
+    "indian",
+    "cultural",
+    "festive"
+   ]
+  },
+  {
+   "id": "we_shoes_block_maryjane",
+   "collection": "we",
+   "slot": "shoes",
+   "name": "Block-Heel Mary-Janes",
+   "parts": [
+    {
+     "part": "main",
+     "file": "wardrobe/we/we_shoes_block_maryjane__main.webp",
+     "offset": [
+      330,
+      1741
+     ],
+     "size": [
+      402,
+      295
+     ],
+     "z": 232,
+     "group": "body"
+    }
+   ],
+   "thumb": "wardrobe/we/we_shoes_block_maryjane__thumb.webp",
+   "tags": [
+    "western",
+    "party"
+   ]
+  },
+  {
+   "id": "we_shoes_block_bow",
+   "collection": "we",
+   "slot": "shoes",
+   "name": "Bow Block Heels",
+   "parts": [
+    {
+     "part": "main",
+     "file": "wardrobe/we/we_shoes_block_bow__main.webp",
+     "offset": [
+      334,
+      1838
+     ],
+     "size": [
+      481,
+      178
+     ],
+     "z": 232,
+     "group": "body"
+    }
+   ],
+   "thumb": "wardrobe/we/we_shoes_block_bow__thumb.webp",
+   "tags": [
+    "western",
+    "party"
+   ]
+  },
+  {
+   "id": "we_shoes_block_tbar",
+   "collection": "we",
+   "slot": "shoes",
+   "name": "T-Bar Party Shoes",
+   "parts": [
+    {
+     "part": "main",
+     "file": "wardrobe/we/we_shoes_block_tbar__main.webp",
+     "offset": [
+      331,
+      1855
+     ],
+     "size": [
+      401,
+      159
+     ],
+     "z": 232,
+     "group": "body"
+    }
+   ],
+   "thumb": "wardrobe/we/we_shoes_block_tbar__thumb.webp",
+   "tags": [
+    "western",
+    "party"
+   ]
+  },
+  {
+   "id": "we_shoes_wellies",
+   "collection": "we",
+   "slot": "shoes",
+   "name": "Ladybird Wellies",
+   "parts": [
+    {
+     "part": "main",
+     "file": "wardrobe/we/we_shoes_wellies__main.webp",
+     "offset": [
+      315,
+      1666
+     ],
+     "size": [
+      437,
+      359
+     ],
+     "z": 232,
+     "group": "body"
+    }
+   ],
+   "thumb": "wardrobe/we/we_shoes_wellies__thumb.webp",
+   "tags": [
+    "western",
+    "rain",
+    "playful"
+   ]
+  },
+  {
+   "id": "we_shoes_ballet_flats",
+   "collection": "we",
+   "slot": "shoes",
+   "name": "Ballet Flats",
+   "parts": [
+    {
+     "part": "main",
+     "file": "wardrobe/we/we_shoes_ballet_flats__main.webp",
+     "offset": [
+      312,
+      1795
+     ],
+     "size": [
+      457,
+      220
+     ],
+     "z": 232,
+     "group": "body"
+    }
+   ],
+   "thumb": "wardrobe/we/we_shoes_ballet_flats__thumb.webp",
+   "tags": [
+    "western",
+    "dance"
+   ]
+  },
+  {
+   "id": "we_shoes_jelly",
+   "collection": "we",
+   "slot": "shoes",
+   "name": "Jelly Sandals",
+   "parts": [
+    {
+     "part": "main",
+     "file": "wardrobe/we/we_shoes_jelly__main.webp",
+     "offset": [
+      380,
+      1882
+     ],
+     "size": [
+      417,
+      166
+     ],
+     "z": 232,
+     "group": "body"
+    }
+   ],
+   "thumb": "wardrobe/we/we_shoes_jelly__thumb.webp",
+   "tags": [
+    "western",
+    "summer",
+    "sparkle"
+   ]
+  },
+  {
+   "id": "in_shoes_mojari",
+   "collection": "in",
+   "slot": "shoes",
+   "name": "Mojari",
+   "parts": [
+    {
+     "part": "main",
+     "file": "wardrobe/in/in_shoes_mojari__main.webp",
+     "offset": [
+      340,
+      1863
+     ],
+     "size": [
+      410,
+      152
+     ],
+     "z": 232,
+     "group": "body"
+    }
+   ],
+   "thumb": "wardrobe/in/in_shoes_mojari__thumb.webp",
+   "tags": [
+    "indian",
+    "cultural",
+    "festive"
+   ]
+  },
+  {
+   "id": "we_shoes_lightup",
+   "collection": "we",
+   "slot": "shoes",
+   "name": "Light-Up Sneakers",
+   "parts": [
+    {
+     "part": "main",
+     "file": "wardrobe/we/we_shoes_lightup__main.webp",
+     "offset": [
+      298,
+      1779
+     ],
+     "size": [
+      471,
+      249
+     ],
+     "z": 232,
+     "group": "body"
+    }
+   ],
+   "thumb": "wardrobe/we/we_shoes_lightup__thumb.webp",
+   "tags": [
+    "western",
+    "sporty",
+    "sparkle"
+   ]
+  },
+  {
+   "id": "we_shoes_winter_boots",
+   "collection": "we",
+   "slot": "shoes",
+   "name": "Snow Boots",
+   "parts": [
+    {
+     "part": "main",
+     "file": "wardrobe/we/we_shoes_winter_boots__main.webp",
+     "offset": [
+      313,
+      1641
+     ],
+     "size": [
+      441,
+      384
+     ],
+     "z": 232,
+     "group": "body"
+    }
+   ],
+   "thumb": "wardrobe/we/we_shoes_winter_boots__thumb.webp",
+   "tags": [
+    "western",
+    "winter"
+   ]
+  },
+  {
+   "id": "we_bag_crossbody_heart",
+   "collection": "we",
+   "slot": "handheld",
+   "name": "Heart Crossbody",
+   "parts": [
+    {
+     "part": "main",
+     "file": "wardrobe/we/we_bag_crossbody_heart__main.webp",
+     "offset": [
+      429,
+      828
+     ],
+     "size": [
+      353,
+      520
+     ],
+     "z": 382,
+     "group": "body"
+    }
+   ],
+   "thumb": "wardrobe/we/we_bag_crossbody_heart__thumb.webp",
+   "tags": [
+    "western",
+    "cute"
+   ]
+  },
+  {
+   "id": "we_bag_crossbody_bunny",
+   "collection": "we",
+   "slot": "handheld",
+   "name": "Bunny Bag",
+   "parts": [
+    {
+     "part": "main",
+     "file": "wardrobe/we/we_bag_crossbody_bunny__main.webp",
+     "offset": [
+      226,
+      818
+     ],
+     "size": [
+      408,
+      602
+     ],
+     "z": 382,
+     "group": "body"
+    }
+   ],
+   "thumb": "wardrobe/we/we_bag_crossbody_bunny__thumb.webp",
+   "tags": [
+    "western",
+    "cute",
+    "playful"
+   ]
+  },
+  {
+   "id": "we_bag_shoulder_denim",
+   "collection": "we",
+   "slot": "handheld",
+   "name": "Denim Shoulder Bag",
+   "parts": [
+    {
+     "part": "main",
+     "file": "wardrobe/we/we_bag_shoulder_denim__main.webp",
+     "offset": [
+      244,
+      726
+     ],
+     "size": [
+      426,
+      683
+     ],
+     "z": 382,
+     "group": "body"
+    }
+   ],
+   "thumb": "wardrobe/we/we_bag_shoulder_denim__thumb.webp",
+   "tags": [
+    "western",
+    "everyday"
+   ]
+  },
+  {
+   "id": "we_bag_handbag_bow",
+   "collection": "we",
+   "slot": "handheld",
+   "name": "Bow Handbag",
+   "parts": [
+    {
+     "part": "main",
+     "file": "wardrobe/we/we_bag_handbag_bow__main.webp",
+     "offset": [
+      60,
+      1289
+     ],
+     "size": [
+      272,
+      320
+     ],
+     "z": 382,
+     "group": "body"
+    }
+   ],
+   "thumb": "wardrobe/we/we_bag_handbag_bow__thumb.webp",
+   "tags": [
+    "western",
+    "party"
+   ]
+  },
+  {
+   "id": "we_bag_backpack_rainbow",
+   "collection": "we",
+   "slot": "handheld",
+   "name": "Rainbow Backpack",
+   "parts": [
+    {
+     "part": "main",
+     "file": "wardrobe/we/we_bag_backpack_rainbow__main.webp",
+     "offset": [
+      270,
+      697
+     ],
+     "size": [
+      507,
+      593
+     ],
+     "z": 382,
+     "group": "body"
+    }
+   ],
+   "thumb": "wardrobe/we/we_bag_backpack_rainbow__thumb.webp",
+   "tags": [
+    "western",
+    "school",
+    "rainbow"
+   ]
+  },
+  {
+   "id": "in_bag_potli_gold",
+   "collection": "in",
+   "slot": "handheld",
+   "name": "Potli Bag",
+   "parts": [
+    {
+     "part": "main",
+     "file": "wardrobe/in/in_bag_potli_gold__main.webp",
+     "offset": [
+      63,
+      1194
+     ],
+     "size": [
+      273,
+      446
+     ],
+     "z": 382,
+     "group": "body"
+    }
+   ],
+   "thumb": "wardrobe/in/in_bag_potli_gold__thumb.webp",
+   "tags": [
+    "indian",
+    "cultural",
+    "festive"
+   ]
+  },
+  {
+   "id": "we_bag_basket_flowers",
+   "collection": "we",
+   "slot": "handheld",
+   "name": "Flower Basket",
+   "parts": [
+    {
+     "part": "main",
+     "file": "wardrobe/we/we_bag_basket_flowers__main.webp",
+     "offset": [
+      5,
+      1197
+     ],
+     "size": [
+      410,
+      443
+     ],
+     "z": 382,
+     "group": "body"
+    }
+   ],
+   "thumb": "wardrobe/we/we_bag_basket_flowers__thumb.webp",
+   "tags": [
+    "western",
+    "flowers"
+   ]
+  },
+  {
+   "id": "ke_bag_beaded",
+   "collection": "ke",
+   "slot": "handheld",
+   "name": "Beaded Purse",
+   "parts": [
+    {
+     "part": "main",
+     "file": "wardrobe/ke/ke_bag_beaded__main.webp",
+     "offset": [
+      250,
+      814
+     ],
+     "size": [
+      390,
+      595
+     ],
+     "z": 382,
+     "group": "body"
+    }
+   ],
+   "thumb": "wardrobe/ke/ke_bag_beaded__thumb.webp",
+   "tags": [
+    "kenyan",
+    "african",
+    "cultural"
+   ]
+  },
+  {
+   "id": "jp_bag_kinchaku",
+   "collection": "jp",
+   "slot": "handheld",
+   "name": "Kinchaku Pouch",
+   "parts": [
+    {
+     "part": "main",
+     "file": "wardrobe/jp/jp_bag_kinchaku__main.webp",
+     "offset": [
+      73,
+      1180
+     ],
+     "size": [
+      252,
+      452
+     ],
+     "z": 382,
+     "group": "body"
+    }
+   ],
+   "thumb": "wardrobe/jp/jp_bag_kinchaku__thumb.webp",
+   "tags": [
+    "japanese",
+    "cultural"
+   ]
+  },
+  {
+   "id": "in_anklet_payal",
+   "collection": "in",
+   "slot": "anklets",
+   "name": "Payal Anklets",
+   "parts": [
+    {
+     "part": "main",
+     "file": "wardrobe/in/in_anklet_payal__main.webp",
+     "offset": [
+      276,
+      1633
+     ],
+     "size": [
+      598,
+      415
+     ],
+     "z": 242,
+     "group": "body"
+    }
+   ],
+   "thumb": "wardrobe/in/in_anklet_payal__thumb.webp",
+   "tags": [
+    "indian",
+    "jewellery"
+   ]
+  },
+  {
+   "id": "in_hairacc_tikka_pearl",
+   "collection": "in",
+   "slot": "hairAcc",
+   "name": "Pearl Maang Tikka",
+   "parts": [
+    {
+     "part": "main",
+     "file": "wardrobe/in/in_hairacc_tikka_pearl__main.webp",
+     "offset": [
+      254,
+      85
+     ],
+     "size": [
+      547,
+      330
+     ],
+     "z": 615,
+     "group": "head"
+    }
+   ],
+   "thumb": "wardrobe/in/in_hairacc_tikka_pearl__thumb.webp",
+   "tags": [
+    "indian",
+    "jewellery",
+    "festive"
+   ]
+  },
+  {
+   "id": "pk_hairacc_tikka_flower",
+   "collection": "pk",
+   "slot": "hairAcc",
+   "name": "Flower Tikka",
+   "parts": [
+    {
+     "part": "main",
+     "file": "wardrobe/pk/pk_hairacc_tikka_flower__main.webp",
+     "offset": [
+      261,
+      90
+     ],
+     "size": [
+      531,
+      325
+     ],
+     "z": 615,
+     "group": "head"
+    }
+   ],
+   "thumb": "wardrobe/pk/pk_hairacc_tikka_flower__thumb.webp",
+   "tags": [
+    "pakistani",
+    "indian",
+    "jewellery",
+    "festive"
+   ]
+  },
+  {
+   "id": "we_necklace_pearl_set",
+   "collection": "we",
+   "slot": "necklace",
+   "name": "Pearl Set",
+   "parts": [
+    {
+     "part": "main",
+     "file": "wardrobe/we/we_necklace_pearl_set__main.webp",
+     "offset": [
+      262,
+      467
+     ],
+     "size": [
+      514,
+      316
+     ],
+     "z": 362,
+     "group": "body"
+    }
+   ],
+   "thumb": "wardrobe/we/we_necklace_pearl_set__thumb.webp",
+   "tags": [
+    "western",
+    "jewellery",
+    "party"
+   ]
+  },
+  {
+   "id": "we_bangles_friendship",
+   "collection": "we",
+   "slot": "bangles",
+   "name": "Friendship Bracelets",
+   "parts": [
+    {
+     "part": "main",
+     "file": "wardrobe/we/we_bangles_friendship__main.webp",
+     "offset": [
+      134,
+      744
+     ],
+     "size": [
+      788,
+      530
+     ],
+     "z": 352,
+     "group": "body"
+    }
+   ],
+   "thumb": "wardrobe/we/we_bangles_friendship__thumb.webp",
+   "tags": [
+    "western",
+    "jewellery",
+    "playful"
+   ]
+  },
+  {
+   "id": "we_bangles_watch",
+   "collection": "we",
+   "slot": "bangles",
+   "name": "Kids' Watch",
+   "parts": [
+    {
+     "part": "main",
+     "file": "wardrobe/we/we_bangles_watch__main.webp",
+     "offset": [
+      316,
+      688
+     ],
+     "size": [
+      582,
+      585
+     ],
+     "z": 352,
+     "group": "body"
+    }
+   ],
+   "thumb": "wardrobe/we/we_bangles_watch__thumb.webp",
+   "tags": [
+    "western",
+    "everyday"
+   ]
+  },
+  {
+   "id": "we_necklace_charm",
+   "collection": "we",
+   "slot": "necklace",
+   "name": "Charm Necklace",
+   "parts": [
+    {
+     "part": "main",
+     "file": "wardrobe/we/we_necklace_charm__main.webp",
+     "offset": [
+      326,
+      467
+     ],
+     "size": [
+      395,
+      316
+     ],
+     "z": 362,
+     "group": "body"
+    }
+   ],
+   "thumb": "wardrobe/we/we_necklace_charm__thumb.webp",
+   "tags": [
+    "western",
+    "jewellery"
+   ]
+  },
+  {
+   "id": "in_hairacc_hairchain",
+   "collection": "in",
+   "slot": "hairAcc",
+   "name": "Hair Chain",
+   "parts": [
+    {
+     "part": "main",
+     "file": "wardrobe/in/in_hairacc_hairchain__main.webp",
+     "offset": [
+      257,
+      83
+     ],
+     "size": [
+      544,
+      332
+     ],
+     "z": 615,
+     "group": "head"
+    }
+   ],
+   "thumb": "wardrobe/in/in_hairacc_hairchain__thumb.webp",
+   "tags": [
+    "indian",
+    "jewellery",
+    "festive"
+   ]
+  },
+  {
+   "id": "we_top_tee_rainbow_girl11",
+   "collection": "we",
+   "slot": "top",
+   "name": "Rainbow Tee",
+   "parts": [
+    {
+     "part": "main",
+     "file": "wardrobe/we/we_top_tee_rainbow_girl11__main.webp",
+     "offset": [
+      184,
+      699
+     ],
+     "size": [
+      675,
+      864
+     ],
+     "z": 312,
+     "group": "body"
+    }
+   ],
+   "thumb": "wardrobe/we/we_top_tee_rainbow_girl11__thumb.webp",
+   "tags": [
+    "western",
+    "everyday"
+   ],
+   "bodies": [
+    "girl11"
+   ]
+  },
+  {
+   "id": "we_top_hoodie_lilac_girl11",
+   "collection": "we",
+   "slot": "top",
+   "name": "Lilac Hoodie",
+   "parts": [
+    {
+     "part": "main",
+     "file": "wardrobe/we/we_top_hoodie_lilac_girl11__main.webp",
+     "offset": [
+      126,
+      627
+     ],
+     "size": [
+      788,
+      943
+     ],
+     "z": 312,
+     "group": "body"
+    }
+   ],
+   "thumb": "wardrobe/we/we_top_hoodie_lilac_girl11__thumb.webp",
+   "tags": [
+    "western",
+    "sporty"
+   ],
+   "bodies": [
+    "girl11"
+   ]
+  },
+  {
+   "id": "we_bottom_jeans_wide_girl11",
+   "collection": "we",
+   "slot": "bottom",
+   "name": "Wide Jeans",
+   "parts": [
+    {
+     "part": "main",
+     "file": "wardrobe/we/we_bottom_jeans_wide_girl11__main.webp",
+     "offset": [
+      263,
+      1016
+     ],
+     "size": [
+      522,
+      932
+     ],
+     "z": 302,
+     "group": "body"
+    }
+   ],
+   "thumb": "wardrobe/we/we_bottom_jeans_wide_girl11__thumb.webp",
+   "tags": [
+    "western",
+    "everyday"
+   ],
+   "bodies": [
+    "girl11"
+   ]
+  },
+  {
+   "id": "we_bottom_skirt_midi_girl11",
+   "collection": "we",
+   "slot": "bottom",
+   "name": "Midi Skirt",
+   "parts": [
+    {
+     "part": "main",
+     "file": "wardrobe/we/we_bottom_skirt_midi_girl11__main.webp",
+     "offset": [
+      111,
+      919
+     ],
+     "size": [
+      825,
+      879
+     ],
+     "z": 302,
+     "group": "body"
+    }
+   ],
+   "thumb": "wardrobe/we/we_bottom_skirt_midi_girl11__thumb.webp",
+   "tags": [
+    "western",
+    "party"
+   ],
+   "bodies": [
+    "girl11"
+   ]
+  },
+  {
+   "id": "we_dress_sundress_mint_girl11",
+   "collection": "we",
+   "slot": "dress",
+   "name": "Mint Sundress",
+   "parts": [
+    {
+     "part": "main",
+     "file": "wardrobe/we/we_dress_sundress_mint_girl11__main.webp",
+     "offset": [
+      175,
+      686
+     ],
+     "size": [
+      691,
+      1020
+     ],
+     "z": 322,
+     "group": "body"
+    }
+   ],
+   "thumb": "wardrobe/we/we_dress_sundress_mint_girl11__thumb.webp",
+   "tags": [
+    "western",
+    "summer"
+   ],
+   "bodies": [
+    "girl11"
+   ]
+  },
+  {
+   "id": "in_dress_salwar_coral_girl11",
+   "collection": "in",
+   "slot": "dress",
+   "name": "Coral Salwar Suit",
+   "parts": [
+    {
+     "part": "main",
+     "file": "wardrobe/in/in_dress_salwar_coral_girl11__main.webp",
+     "offset": [
+      132,
+      627
+     ],
+     "size": [
+      776,
+      1250
+     ],
+     "z": 322,
+     "group": "body"
+    }
+   ],
+   "thumb": "wardrobe/in/in_dress_salwar_coral_girl11__thumb.webp",
+   "tags": [
+    "indian",
+    "cultural"
+   ],
+   "bodies": [
+    "girl11"
+   ]
+  },
+  {
+   "id": "cn_dress_qipao_blue_girl11",
+   "collection": "cn",
+   "slot": "dress",
+   "name": "Blue Qipao",
+   "parts": [
+    {
+     "part": "main",
+     "file": "wardrobe/cn/cn_dress_qipao_blue_girl11__main.webp",
+     "offset": [
+      236,
+      644
+     ],
+     "size": [
+      575,
+      1135
+     ],
+     "z": 322,
+     "group": "body"
+    }
+   ],
+   "thumb": "wardrobe/cn/cn_dress_qipao_blue_girl11__thumb.webp",
+   "tags": [
+    "chinese",
+    "cultural"
+   ],
+   "bodies": [
+    "girl11"
+   ]
+  },
+  {
+   "id": "we_shoes_sneakers_white_girl11",
+   "collection": "we",
+   "slot": "shoes",
+   "name": "White Sneakers",
+   "parts": [
+    {
+     "part": "main",
+     "file": "wardrobe/we/we_shoes_sneakers_white_girl11__main.webp",
+     "offset": [
+      259,
+      708
+     ],
+     "size": [
+      534,
+      1288
+     ],
+     "z": 232,
+     "group": "body"
+    }
+   ],
+   "thumb": "wardrobe/we/we_shoes_sneakers_white_girl11__thumb.webp",
+   "tags": [
+    "western",
+    "sporty"
+   ],
+   "bodies": [
+    "girl11"
+   ]
+  },
+  {
+   "id": "we_shoes_flats_gold_girl11",
+   "collection": "we",
+   "slot": "shoes",
+   "name": "Gold Flats",
+   "parts": [
+    {
+     "part": "main",
+     "file": "wardrobe/we/we_shoes_flats_gold_girl11__main.webp",
+     "offset": [
+      253,
+      724
+     ],
+     "size": [
+      539,
+      1274
+     ],
+     "z": 232,
+     "group": "body"
+    }
+   ],
+   "thumb": "wardrobe/we/we_shoes_flats_gold_girl11__thumb.webp",
+   "tags": [
+    "western",
+    "party"
+   ],
+   "bodies": [
+    "girl11"
+   ]
+  },
+  {
+   "id": "we_top_tee_dino_boy7",
+   "collection": "we",
+   "slot": "top",
+   "name": "Dino Tee",
+   "parts": [
+    {
+     "part": "main",
+     "file": "wardrobe/we/we_top_tee_dino_boy7__main.webp",
+     "offset": [
+      243,
+      731
+     ],
+     "size": [
+      583,
+      801
+     ],
+     "z": 312,
+     "group": "body"
+    }
+   ],
+   "thumb": "wardrobe/we/we_top_tee_dino_boy7__thumb.webp",
+   "tags": [
+    "western",
+    "everyday"
+   ],
+   "bodies": [
+    "boy7"
+   ]
+  },
+  {
+   "id": "we_top_hoodie_navy_boy7",
+   "collection": "we",
+   "slot": "top",
+   "name": "Navy Hoodie",
+   "parts": [
+    {
+     "part": "main",
+     "file": "wardrobe/we/we_top_hoodie_navy_boy7__main.webp",
+     "offset": [
+      181,
+      656
+     ],
+     "size": [
+      694,
+      717
+     ],
+     "z": 312,
+     "group": "body"
+    }
+   ],
+   "thumb": "wardrobe/we/we_top_hoodie_navy_boy7__thumb.webp",
+   "tags": [
+    "western",
+    "sporty"
+   ],
+   "bodies": [
+    "boy7"
+   ]
+  },
+  {
+   "id": "we_bottom_shorts_khaki_boy7",
+   "collection": "we",
+   "slot": "bottom",
+   "name": "Khaki Shorts",
+   "parts": [
+    {
+     "part": "main",
+     "file": "wardrobe/we/we_bottom_shorts_khaki_boy7__main.webp",
+     "offset": [
+      301,
+      1215
+     ],
+     "size": [
+      464,
+      378
+     ],
+     "z": 302,
+     "group": "body"
+    }
+   ],
+   "thumb": "wardrobe/we/we_bottom_shorts_khaki_boy7__thumb.webp",
+   "tags": [
+    "western",
+    "summer"
+   ],
+   "bodies": [
+    "boy7"
+   ]
+  },
+  {
+   "id": "we_bottom_jeans_boy_boy7",
+   "collection": "we",
+   "slot": "bottom",
+   "name": "Jeans",
+   "parts": [
+    {
+     "part": "main",
+     "file": "wardrobe/we/we_bottom_jeans_boy_boy7__main.webp",
+     "offset": [
+      327,
+      1213
+     ],
+     "size": [
+      411,
+      696
+     ],
+     "z": 302,
+     "group": "body"
+    }
+   ],
+   "thumb": "wardrobe/we/we_bottom_jeans_boy_boy7__thumb.webp",
+   "tags": [
+    "western",
+    "everyday"
+   ],
+   "bodies": [
+    "boy7"
+   ]
+  },
+  {
+   "id": "in_dress_kurta_pajama_boy7",
+   "collection": "in",
+   "slot": "dress",
+   "name": "Kurta Pajama",
+   "parts": [
+    {
+     "part": "main",
+     "file": "wardrobe/in/in_dress_kurta_pajama_boy7__main.webp",
+     "offset": [
+      173,
+      684
+     ],
+     "size": [
+      704,
+      1270
+     ],
+     "z": 322,
+     "group": "body"
+    }
+   ],
+   "thumb": "wardrobe/in/in_dress_kurta_pajama_boy7__thumb.webp",
+   "tags": [
+    "indian",
+    "cultural",
+    "festive"
+   ],
+   "bodies": [
+    "boy7"
+   ]
+  },
+  {
+   "id": "in_dress_sherwani_boy7",
+   "collection": "in",
+   "slot": "dress",
+   "name": "Mini Sherwani",
+   "parts": [
+    {
+     "part": "main",
+     "file": "wardrobe/in/in_dress_sherwani_boy7__main.webp",
+     "offset": [
+      186,
+      684
+     ],
+     "size": [
+      688,
+      1204
+     ],
+     "z": 322,
+     "group": "body"
+    }
+   ],
+   "thumb": "wardrobe/in/in_dress_sherwani_boy7__thumb.webp",
+   "tags": [
+    "indian",
+    "pakistani",
+    "cultural",
+    "festive"
+   ],
+   "bodies": [
+    "boy7"
+   ]
+  },
+  {
+   "id": "kr_dress_hanbok_boy_boy7",
+   "collection": "kr",
+   "slot": "dress",
+   "name": "Boy's Hanbok",
+   "parts": [
+    {
+     "part": "main",
+     "file": "wardrobe/kr/kr_dress_hanbok_boy_boy7__main.webp",
+     "offset": [
+      160,
+      717
+     ],
+     "size": [
+      724,
+      1169
+     ],
+     "z": 322,
+     "group": "body"
+    }
+   ],
+   "thumb": "wardrobe/kr/kr_dress_hanbok_boy_boy7__thumb.webp",
+   "tags": [
+    "korean",
+    "cultural",
+    "festive"
+   ],
+   "bodies": [
+    "boy7"
+   ]
+  },
+  {
+   "id": "we_shoes_sneakers_blue_boy7",
+   "collection": "we",
+   "slot": "shoes",
+   "name": "Blue Sneakers",
+   "parts": [
+    {
+     "part": "main",
+     "file": "wardrobe/we/we_shoes_sneakers_blue_boy7__main.webp",
+     "offset": [
+      301,
+      738
+     ],
+     "size": [
+      454,
+      1241
+     ],
+     "z": 232,
+     "group": "body"
+    }
+   ],
+   "thumb": "wardrobe/we/we_shoes_sneakers_blue_boy7__thumb.webp",
+   "tags": [
+    "western",
+    "sporty"
+   ],
+   "bodies": [
+    "boy7"
+   ]
+  },
+  {
+   "id": "we_shoes_sandals_boy_boy7",
+   "collection": "we",
+   "slot": "shoes",
+   "name": "Sandals",
+   "parts": [
+    {
+     "part": "main",
+     "file": "wardrobe/we/we_shoes_sandals_boy_boy7__main.webp",
+     "offset": [
+      301,
+      738
+     ],
+     "size": [
+      454,
+      1243
+     ],
+     "z": 232,
+     "group": "body"
+    }
+   ],
+   "thumb": "wardrobe/we/we_shoes_sandals_boy_boy7__thumb.webp",
+   "tags": [
+    "western",
+    "summer"
+   ],
+   "bodies": [
+    "boy7"
+   ]
+  },
+  {
+   "id": "we_top_shirt_check_dad",
+   "collection": "we",
+   "slot": "top",
+   "name": "Check Shirt",
+   "parts": [
+    {
+     "part": "main",
+     "file": "wardrobe/we/we_top_shirt_check_dad__main.webp",
+     "offset": [
+      204,
+      672
+     ],
+     "size": [
+      647,
+      889
+     ],
+     "z": 312,
+     "group": "body"
+    }
+   ],
+   "thumb": "wardrobe/we/we_top_shirt_check_dad__thumb.webp",
+   "tags": [
+    "western",
+    "everyday"
+   ],
+   "bodies": [
+    "dad"
+   ]
+  },
+  {
+   "id": "we_top_polo_dad",
+   "collection": "we",
+   "slot": "top",
+   "name": "Polo Shirt",
+   "parts": [
+    {
+     "part": "main",
+     "file": "wardrobe/we/we_top_polo_dad__main.webp",
+     "offset": [
+      205,
+      672
+     ],
+     "size": [
+      638,
+      889
+     ],
+     "z": 312,
+     "group": "body"
+    }
+   ],
+   "thumb": "wardrobe/we/we_top_polo_dad__thumb.webp",
+   "tags": [
+    "western",
+    "sporty"
+   ],
+   "bodies": [
+    "dad"
+   ]
+  },
+  {
+   "id": "we_bottom_jeans_dad_dad",
+   "collection": "we",
+   "slot": "bottom",
+   "name": "Jeans",
+   "parts": [
+    {
+     "part": "main",
+     "file": "wardrobe/we/we_bottom_jeans_dad_dad__main.webp",
+     "offset": [
+      309,
+      1209
+     ],
+     "size": [
+      431,
+      707
+     ],
+     "z": 302,
+     "group": "body"
+    }
+   ],
+   "thumb": "wardrobe/we/we_bottom_jeans_dad_dad__thumb.webp",
+   "tags": [
+    "western",
+    "everyday"
+   ],
+   "bodies": [
+    "dad"
+   ]
+  },
+  {
+   "id": "we_bottom_chinos_dad",
+   "collection": "we",
+   "slot": "bottom",
+   "name": "Chinos",
+   "parts": [
+    {
+     "part": "main",
+     "file": "wardrobe/we/we_bottom_chinos_dad__main.webp",
+     "offset": [
+      311,
+      1144
+     ],
+     "size": [
+      425,
+      741
+     ],
+     "z": 302,
+     "group": "body"
+    }
+   ],
+   "thumb": "wardrobe/we/we_bottom_chinos_dad__thumb.webp",
+   "tags": [
+    "western",
+    "smart"
+   ],
+   "bodies": [
+    "dad"
+   ]
+  },
+  {
+   "id": "in_dress_kurta_dad_dad",
+   "collection": "in",
+   "slot": "dress",
+   "name": "Festive Kurta",
+   "parts": [
+    {
+     "part": "main",
+     "file": "wardrobe/in/in_dress_kurta_dad_dad__main.webp",
+     "offset": [
+      148,
+      667
+     ],
+     "size": [
+      751,
+      1230
+     ],
+     "z": 322,
+     "group": "body"
+    }
+   ],
+   "thumb": "wardrobe/in/in_dress_kurta_dad_dad__thumb.webp",
+   "tags": [
+    "indian",
+    "cultural",
+    "festive"
+   ],
+   "bodies": [
+    "dad"
+   ]
+  },
+  {
+   "id": "we_dress_suit_dad",
+   "collection": "we",
+   "slot": "dress",
+   "name": "Smart Suit",
+   "parts": [
+    {
+     "part": "main",
+     "file": "wardrobe/we/we_dress_suit_dad__main.webp",
+     "offset": [
+      171,
+      667
+     ],
+     "size": [
+      707,
+      1235
+     ],
+     "z": 322,
+     "group": "body"
+    }
+   ],
+   "thumb": "wardrobe/we/we_dress_suit_dad__thumb.webp",
+   "tags": [
+    "western",
+    "party"
+   ],
+   "bodies": [
+    "dad"
+   ]
+  },
+  {
+   "id": "we_top_sweater_dad_dad",
+   "collection": "we",
+   "slot": "top",
+   "name": "Cosy Jumper",
+   "parts": [
+    {
+     "part": "main",
+     "file": "wardrobe/we/we_top_sweater_dad_dad__main.webp",
+     "offset": [
+      149,
+      690
+     ],
+     "size": [
+      749,
+      865
+     ],
+     "z": 312,
+     "group": "body"
+    }
+   ],
+   "thumb": "wardrobe/we/we_top_sweater_dad_dad__thumb.webp",
+   "tags": [
+    "western",
+    "winter"
+   ],
+   "bodies": [
+    "dad"
+   ]
+  },
+  {
+   "id": "we_shoes_sneakers_dad_dad",
+   "collection": "we",
+   "slot": "shoes",
+   "name": "Sneakers",
+   "parts": [
+    {
+     "part": "main",
+     "file": "wardrobe/we/we_shoes_sneakers_dad_dad__main.webp",
+     "offset": [
+      335,
+      1816
+     ],
+     "size": [
+      387,
+      168
+     ],
+     "z": 232,
+     "group": "body"
+    }
+   ],
+   "thumb": "wardrobe/we/we_shoes_sneakers_dad_dad__thumb.webp",
+   "tags": [
+    "western",
+    "sporty"
+   ],
+   "bodies": [
+    "dad"
+   ]
+  },
+  {
+   "id": "we_shoes_loafers_dad",
+   "collection": "we",
+   "slot": "shoes",
+   "name": "Loafers",
+   "parts": [
+    {
+     "part": "main",
+     "file": "wardrobe/we/we_shoes_loafers_dad__main.webp",
+     "offset": [
+      295,
+      1252
+     ],
+     "size": [
+      429,
+      735
+     ],
+     "z": 232,
+     "group": "body"
+    }
+   ],
+   "thumb": "wardrobe/we/we_shoes_loafers_dad__thumb.webp",
+   "tags": [
+    "western",
+    "smart"
+   ],
+   "bodies": [
+    "dad"
+   ]
+  },
+  {
+   "id": "we_dress_bunny_floral_bunny",
+   "collection": "we",
+   "slot": "dress",
+   "name": "Flower Dress",
+   "parts": [
+    {
+     "part": "main",
+     "file": "wardrobe/we/we_dress_bunny_floral_bunny__main.webp",
+     "offset": [
+      198,
+      436
+     ],
+     "size": [
+      644,
+      1360
+     ],
+     "z": 322,
+     "group": "body"
+    }
+   ],
+   "thumb": "wardrobe/we/we_dress_bunny_floral_bunny__thumb.webp",
+   "tags": [
+    "western",
+    "cute"
+   ],
+   "bodies": [
+    "bunny"
+   ]
+  },
+  {
+   "id": "we_dress_bunny_overalls_bunny",
+   "collection": "we",
+   "slot": "dress",
+   "name": "Overalls",
+   "parts": [
+    {
+     "part": "main",
+     "file": "wardrobe/we/we_dress_bunny_overalls_bunny__main.webp",
+     "offset": [
+      198,
+      526
+     ],
+     "size": [
+      646,
+      1387
+     ],
+     "z": 322,
+     "group": "body"
+    }
+   ],
+   "thumb": "wardrobe/we/we_dress_bunny_overalls_bunny__thumb.webp",
+   "tags": [
+    "western",
+    "playful"
+   ],
+   "bodies": [
+    "bunny"
+   ]
+  },
+  {
+   "id": "we_top_bunny_tee_bunny",
+   "collection": "we",
+   "slot": "top",
+   "name": "Carrot Tee",
+   "parts": [
+    {
+     "part": "main",
+     "file": "wardrobe/we/we_top_bunny_tee_bunny__main.webp",
+     "offset": [
+      195,
+      1005
+     ],
+     "size": [
+      650,
+      828
+     ],
+     "z": 312,
+     "group": "body"
+    }
+   ],
+   "thumb": "wardrobe/we/we_top_bunny_tee_bunny__thumb.webp",
+   "tags": [
+    "western",
+    "everyday"
+   ],
+   "bodies": [
+    "bunny"
+   ]
+  },
+  {
+   "id": "we_bottom_bunny_skirt_bunny",
+   "collection": "we",
+   "slot": "bottom",
+   "name": "Polka Skirt",
+   "parts": [
+    {
+     "part": "main",
+     "file": "wardrobe/we/we_bottom_bunny_skirt_bunny__main.webp",
+     "offset": [
+      207,
+      1335
+     ],
+     "size": [
+      646,
+      474
+     ],
+     "z": 302,
+     "group": "body"
+    }
+   ],
+   "thumb": "wardrobe/we/we_bottom_bunny_skirt_bunny__thumb.webp",
+   "tags": [
+    "western",
+    "cute"
+   ],
+   "bodies": [
+    "bunny"
+   ]
+  },
+  {
+   "id": "we_hairacc_bunny_bow_bunny",
+   "collection": "we",
+   "slot": "hairAcc",
+   "name": "Ear Bow",
+   "parts": [
+    {
+     "part": "main",
+     "file": "wardrobe/we/we_hairacc_bunny_bow_bunny__main.webp",
+     "offset": [
+      167,
+      101
+     ],
+     "size": [
+      690,
+      313
+     ],
+     "z": 615,
+     "group": "head"
+    }
+   ],
+   "thumb": "wardrobe/we/we_hairacc_bunny_bow_bunny__thumb.webp",
+   "tags": [
+    "cute"
+   ],
+   "bodies": [
+    "bunny"
+   ]
+  },
+  {
+   "id": "we_hairacc_bunny_crown_bunny",
+   "collection": "we",
+   "slot": "hairAcc",
+   "name": "Flower Crown",
+   "parts": [
+    {
+     "part": "main",
+     "file": "wardrobe/we/we_hairacc_bunny_crown_bunny__main.webp",
+     "offset": [
+      176,
+      109
+     ],
+     "size": [
+      678,
+      305
+     ],
+     "z": 615,
+     "group": "head"
+    }
+   ],
+   "thumb": "wardrobe/we/we_hairacc_bunny_crown_bunny__thumb.webp",
+   "tags": [
+    "flowers"
+   ],
+   "bodies": [
+    "bunny"
+   ]
+  },
+  {
+   "id": "we_dress_bunny_raincoat_bunny",
+   "collection": "we",
+   "slot": "dress",
+   "name": "Raincoat",
+   "parts": [
+    {
+     "part": "main",
+     "file": "wardrobe/we/we_dress_bunny_raincoat_bunny__main.webp",
+     "offset": [
+      138,
+      509
+     ],
+     "size": [
+      768,
+      1353
+     ],
+     "z": 322,
+     "group": "body"
+    }
+   ],
+   "thumb": "wardrobe/we/we_dress_bunny_raincoat_bunny__thumb.webp",
+   "tags": [
+    "western",
+    "rain"
+   ],
+   "bodies": [
+    "bunny"
+   ]
+  },
+  {
+   "id": "we_dress_pinafore_yellow_girl6",
+   "collection": "we",
+   "slot": "dress",
+   "name": "Yellow Pinafore",
+   "parts": [
+    {
+     "part": "main",
+     "file": "wardrobe/we/we_dress_pinafore_yellow_girl6__main.webp",
+     "offset": [
+      239,
+      728
+     ],
+     "size": [
+      570,
+      880
+     ],
+     "z": 322,
+     "group": "body"
+    }
+   ],
+   "thumb": "wardrobe/we/we_dress_pinafore_yellow_girl6__thumb.webp",
+   "tags": [
+    "western",
+    "everyday"
+   ],
+   "bodies": [
+    "girl6"
+   ]
+  },
+  {
+   "id": "in_dress_lehenga_mini_girl6",
+   "collection": "in",
+   "slot": "dress",
+   "name": "Mini Lehenga",
+   "parts": [
+    {
+     "part": "main",
+     "file": "wardrobe/in/in_dress_lehenga_mini_girl6__main.webp",
+     "offset": [
+      83,
+      738
+     ],
+     "size": [
+      873,
+      1231
+     ],
+     "z": 322,
+     "group": "body"
+    }
+   ],
+   "thumb": "wardrobe/in/in_dress_lehenga_mini_girl6__thumb.webp",
+   "tags": [
+    "indian",
+    "festive"
+   ],
+   "bodies": [
+    "girl6"
+   ]
+  },
+  {
+   "id": "we_top_tee_stars_girl6",
+   "collection": "we",
+   "slot": "top",
+   "name": "Star Tee",
+   "parts": [
+    {
+     "part": "main",
+     "file": "wardrobe/we/we_top_tee_stars_girl6__main.webp",
+     "offset": [
+      257,
+      728
+     ],
+     "size": [
+      537,
+      790
+     ],
+     "z": 312,
+     "group": "body"
+    }
+   ],
+   "thumb": "wardrobe/we/we_top_tee_stars_girl6__thumb.webp",
+   "tags": [
+    "western",
+    "everyday"
+   ],
+   "bodies": [
+    "girl6"
+   ]
+  },
+  {
+   "id": "we_bottom_leggings_pink_girl6",
+   "collection": "we",
+   "slot": "bottom",
+   "name": "Pink Leggings",
+   "parts": [
+    {
+     "part": "main",
+     "file": "wardrobe/we/we_bottom_leggings_pink_girl6__main.webp",
+     "offset": [
+      315,
+      1255
+     ],
+     "size": [
+      426,
+      611
+     ],
+     "z": 302,
+     "group": "body"
+    },
+    {
+     "part": "under",
+     "file": "wardrobe/we/we_bottom_leggings_pink_girl6__under.webp",
+     "offset": [
+      310,
+      1149
+     ],
+     "size": [
+      437,
+      438
+     ],
+     "z": 300,
+     "group": "body"
+    }
+   ],
+   "thumb": "wardrobe/we/we_bottom_leggings_pink_girl6__thumb.webp",
+   "tags": [
+    "western",
+    "sporty"
+   ],
+   "bodies": [
+    "girl6"
+   ]
+  },
+  {
+   "id": "we_shoes_sneakers_purple_girl6",
+   "collection": "we",
+   "slot": "shoes",
+   "name": "Purple Sneakers",
+   "parts": [
+    {
+     "part": "main",
+     "file": "wardrobe/we/we_shoes_sneakers_purple_girl6__main.webp",
+     "offset": [
+      195,
+      1792
+     ],
+     "size": [
+      829,
+      253
+     ],
+     "z": 232,
+     "group": "body"
+    }
+   ],
+   "thumb": "wardrobe/we/we_shoes_sneakers_purple_girl6__thumb.webp",
+   "tags": [
+    "western",
+    "sporty"
+   ],
+   "bodies": [
+    "girl6"
+   ]
+  },
+  {
+   "id": "we_shoes_sandals_girl6_girl6",
+   "collection": "we",
+   "slot": "shoes",
+   "name": "Sandals",
+   "parts": [
+    {
+     "part": "main",
+     "file": "wardrobe/we/we_shoes_sandals_girl6_girl6__main.webp",
+     "offset": [
+      189,
+      1846
+     ],
+     "size": [
+      835,
+      199
+     ],
+     "z": 232,
+     "group": "body"
+    }
+   ],
+   "thumb": "wardrobe/we/we_shoes_sandals_girl6_girl6__thumb.webp",
+   "tags": [
+    "western",
+    "summer"
+   ],
+   "bodies": [
+    "girl6"
+   ]
+  },
+  {
+   "id": "in_dress_kurti_teal_woman20",
+   "collection": "in",
+   "slot": "dress",
+   "name": "Teal Kurti",
+   "parts": [
+    {
+     "part": "main",
+     "file": "wardrobe/in/in_dress_kurti_teal_woman20__main.webp",
+     "offset": [
+      226,
+      512
+     ],
+     "size": [
+      591,
+      1377
+     ],
+     "z": 322,
+     "group": "body"
+    },
+    {
+     "part": "over",
+     "file": "wardrobe/in/in_dress_kurti_teal_woman20__over.webp",
+     "offset": [
+      561,
+      431
+     ],
+     "size": [
+      149,
+      270
+     ],
+     "z": 329,
+     "group": "body"
+    }
+   ],
+   "thumb": "wardrobe/in/in_dress_kurti_teal_woman20__thumb.webp",
+   "tags": [
+    "indian",
+    "everyday"
+   ],
+   "bodies": [
+    "woman20"
+   ]
+  },
+  {
+   "id": "we_dress_maxi_floral_woman20",
+   "collection": "we",
+   "slot": "dress",
+   "name": "Floral Maxi",
+   "parts": [
+    {
+     "part": "main",
+     "file": "wardrobe/we/we_dress_maxi_floral_woman20__main.webp",
+     "offset": [
+      207,
+      510
+     ],
+     "size": [
+      625,
+      1400
+     ],
+     "z": 322,
+     "group": "body"
+    },
+    {
+     "part": "over",
+     "file": "wardrobe/we/we_dress_maxi_floral_woman20__over.webp",
+     "offset": [
+      561,
+      431
+     ],
+     "size": [
+      149,
+      270
+     ],
+     "z": 329,
+     "group": "body"
+    }
+   ],
+   "thumb": "wardrobe/we/we_dress_maxi_floral_woman20__thumb.webp",
+   "tags": [
+    "western",
+    "summer"
+   ],
+   "bodies": [
+    "woman20"
+   ]
+  },
+  {
+   "id": "we_bottom_jeans_woman_woman20",
+   "collection": "we",
+   "slot": "bottom",
+   "name": "Jeans",
+   "parts": [
+    {
+     "part": "main",
+     "file": "wardrobe/we/we_bottom_jeans_woman_woman20__main.webp",
+     "offset": [
+      311,
+      919
+     ],
+     "size": [
+      415,
+      1019
+     ],
+     "z": 302,
+     "group": "body"
+    }
+   ],
+   "thumb": "wardrobe/we/we_bottom_jeans_woman_woman20__thumb.webp",
+   "tags": [
+    "western",
+    "everyday"
+   ],
+   "bodies": [
+    "woman20"
+   ]
+  },
+  {
+   "id": "we_shoes_flats_woman_woman20",
+   "collection": "we",
+   "slot": "shoes",
+   "name": "Flats",
+   "parts": [
+    {
+     "part": "main",
+     "file": "wardrobe/we/we_shoes_flats_woman_woman20__main.webp",
+     "offset": [
+      327,
+      1885
+     ],
+     "size": [
+      697,
+      163
+     ],
+     "z": 232,
+     "group": "body"
+    }
+   ],
+   "thumb": "wardrobe/we/we_shoes_flats_woman_woman20__thumb.webp",
+   "tags": [
+    "western",
+    "everyday"
+   ],
+   "bodies": [
+    "woman20"
+   ]
+  },
+  {
+   "id": "in_shoes_juttis_woman_woman20",
+   "collection": "in",
+   "slot": "shoes",
+   "name": "Juttis",
+   "parts": [
+    {
+     "part": "main",
+     "file": "wardrobe/in/in_shoes_juttis_woman_woman20__main.webp",
+     "offset": [
+      326,
+      1862
+     ],
+     "size": [
+      698,
+      186
+     ],
+     "z": 232,
+     "group": "body"
+    }
+   ],
+   "thumb": "wardrobe/in/in_shoes_juttis_woman_woman20__thumb.webp",
+   "tags": [
+    "indian",
+    "festive"
+   ],
+   "bodies": [
+    "woman20"
+   ]
+  }
+ ],
+ "face": {
+  "id": "face_01",
+  "parts": [
+   {
+    "channel": "eyes",
+    "state": "closed",
+    "file": "avatar/core_face_01__eyes_closed.webp",
+    "region": "avatar/core_face_01__eyes_closed_region.webp",
+    "offset": [
+     329,
+     404
+    ],
+    "size": [
+     399,
+     173
+    ],
+    "z": 500,
+    "group": "head",
+    "source": "art-src/gen/06_face_states/face_eyes_closed_s1.png",
+    "alignShift": [
+     0,
+     0
+    ]
+   },
+   {
+    "channel": "eyes",
+    "state": "giggle",
+    "file": "avatar/core_face_01__eyes_giggle.webp",
+    "region": "avatar/core_face_01__eyes_giggle_region.webp",
+    "offset": [
+     329,
+     404
+    ],
+    "size": [
+     399,
+     173
+    ],
+    "z": 500,
+    "group": "head",
+    "source": "art-src/gen/06_face_states/face_giggle_s3.png",
+    "alignShift": [
+     0,
+     0
+    ]
+   },
+   {
+    "channel": "mouth",
+    "state": "giggle",
+    "file": "avatar/core_face_01__mouth_giggle.webp",
+    "region": "avatar/core_face_01__mouth_giggle_region.webp",
+    "offset": [
+     397,
+     590
+    ],
+    "size": [
+     252,
+     136
+    ],
+    "z": 535,
+    "group": "head",
+    "source": "art-src/gen/06_face_states/face_giggle_s3.png",
+    "alignShift": [
+     0,
+     0
+    ]
+   },
+   {
+    "channel": "mouth",
+    "state": "bigsmile",
+    "file": "avatar/core_face_01__mouth_bigsmile.webp",
+    "region": "avatar/core_face_01__mouth_bigsmile_region.webp",
+    "offset": [
+     411,
+     590
+    ],
+    "size": [
+     233,
+     135
+    ],
+    "z": 535,
+    "group": "head",
+    "source": "art-src/gen/06_face_states/face_bigsmile_s3.png",
+    "alignShift": [
+     0,
+     0
+    ]
+   }
+  ],
+  "note": "eyes:half is drawn as eyes:closed at 55% opacity (generated half-lids all closed fully)"
+ },
+ "recolor": {
+  "skinSource": "palettes/palette_skinsrc_base.png",
+  "hairSource": "palettes/palette_hairsrc_cap.png",
+  "defaultSkin": "skin_05",
+  "defaultHair": "hair_chestnut",
+  "skin": [
+   {
+    "id": "skin_01",
+    "name": "Skin 1",
+    "file": "palettes/palette_skin_01.png",
+    "swatch": [
+     "#B08D82",
+     "#FFE0CD",
+     "#FFEED7"
+    ]
+   },
+   {
+    "id": "skin_02",
+    "name": "Skin 2",
+    "file": "palettes/palette_skin_02.png",
+    "swatch": [
+     "#AD8172",
+     "#F5D2BC",
+     "#FFE9D1"
+    ]
+   },
+   {
+    "id": "skin_03",
+    "name": "Skin 3",
+    "file": "palettes/palette_skin_03.png",
+    "swatch": [
+     "#AC735C",
+     "#EEC1A1",
+     "#FFE3C4"
+    ]
+   },
+   {
+    "id": "skin_04",
+    "name": "Skin 4",
+    "file": "palettes/palette_skin_04.png",
+    "swatch": [
+     "#A66548",
+     "#E2AE88",
+     "#FCD4AF"
+    ]
+   },
+   {
+    "id": "skin_05",
+    "name": "Skin 5",
+    "file": "palettes/palette_skin_05.png",
+    "swatch": [
+     "#9B5638",
+     "#D19A72",
+     "#EAC099"
+    ]
+   },
+   {
+    "id": "skin_06",
+    "name": "Skin 6",
+    "file": "palettes/palette_skin_06.png",
+    "swatch": [
+     "#8C442E",
+     "#BB815E",
+     "#D3A682"
+    ]
+   },
+   {
+    "id": "skin_07",
+    "name": "Skin 7",
+    "file": "palettes/palette_skin_07.png",
+    "swatch": [
+     "#753825",
+     "#A06A4A",
+     "#B68C6B"
+    ]
+   },
+   {
+    "id": "skin_08",
+    "name": "Skin 8",
+    "file": "palettes/palette_skin_08.png",
+    "swatch": [
+     "#5F2B1E",
+     "#855439",
+     "#9A7357"
+    ]
+   },
+   {
+    "id": "skin_09",
+    "name": "Skin 9",
+    "file": "palettes/palette_skin_09.png",
+    "swatch": [
+     "#4B2116",
+     "#6A412D",
+     "#7E5D47"
+    ]
+   },
+   {
+    "id": "skin_10",
+    "name": "Skin 10",
+    "file": "palettes/palette_skin_10.png",
+    "swatch": [
+     "#36160E",
+     "#4F2F21",
+     "#624737"
+    ]
+   }
+  ],
+  "hair": [
+   {
+    "id": "hair_black",
+    "name": "Black",
+    "file": "palettes/palette_hair_black.png",
+    "swatch": [
+     "#2A2120"
+    ]
+   },
+   {
+    "id": "hair_darkbrown",
+    "name": "Dark brown",
+    "file": "palettes/palette_hair_darkbrown.png",
+    "swatch": [
+     "#4A2C1D"
+    ]
+   },
+   {
+    "id": "hair_chestnut",
+    "name": "Chestnut",
+    "file": "palettes/palette_hair_chestnut.png",
+    "swatch": [
+     "#7A4126"
+    ]
+   },
+   {
+    "id": "hair_honey",
+    "name": "Honey blonde",
+    "file": "palettes/palette_hair_honey.png",
+    "swatch": [
+     "#C99A55"
+    ]
+   },
+   {
+    "id": "hair_rose",
+    "name": "Rose pink",
+    "file": "palettes/palette_hair_rose.png",
+    "swatch": [
+     "#E48DB0"
+    ]
+   },
+   {
+    "id": "hair_lavender",
+    "name": "Lavender",
+    "file": "palettes/palette_hair_lavender.png",
+    "swatch": [
+     "#A98CD8"
+    ]
+   },
+   {
+    "id": "hair_strawberry",
+    "name": "Strawberry blonde",
+    "file": "palettes/palette_hair_strawberry.png",
+    "swatch": [
+     "#D98F62"
+    ]
+   },
+   {
+    "id": "hair_burgundy",
+    "name": "Deep burgundy",
+    "file": "palettes/palette_hair_burgundy.png",
+    "swatch": [
+     "#5C1F2E"
+    ]
+   },
+   {
+    "id": "hair_caramel",
+    "name": "Caramel",
+    "file": "palettes/palette_hair_caramel.png",
+    "swatch": [
+     "#A9703F"
+    ]
+   },
+   {
+    "id": "hair_silverlilac",
+    "name": "Silver lilac",
+    "file": "palettes/palette_hair_silverlilac.png",
+    "swatch": [
+     "#C9BFDD"
+    ]
+   }
+  ]
+ }
+}

@@ -1,0 +1,27 @@
+{
+  "id": "we_bottom_cargo",
+  "collection": "we",
+  "slot": "bottom",
+  "name": "Cargo Pants",
+  "parts": [
+    {
+      "part": "main",
+      "file": "wardrobe/we/we_bottom_cargo__main.webp",
+      "offset": [
+        283,
+        1111
+      ],
+      "size": [
+        485,
+        727
+      ],
+      "z": 302,
+      "group": "body"
+    }
+  ],
+  "thumb": "wardrobe/we/we_bottom_cargo__thumb.webp",
+  "tags": [
+    "western",
+    "sporty"
+  ]
+}

@@ -1,0 +1,28 @@
+{
+  "id": "in_dress_salwar_teal",
+  "collection": "in",
+  "slot": "dress",
+  "name": "Festive Salwar Suit",
+  "parts": [
+    {
+      "part": "main",
+      "file": "wardrobe/in/in_dress_salwar_teal__main.webp",
+      "offset": [
+        165,
+        682
+      ],
+      "size": [
+        704,
+        1238
+      ],
+      "z": 322,
+      "group": "body"
+    }
+  ],
+  "thumb": "wardrobe/in/in_dress_salwar_teal__thumb.webp",
+  "tags": [
+    "indian",
+    "cultural",
+    "festive"
+  ]
+}

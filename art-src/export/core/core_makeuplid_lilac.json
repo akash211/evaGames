@@ -1,0 +1,27 @@
+{
+  "id": "core_makeuplid_lilac",
+  "collection": "core",
+  "slot": "makeupLid",
+  "name": "Lilac Eyeshadow",
+  "parts": [
+    {
+      "part": "main",
+      "file": "wardrobe/core/core_makeuplid_lilac__main.webp",
+      "offset": [
+        336,
+        412
+      ],
+      "size": [
+        391,
+        78
+      ],
+      "z": 498,
+      "group": "head"
+    }
+  ],
+  "thumb": "wardrobe/core/core_makeuplid_lilac__thumb.webp",
+  "tags": [
+    "makeup"
+  ],
+  "hideInViews": true
+}

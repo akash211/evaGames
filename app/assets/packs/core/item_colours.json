@@ -1,0 +1,1021 @@
+{
+ "version": 1,
+ "items": {
+  "hair_bob_wavy": [
+   "#503010",
+   "#301010",
+   "#703030"
+  ],
+  "hair_puffs_curly": [
+   "#503030",
+   "#703030",
+   "#905030"
+  ],
+  "hair_long_wavy": [
+   "#703030",
+   "#503030",
+   "#905030"
+  ],
+  "we_dress_ballgown_rose": [
+   "#F0B0B0",
+   "#F09090",
+   "#F0D0D0"
+  ],
+  "jp_dress_yukata_goldfish": [
+   "#F0F0D0",
+   "#F0D0B0"
+  ],
+  "in_dress_lehenga_peacock": [
+   "#10B0B0",
+   "#107090",
+   "#1090B0"
+  ],
+  "in_dress_lehenga_rani": [
+   "#F090B0",
+   "#F07090",
+   "#D01050"
+  ],
+  "in_dress_lehenga_mint": [
+   "#90F0D0",
+   "#B0F0D0",
+   "#70F0B0"
+  ],
+  "in_dress_lehenga_marigold": [
+   "#F0D010",
+   "#F0B010",
+   "#F0D030"
+  ],
+  "in_dress_anarkali_lilac": [
+   "#D0B0D0",
+   "#D0B0F0",
+   "#B090B0"
+  ],
+  "in_dress_anarkali_red": [
+   "#701010",
+   "#901010",
+   "#501010"
+  ],
+  "in_dress_salwar_teal": [
+   "#10D0B0",
+   "#10B0B0",
+   "#107070"
+  ],
+  "pk_dress_sharara_emerald": [
+   "#109070",
+   "#107050"
+  ],
+  "pk_dress_sharara_peach": [
+   "#F0B090",
+   "#F09090",
+   "#F09070"
+  ],
+  "pk_dress_gharara_maroon": [
+   "#901030",
+   "#701030",
+   "#501010"
+  ],
+  "pk_dress_shalwar_sky": [
+   "#50D0F0",
+   "#F0F0F0",
+   "#50F0F0"
+  ],
+  "pk_dress_shalwar_rose": [
+   "#D07070",
+   "#D09090",
+   "#B05050"
+  ],
+  "we_dress_ballgown_lavender": [
+   "#9070D0",
+   "#B090F0",
+   "#D0B0F0"
+  ],
+  "we_dress_ballgown_ice": [
+   "#D0F0F0",
+   "#B0F0F0",
+   "#90D0F0"
+  ],
+  "we_dress_party_polka": [
+   "#F03010",
+   "#F01010",
+   "#B01010"
+  ],
+  "we_dress_party_sequin": [
+   "#D0B070",
+   "#F0D090",
+   "#B07050"
+  ],
+  "we_dress_sundress_lemon": [
+   "#F0F0B0",
+   "#F0F090"
+  ],
+  "we_dress_pinafore_denim": [
+   "#3090D0",
+   "#3070B0",
+   "#105090"
+  ],
+  "we_dress_tutu_ballet": [
+   "#F0D0D0",
+   "#F090B0",
+   "#F0B0B0"
+  ],
+  "we_dress_velvet_red": [
+   "#501010",
+   "#701010",
+   "#301010"
+  ],
+  "cn_dress_qipao_red": [
+   "#B01010",
+   "#901010",
+   "#D01010"
+  ],
+  "cn_dress_qipao_jade": [
+   "#30B070",
+   "#50D090",
+   "#B0F0D0"
+  ],
+  "cn_dress_hanfu_peach": [
+   "#F0D0D0",
+   "#F0B0B0",
+   "#F0D0B0"
+  ],
+  "jp_dress_kimono_sakura": [
+   "#F0D0D0",
+   "#F09090",
+   "#F0B0B0"
+  ],
+  "jp_dress_kimono_temari": [
+   "#D01010",
+   "#901010",
+   "#B01010"
+  ],
+  "jp_dress_yukata_asagao": [
+   "#103050",
+   "#101050",
+   "#103070"
+  ],
+  "jp_dress_yukata_hydrangea": [
+   "#F0F0F0"
+  ],
+  "ev_dress_fairy_garden": [],
+  "ev_dress_mermaid": [
+   "#107070"
+  ],
+  "ev_dress_winter_coat": [
+   "#701030",
+   "#501030",
+   "#901050"
+  ],
+  "ev_dress_rainbow": [
+   "#F0F0F0"
+  ],
+  "hair_braid_long": [
+   "#501010",
+   "#301010",
+   "#703030"
+  ],
+  "hair_braids_two": [
+   "#301010",
+   "#503030",
+   "#501010"
+  ],
+  "hair_ponytail_high": [
+   "#703030",
+   "#905030",
+   "#B07050"
+  ],
+  "hair_space_buns": [
+   "#503030",
+   "#301030",
+   "#503050"
+  ],
+  "hair_afro_curly": [
+   "#503030",
+   "#703030",
+   "#301010"
+  ],
+  "hair_straight_bangs": [
+   "#503030",
+   "#703030",
+   "#301010"
+  ],
+  "hair_pixie": [
+   "#301030",
+   "#503030",
+   "#501030"
+  ],
+  "hair_ponytail_side": [
+   "#703030",
+   "#503030",
+   "#501010"
+  ],
+  "hair_halfup_clip": [
+   "#503030",
+   "#703030"
+  ],
+  "hair_wavy_shoulder": [
+   "#703030",
+   "#503030",
+   "#301010"
+  ],
+  "we_top_tee_star": [
+   "#F0F0F0",
+   "#F0D030",
+   "#F0D0D0"
+  ],
+  "we_top_blouse_frill": [
+   "#F0D0D0",
+   "#F0B0B0"
+  ],
+  "we_top_sweater_heart": [
+   "#D0B0D0",
+   "#B090B0",
+   "#D090D0"
+  ],
+  "we_top_hoodie_bunny": [
+   "#90D0B0",
+   "#B0F0D0",
+   "#70B090"
+  ],
+  "in_top_kurti_print": [
+   "#F0F0F0"
+  ],
+  "pk_top_kurta_embroidered": [
+   "#F0D050",
+   "#F0D070",
+   "#D0B030"
+  ],
+  "we_bottom_jeans_blue": [
+   "#305070",
+   "#507090",
+   "#307090"
+  ],
+  "we_bottom_culottes_denim": [
+   "#7090B0",
+   "#90B0D0",
+   "#90D0D0"
+  ],
+  "we_bottom_skirt_pleated": [
+   "#501030",
+   "#301030",
+   "#501010"
+  ],
+  "we_bottom_skirt_twirl": [
+   "#F090B0",
+   "#F0D0D0",
+   "#F07090"
+  ],
+  "in_bottom_salwar_patiala": [
+   "#F0F0F0",
+   "#D0D0D0",
+   "#D0B0D0"
+  ],
+  "pk_bottom_shalwar_mint": [
+   "#90D0B0",
+   "#B0F0D0",
+   "#70B090"
+  ],
+  "we_shoes_sneakers_pink": [
+   "#F0F0F0",
+   "#F0D0D0",
+   "#F07090"
+  ],
+  "we_shoes_maryjane_red": [
+   "#F0F0F0",
+   "#901010",
+   "#B01010"
+  ],
+  "we_shoes_boots_brown": [
+   "#905030",
+   "#703010",
+   "#703030"
+  ],
+  "we_shoes_flats_sparkly": [
+   "#F0F0F0",
+   "#B0B0B0",
+   "#909090"
+  ],
+  "in_shoes_jutti_gold": [
+   "#B07030",
+   "#905030",
+   "#905010"
+  ],
+  "pk_shoes_khussa_emerald": [
+   "#107050",
+   "#105030"
+  ],
+  "jp_shoes_geta_red": [
+   "#F0F0F0",
+   "#D0D0D0"
+  ],
+  "in_earrings_jhumka_gold": [
+   "#D09030",
+   "#B07030"
+  ],
+  "in_earrings_jhumka_pearl": [
+   "#D07050",
+   "#B07050",
+   "#D0B0B0"
+  ],
+  "we_earrings_star": [
+   "#F0F050",
+   "#F0D050",
+   "#F0F070"
+  ],
+  "we_necklace_pearls": [
+   "#F0F0F0",
+   "#F0D0D0",
+   "#B07050"
+  ],
+  "we_necklace_locket": [
+   "#F0D070",
+   "#D09050",
+   "#B07030"
+  ],
+  "in_necklace_kundan": [
+   "#D09030"
+  ],
+  "in_bangles_glass": [
+   "#D09050"
+  ],
+  "we_bangles_charm": [
+   "#B0B0B0",
+   "#D0D0D0",
+   "#907070"
+  ],
+  "we_hairacc_tiara_silver": [
+   "#B0F0F0",
+   "#90D0D0",
+   "#F0F0F0"
+  ],
+  "we_hairacc_tiara_rose": [
+   "#F090B0"
+  ],
+  "we_hairacc_bow_pink": [
+   "#F07090",
+   "#D05070",
+   "#F090B0"
+  ],
+  "we_hairacc_bow_polka": [
+   "#F0D070",
+   "#F0D050",
+   "#F0B050"
+  ],
+  "jp_hairacc_kanzashi_sakura": [
+   "#F0B0B0",
+   "#F0D0D0"
+  ],
+  "we_hairacc_pins_daisy": [
+   "#F0F0F0"
+  ],
+  "we_hairacc_flower_crown": [
+   "#F0B0B0",
+   "#F0F0F0"
+  ],
+  "in_hairacc_maang_tikka": [
+   "#F0B050",
+   "#F0D070",
+   "#D09030"
+  ],
+  "core_makeuplid_pink": [
+   "#D09090",
+   "#F0B090",
+   "#F090B0"
+  ],
+  "core_makeuplid_lilac": [
+   "#D090B0",
+   "#D0B0B0",
+   "#D09090"
+  ],
+  "core_makeuplid_gold": [
+   "#F0D090",
+   "#D0B070",
+   "#F0B070"
+  ],
+  "core_makeupblush_peach": [
+   "#F0D0B0",
+   "#F0D090"
+  ],
+  "core_makeupblush_rose": [
+   "#F09070",
+   "#F09090",
+   "#F07070"
+  ],
+  "core_makeuplip_cherry": [
+   "#F03050",
+   "#D03050",
+   "#F05070"
+  ],
+  "core_makeuplip_coral": [
+   "#F07050",
+   "#F05030",
+   "#D07050"
+  ],
+  "core_makeuplip_berry": [
+   "#F05070",
+   "#D05070",
+   "#F07070"
+  ],
+  "core_sticker_heart": [
+   "#F0F0F0",
+   "#F0B0D0",
+   "#F090B0"
+  ],
+  "core_sticker_star": [
+   "#D0B050",
+   "#F0D070",
+   "#D09050"
+  ],
+  "core_sticker_butterfly": [
+   "#7050B0"
+  ],
+  "in_sticker_bindi": [
+   "#B01010",
+   "#901010",
+   "#F0D070"
+  ],
+  "kr_top_jeogori_pink": [
+   "#F0B0B0",
+   "#F0D0D0"
+  ],
+  "mx_top_blouse_embroidered": [
+   "#F0F0F0",
+   "#F0F0D0",
+   "#D0D0D0"
+  ],
+  "no_top_sweater_knit": [
+   "#F0F0D0",
+   "#F0D0B0",
+   "#D0B090"
+  ],
+  "in_top_kurti_mirror": [
+   "#50D0B0",
+   "#30B090",
+   "#309090"
+  ],
+  "pk_top_kurta_short": [
+   "#D0B0D0",
+   "#B090B0",
+   "#907090"
+  ],
+  "jp_top_haori_crane": [
+   "#103050",
+   "#303050",
+   "#101030"
+  ],
+  "cn_top_silk_frog": [
+   "#B01010",
+   "#901010",
+   "#F03030"
+  ],
+  "we_top_peterpan": [
+   "#F0F0F0",
+   "#F0F0D0",
+   "#D0D0B0"
+  ],
+  "we_top_sailor": [
+   "#103050",
+   "#F0F0F0",
+   "#303050"
+  ],
+  "we_top_hoodie_star": [
+   "#90D0D0",
+   "#B0D0D0",
+   "#70B0B0"
+  ],
+  "we_top_tee_puff": [
+   "#F0F070",
+   "#F0D050",
+   "#F0D070"
+  ],
+  "we_top_cardigan": [
+   "#F09090",
+   "#F0B0B0",
+   "#D07070"
+  ],
+  "we_top_denim_jacket": [
+   "#7090B0",
+   "#70B0B0",
+   "#507090"
+  ],
+  "gh_top_kente": [
+   "#B01010"
+  ],
+  "ma_top_kaftan": [
+   "#307070",
+   "#309070",
+   "#309090"
+  ],
+  "us_top_hawaiian": [
+   "#F07090",
+   "#70D0D0"
+  ],
+  "nl_top_bodice": [
+   "#B01010",
+   "#901010",
+   "#F0F0F0"
+  ],
+  "ru_top_folk_blouse": [
+   "#B01010",
+   "#901010",
+   "#D03030"
+  ],
+  "we_top_peasant": [
+   "#F0F0D0",
+   "#F0F0F0",
+   "#D0D0B0"
+  ],
+  "we_top_tee_polka": [
+   "#D03030",
+   "#F03030",
+   "#B01010"
+  ],
+  "we_top_sweater_rainbow": [
+   "#F0F0D0",
+   "#F0F0F0",
+   "#D0D0B0"
+  ],
+  "ua_top_vyshyvanka": [
+   "#F0F0D0",
+   "#D0D0B0",
+   "#F0F0F0"
+  ],
+  "vn_top_ao_ba_ba": [
+   "#F0D070",
+   "#F0F0B0",
+   "#F0D090"
+  ],
+  "we_bottom_skirt_pleated_navy": [
+   "#303050",
+   "#101030",
+   "#103030"
+  ],
+  "we_bottom_skirt_tiered": [
+   "#B090B0",
+   "#D0B0D0",
+   "#705070"
+  ],
+  "we_bottom_tutu": [
+   "#F0B0B0",
+   "#D07090",
+   "#B05070"
+  ],
+  "we_bottom_skirt_denim": [
+   "#305070",
+   "#507090",
+   "#303050"
+  ],
+  "we_bottom_jeans_flower": [
+   "#305070",
+   "#507090",
+   "#103050"
+  ],
+  "we_bottom_leggings": [
+   "#501030",
+   "#701050",
+   "#703070"
+  ],
+  "in_bottom_palazzo": [
+   "#D09010",
+   "#B07010",
+   "#905010"
+  ],
+  "in_bottom_salwar_pink": [
+   "#F0B0B0",
+   "#F09090",
+   "#D07070"
+  ],
+  "in_bottom_churidar": [
+   "#F0F0F0",
+   "#F0F0D0",
+   "#D0B0B0"
+  ],
+  "pk_bottom_sharara": [
+   "#F0B090",
+   "#F0D0B0",
+   "#D09070"
+  ],
+  "kr_bottom_chima": [
+   "#103050",
+   "#305070",
+   "#303050"
+  ],
+  "mx_bottom_folklorico": [
+   "#D03030",
+   "#901010",
+   "#701010"
+  ],
+  "sc_bottom_kilt_skirt": [
+   "#B01010",
+   "#305030"
+  ],
+  "us_bottom_grass_print": [
+   "#F0F0B0",
+   "#709050"
+  ],
+  "we_bottom_culottes_linen": [
+   "#90B070",
+   "#507050",
+   "#709050"
+  ],
+  "we_bottom_shorts_tights": [
+   "#303050",
+   "#903010",
+   "#B03010"
+  ],
+  "we_bottom_harem": [
+   "#70D0B0",
+   "#509090",
+   "#70B0B0"
+  ],
+  "in_bottom_ghagra": [
+   "#D03010",
+   "#901010",
+   "#F05010"
+  ],
+  "in_bottom_dhoti_pants": [
+   "#F0D0B0",
+   "#D0B070",
+   "#F0F0D0"
+  ],
+  "we_bottom_cargo": [
+   "#B09050",
+   "#705030",
+   "#907050"
+  ],
+  "we_bottom_skirt_sequin": [],
+  "we_bottom_skirt_flower": [
+   "#F09090",
+   "#F0B090",
+   "#F0D0B0"
+  ],
+  "id_bottom_batik_sarong": [
+   "#703010",
+   "#B09070"
+  ],
+  "ng_bottom_ankara": [
+   "#F05010"
+  ],
+  "we_shoes_sandals_strappy": [
+   "#703010",
+   "#905030",
+   "#503010"
+  ],
+  "we_shoes_sandals_flower": [
+   "#F0F0F0",
+   "#F090B0"
+  ],
+  "we_shoes_sandals_sport": [
+   "#307070",
+   "#309070",
+   "#50B0B0"
+  ],
+  "in_shoes_kolhapuri": [
+   "#703010",
+   "#503010",
+   "#905030"
+  ],
+  "in_shoes_chappal_beaded": [
+   "#F0F0D0",
+   "#705030",
+   "#503010"
+  ],
+  "we_shoes_block_maryjane": [
+   "#F0F0F0",
+   "#705070",
+   "#905090"
+  ],
+  "we_shoes_block_bow": [
+   "#F0F0D0",
+   "#909090",
+   "#B0B0B0"
+  ],
+  "we_shoes_block_tbar": [
+   "#D07090",
+   "#F090B0",
+   "#D09090"
+  ],
+  "we_shoes_wellies": [
+   "#901010",
+   "#B01010",
+   "#701010"
+  ],
+  "we_shoes_ballet_flats": [
+   "#D09090",
+   "#D090B0",
+   "#F0B0B0"
+  ],
+  "we_shoes_jelly": [
+   "#B05070",
+   "#D07090",
+   "#D090B0"
+  ],
+  "in_shoes_mojari": [
+   "#703010",
+   "#B0B0B0"
+  ],
+  "we_shoes_lightup": [
+   "#F0F0F0"
+  ],
+  "we_shoes_winter_boots": [
+   "#705070",
+   "#907090",
+   "#B090B0"
+  ],
+  "we_bag_crossbody_heart": [
+   "#D03030",
+   "#B03030",
+   "#901010"
+  ],
+  "we_bag_crossbody_bunny": [
+   "#F0F0D0",
+   "#F0F0F0",
+   "#705070"
+  ],
+  "we_bag_shoulder_denim": [
+   "#7090B0",
+   "#705070",
+   "#709090"
+  ],
+  "we_bag_handbag_bow": [
+   "#F09090",
+   "#D07090",
+   "#B05070"
+  ],
+  "we_bag_backpack_rainbow": [
+   "#303050"
+  ],
+  "in_bag_potli_gold": [
+   "#F07090",
+   "#D05070",
+   "#F090B0"
+  ],
+  "we_bag_basket_flowers": [
+   "#905030",
+   "#703010"
+  ],
+  "ke_bag_beaded": [
+   "#705070",
+   "#901010",
+   "#B01010"
+  ],
+  "jp_bag_kinchaku": [
+   "#901010",
+   "#701010",
+   "#B01010"
+  ],
+  "in_anklet_payal": [
+   "#F0F0D0",
+   "#D0D0D0",
+   "#B0B0B0"
+  ],
+  "in_hairacc_tikka_pearl": [
+   "#503030",
+   "#301010",
+   "#705030"
+  ],
+  "pk_hairacc_tikka_flower": [
+   "#503030",
+   "#301010",
+   "#705030"
+  ],
+  "we_necklace_pearl_set": [
+   "#D0B0B0",
+   "#D09050",
+   "#905050"
+  ],
+  "we_bangles_friendship": [],
+  "we_bangles_watch": [
+   "#705090",
+   "#503070"
+  ],
+  "we_necklace_charm": [
+   "#D0B090",
+   "#F0F0D0",
+   "#705050"
+  ],
+  "in_hairacc_hairchain": [
+   "#503030"
+  ],
+  "we_top_tee_rainbow_girl11": [
+   "#F0F0F0",
+   "#F0F0D0",
+   "#D0D0D0"
+  ],
+  "we_top_hoodie_lilac_girl11": [
+   "#D0B0D0",
+   "#B090B0",
+   "#907090"
+  ],
+  "we_bottom_jeans_wide_girl11": [
+   "#305070",
+   "#507090",
+   "#303050"
+  ],
+  "we_bottom_skirt_midi_girl11": [
+   "#F0F0F0",
+   "#F0B050"
+  ],
+  "we_dress_sundress_mint_girl11": [
+   "#70B090",
+   "#90D0B0",
+   "#B0F0B0"
+  ],
+  "in_dress_salwar_coral_girl11": [
+   "#F09070",
+   "#F07070",
+   "#F07050"
+  ],
+  "cn_dress_qipao_blue_girl11": [
+   "#3090B0",
+   "#50B0D0",
+   "#307090"
+  ],
+  "we_shoes_sneakers_white_girl11": [
+   "#907090",
+   "#905090",
+   "#9070B0"
+  ],
+  "we_shoes_flats_gold_girl11": [
+   "#B07030",
+   "#D09050",
+   "#905030"
+  ],
+  "we_top_tee_dino_boy7": [
+   "#70B050",
+   "#90D070",
+   "#90B070"
+  ],
+  "we_top_hoodie_navy_boy7": [
+   "#303050",
+   "#101030",
+   "#103030"
+  ],
+  "we_bottom_shorts_khaki_boy7": [
+   "#907050",
+   "#909050",
+   "#705030"
+  ],
+  "we_bottom_jeans_boy_boy7": [
+   "#305070",
+   "#507090",
+   "#303050"
+  ],
+  "in_dress_kurta_pajama_boy7": [
+   "#F0F0B0",
+   "#F0D0B0",
+   "#F0F0D0"
+  ],
+  "in_dress_sherwani_boy7": [
+   "#501010",
+   "#701030",
+   "#903030"
+  ],
+  "kr_dress_hanbok_boy_boy7": [
+   "#507090",
+   "#305070",
+   "#F0F0D0"
+  ],
+  "we_shoes_sneakers_blue_boy7": [
+   "#105070",
+   "#305070",
+   "#D0D0B0"
+  ],
+  "we_shoes_sandals_boy_boy7": [
+   "#503010",
+   "#301010"
+  ],
+  "we_top_shirt_check_dad": [
+   "#F0F0D0",
+   "#5070B0",
+   "#5090B0"
+  ],
+  "we_top_polo_dad": [
+   "#509070",
+   "#307050",
+   "#50B070"
+  ],
+  "we_bottom_jeans_dad_dad": [
+   "#303050",
+   "#103030",
+   "#103050"
+  ],
+  "we_bottom_chinos_dad": [
+   "#D0B090",
+   "#B09070",
+   "#D0B070"
+  ],
+  "in_dress_kurta_dad_dad": [
+   "#D09030",
+   "#F0B050",
+   "#F0B030"
+  ],
+  "we_dress_suit_dad": [
+   "#303050",
+   "#101030",
+   "#103030"
+  ],
+  "we_top_sweater_dad_dad": [
+   "#707070",
+   "#B01010",
+   "#505050"
+  ],
+  "we_shoes_sneakers_dad_dad": [
+   "#F0F0F0",
+   "#F0F0D0",
+   "#D0D0D0"
+  ],
+  "we_shoes_loafers_dad": [
+   "#503010",
+   "#301010",
+   "#501010"
+  ],
+  "we_dress_bunny_floral_bunny": [
+   "#F0B0B0",
+   "#F0D0D0",
+   "#F0F0F0"
+  ],
+  "we_dress_bunny_overalls_bunny": [
+   "#507090",
+   "#305070"
+  ],
+  "we_top_bunny_tee_bunny": [
+   "#F07030",
+   "#F05010",
+   "#F07010"
+  ],
+  "we_bottom_bunny_skirt_bunny": [
+   "#B0F0D0",
+   "#90D0B0",
+   "#509090"
+  ],
+  "we_hairacc_bunny_bow_bunny": [
+   "#F0D0B0",
+   "#F0B090",
+   "#F0F0B0"
+  ],
+  "we_hairacc_bunny_crown_bunny": [
+   "#F07070",
+   "#D07070",
+   "#F09070"
+  ],
+  "we_dress_bunny_raincoat_bunny": [
+   "#F0D050",
+   "#F0B030",
+   "#D09030"
+  ],
+  "we_dress_pinafore_yellow_girl6": [
+   "#F0B030",
+   "#D09030",
+   "#D0B030"
+  ],
+  "in_dress_lehenga_mini_girl6": [
+   "#F07090",
+   "#F09090",
+   "#F07070"
+  ],
+  "we_top_tee_stars_girl6": [
+   "#B0D0D0",
+   "#90B0B0",
+   "#90D0D0"
+  ],
+  "we_bottom_leggings_pink_girl6": [
+   "#D07070",
+   "#B05050",
+   "#F090B0"
+  ],
+  "we_shoes_sneakers_purple_girl6": [
+   "#F0F0D0",
+   "#503050",
+   "#F0F0F0"
+  ],
+  "we_shoes_sandals_girl6_girl6": [
+   "#F0F0D0",
+   "#F0F0F0",
+   "#701010"
+  ],
+  "in_dress_kurti_teal_woman20": [
+   "#309070",
+   "#303030",
+   "#309090"
+  ],
+  "we_dress_maxi_floral_woman20": [
+   "#F0D050",
+   "#303030"
+  ],
+  "we_bottom_jeans_woman_woman20": [
+   "#305070",
+   "#507090",
+   "#7090B0"
+  ],
+  "we_shoes_flats_woman_woman20": [
+   "#F0F0D0",
+   "#F0F0F0",
+   "#905030"
+  ],
+  "in_shoes_juttis_woman_woman20": [
+   "#F0F0D0",
+   "#F0F0F0",
+   "#B07030"
+  ]
+ }
+}

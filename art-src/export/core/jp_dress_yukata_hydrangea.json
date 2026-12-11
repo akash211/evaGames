@@ -1,0 +1,28 @@
+{
+  "id": "jp_dress_yukata_hydrangea",
+  "collection": "jp",
+  "slot": "dress",
+  "name": "Hydrangea Yukata",
+  "parts": [
+    {
+      "part": "main",
+      "file": "wardrobe/jp/jp_dress_yukata_hydrangea__main.webp",
+      "offset": [
+        147,
+        671
+      ],
+      "size": [
+        776,
+        1126
+      ],
+      "z": 322,
+      "group": "body"
+    }
+  ],
+  "thumb": "wardrobe/jp/jp_dress_yukata_hydrangea__thumb.webp",
+  "tags": [
+    "japanese",
+    "cultural",
+    "summer"
+  ]
+}

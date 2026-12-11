@@ -1,0 +1,172 @@
+{
+ "we_bag_crossbody_heart": {
+  "seed": 3,
+  "penalty": 0.8082,
+  "notes": [
+   "drift 0.081",
+   "arm new 0.000 lost 0.002"
+  ],
+  "source": "art-src/gen/22_bags/we_bag_crossbody_heart_s3.png",
+  "job": {
+   "kind": "diff",
+   "name": "Heart Crossbody",
+   "tags": "western,cute",
+   "base": "art-src/template/base_haircap_v1.png"
+  }
+ },
+ "we_bag_crossbody_bunny": {
+  "seed": 2,
+  "penalty": 5.9836,
+  "notes": [
+   "drift 0.098",
+   "area 0.0675 outside 0.001-0.06",
+   "arm new 0.029 lost 0.066"
+  ],
+  "source": "art-src/gen/22_bags/we_bag_crossbody_bunny_s2.png",
+  "job": {
+   "kind": "diff",
+   "name": "Bunny Bag",
+   "tags": "western,cute,playful",
+   "base": "art-src/template/base_haircap_v1.png"
+  }
+ },
+ "we_bag_shoulder_straw": {
+  "seed": 3,
+  "penalty": 0.8207,
+  "notes": [
+   "drift 0.082",
+   "arm new 0.011 lost 0.002"
+  ],
+  "source": "art-src/gen/22_bags/we_bag_shoulder_straw_s3.png",
+  "job": {
+   "kind": "diff",
+   "name": "Straw Bag",
+   "tags": "western,summer",
+   "base": "art-src/template/base_haircap_v1.png"
+  }
+ },
+ "we_bag_shoulder_denim": {
+  "seed": 3,
+  "penalty": 0.8955,
+  "notes": [
+   "drift 0.090",
+   "arm new 0.006 lost 0.029"
+  ],
+  "source": "art-src/gen/22_bags/we_bag_shoulder_denim_s3.png",
+  "job": {
+   "kind": "diff",
+   "name": "Denim Shoulder Bag",
+   "tags": "western,everyday",
+   "base": "art-src/template/base_haircap_v1.png"
+  }
+ },
+ "we_bag_handbag_bow": {
+  "seed": 3,
+  "penalty": 0.5374,
+  "notes": [
+   "drift 0.054",
+   "arm new 0.020 lost 0.024"
+  ],
+  "source": "art-src/gen/22_bags/we_bag_handbag_bow_s3.png",
+  "job": {
+   "kind": "diff",
+   "name": "Bow Handbag",
+   "tags": "western,party",
+   "base": "art-src/template/base_haircap_v1.png"
+  }
+ },
+ "we_bag_backpack_star": {
+  "seed": 3,
+  "penalty": 0.5364,
+  "notes": [
+   "drift 0.054",
+   "arm new 0.035 lost 0.100"
+  ],
+  "source": "art-src/gen/22_bags/we_bag_backpack_star_s3.png",
+  "job": {
+   "kind": "diff",
+   "name": "Star Backpack",
+   "tags": "western,school",
+   "base": "art-src/template/base_haircap_v1.png"
+  }
+ },
+ "we_bag_backpack_rainbow": {
+  "seed": 2,
+  "penalty": 0.701,
+  "notes": [
+   "drift 0.070",
+   "arm new 0.000 lost 0.158"
+  ],
+  "source": "art-src/gen/22_bags/we_bag_backpack_rainbow_s2.png",
+  "job": {
+   "kind": "diff",
+   "name": "Rainbow Backpack",
+   "tags": "western,school,rainbow",
+   "base": "art-src/template/base_haircap_v1.png"
+  }
+ },
+ "in_bag_potli_gold": {
+  "seed": 3,
+  "penalty": 0.603,
+  "notes": [
+   "drift 0.060",
+   "arm new 0.002 lost 0.024"
+  ],
+  "source": "art-src/gen/22_bags/in_bag_potli_gold_s3.png",
+  "job": {
+   "kind": "diff",
+   "name": "Potli Bag",
+   "tags": "indian,cultural,festive",
+   "base": "art-src/template/base_haircap_v1.png"
+  }
+ },
+ "we_bag_basket_flowers": {
+  "seed": 3,
+  "penalty": 0.6505,
+  "notes": [
+   "drift 0.065",
+   "arm new 0.007 lost 0.032"
+  ],
+  "source": "art-src/gen/22_bags/we_bag_basket_flowers_s3.png",
+  "job": {
+   "kind": "diff",
+   "name": "Flower Basket",
+   "tags": "western,flowers",
+   "base": "art-src/template/base_haircap_v1.png"
+  }
+ },
+ "ke_bag_beaded": {
+  "seed": 3,
+  "penalty": 0.5897,
+  "notes": [
+   "drift 0.059",
+   "arm new 0.011 lost 0.050"
+  ],
+  "source": "art-src/gen/22_bags/ke_bag_beaded_s3.png",
+  "job": {
+   "kind": "diff",
+   "name": "Beaded Purse",
+   "tags": "kenyan,african,cultural",
+   "base": "art-src/template/base_haircap_v1.png"
+  }
+ },
+ "we_bag_sling": {
+  "seed": null,
+  "notes": "no usable seed"
+ },
+ "jp_bag_kinchaku": {
+  "seed": 3,
+  "penalty": 0.4881,
+  "notes": [
+   "drift 0.049",
+   "arm new 0.000 lost 0.021"
+  ],
+  "source": "art-src/gen/22_bags/jp_bag_kinchaku_s3.png",
+  "job": {
+   "kind": "diff",
+   "name": "Kinchaku Pouch",
+   "tags": "japanese,cultural",
+   "base": "art-src/template/base_haircap_v1.png"
+  }
+ }
+}

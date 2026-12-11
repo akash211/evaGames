@@ -1,0 +1,29 @@
+{
+  "id": "we_hairacc_bunny_bow_bunny",
+  "collection": "we",
+  "slot": "hairAcc",
+  "name": "Ear Bow",
+  "parts": [
+    {
+      "part": "main",
+      "file": "wardrobe/we/we_hairacc_bunny_bow_bunny__main.webp",
+      "offset": [
+        167,
+        101
+      ],
+      "size": [
+        690,
+        313
+      ],
+      "z": 615,
+      "group": "head"
+    }
+  ],
+  "thumb": "wardrobe/we/we_hairacc_bunny_bow_bunny__thumb.webp",
+  "tags": [
+    "cute"
+  ],
+  "bodies": [
+    "bunny"
+  ]
+}

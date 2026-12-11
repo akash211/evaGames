@@ -1,0 +1,27 @@
+{
+  "id": "we_bag_shoulder_denim",
+  "collection": "we",
+  "slot": "handheld",
+  "name": "Denim Shoulder Bag",
+  "parts": [
+    {
+      "part": "main",
+      "file": "wardrobe/we/we_bag_shoulder_denim__main.webp",
+      "offset": [
+        67,
+        723
+      ],
+      "size": [
+        621,
+        689
+      ],
+      "z": 382,
+      "group": "body"
+    }
+  ],
+  "thumb": "wardrobe/we/we_bag_shoulder_denim__thumb.webp",
+  "tags": [
+    "western",
+    "everyday"
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "id": "we_hairacc_bow_polka",
+  "collection": "we",
+  "slot": "hairAcc",
+  "name": "Polka Dot Bow",
+  "parts": [
+    {
+      "part": "main",
+      "file": "wardrobe/we/we_hairacc_bow_polka__main.webp",
+      "offset": [
+        518,
+        23
+      ],
+      "size": [
+        357,
+        359
+      ],
+      "z": 615,
+      "group": "head"
+    }
+  ],
+  "thumb": "wardrobe/we/we_hairacc_bow_polka__thumb.webp",
+  "tags": [
+    "cute"
+  ]
+}

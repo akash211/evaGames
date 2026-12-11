@@ -1,0 +1,27 @@
+{
+  "id": "we_hairacc_tiara_silver",
+  "collection": "we",
+  "slot": "hairAcc",
+  "name": "Silver Tiara",
+  "parts": [
+    {
+      "part": "main",
+      "file": "wardrobe/we/we_hairacc_tiara_silver__main.webp",
+      "offset": [
+        311,
+        18
+      ],
+      "size": [
+        447,
+        296
+      ],
+      "z": 615,
+      "group": "head"
+    }
+  ],
+  "thumb": "wardrobe/we/we_hairacc_tiara_silver__thumb.webp",
+  "tags": [
+    "princess",
+    "sparkle"
+  ]
+}

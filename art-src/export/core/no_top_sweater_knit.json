@@ -1,0 +1,28 @@
+{
+  "id": "no_top_sweater_knit",
+  "collection": "no",
+  "slot": "top",
+  "name": "Nordic Knit Sweater",
+  "parts": [
+    {
+      "part": "main",
+      "file": "wardrobe/no/no_top_sweater_knit__main.webp",
+      "offset": [
+        129,
+        689
+      ],
+      "size": [
+        788,
+        762
+      ],
+      "z": 312,
+      "group": "body"
+    }
+  ],
+  "thumb": "wardrobe/no/no_top_sweater_knit__thumb.webp",
+  "tags": [
+    "scandinavian",
+    "winter",
+    "cosy"
+  ]
+}

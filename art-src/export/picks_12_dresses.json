@@ -1,0 +1,452 @@
+{
+ "in_dress_lehenga_rani": {
+  "seed": 14,
+  "penalty": 1.0595,
+  "notes": [
+   "drift 0.106",
+   "midriff 1.00"
+  ],
+  "source": "art-src/gen/12_dresses/in_dress_lehenga_rani_s14.png",
+  "job": {
+   "kind": "clothes",
+   "name": "Rani Pink Lehenga",
+   "tags": "indian,cultural,festive",
+   "base": "art-src/template/template_v1.png"
+  }
+ },
+ "in_dress_lehenga_mint": {
+  "seed": 12,
+  "penalty": 0.937,
+  "notes": [
+   "drift 0.094",
+   "midriff 1.00"
+  ],
+  "source": "art-src/gen/12_dresses/in_dress_lehenga_mint_s12.png",
+  "job": {
+   "kind": "clothes",
+   "name": "Mint Floral Lehenga",
+   "tags": "indian,cultural,festive",
+   "base": "art-src/template/template_v1.png"
+  }
+ },
+ "in_dress_lehenga_marigold": {
+  "seed": 12,
+  "penalty": 1.0921,
+  "notes": [
+   "drift 0.109",
+   "midriff 1.00"
+  ],
+  "source": "art-src/gen/12_dresses/in_dress_lehenga_marigold_s12.png",
+  "job": {
+   "kind": "clothes",
+   "name": "Marigold Lehenga",
+   "tags": "indian,cultural,festive",
+   "base": "art-src/template/template_v1.png"
+  }
+ },
+ "in_dress_anarkali_lilac": {
+  "seed": 3,
+  "penalty": 0.5668,
+  "notes": [
+   "drift 0.057",
+   "midriff 1.00"
+  ],
+  "source": "art-src/gen/12_dresses/in_dress_anarkali_lilac_s3.png",
+  "job": {
+   "kind": "clothes",
+   "name": "Lilac Anarkali",
+   "tags": "indian,cultural,party",
+   "base": "art-src/template/template_v1.png"
+  }
+ },
+ "in_dress_anarkali_red": {
+  "seed": 3,
+  "penalty": 0.9589,
+  "notes": [
+   "drift 0.096",
+   "midriff 0.93"
+  ],
+  "source": "art-src/gen/12_dresses/in_dress_anarkali_red_s3.png",
+  "job": {
+   "kind": "clothes",
+   "name": "Red & Gold Anarkali",
+   "tags": "indian,cultural,festive,royal",
+   "base": "art-src/template/template_v1.png"
+  }
+ },
+ "in_dress_salwar_teal": {
+  "seed": 1,
+  "penalty": 0.6675,
+  "notes": [
+   "drift 0.067",
+   "midriff 1.00"
+  ],
+  "source": "art-src/gen/12_dresses/in_dress_salwar_teal_s1.png",
+  "job": {
+   "kind": "clothes",
+   "name": "Festive Salwar Suit",
+   "tags": "indian,cultural,festive",
+   "base": "art-src/template/template_v1.png"
+  }
+ },
+ "pk_dress_sharara_emerald": {
+  "seed": 1,
+  "penalty": 0.3602,
+  "notes": [
+   "drift 0.036",
+   "midriff 1.00"
+  ],
+  "source": "art-src/gen/12_dresses/pk_dress_sharara_emerald_s1.png",
+  "job": {
+   "kind": "clothes",
+   "name": "Emerald Sharara",
+   "tags": "pakistani,cultural,festive",
+   "base": "art-src/template/template_v1.png"
+  }
+ },
+ "pk_dress_sharara_peach": {
+  "seed": 1,
+  "penalty": 0.0821,
+  "notes": [
+   "drift 0.008",
+   "midriff 0.97"
+  ],
+  "source": "art-src/gen/12_dresses/pk_dress_sharara_peach_s1.png",
+  "job": {
+   "kind": "clothes",
+   "name": "Peach Sharara",
+   "tags": "pakistani,cultural,party",
+   "base": "art-src/template/template_v1.png"
+  }
+ },
+ "pk_dress_gharara_maroon": {
+  "seed": 3,
+  "penalty": 0.203,
+  "notes": [
+   "drift 0.020",
+   "midriff 0.91"
+  ],
+  "source": "art-src/gen/12_dresses/pk_dress_gharara_maroon_s3.png",
+  "job": {
+   "kind": "clothes",
+   "name": "Maroon Gharara",
+   "tags": "pakistani,cultural,festive,royal",
+   "base": "art-src/template/template_v1.png"
+  }
+ },
+ "pk_dress_shalwar_sky": {
+  "seed": 1,
+  "penalty": 0.5261,
+  "notes": [
+   "drift 0.053",
+   "midriff 1.00"
+  ],
+  "source": "art-src/gen/12_dresses/pk_dress_shalwar_sky_s1.png",
+  "job": {
+   "kind": "clothes",
+   "name": "Sky Shalwar Kameez",
+   "tags": "pakistani,cultural,everyday",
+   "base": "art-src/template/template_v1.png"
+  }
+ },
+ "pk_dress_shalwar_rose": {
+  "seed": 1,
+  "penalty": 0.1545,
+  "notes": [
+   "drift 0.015",
+   "midriff 1.00"
+  ],
+  "source": "art-src/gen/12_dresses/pk_dress_shalwar_rose_s1.png",
+  "job": {
+   "kind": "clothes",
+   "name": "Rose Shalwar Kameez",
+   "tags": "pakistani,cultural,everyday",
+   "base": "art-src/template/template_v1.png"
+  }
+ },
+ "we_dress_ballgown_lavender": {
+  "seed": 3,
+  "penalty": 0.8049,
+  "notes": [
+   "drift 0.080",
+   "midriff 1.00"
+  ],
+  "source": "art-src/gen/12_dresses/we_dress_ballgown_lavender_s3.png",
+  "job": {
+   "kind": "clothes",
+   "name": "Lavender Ballgown",
+   "tags": "western,princess,party,sparkle",
+   "base": "art-src/template/template_v1.png"
+  }
+ },
+ "we_dress_ballgown_ice": {
+  "seed": 3,
+  "penalty": 1.174,
+  "notes": [
+   "drift 0.117",
+   "midriff 1.00"
+  ],
+  "source": "art-src/gen/12_dresses/we_dress_ballgown_ice_s3.png",
+  "job": {
+   "kind": "clothes",
+   "name": "Ice Blue Ballgown",
+   "tags": "western,princess,party,sparkle",
+   "base": "art-src/template/template_v1.png"
+  }
+ },
+ "we_dress_party_polka": {
+  "seed": 2,
+  "penalty": 1.1952,
+  "notes": [
+   "drift 0.120",
+   "midriff 1.00"
+  ],
+  "source": "art-src/gen/12_dresses/we_dress_party_polka_s2.png",
+  "job": {
+   "kind": "clothes",
+   "name": "Polka Dot Party Dress",
+   "tags": "western,party",
+   "base": "art-src/template/template_v1.png"
+  }
+ },
+ "we_dress_party_sequin": {
+  "seed": 3,
+  "penalty": 1.0053,
+  "notes": [
+   "drift 0.101",
+   "midriff 0.89"
+  ],
+  "source": "art-src/gen/12_dresses/we_dress_party_sequin_s3.png",
+  "job": {
+   "kind": "clothes",
+   "name": "Gold Sequin Party Dress",
+   "tags": "western,party,sparkle",
+   "base": "art-src/template/template_v1.png"
+  }
+ },
+ "we_dress_sundress_lemon": {
+  "seed": 1,
+  "penalty": 0.9821,
+  "notes": [
+   "drift 0.098",
+   "midriff 1.00"
+  ],
+  "source": "art-src/gen/12_dresses/we_dress_sundress_lemon_s1.png",
+  "job": {
+   "kind": "clothes",
+   "name": "Lemon Sundress",
+   "tags": "western,summer,everyday",
+   "base": "art-src/template/template_v1.png"
+  }
+ },
+ "we_dress_pinafore_denim": {
+  "seed": 2,
+  "penalty": 1.9303,
+  "notes": [
+   "drift 0.193",
+   "midriff 1.00"
+  ],
+  "source": "art-src/gen/12_dresses/we_dress_pinafore_denim_s2.png",
+  "job": {
+   "kind": "clothes",
+   "name": "Denim Pinafore",
+   "tags": "western,everyday",
+   "base": "art-src/template/template_v1.png"
+  }
+ },
+ "we_dress_tutu_ballet": {
+  "seed": 2,
+  "penalty": 0.766,
+  "notes": [
+   "drift 0.077",
+   "midriff 1.00"
+  ],
+  "source": "art-src/gen/12_dresses/we_dress_tutu_ballet_s2.png",
+  "job": {
+   "kind": "clothes",
+   "name": "Ballet Tutu Dress",
+   "tags": "western,dance,sparkle",
+   "base": "art-src/template/template_v1.png"
+  }
+ },
+ "we_dress_velvet_red": {
+  "seed": 2,
+  "penalty": 1.1741,
+  "notes": [
+   "drift 0.117",
+   "midriff 1.00"
+  ],
+  "source": "art-src/gen/12_dresses/we_dress_velvet_red_s2.png",
+  "job": {
+   "kind": "clothes",
+   "name": "Red Velvet Dress",
+   "tags": "western,party,winter",
+   "base": "art-src/template/template_v1.png"
+  }
+ },
+ "cn_dress_qipao_red": {
+  "seed": 2,
+  "penalty": 0.8658,
+  "notes": [
+   "drift 0.087",
+   "midriff 1.00"
+  ],
+  "source": "art-src/gen/12_dresses/cn_dress_qipao_red_s2.png",
+  "job": {
+   "kind": "clothes",
+   "name": "Red Peony Qipao",
+   "tags": "chinese,cultural,festive",
+   "base": "art-src/template/template_v1.png"
+  }
+ },
+ "cn_dress_qipao_jade": {
+  "seed": 2,
+  "penalty": 0.8995,
+  "notes": [
+   "drift 0.090",
+   "midriff 1.00"
+  ],
+  "source": "art-src/gen/12_dresses/cn_dress_qipao_jade_s2.png",
+  "job": {
+   "kind": "clothes",
+   "name": "Jade Blossom Qipao",
+   "tags": "chinese,cultural",
+   "base": "art-src/template/template_v1.png"
+  }
+ },
+ "cn_dress_hanfu_peach": {
+  "seed": 2,
+  "penalty": 0.9862,
+  "notes": [
+   "drift 0.099",
+   "midriff 1.00"
+  ],
+  "source": "art-src/gen/12_dresses/cn_dress_hanfu_peach_s2.png",
+  "job": {
+   "kind": "clothes",
+   "name": "Peach Hanfu",
+   "tags": "chinese,cultural,traditional",
+   "base": "art-src/template/template_v1.png"
+  }
+ },
+ "jp_dress_kimono_sakura": {
+  "seed": 2,
+  "penalty": 1.0097,
+  "notes": [
+   "drift 0.101",
+   "midriff 0.99"
+  ],
+  "source": "art-src/gen/12_dresses/jp_dress_kimono_sakura_s2.png",
+  "job": {
+   "kind": "clothes",
+   "name": "Sakura Kimono",
+   "tags": "japanese,cultural,festive",
+   "base": "art-src/template/template_v1.png"
+  }
+ },
+ "jp_dress_kimono_temari": {
+  "seed": 2,
+  "penalty": 0.8957,
+  "notes": [
+   "drift 0.090",
+   "midriff 1.00"
+  ],
+  "source": "art-src/gen/12_dresses/jp_dress_kimono_temari_s2.png",
+  "job": {
+   "kind": "clothes",
+   "name": "Temari Kimono",
+   "tags": "japanese,cultural,festive",
+   "base": "art-src/template/template_v1.png"
+  }
+ },
+ "jp_dress_yukata_asagao": {
+  "seed": 2,
+  "penalty": 0.8559,
+  "notes": [
+   "drift 0.086",
+   "midriff 1.00"
+  ],
+  "source": "art-src/gen/12_dresses/jp_dress_yukata_asagao_s2.png",
+  "job": {
+   "kind": "clothes",
+   "name": "Morning Glory Yukata",
+   "tags": "japanese,cultural,summer",
+   "base": "art-src/template/template_v1.png"
+  }
+ },
+ "jp_dress_yukata_hydrangea": {
+  "seed": 2,
+  "penalty": 0.8643,
+  "notes": [
+   "drift 0.086",
+   "midriff 1.00"
+  ],
+  "source": "art-src/gen/12_dresses/jp_dress_yukata_hydrangea_s2.png",
+  "job": {
+   "kind": "clothes",
+   "name": "Hydrangea Yukata",
+   "tags": "japanese,cultural,summer",
+   "base": "art-src/template/template_v1.png"
+  }
+ },
+ "ev_dress_fairy_garden": {
+  "seed": 2,
+  "penalty": 1.338,
+  "notes": [
+   "drift 0.134",
+   "midriff 1.00"
+  ],
+  "source": "art-src/gen/12_dresses/ev_dress_fairy_garden_s2.png",
+  "job": {
+   "kind": "clothes",
+   "name": "Garden Fairy Dress",
+   "tags": "fantasy,fairy,sparkle",
+   "base": "art-src/template/template_v1.png"
+  }
+ },
+ "ev_dress_mermaid": {
+  "seed": 2,
+  "penalty": 1.0659,
+  "notes": [
+   "drift 0.107",
+   "midriff 1.00"
+  ],
+  "source": "art-src/gen/12_dresses/ev_dress_mermaid_s2.png",
+  "job": {
+   "kind": "clothes",
+   "name": "Mermaid Dress",
+   "tags": "fantasy,mermaid,sparkle",
+   "base": "art-src/template/template_v1.png"
+  }
+ },
+ "ev_dress_winter_coat": {
+  "seed": 2,
+  "penalty": 1.1326,
+  "notes": [
+   "drift 0.113",
+   "midriff 0.99"
+  ],
+  "source": "art-src/gen/12_dresses/ev_dress_winter_coat_s2.png",
+  "job": {
+   "kind": "clothes",
+   "name": "Winter Coat Dress",
+   "tags": "winter,cosy",
+   "base": "art-src/template/template_v1.png"
+  }
+ },
+ "ev_dress_rainbow": {
+  "seed": 2,
+  "penalty": 0.8474,
+  "notes": [
+   "drift 0.085",
+   "midriff 1.00"
+  ],
+  "source": "art-src/gen/12_dresses/ev_dress_rainbow_s2.png",
+  "job": {
+   "kind": "clothes",
+   "name": "Rainbow Dress",
+   "tags": "fantasy,rainbow,party",
+   "base": "art-src/template/template_v1.png"
+  }
+ }
+}

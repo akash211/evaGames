@@ -1,0 +1,30 @@
+{
+  "id": "we_shoes_sneakers_purple_girl6",
+  "collection": "we",
+  "slot": "shoes",
+  "name": "Purple Sneakers",
+  "parts": [
+    {
+      "part": "main",
+      "file": "wardrobe/we/we_shoes_sneakers_purple_girl6__main.webp",
+      "offset": [
+        195,
+        1792
+      ],
+      "size": [
+        829,
+        253
+      ],
+      "z": 232,
+      "group": "body"
+    }
+  ],
+  "thumb": "wardrobe/we/we_shoes_sneakers_purple_girl6__thumb.webp",
+  "tags": [
+    "western",
+    "sporty"
+  ],
+  "bodies": [
+    "girl6"
+  ]
+}

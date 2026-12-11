@@ -1,0 +1,28 @@
+{
+  "id": "in_shoes_mojari",
+  "collection": "in",
+  "slot": "shoes",
+  "name": "Mojari",
+  "parts": [
+    {
+      "part": "main",
+      "file": "wardrobe/in/in_shoes_mojari__main.webp",
+      "offset": [
+        340,
+        1863
+      ],
+      "size": [
+        410,
+        152
+      ],
+      "z": 232,
+      "group": "body"
+    }
+  ],
+  "thumb": "wardrobe/in/in_shoes_mojari__thumb.webp",
+  "tags": [
+    "indian",
+    "cultural",
+    "festive"
+  ]
+}

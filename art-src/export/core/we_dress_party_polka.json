@@ -1,0 +1,27 @@
+{
+  "id": "we_dress_party_polka",
+  "collection": "we",
+  "slot": "dress",
+  "name": "Polka Dot Party Dress",
+  "parts": [
+    {
+      "part": "main",
+      "file": "wardrobe/we/we_dress_party_polka__main.webp",
+      "offset": [
+        58,
+        731
+      ],
+      "size": [
+        920,
+        978
+      ],
+      "z": 322,
+      "group": "body"
+    }
+  ],
+  "thumb": "wardrobe/we/we_dress_party_polka__thumb.webp",
+  "tags": [
+    "western",
+    "party"
+  ]
+}

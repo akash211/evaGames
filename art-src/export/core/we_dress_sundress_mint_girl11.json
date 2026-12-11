@@ -1,0 +1,30 @@
+{
+  "id": "we_dress_sundress_mint_girl11",
+  "collection": "we",
+  "slot": "dress",
+  "name": "Mint Sundress",
+  "parts": [
+    {
+      "part": "main",
+      "file": "wardrobe/we/we_dress_sundress_mint_girl11__main.webp",
+      "offset": [
+        175,
+        686
+      ],
+      "size": [
+        691,
+        1020
+      ],
+      "z": 322,
+      "group": "body"
+    }
+  ],
+  "thumb": "wardrobe/we/we_dress_sundress_mint_girl11__thumb.webp",
+  "tags": [
+    "western",
+    "summer"
+  ],
+  "bodies": [
+    "girl11"
+  ]
+}

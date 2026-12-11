@@ -1,0 +1,606 @@
+{
+ "name": "16_turnaround_hair",
+ "notes": "0.2 turnaround views (overnight local GPU)",
+ "jobs": [
+  {
+   "id": "hair_braid_long__fr",
+   "mode": "edit",
+   "style": false,
+   "inputs": [
+    "art-src/template/views/base_fr.png",
+    "art-src/gen/13_hairstyles/hair_braid_long_s2.png"
+   ],
+   "seeds": [
+    1,
+    2
+   ],
+   "prompt": "Image 1 shows a little girl seen from a three-quarter front view, her face turned to the right. Image 2 shows the same girl from the front with a long braid hairstyle. Keep image 1's camera angle, face, pose, body, skin, lilac camisole and shorts, size, position and plain white background exactly the same. Give her exactly the same hairstyle as in image 2: the same cut, length, curls, volume, bangs, parting and brown hair colour, as it looks from the angle of image 1. Do not copy anything else from image 2. One girl only, same illustration style.",
+   "negative": "purple skirt, lavender, ombre, changed pose, changed camera angle, different girl, two girls, photo, 3d render, adult, black outlines, blurry, lowres, text, watermark, cropped feet, cropped head"
+  },
+  {
+   "id": "hair_braid_long__r",
+   "mode": "edit",
+   "style": false,
+   "inputs": [
+    "art-src/template/views/base_r.png",
+    "art-src/gen/13_hairstyles/hair_braid_long_s2.png"
+   ],
+   "seeds": [
+    1,
+    2
+   ],
+   "prompt": "Image 1 shows a little girl seen from side profile, facing right. Image 2 shows the same girl from the front with a long braid hairstyle. Keep image 1's camera angle, face, pose, body, skin, lilac camisole and shorts, size, position and plain white background exactly the same. Give her exactly the same hairstyle as in image 2: the same cut, length, curls, volume, bangs, parting and brown hair colour, as it looks from the angle of image 1. Do not copy anything else from image 2. One girl only, same illustration style.",
+   "negative": "purple skirt, lavender, ombre, changed pose, changed camera angle, different girl, two girls, photo, 3d render, adult, black outlines, blurry, lowres, text, watermark, cropped feet, cropped head"
+  },
+  {
+   "id": "hair_braid_long__br",
+   "mode": "edit",
+   "style": false,
+   "inputs": [
+    "art-src/template/views/base_br.png",
+    "art-src/gen/13_hairstyles/hair_braid_long_s2.png"
+   ],
+   "seeds": [
+    1,
+    2
+   ],
+   "prompt": "Image 1 shows a little girl seen from a three-quarter back view from behind and to the right: mostly her back, only a glimpse of her right cheek and ear. Image 2 shows the same girl from the front with a long braid hairstyle. Keep her facing away from the viewer exactly as in image 1, pose, body, skin, lilac camisole and shorts, size, position and plain white background exactly the same. Give her exactly the same hairstyle as in image 2: the same cut, length, curls, volume, bangs, parting and brown hair colour, as it looks from the angle of image 1, seen from behind. Do not copy anything else from image 2. One girl only, same illustration style.",
+   "negative": "face visible, front view, girl facing the viewer, turned around, changed pose, different girl, two girls, photo, 3d render, adult, black outlines, blurry, lowres, text, watermark, cropped feet, cropped head"
+  },
+  {
+   "id": "hair_braid_long__b",
+   "mode": "edit",
+   "style": false,
+   "inputs": [
+    "art-src/template/views/base_b.png",
+    "art-src/gen/13_hairstyles/hair_braid_long_s2.png"
+   ],
+   "seeds": [
+    1,
+    2
+   ],
+   "prompt": "Image 1 shows a little girl seen from directly behind: we see her back, the back of her head and her heels, and her face is not visible. Image 2 shows the same girl from the front with a long braid hairstyle. Keep her facing away from the viewer exactly as in image 1, pose, body, skin, lilac camisole and shorts, size, position and plain white background exactly the same. Give her exactly the same hairstyle as in image 2: the same cut, length, curls, volume, bangs, parting and brown hair colour, as it looks from the angle of image 1, seen from behind. Do not copy anything else from image 2. One girl only, same illustration style.",
+   "negative": "face visible, front view, girl facing the viewer, turned around, changed pose, different girl, two girls, photo, 3d render, adult, black outlines, blurry, lowres, text, watermark, cropped feet, cropped head"
+  },
+  {
+   "id": "hair_braids_two__fr",
+   "mode": "edit",
+   "style": false,
+   "inputs": [
+    "art-src/template/views/base_fr.png",
+    "art-src/gen/13_hairstyles/hair_braids_two_s2.png"
+   ],
+   "seeds": [
+    1,
+    2
+   ],
+   "prompt": "Image 1 shows a little girl seen from a three-quarter front view, her face turned to the right. Image 2 shows the same girl from the front with a two braids hairstyle. Keep image 1's camera angle, face, pose, body, skin, lilac camisole and shorts, size, position and plain white background exactly the same. Give her exactly the same hairstyle as in image 2: the same cut, length, curls, volume, bangs, parting and brown hair colour, as it looks from the angle of image 1. Do not copy anything else from image 2. One girl only, same illustration style.",
+   "negative": "purple skirt, lavender, ombre, changed pose, changed camera angle, different girl, two girls, photo, 3d render, adult, black outlines, blurry, lowres, text, watermark, cropped feet, cropped head"
+  },
+  {
+   "id": "hair_braids_two__r",
+   "mode": "edit",
+   "style": false,
+   "inputs": [
+    "art-src/template/views/base_r.png",
+    "art-src/gen/13_hairstyles/hair_braids_two_s2.png"
+   ],
+   "seeds": [
+    1,
+    2
+   ],
+   "prompt": "Image 1 shows a little girl seen from side profile, facing right. Image 2 shows the same girl from the front with a two braids hairstyle. Keep image 1's camera angle, face, pose, body, skin, lilac camisole and shorts, size, position and plain white background exactly the same. Give her exactly the same hairstyle as in image 2: the same cut, length, curls, volume, bangs, parting and brown hair colour, as it looks from the angle of image 1. Do not copy anything else from image 2. One girl only, same illustration style.",
+   "negative": "purple skirt, lavender, ombre, changed pose, changed camera angle, different girl, two girls, photo, 3d render, adult, black outlines, blurry, lowres, text, watermark, cropped feet, cropped head"
+  },
+  {
+   "id": "hair_braids_two__br",
+   "mode": "edit",
+   "style": false,
+   "inputs": [
+    "art-src/template/views/base_br.png",
+    "art-src/gen/13_hairstyles/hair_braids_two_s2.png"
+   ],
+   "seeds": [
+    1,
+    2
+   ],
+   "prompt": "Image 1 shows a little girl seen from a three-quarter back view from behind and to the right: mostly her back, only a glimpse of her right cheek and ear. Image 2 shows the same girl from the front with a two braids hairstyle. Keep her facing away from the viewer exactly as in image 1, pose, body, skin, lilac camisole and shorts, size, position and plain white background exactly the same. Give her exactly the same hairstyle as in image 2: the same cut, length, curls, volume, bangs, parting and brown hair colour, as it looks from the angle of image 1, seen from behind. Do not copy anything else from image 2. One girl only, same illustration style.",
+   "negative": "face visible, front view, girl facing the viewer, turned around, changed pose, different girl, two girls, photo, 3d render, adult, black outlines, blurry, lowres, text, watermark, cropped feet, cropped head"
+  },
+  {
+   "id": "hair_braids_two__b",
+   "mode": "edit",
+   "style": false,
+   "inputs": [
+    "art-src/template/views/base_b.png",
+    "art-src/gen/13_hairstyles/hair_braids_two_s2.png"
+   ],
+   "seeds": [
+    1,
+    2
+   ],
+   "prompt": "Image 1 shows a little girl seen from directly behind: we see her back, the back of her head and her heels, and her face is not visible. Image 2 shows the same girl from the front with a two braids hairstyle. Keep her facing away from the viewer exactly as in image 1, pose, body, skin, lilac camisole and shorts, size, position and plain white background exactly the same. Give her exactly the same hairstyle as in image 2: the same cut, length, curls, volume, bangs, parting and brown hair colour, as it looks from the angle of image 1, seen from behind. Do not copy anything else from image 2. One girl only, same illustration style.",
+   "negative": "face visible, front view, girl facing the viewer, turned around, changed pose, different girl, two girls, photo, 3d render, adult, black outlines, blurry, lowres, text, watermark, cropped feet, cropped head"
+  },
+  {
+   "id": "hair_ponytail_high__fr",
+   "mode": "edit",
+   "style": false,
+   "inputs": [
+    "art-src/template/views/base_fr.png",
+    "art-src/gen/13_hairstyles/hair_ponytail_high_s1.png"
+   ],
+   "seeds": [
+    1,
+    2
+   ],
+   "prompt": "Image 1 shows a little girl seen from a three-quarter front view, her face turned to the right. Image 2 shows the same girl from the front with a high ponytail hairstyle. Keep image 1's camera angle, face, pose, body, skin, lilac camisole and shorts, size, position and plain white background exactly the same. Give her exactly the same hairstyle as in image 2: the same cut, length, curls, volume, bangs, parting and brown hair colour, as it looks from the angle of image 1. Do not copy anything else from image 2. One girl only, same illustration style.",
+   "negative": "purple skirt, lavender, ombre, changed pose, changed camera angle, different girl, two girls, photo, 3d render, adult, black outlines, blurry, lowres, text, watermark, cropped feet, cropped head"
+  },
+  {
+   "id": "hair_ponytail_high__r",
+   "mode": "edit",
+   "style": false,
+   "inputs": [
+    "art-src/template/views/base_r.png",
+    "art-src/gen/13_hairstyles/hair_ponytail_high_s1.png"
+   ],
+   "seeds": [
+    1,
+    2
+   ],
+   "prompt": "Image 1 shows a little girl seen from side profile, facing right. Image 2 shows the same girl from the front with a high ponytail hairstyle. Keep image 1's camera angle, face, pose, body, skin, lilac camisole and shorts, size, position and plain white background exactly the same. Give her exactly the same hairstyle as in image 2: the same cut, length, curls, volume, bangs, parting and brown hair colour, as it looks from the angle of image 1. Do not copy anything else from image 2. One girl only, same illustration style.",
+   "negative": "purple skirt, lavender, ombre, changed pose, changed camera angle, different girl, two girls, photo, 3d render, adult, black outlines, blurry, lowres, text, watermark, cropped feet, cropped head"
+  },
+  {
+   "id": "hair_ponytail_high__br",
+   "mode": "edit",
+   "style": false,
+   "inputs": [
+    "art-src/template/views/base_br.png",
+    "art-src/gen/13_hairstyles/hair_ponytail_high_s1.png"
+   ],
+   "seeds": [
+    1,
+    2
+   ],
+   "prompt": "Image 1 shows a little girl seen from a three-quarter back view from behind and to the right: mostly her back, only a glimpse of her right cheek and ear. Image 2 shows the same girl from the front with a high ponytail hairstyle. Keep her facing away from the viewer exactly as in image 1, pose, body, skin, lilac camisole and shorts, size, position and plain white background exactly the same. Give her exactly the same hairstyle as in image 2: the same cut, length, curls, volume, bangs, parting and brown hair colour, as it looks from the angle of image 1, seen from behind. Do not copy anything else from image 2. One girl only, same illustration style.",
+   "negative": "face visible, front view, girl facing the viewer, turned around, changed pose, different girl, two girls, photo, 3d render, adult, black outlines, blurry, lowres, text, watermark, cropped feet, cropped head"
+  },
+  {
+   "id": "hair_ponytail_high__b",
+   "mode": "edit",
+   "style": false,
+   "inputs": [
+    "art-src/template/views/base_b.png",
+    "art-src/gen/13_hairstyles/hair_ponytail_high_s1.png"
+   ],
+   "seeds": [
+    1,
+    2
+   ],
+   "prompt": "Image 1 shows a little girl seen from directly behind: we see her back, the back of her head and her heels, and her face is not visible. Image 2 shows the same girl from the front with a high ponytail hairstyle. Keep her facing away from the viewer exactly as in image 1, pose, body, skin, lilac camisole and shorts, size, position and plain white background exactly the same. Give her exactly the same hairstyle as in image 2: the same cut, length, curls, volume, bangs, parting and brown hair colour, as it looks from the angle of image 1, seen from behind. Do not copy anything else from image 2. One girl only, same illustration style.",
+   "negative": "face visible, front view, girl facing the viewer, turned around, changed pose, different girl, two girls, photo, 3d render, adult, black outlines, blurry, lowres, text, watermark, cropped feet, cropped head"
+  },
+  {
+   "id": "hair_space_buns__fr",
+   "mode": "edit",
+   "style": false,
+   "inputs": [
+    "art-src/template/views/base_fr.png",
+    "art-src/gen/13_hairstyles/hair_space_buns_s1.png"
+   ],
+   "seeds": [
+    1,
+    2
+   ],
+   "prompt": "Image 1 shows a little girl seen from a three-quarter front view, her face turned to the right. Image 2 shows the same girl from the front with a space buns hairstyle. Keep image 1's camera angle, face, pose, body, skin, lilac camisole and shorts, size, position and plain white background exactly the same. Give her exactly the same hairstyle as in image 2: the same cut, length, curls, volume, bangs, parting and brown hair colour, as it looks from the angle of image 1. Do not copy anything else from image 2. One girl only, same illustration style.",
+   "negative": "purple skirt, lavender, ombre, changed pose, changed camera angle, different girl, two girls, photo, 3d render, adult, black outlines, blurry, lowres, text, watermark, cropped feet, cropped head"
+  },
+  {
+   "id": "hair_space_buns__r",
+   "mode": "edit",
+   "style": false,
+   "inputs": [
+    "art-src/template/views/base_r.png",
+    "art-src/gen/13_hairstyles/hair_space_buns_s1.png"
+   ],
+   "seeds": [
+    1,
+    2
+   ],
+   "prompt": "Image 1 shows a little girl seen from side profile, facing right. Image 2 shows the same girl from the front with a space buns hairstyle. Keep image 1's camera angle, face, pose, body, skin, lilac camisole and shorts, size, position and plain white background exactly the same. Give her exactly the same hairstyle as in image 2: the same cut, length, curls, volume, bangs, parting and brown hair colour, as it looks from the angle of image 1. Do not copy anything else from image 2. One girl only, same illustration style.",
+   "negative": "purple skirt, lavender, ombre, changed pose, changed camera angle, different girl, two girls, photo, 3d render, adult, black outlines, blurry, lowres, text, watermark, cropped feet, cropped head"
+  },
+  {
+   "id": "hair_space_buns__br",
+   "mode": "edit",
+   "style": false,
+   "inputs": [
+    "art-src/template/views/base_br.png",
+    "art-src/gen/13_hairstyles/hair_space_buns_s1.png"
+   ],
+   "seeds": [
+    1,
+    2
+   ],
+   "prompt": "Image 1 shows a little girl seen from a three-quarter back view from behind and to the right: mostly her back, only a glimpse of her right cheek and ear. Image 2 shows the same girl from the front with a space buns hairstyle. Keep her facing away from the viewer exactly as in image 1, pose, body, skin, lilac camisole and shorts, size, position and plain white background exactly the same. Give her exactly the same hairstyle as in image 2: the same cut, length, curls, volume, bangs, parting and brown hair colour, as it looks from the angle of image 1, seen from behind. Do not copy anything else from image 2. One girl only, same illustration style.",
+   "negative": "face visible, front view, girl facing the viewer, turned around, changed pose, different girl, two girls, photo, 3d render, adult, black outlines, blurry, lowres, text, watermark, cropped feet, cropped head"
+  },
+  {
+   "id": "hair_space_buns__b",
+   "mode": "edit",
+   "style": false,
+   "inputs": [
+    "art-src/template/views/base_b.png",
+    "art-src/gen/13_hairstyles/hair_space_buns_s1.png"
+   ],
+   "seeds": [
+    1,
+    2
+   ],
+   "prompt": "Image 1 shows a little girl seen from directly behind: we see her back, the back of her head and her heels, and her face is not visible. Image 2 shows the same girl from the front with a space buns hairstyle. Keep her facing away from the viewer exactly as in image 1, pose, body, skin, lilac camisole and shorts, size, position and plain white background exactly the same. Give her exactly the same hairstyle as in image 2: the same cut, length, curls, volume, bangs, parting and brown hair colour, as it looks from the angle of image 1, seen from behind. Do not copy anything else from image 2. One girl only, same illustration style.",
+   "negative": "face visible, front view, girl facing the viewer, turned around, changed pose, different girl, two girls, photo, 3d render, adult, black outlines, blurry, lowres, text, watermark, cropped feet, cropped head"
+  },
+  {
+   "id": "hair_afro_curly__fr",
+   "mode": "edit",
+   "style": false,
+   "inputs": [
+    "art-src/template/views/base_fr.png",
+    "art-src/gen/13_hairstyles/hair_afro_curly_s1.png"
+   ],
+   "seeds": [
+    1,
+    2
+   ],
+   "prompt": "Image 1 shows a little girl seen from a three-quarter front view, her face turned to the right. Image 2 shows the same girl from the front with a curly afro hairstyle. Keep image 1's camera angle, face, pose, body, skin, lilac camisole and shorts, size, position and plain white background exactly the same. Give her exactly the same hairstyle as in image 2: the same cut, length, curls, volume, bangs, parting and brown hair colour, as it looks from the angle of image 1. Do not copy anything else from image 2. One girl only, same illustration style.",
+   "negative": "purple skirt, lavender, ombre, changed pose, changed camera angle, different girl, two girls, photo, 3d render, adult, black outlines, blurry, lowres, text, watermark, cropped feet, cropped head"
+  },
+  {
+   "id": "hair_afro_curly__r",
+   "mode": "edit",
+   "style": false,
+   "inputs": [
+    "art-src/template/views/base_r.png",
+    "art-src/gen/13_hairstyles/hair_afro_curly_s1.png"
+   ],
+   "seeds": [
+    1,
+    2
+   ],
+   "prompt": "Image 1 shows a little girl seen from side profile, facing right. Image 2 shows the same girl from the front with a curly afro hairstyle. Keep image 1's camera angle, face, pose, body, skin, lilac camisole and shorts, size, position and plain white background exactly the same. Give her exactly the same hairstyle as in image 2: the same cut, length, curls, volume, bangs, parting and brown hair colour, as it looks from the angle of image 1. Do not copy anything else from image 2. One girl only, same illustration style.",
+   "negative": "purple skirt, lavender, ombre, changed pose, changed camera angle, different girl, two girls, photo, 3d render, adult, black outlines, blurry, lowres, text, watermark, cropped feet, cropped head"
+  },
+  {
+   "id": "hair_afro_curly__br",
+   "mode": "edit",
+   "style": false,
+   "inputs": [
+    "art-src/template/views/base_br.png",
+    "art-src/gen/13_hairstyles/hair_afro_curly_s1.png"
+   ],
+   "seeds": [
+    1,
+    2
+   ],
+   "prompt": "Image 1 shows a little girl seen from a three-quarter back view from behind and to the right: mostly her back, only a glimpse of her right cheek and ear. Image 2 shows the same girl from the front with a curly afro hairstyle. Keep her facing away from the viewer exactly as in image 1, pose, body, skin, lilac camisole and shorts, size, position and plain white background exactly the same. Give her exactly the same hairstyle as in image 2: the same cut, length, curls, volume, bangs, parting and brown hair colour, as it looks from the angle of image 1, seen from behind. Do not copy anything else from image 2. One girl only, same illustration style.",
+   "negative": "face visible, front view, girl facing the viewer, turned around, changed pose, different girl, two girls, photo, 3d render, adult, black outlines, blurry, lowres, text, watermark, cropped feet, cropped head"
+  },
+  {
+   "id": "hair_afro_curly__b",
+   "mode": "edit",
+   "style": false,
+   "inputs": [
+    "art-src/template/views/base_b.png",
+    "art-src/gen/13_hairstyles/hair_afro_curly_s1.png"
+   ],
+   "seeds": [
+    1,
+    2
+   ],
+   "prompt": "Image 1 shows a little girl seen from directly behind: we see her back, the back of her head and her heels, and her face is not visible. Image 2 shows the same girl from the front with a curly afro hairstyle. Keep her facing away from the viewer exactly as in image 1, pose, body, skin, lilac camisole and shorts, size, position and plain white background exactly the same. Give her exactly the same hairstyle as in image 2: the same cut, length, curls, volume, bangs, parting and brown hair colour, as it looks from the angle of image 1, seen from behind. Do not copy anything else from image 2. One girl only, same illustration style.",
+   "negative": "face visible, front view, girl facing the viewer, turned around, changed pose, different girl, two girls, photo, 3d render, adult, black outlines, blurry, lowres, text, watermark, cropped feet, cropped head"
+  },
+  {
+   "id": "hair_straight_bangs__fr",
+   "mode": "edit",
+   "style": false,
+   "inputs": [
+    "art-src/template/views/base_fr.png",
+    "art-src/gen/13_hairstyles/hair_straight_bangs_s1.png"
+   ],
+   "seeds": [
+    1,
+    2
+   ],
+   "prompt": "Image 1 shows a little girl seen from a three-quarter front view, her face turned to the right. Image 2 shows the same girl from the front with a long & bangs hairstyle. Keep image 1's camera angle, face, pose, body, skin, lilac camisole and shorts, size, position and plain white background exactly the same. Give her exactly the same hairstyle as in image 2: the same cut, length, curls, volume, bangs, parting and brown hair colour, as it looks from the angle of image 1. Do not copy anything else from image 2. One girl only, same illustration style.",
+   "negative": "purple skirt, lavender, ombre, changed pose, changed camera angle, different girl, two girls, photo, 3d render, adult, black outlines, blurry, lowres, text, watermark, cropped feet, cropped head"
+  },
+  {
+   "id": "hair_straight_bangs__r",
+   "mode": "edit",
+   "style": false,
+   "inputs": [
+    "art-src/template/views/base_r.png",
+    "art-src/gen/13_hairstyles/hair_straight_bangs_s1.png"
+   ],
+   "seeds": [
+    1,
+    2
+   ],
+   "prompt": "Image 1 shows a little girl seen from side profile, facing right. Image 2 shows the same girl from the front with a long & bangs hairstyle. Keep image 1's camera angle, face, pose, body, skin, lilac camisole and shorts, size, position and plain white background exactly the same. Give her exactly the same hairstyle as in image 2: the same cut, length, curls, volume, bangs, parting and brown hair colour, as it looks from the angle of image 1. Do not copy anything else from image 2. One girl only, same illustration style.",
+   "negative": "purple skirt, lavender, ombre, changed pose, changed camera angle, different girl, two girls, photo, 3d render, adult, black outlines, blurry, lowres, text, watermark, cropped feet, cropped head"
+  },
+  {
+   "id": "hair_straight_bangs__br",
+   "mode": "edit",
+   "style": false,
+   "inputs": [
+    "art-src/template/views/base_br.png",
+    "art-src/gen/13_hairstyles/hair_straight_bangs_s1.png"
+   ],
+   "seeds": [
+    1,
+    2
+   ],
+   "prompt": "Image 1 shows a little girl seen from a three-quarter back view from behind and to the right: mostly her back, only a glimpse of her right cheek and ear. Image 2 shows the same girl from the front with a long & bangs hairstyle. Keep her facing away from the viewer exactly as in image 1, pose, body, skin, lilac camisole and shorts, size, position and plain white background exactly the same. Give her exactly the same hairstyle as in image 2: the same cut, length, curls, volume, bangs, parting and brown hair colour, as it looks from the angle of image 1, seen from behind. Do not copy anything else from image 2. One girl only, same illustration style.",
+   "negative": "face visible, front view, girl facing the viewer, turned around, changed pose, different girl, two girls, photo, 3d render, adult, black outlines, blurry, lowres, text, watermark, cropped feet, cropped head"
+  },
+  {
+   "id": "hair_straight_bangs__b",
+   "mode": "edit",
+   "style": false,
+   "inputs": [
+    "art-src/template/views/base_b.png",
+    "art-src/gen/13_hairstyles/hair_straight_bangs_s1.png"
+   ],
+   "seeds": [
+    1,
+    2
+   ],
+   "prompt": "Image 1 shows a little girl seen from directly behind: we see her back, the back of her head and her heels, and her face is not visible. Image 2 shows the same girl from the front with a long & bangs hairstyle. Keep her facing away from the viewer exactly as in image 1, pose, body, skin, lilac camisole and shorts, size, position and plain white background exactly the same. Give her exactly the same hairstyle as in image 2: the same cut, length, curls, volume, bangs, parting and brown hair colour, as it looks from the angle of image 1, seen from behind. Do not copy anything else from image 2. One girl only, same illustration style.",
+   "negative": "face visible, front view, girl facing the viewer, turned around, changed pose, different girl, two girls, photo, 3d render, adult, black outlines, blurry, lowres, text, watermark, cropped feet, cropped head"
+  },
+  {
+   "id": "hair_pixie__fr",
+   "mode": "edit",
+   "style": false,
+   "inputs": [
+    "art-src/template/views/base_fr.png",
+    "art-src/gen/13_hairstyles/hair_pixie_s3.png"
+   ],
+   "seeds": [
+    1,
+    2
+   ],
+   "prompt": "Image 1 shows a little girl seen from a three-quarter front view, her face turned to the right. Image 2 shows the same girl from the front with a pixie cut hairstyle. Keep image 1's camera angle, face, pose, body, skin, lilac camisole and shorts, size, position and plain white background exactly the same. Give her exactly the same hairstyle as in image 2: the same cut, length, curls, volume, bangs, parting and brown hair colour, as it looks from the angle of image 1. Do not copy anything else from image 2. One girl only, same illustration style.",
+   "negative": "purple skirt, lavender, ombre, changed pose, changed camera angle, different girl, two girls, photo, 3d render, adult, black outlines, blurry, lowres, text, watermark, cropped feet, cropped head"
+  },
+  {
+   "id": "hair_pixie__r",
+   "mode": "edit",
+   "style": false,
+   "inputs": [
+    "art-src/template/views/base_r.png",
+    "art-src/gen/13_hairstyles/hair_pixie_s3.png"
+   ],
+   "seeds": [
+    1,
+    2
+   ],
+   "prompt": "Image 1 shows a little girl seen from side profile, facing right. Image 2 shows the same girl from the front with a pixie cut hairstyle. Keep image 1's camera angle, face, pose, body, skin, lilac camisole and shorts, size, position and plain white background exactly the same. Give her exactly the same hairstyle as in image 2: the same cut, length, curls, volume, bangs, parting and brown hair colour, as it looks from the angle of image 1. Do not copy anything else from image 2. One girl only, same illustration style.",
+   "negative": "purple skirt, lavender, ombre, changed pose, changed camera angle, different girl, two girls, photo, 3d render, adult, black outlines, blurry, lowres, text, watermark, cropped feet, cropped head"
+  },
+  {
+   "id": "hair_pixie__br",
+   "mode": "edit",
+   "style": false,
+   "inputs": [
+    "art-src/template/views/base_br.png",
+    "art-src/gen/13_hairstyles/hair_pixie_s3.png"
+   ],
+   "seeds": [
+    1,
+    2
+   ],
+   "prompt": "Image 1 shows a little girl seen from a three-quarter back view from behind and to the right: mostly her back, only a glimpse of her right cheek and ear. Image 2 shows the same girl from the front with a pixie cut hairstyle. Keep her facing away from the viewer exactly as in image 1, pose, body, skin, lilac camisole and shorts, size, position and plain white background exactly the same. Give her exactly the same hairstyle as in image 2: the same cut, length, curls, volume, bangs, parting and brown hair colour, as it looks from the angle of image 1, seen from behind. Do not copy anything else from image 2. One girl only, same illustration style.",
+   "negative": "face visible, front view, girl facing the viewer, turned around, changed pose, different girl, two girls, photo, 3d render, adult, black outlines, blurry, lowres, text, watermark, cropped feet, cropped head"
+  },
+  {
+   "id": "hair_pixie__b",
+   "mode": "edit",
+   "style": false,
+   "inputs": [
+    "art-src/template/views/base_b.png",
+    "art-src/gen/13_hairstyles/hair_pixie_s3.png"
+   ],
+   "seeds": [
+    1,
+    2
+   ],
+   "prompt": "Image 1 shows a little girl seen from directly behind: we see her back, the back of her head and her heels, and her face is not visible. Image 2 shows the same girl from the front with a pixie cut hairstyle. Keep her facing away from the viewer exactly as in image 1, pose, body, skin, lilac camisole and shorts, size, position and plain white background exactly the same. Give her exactly the same hairstyle as in image 2: the same cut, length, curls, volume, bangs, parting and brown hair colour, as it looks from the angle of image 1, seen from behind. Do not copy anything else from image 2. One girl only, same illustration style.",
+   "negative": "face visible, front view, girl facing the viewer, turned around, changed pose, different girl, two girls, photo, 3d render, adult, black outlines, blurry, lowres, text, watermark, cropped feet, cropped head"
+  },
+  {
+   "id": "hair_ponytail_side__fr",
+   "mode": "edit",
+   "style": false,
+   "inputs": [
+    "art-src/template/views/base_fr.png",
+    "art-src/gen/13_hairstyles/hair_ponytail_side_s1.png"
+   ],
+   "seeds": [
+    1,
+    2
+   ],
+   "prompt": "Image 1 shows a little girl seen from a three-quarter front view, her face turned to the right. Image 2 shows the same girl from the front with a side ponytail hairstyle. Keep image 1's camera angle, face, pose, body, skin, lilac camisole and shorts, size, position and plain white background exactly the same. Give her exactly the same hairstyle as in image 2: the same cut, length, curls, volume, bangs, parting and brown hair colour, as it looks from the angle of image 1. Do not copy anything else from image 2. One girl only, same illustration style.",
+   "negative": "purple skirt, lavender, ombre, changed pose, changed camera angle, different girl, two girls, photo, 3d render, adult, black outlines, blurry, lowres, text, watermark, cropped feet, cropped head"
+  },
+  {
+   "id": "hair_ponytail_side__r",
+   "mode": "edit",
+   "style": false,
+   "inputs": [
+    "art-src/template/views/base_r.png",
+    "art-src/gen/13_hairstyles/hair_ponytail_side_s1.png"
+   ],
+   "seeds": [
+    1,
+    2
+   ],
+   "prompt": "Image 1 shows a little girl seen from side profile, facing right. Image 2 shows the same girl from the front with a side ponytail hairstyle. Keep image 1's camera angle, face, pose, body, skin, lilac camisole and shorts, size, position and plain white background exactly the same. Give her exactly the same hairstyle as in image 2: the same cut, length, curls, volume, bangs, parting and brown hair colour, as it looks from the angle of image 1. Do not copy anything else from image 2. One girl only, same illustration style.",
+   "negative": "purple skirt, lavender, ombre, changed pose, changed camera angle, different girl, two girls, photo, 3d render, adult, black outlines, blurry, lowres, text, watermark, cropped feet, cropped head"
+  },
+  {
+   "id": "hair_ponytail_side__br",
+   "mode": "edit",
+   "style": false,
+   "inputs": [
+    "art-src/template/views/base_br.png",
+    "art-src/gen/13_hairstyles/hair_ponytail_side_s1.png"
+   ],
+   "seeds": [
+    1,
+    2
+   ],
+   "prompt": "Image 1 shows a little girl seen from a three-quarter back view from behind and to the right: mostly her back, only a glimpse of her right cheek and ear. Image 2 shows the same girl from the front with a side ponytail hairstyle. Keep her facing away from the viewer exactly as in image 1, pose, body, skin, lilac camisole and shorts, size, position and plain white background exactly the same. Give her exactly the same hairstyle as in image 2: the same cut, length, curls, volume, bangs, parting and brown hair colour, as it looks from the angle of image 1, seen from behind. Do not copy anything else from image 2. One girl only, same illustration style.",
+   "negative": "face visible, front view, girl facing the viewer, turned around, changed pose, different girl, two girls, photo, 3d render, adult, black outlines, blurry, lowres, text, watermark, cropped feet, cropped head"
+  },
+  {
+   "id": "hair_ponytail_side__b",
+   "mode": "edit",
+   "style": false,
+   "inputs": [
+    "art-src/template/views/base_b.png",
+    "art-src/gen/13_hairstyles/hair_ponytail_side_s1.png"
+   ],
+   "seeds": [
+    1,
+    2
+   ],
+   "prompt": "Image 1 shows a little girl seen from directly behind: we see her back, the back of her head and her heels, and her face is not visible. Image 2 shows the same girl from the front with a side ponytail hairstyle. Keep her facing away from the viewer exactly as in image 1, pose, body, skin, lilac camisole and shorts, size, position and plain white background exactly the same. Give her exactly the same hairstyle as in image 2: the same cut, length, curls, volume, bangs, parting and brown hair colour, as it looks from the angle of image 1, seen from behind. Do not copy anything else from image 2. One girl only, same illustration style.",
+   "negative": "face visible, front view, girl facing the viewer, turned around, changed pose, different girl, two girls, photo, 3d render, adult, black outlines, blurry, lowres, text, watermark, cropped feet, cropped head"
+  },
+  {
+   "id": "hair_halfup_clip__fr",
+   "mode": "edit",
+   "style": false,
+   "inputs": [
+    "art-src/template/views/base_fr.png",
+    "art-src/gen/13_hairstyles/hair_halfup_clip_s1.png"
+   ],
+   "seeds": [
+    1,
+    2
+   ],
+   "prompt": "Image 1 shows a little girl seen from a three-quarter front view, her face turned to the right. Image 2 shows the same girl from the front with a half-up hairstyle. Keep image 1's camera angle, face, pose, body, skin, lilac camisole and shorts, size, position and plain white background exactly the same. Give her exactly the same hairstyle as in image 2: the same cut, length, curls, volume, bangs, parting and brown hair colour, as it looks from the angle of image 1. Do not copy anything else from image 2. One girl only, same illustration style.",
+   "negative": "purple skirt, lavender, ombre, changed pose, changed camera angle, different girl, two girls, photo, 3d render, adult, black outlines, blurry, lowres, text, watermark, cropped feet, cropped head"
+  },
+  {
+   "id": "hair_halfup_clip__r",
+   "mode": "edit",
+   "style": false,
+   "inputs": [
+    "art-src/template/views/base_r.png",
+    "art-src/gen/13_hairstyles/hair_halfup_clip_s1.png"
+   ],
+   "seeds": [
+    1,
+    2
+   ],
+   "prompt": "Image 1 shows a little girl seen from side profile, facing right. Image 2 shows the same girl from the front with a half-up hairstyle. Keep image 1's camera angle, face, pose, body, skin, lilac camisole and shorts, size, position and plain white background exactly the same. Give her exactly the same hairstyle as in image 2: the same cut, length, curls, volume, bangs, parting and brown hair colour, as it looks from the angle of image 1. Do not copy anything else from image 2. One girl only, same illustration style.",
+   "negative": "purple skirt, lavender, ombre, changed pose, changed camera angle, different girl, two girls, photo, 3d render, adult, black outlines, blurry, lowres, text, watermark, cropped feet, cropped head"
+  },
+  {
+   "id": "hair_halfup_clip__br",
+   "mode": "edit",
+   "style": false,
+   "inputs": [
+    "art-src/template/views/base_br.png",
+    "art-src/gen/13_hairstyles/hair_halfup_clip_s1.png"
+   ],
+   "seeds": [
+    1,
+    2
+   ],
+   "prompt": "Image 1 shows a little girl seen from a three-quarter back view from behind and to the right: mostly her back, only a glimpse of her right cheek and ear. Image 2 shows the same girl from the front with a half-up hairstyle. Keep her facing away from the viewer exactly as in image 1, pose, body, skin, lilac camisole and shorts, size, position and plain white background exactly the same. Give her exactly the same hairstyle as in image 2: the same cut, length, curls, volume, bangs, parting and brown hair colour, as it looks from the angle of image 1, seen from behind. Do not copy anything else from image 2. One girl only, same illustration style.",
+   "negative": "face visible, front view, girl facing the viewer, turned around, changed pose, different girl, two girls, photo, 3d render, adult, black outlines, blurry, lowres, text, watermark, cropped feet, cropped head"
+  },
+  {
+   "id": "hair_halfup_clip__b",
+   "mode": "edit",
+   "style": false,
+   "inputs": [
+    "art-src/template/views/base_b.png",
+    "art-src/gen/13_hairstyles/hair_halfup_clip_s1.png"
+   ],
+   "seeds": [
+    1,
+    2
+   ],
+   "prompt": "Image 1 shows a little girl seen from directly behind: we see her back, the back of her head and her heels, and her face is not visible. Image 2 shows the same girl from the front with a half-up hairstyle. Keep her facing away from the viewer exactly as in image 1, pose, body, skin, lilac camisole and shorts, size, position and plain white background exactly the same. Give her exactly the same hairstyle as in image 2: the same cut, length, curls, volume, bangs, parting and brown hair colour, as it looks from the angle of image 1, seen from behind. Do not copy anything else from image 2. One girl only, same illustration style.",
+   "negative": "face visible, front view, girl facing the viewer, turned around, changed pose, different girl, two girls, photo, 3d render, adult, black outlines, blurry, lowres, text, watermark, cropped feet, cropped head"
+  },
+  {
+   "id": "hair_wavy_shoulder__fr",
+   "mode": "edit",
+   "style": false,
+   "inputs": [
+    "art-src/template/views/base_fr.png",
+    "art-src/gen/13_hairstyles/hair_wavy_shoulder_s1.png"
+   ],
+   "seeds": [
+    1,
+    2
+   ],
+   "prompt": "Image 1 shows a little girl seen from a three-quarter front view, her face turned to the right. Image 2 shows the same girl from the front with a shoulder waves hairstyle. Keep image 1's camera angle, face, pose, body, skin, lilac camisole and shorts, size, position and plain white background exactly the same. Give her exactly the same hairstyle as in image 2: the same cut, length, curls, volume, bangs, parting and brown hair colour, as it looks from the angle of image 1. Do not copy anything else from image 2. One girl only, same illustration style.",
+   "negative": "purple skirt, lavender, ombre, changed pose, changed camera angle, different girl, two girls, photo, 3d render, adult, black outlines, blurry, lowres, text, watermark, cropped feet, cropped head"
+  },
+  {
+   "id": "hair_wavy_shoulder__r",
+   "mode": "edit",
+   "style": false,
+   "inputs": [
+    "art-src/template/views/base_r.png",
+    "art-src/gen/13_hairstyles/hair_wavy_shoulder_s1.png"
+   ],
+   "seeds": [
+    1,
+    2
+   ],
+   "prompt": "Image 1 shows a little girl seen from side profile, facing right. Image 2 shows the same girl from the front with a shoulder waves hairstyle. Keep image 1's camera angle, face, pose, body, skin, lilac camisole and shorts, size, position and plain white background exactly the same. Give her exactly the same hairstyle as in image 2: the same cut, length, curls, volume, bangs, parting and brown hair colour, as it looks from the angle of image 1. Do not copy anything else from image 2. One girl only, same illustration style.",
+   "negative": "purple skirt, lavender, ombre, changed pose, changed camera angle, different girl, two girls, photo, 3d render, adult, black outlines, blurry, lowres, text, watermark, cropped feet, cropped head"
+  },
+  {
+   "id": "hair_wavy_shoulder__br",
+   "mode": "edit",
+   "style": false,
+   "inputs": [
+    "art-src/template/views/base_br.png",
+    "art-src/gen/13_hairstyles/hair_wavy_shoulder_s1.png"
+   ],
+   "seeds": [
+    1,
+    2
+   ],
+   "prompt": "Image 1 shows a little girl seen from a three-quarter back view from behind and to the right: mostly her back, only a glimpse of her right cheek and ear. Image 2 shows the same girl from the front with a shoulder waves hairstyle. Keep her facing away from the viewer exactly as in image 1, pose, body, skin, lilac camisole and shorts, size, position and plain white background exactly the same. Give her exactly the same hairstyle as in image 2: the same cut, length, curls, volume, bangs, parting and brown hair colour, as it looks from the angle of image 1, seen from behind. Do not copy anything else from image 2. One girl only, same illustration style.",
+   "negative": "face visible, front view, girl facing the viewer, turned around, changed pose, different girl, two girls, photo, 3d render, adult, black outlines, blurry, lowres, text, watermark, cropped feet, cropped head"
+  },
+  {
+   "id": "hair_wavy_shoulder__b",
+   "mode": "edit",
+   "style": false,
+   "inputs": [
+    "art-src/template/views/base_b.png",
+    "art-src/gen/13_hairstyles/hair_wavy_shoulder_s1.png"
+   ],
+   "seeds": [
+    1,
+    2
+   ],
+   "prompt": "Image 1 shows a little girl seen from directly behind: we see her back, the back of her head and her heels, and her face is not visible. Image 2 shows the same girl from the front with a shoulder waves hairstyle. Keep her facing away from the viewer exactly as in image 1, pose, body, skin, lilac camisole and shorts, size, position and plain white background exactly the same. Give her exactly the same hairstyle as in image 2: the same cut, length, curls, volume, bangs, parting and brown hair colour, as it looks from the angle of image 1, seen from behind. Do not copy anything else from image 2. One girl only, same illustration style.",
+   "negative": "face visible, front view, girl facing the viewer, turned around, changed pose, different girl, two girls, photo, 3d render, adult, black outlines, blurry, lowres, text, watermark, cropped feet, cropped head"
+  }
+ ]
+}

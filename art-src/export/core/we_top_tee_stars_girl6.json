@@ -1,0 +1,30 @@
+{
+  "id": "we_top_tee_stars_girl6",
+  "collection": "we",
+  "slot": "top",
+  "name": "Star Tee",
+  "parts": [
+    {
+      "part": "main",
+      "file": "wardrobe/we/we_top_tee_stars_girl6__main.webp",
+      "offset": [
+        257,
+        728
+      ],
+      "size": [
+        537,
+        790
+      ],
+      "z": 312,
+      "group": "body"
+    }
+  ],
+  "thumb": "wardrobe/we/we_top_tee_stars_girl6__thumb.webp",
+  "tags": [
+    "western",
+    "everyday"
+  ],
+  "bodies": [
+    "girl6"
+  ]
+}

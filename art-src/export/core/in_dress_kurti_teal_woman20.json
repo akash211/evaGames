@@ -1,0 +1,30 @@
+{
+  "id": "in_dress_kurti_teal_woman20",
+  "collection": "in",
+  "slot": "dress",
+  "name": "Teal Kurti",
+  "parts": [
+    {
+      "part": "main",
+      "file": "wardrobe/in/in_dress_kurti_teal_woman20__main.webp",
+      "offset": [
+        226,
+        512
+      ],
+      "size": [
+        591,
+        1377
+      ],
+      "z": 322,
+      "group": "body"
+    }
+  ],
+  "thumb": "wardrobe/in/in_dress_kurti_teal_woman20__thumb.webp",
+  "tags": [
+    "indian",
+    "everyday"
+  ],
+  "bodies": [
+    "woman20"
+  ]
+}

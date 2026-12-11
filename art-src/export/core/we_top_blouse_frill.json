@@ -1,0 +1,27 @@
+{
+  "id": "we_top_blouse_frill",
+  "collection": "we",
+  "slot": "top",
+  "name": "Frilly Blouse",
+  "parts": [
+    {
+      "part": "main",
+      "file": "wardrobe/we/we_top_blouse_frill__main.webp",
+      "offset": [
+        261,
+        715
+      ],
+      "size": [
+        541,
+        569
+      ],
+      "z": 312,
+      "group": "body"
+    }
+  ],
+  "thumb": "wardrobe/we/we_top_blouse_frill__thumb.webp",
+  "tags": [
+    "western",
+    "party"
+  ]
+}

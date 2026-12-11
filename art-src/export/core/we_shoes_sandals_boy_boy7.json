@@ -1,0 +1,30 @@
+{
+  "id": "we_shoes_sandals_boy_boy7",
+  "collection": "we",
+  "slot": "shoes",
+  "name": "Sandals",
+  "parts": [
+    {
+      "part": "main",
+      "file": "wardrobe/we/we_shoes_sandals_boy_boy7__main.webp",
+      "offset": [
+        301,
+        738
+      ],
+      "size": [
+        454,
+        1243
+      ],
+      "z": 232,
+      "group": "body"
+    }
+  ],
+  "thumb": "wardrobe/we/we_shoes_sandals_boy_boy7__thumb.webp",
+  "tags": [
+    "western",
+    "summer"
+  ],
+  "bodies": [
+    "boy7"
+  ]
+}

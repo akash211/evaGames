@@ -1,0 +1,30 @@
+{
+  "id": "we_bottom_leggings_pink_girl6",
+  "collection": "we",
+  "slot": "bottom",
+  "name": "Pink Leggings",
+  "parts": [
+    {
+      "part": "main",
+      "file": "wardrobe/we/we_bottom_leggings_pink_girl6__main.webp",
+      "offset": [
+        315,
+        1255
+      ],
+      "size": [
+        426,
+        611
+      ],
+      "z": 302,
+      "group": "body"
+    }
+  ],
+  "thumb": "wardrobe/we/we_bottom_leggings_pink_girl6__thumb.webp",
+  "tags": [
+    "western",
+    "sporty"
+  ],
+  "bodies": [
+    "girl6"
+  ]
+}

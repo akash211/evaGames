@@ -1,0 +1,27 @@
+{
+  "id": "in_anklet_payal",
+  "collection": "in",
+  "slot": "anklets",
+  "name": "Payal Anklets",
+  "parts": [
+    {
+      "part": "main",
+      "file": "wardrobe/in/in_anklet_payal__main.webp",
+      "offset": [
+        276,
+        1633
+      ],
+      "size": [
+        598,
+        415
+      ],
+      "z": 242,
+      "group": "body"
+    }
+  ],
+  "thumb": "wardrobe/in/in_anklet_payal__thumb.webp",
+  "tags": [
+    "indian",
+    "jewellery"
+  ]
+}

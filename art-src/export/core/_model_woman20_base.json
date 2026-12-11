@@ -1,0 +1,15 @@
+{
+  "part": "base",
+  "file": "avatar/model_woman20__base.webp",
+  "offset": [
+    249,
+    73
+  ],
+  "size": [
+    533,
+    1927
+  ],
+  "z": 200,
+  "group": "body",
+  "includesInnerwear": true
+}

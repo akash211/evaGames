@@ -1,0 +1,27 @@
+{
+  "id": "in_bottom_churidar",
+  "collection": "in",
+  "slot": "bottom",
+  "name": "Churidar",
+  "parts": [
+    {
+      "part": "main",
+      "file": "wardrobe/in/in_bottom_churidar__main.webp",
+      "offset": [
+        300,
+        1204
+      ],
+      "size": [
+        459,
+        683
+      ],
+      "z": 302,
+      "group": "body"
+    }
+  ],
+  "thumb": "wardrobe/in/in_bottom_churidar__thumb.webp",
+  "tags": [
+    "indian",
+    "cultural"
+  ]
+}

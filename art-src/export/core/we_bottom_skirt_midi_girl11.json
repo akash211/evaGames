@@ -1,0 +1,30 @@
+{
+  "id": "we_bottom_skirt_midi_girl11",
+  "collection": "we",
+  "slot": "bottom",
+  "name": "Midi Skirt",
+  "parts": [
+    {
+      "part": "main",
+      "file": "wardrobe/we/we_bottom_skirt_midi_girl11__main.webp",
+      "offset": [
+        111,
+        919
+      ],
+      "size": [
+        825,
+        879
+      ],
+      "z": 302,
+      "group": "body"
+    }
+  ],
+  "thumb": "wardrobe/we/we_bottom_skirt_midi_girl11__thumb.webp",
+  "tags": [
+    "western",
+    "party"
+  ],
+  "bodies": [
+    "girl11"
+  ]
+}

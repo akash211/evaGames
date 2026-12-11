@@ -1,0 +1,370 @@
+{
+ "name": "21_footwear",
+ "notes": "0.3: 14 footwear (heels <= 2 cm), fronts on the hair-cap base, 3 seeds.",
+ "jobs": [
+  {
+   "id": "we_shoes_sandals_strappy",
+   "mode": "edit",
+   "inputs": [
+    "art-src/template/base_haircap_v1.png"
+   ],
+   "seeds": [
+    1,
+    2,
+    3
+   ],
+   "kind": "clothes",
+   "base": "art-src/template/base_haircap_v1.png",
+   "region": [
+    0.15,
+    0.85,
+    0.85,
+    1.0
+   ],
+   "name": "Strappy Sandals",
+   "tags": "western,summer",
+   "bodies": [
+    "girl"
+   ],
+   "prompt": "Put tan leather strappy children's sandals with a buckle at the ankle on her bare feet. Flat or very low soles, made for a child. Change nothing else: keep her pose, arms, hands, body, face, hair cap, skin and the white background exactly the same. Same illustration style."
+  },
+  {
+   "id": "we_shoes_sandals_flower",
+   "mode": "edit",
+   "inputs": [
+    "art-src/template/base_haircap_v1.png"
+   ],
+   "seeds": [
+    1,
+    2,
+    3
+   ],
+   "kind": "clothes",
+   "base": "art-src/template/base_haircap_v1.png",
+   "region": [
+    0.15,
+    0.85,
+    0.85,
+    1.0
+   ],
+   "name": "Flower Sandals",
+   "tags": "western,summer,flowers",
+   "bodies": [
+    "girl"
+   ],
+   "prompt": "Put white children's sandals with a big pink flower on each toe strap on her bare feet. Flat or very low soles, made for a child. Change nothing else: keep her pose, arms, hands, body, face, hair cap, skin and the white background exactly the same. Same illustration style."
+  },
+  {
+   "id": "we_shoes_sandals_sport",
+   "mode": "edit",
+   "inputs": [
+    "art-src/template/base_haircap_v1.png"
+   ],
+   "seeds": [
+    1,
+    2,
+    3
+   ],
+   "kind": "clothes",
+   "base": "art-src/template/base_haircap_v1.png",
+   "region": [
+    0.15,
+    0.85,
+    0.85,
+    1.0
+   ],
+   "name": "Sport Sandals",
+   "tags": "western,sporty,summer",
+   "bodies": [
+    "girl"
+   ],
+   "prompt": "Put turquoise children's sport sandals with velcro straps and chunky soles on her bare feet. Flat or very low soles, made for a child. Change nothing else: keep her pose, arms, hands, body, face, hair cap, skin and the white background exactly the same. Same illustration style."
+  },
+  {
+   "id": "in_shoes_kolhapuri",
+   "mode": "edit",
+   "inputs": [
+    "art-src/template/base_haircap_v1.png"
+   ],
+   "seeds": [
+    1,
+    2,
+    3
+   ],
+   "kind": "clothes",
+   "base": "art-src/template/base_haircap_v1.png",
+   "region": [
+    0.15,
+    0.85,
+    0.85,
+    1.0
+   ],
+   "name": "Kolhapuri Chappals",
+   "tags": "indian,cultural",
+   "bodies": [
+    "girl"
+   ],
+   "prompt": "Put traditional Indian Kolhapuri chappals in tan leather with a braided toe ring and a woven cross strap, child-sized on her bare feet. Flat or very low soles, made for a child. Change nothing else: keep her pose, arms, hands, body, face, hair cap, skin and the white background exactly the same. Same illustration style."
+  },
+  {
+   "id": "in_shoes_chappal_beaded",
+   "mode": "edit",
+   "inputs": [
+    "art-src/template/base_haircap_v1.png"
+   ],
+   "seeds": [
+    1,
+    2,
+    3
+   ],
+   "kind": "clothes",
+   "base": "art-src/template/base_haircap_v1.png",
+   "region": [
+    0.15,
+    0.85,
+    0.85,
+    1.0
+   ],
+   "name": "Beaded Chappals",
+   "tags": "indian,cultural,festive",
+   "bodies": [
+    "girl"
+   ],
+   "prompt": "Put flat Indian chappals with a colourful beaded toe strap on her bare feet. Flat or very low soles, made for a child. Change nothing else: keep her pose, arms, hands, body, face, hair cap, skin and the white background exactly the same. Same illustration style."
+  },
+  {
+   "id": "we_shoes_block_maryjane",
+   "mode": "edit",
+   "inputs": [
+    "art-src/template/base_haircap_v1.png"
+   ],
+   "seeds": [
+    1,
+    2,
+    3
+   ],
+   "kind": "clothes",
+   "base": "art-src/template/base_haircap_v1.png",
+   "region": [
+    0.15,
+    0.85,
+    0.85,
+    1.0
+   ],
+   "name": "Block-Heel Mary-Janes",
+   "tags": "western,party",
+   "bodies": [
+    "girl"
+   ],
+   "prompt": "Put lilac patent Mary-Jane shoes with a tiny 1.5 cm block heel and a strap, worn with white frilly ankle socks on her bare feet. Flat or very low soles, made for a child. Change nothing else: keep her pose, arms, hands, body, face, hair cap, skin and the white background exactly the same. Same illustration style."
+  },
+  {
+   "id": "we_shoes_block_bow",
+   "mode": "edit",
+   "inputs": [
+    "art-src/template/base_haircap_v1.png"
+   ],
+   "seeds": [
+    1,
+    2,
+    3
+   ],
+   "kind": "clothes",
+   "base": "art-src/template/base_haircap_v1.png",
+   "region": [
+    0.15,
+    0.85,
+    0.85,
+    1.0
+   ],
+   "name": "Bow Block Heels",
+   "tags": "western,party",
+   "bodies": [
+    "girl"
+   ],
+   "prompt": "Put silver children's party shoes with a tiny 2 cm block heel and a satin bow on each toe on her bare feet. Flat or very low soles, made for a child. Change nothing else: keep her pose, arms, hands, body, face, hair cap, skin and the white background exactly the same. Same illustration style."
+  },
+  {
+   "id": "we_shoes_block_tbar",
+   "mode": "edit",
+   "inputs": [
+    "art-src/template/base_haircap_v1.png"
+   ],
+   "seeds": [
+    1,
+    2,
+    3
+   ],
+   "kind": "clothes",
+   "base": "art-src/template/base_haircap_v1.png",
+   "region": [
+    0.15,
+    0.85,
+    0.85,
+    1.0
+   ],
+   "name": "T-Bar Party Shoes",
+   "tags": "western,party",
+   "bodies": [
+    "girl"
+   ],
+   "prompt": "Put pink T-bar party shoes with a tiny 1.5 cm block heel and a little buckle on her bare feet. Flat or very low soles, made for a child. Change nothing else: keep her pose, arms, hands, body, face, hair cap, skin and the white background exactly the same. Same illustration style."
+  },
+  {
+   "id": "we_shoes_wellies",
+   "mode": "edit",
+   "inputs": [
+    "art-src/template/base_haircap_v1.png"
+   ],
+   "seeds": [
+    1,
+    2,
+    3
+   ],
+   "kind": "clothes",
+   "base": "art-src/template/base_haircap_v1.png",
+   "region": [
+    0.15,
+    0.85,
+    0.85,
+    1.0
+   ],
+   "name": "Ladybird Wellies",
+   "tags": "western,rain,playful",
+   "bodies": [
+    "girl"
+   ],
+   "prompt": "Put red rain wellies with black ladybird spots, calf height on her bare feet. Flat or very low soles, made for a child. Change nothing else: keep her pose, arms, hands, body, face, hair cap, skin and the white background exactly the same. Same illustration style."
+  },
+  {
+   "id": "we_shoes_ballet_flats",
+   "mode": "edit",
+   "inputs": [
+    "art-src/template/base_haircap_v1.png"
+   ],
+   "seeds": [
+    1,
+    2,
+    3
+   ],
+   "kind": "clothes",
+   "base": "art-src/template/base_haircap_v1.png",
+   "region": [
+    0.15,
+    0.85,
+    0.85,
+    1.0
+   ],
+   "name": "Ballet Flats",
+   "tags": "western,dance",
+   "bodies": [
+    "girl"
+   ],
+   "prompt": "Put soft pale-pink ballet flats with thin ribbons on her bare feet. Flat or very low soles, made for a child. Change nothing else: keep her pose, arms, hands, body, face, hair cap, skin and the white background exactly the same. Same illustration style."
+  },
+  {
+   "id": "we_shoes_jelly",
+   "mode": "edit",
+   "inputs": [
+    "art-src/template/base_haircap_v1.png"
+   ],
+   "seeds": [
+    1,
+    2,
+    3
+   ],
+   "kind": "clothes",
+   "base": "art-src/template/base_haircap_v1.png",
+   "region": [
+    0.15,
+    0.85,
+    0.85,
+    1.0
+   ],
+   "name": "Jelly Sandals",
+   "tags": "western,summer,sparkle",
+   "bodies": [
+    "girl"
+   ],
+   "prompt": "Put glittery transparent pink jelly sandals on her bare feet. Flat or very low soles, made for a child. Change nothing else: keep her pose, arms, hands, body, face, hair cap, skin and the white background exactly the same. Same illustration style."
+  },
+  {
+   "id": "in_shoes_mojari",
+   "mode": "edit",
+   "inputs": [
+    "art-src/template/base_haircap_v1.png"
+   ],
+   "seeds": [
+    1,
+    2,
+    3
+   ],
+   "kind": "clothes",
+   "base": "art-src/template/base_haircap_v1.png",
+   "region": [
+    0.15,
+    0.85,
+    0.85,
+    1.0
+   ],
+   "name": "Mojari",
+   "tags": "indian,cultural,festive",
+   "bodies": [
+    "girl"
+   ],
+   "prompt": "Put gold and red embroidered Indian mojari slip-ons with a gently curled toe on her bare feet. Flat or very low soles, made for a child. Change nothing else: keep her pose, arms, hands, body, face, hair cap, skin and the white background exactly the same. Same illustration style."
+  },
+  {
+   "id": "we_shoes_lightup",
+   "mode": "edit",
+   "inputs": [
+    "art-src/template/base_haircap_v1.png"
+   ],
+   "seeds": [
+    1,
+    2,
+    3
+   ],
+   "kind": "clothes",
+   "base": "art-src/template/base_haircap_v1.png",
+   "region": [
+    0.15,
+    0.85,
+    0.85,
+    1.0
+   ],
+   "name": "Light-Up Sneakers",
+   "tags": "western,sporty,sparkle",
+   "bodies": [
+    "girl"
+   ],
+   "prompt": "Put white sneakers with rainbow light-up soles glowing softly and pink laces on her bare feet. Flat or very low soles, made for a child. Change nothing else: keep her pose, arms, hands, body, face, hair cap, skin and the white background exactly the same. Same illustration style."
+  },
+  {
+   "id": "we_shoes_winter_boots",
+   "mode": "edit",
+   "inputs": [
+    "art-src/template/base_haircap_v1.png"
+   ],
+   "seeds": [
+    1,
+    2,
+    3
+   ],
+   "kind": "clothes",
+   "base": "art-src/template/base_haircap_v1.png",
+   "region": [
+    0.15,
+    0.85,
+    0.85,
+    1.0
+   ],
+   "name": "Snow Boots",
+   "tags": "western,winter",
+   "bodies": [
+    "girl"
+   ],
+   "prompt": "Put warm lilac snow boots with white fluffy cuffs and toggles, calf height on her bare feet. Flat or very low soles, made for a child. Change nothing else: keep her pose, arms, hands, body, face, hair cap, skin and the white background exactly the same. Same illustration style."
+  }
+ ]
+}

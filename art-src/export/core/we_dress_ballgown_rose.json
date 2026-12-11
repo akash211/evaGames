@@ -1,0 +1,29 @@
+{
+  "id": "we_dress_ballgown_rose",
+  "collection": "we",
+  "slot": "dress",
+  "name": "Rose Ballgown",
+  "parts": [
+    {
+      "part": "main",
+      "file": "wardrobe/we/we_dress_ballgown_rose__main.webp",
+      "offset": [
+        22,
+        742
+      ],
+      "size": [
+        996,
+        1178
+      ],
+      "z": 322,
+      "group": "body"
+    }
+  ],
+  "thumb": "wardrobe/we/we_dress_ballgown_rose__thumb.webp",
+  "tags": [
+    "western",
+    "princess",
+    "party",
+    "sparkle"
+  ]
+}

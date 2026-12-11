@@ -1,0 +1,28 @@
+{
+  "id": "we_bangles_friendship",
+  "collection": "we",
+  "slot": "bangles",
+  "name": "Friendship Bracelets",
+  "parts": [
+    {
+      "part": "main",
+      "file": "wardrobe/we/we_bangles_friendship__main.webp",
+      "offset": [
+        134,
+        744
+      ],
+      "size": [
+        788,
+        530
+      ],
+      "z": 352,
+      "group": "body"
+    }
+  ],
+  "thumb": "wardrobe/we/we_bangles_friendship__thumb.webp",
+  "tags": [
+    "western",
+    "jewellery",
+    "playful"
+  ]
+}

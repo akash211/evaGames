@@ -1,0 +1,27 @@
+{
+  "id": "we_hairacc_tiara_rose",
+  "collection": "we",
+  "slot": "hairAcc",
+  "name": "Rose Gold Tiara",
+  "parts": [
+    {
+      "part": "main",
+      "file": "wardrobe/we/we_hairacc_tiara_rose__main.webp",
+      "offset": [
+        306,
+        42
+      ],
+      "size": [
+        459,
+        273
+      ],
+      "z": 615,
+      "group": "head"
+    }
+  ],
+  "thumb": "wardrobe/we/we_hairacc_tiara_rose__thumb.webp",
+  "tags": [
+    "princess",
+    "sparkle"
+  ]
+}

@@ -1,0 +1,28 @@
+{
+  "id": "core_sticker_heart",
+  "collection": "core",
+  "slot": "sticker",
+  "name": "Heart Gem",
+  "parts": [
+    {
+      "part": "main",
+      "file": "wardrobe/core/core_sticker_heart__main.webp",
+      "offset": [
+        361,
+        548
+      ],
+      "size": [
+        86,
+        84
+      ],
+      "z": 562,
+      "group": "head"
+    }
+  ],
+  "thumb": "wardrobe/core/core_sticker_heart__thumb.webp",
+  "tags": [
+    "sticker",
+    "sparkle"
+  ],
+  "hideInViews": true
+}

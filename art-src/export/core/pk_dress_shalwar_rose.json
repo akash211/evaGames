@@ -1,0 +1,28 @@
+{
+  "id": "pk_dress_shalwar_rose",
+  "collection": "pk",
+  "slot": "dress",
+  "name": "Rose Shalwar Kameez",
+  "parts": [
+    {
+      "part": "main",
+      "file": "wardrobe/pk/pk_dress_shalwar_rose__main.webp",
+      "offset": [
+        140,
+        743
+      ],
+      "size": [
+        766,
+        1169
+      ],
+      "z": 322,
+      "group": "body"
+    }
+  ],
+  "thumb": "wardrobe/pk/pk_dress_shalwar_rose__thumb.webp",
+  "tags": [
+    "pakistani",
+    "cultural",
+    "everyday"
+  ]
+}

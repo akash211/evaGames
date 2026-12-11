@@ -1,0 +1,27 @@
+{
+  "id": "we_bag_shoulder_straw",
+  "collection": "we",
+  "slot": "handheld",
+  "name": "Straw Bag",
+  "parts": [
+    {
+      "part": "main",
+      "file": "wardrobe/we/we_bag_shoulder_straw__main.webp",
+      "offset": [
+        400,
+        815
+      ],
+      "size": [
+        455,
+        657
+      ],
+      "z": 382,
+      "group": "body"
+    }
+  ],
+  "thumb": "wardrobe/we/we_bag_shoulder_straw__thumb.webp",
+  "tags": [
+    "western",
+    "summer"
+  ]
+}

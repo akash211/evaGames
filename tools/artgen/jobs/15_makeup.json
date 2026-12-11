@@ -1,0 +1,270 @@
+{
+ "name": "15_makeup",
+ "notes": "0.2: makeup (lid, blush, lip) and face stickers as edits of the hair-cap base, cut by difference.",
+ "jobs": [
+  {
+   "id": "core_makeuplid_pink",
+   "mode": "edit",
+   "inputs": [
+    "art-src/template/base_haircap_v1.png"
+   ],
+   "seeds": [
+    1,
+    2
+   ],
+   "kind": "diff",
+   "base": "art-src/template/base_haircap_v1.png",
+   "region": [
+    0.3,
+    0.185,
+    0.73,
+    0.265
+   ],
+   "name": "Pink Eyeshadow",
+   "tags": "makeup",
+   "prompt": "Add soft sheer pink eyeshadow on both of her upper eyelids, subtle and child-like. Change nothing else: keep her pose, body, face, hair, clothes, skin and the white background exactly the same. Same illustration style."
+  },
+  {
+   "id": "core_makeuplid_lilac",
+   "mode": "edit",
+   "inputs": [
+    "art-src/template/base_haircap_v1.png"
+   ],
+   "seeds": [
+    1,
+    2
+   ],
+   "kind": "diff",
+   "base": "art-src/template/base_haircap_v1.png",
+   "region": [
+    0.3,
+    0.185,
+    0.73,
+    0.265
+   ],
+   "name": "Lilac Eyeshadow",
+   "tags": "makeup",
+   "prompt": "Add soft sheer lilac eyeshadow with a tiny sparkle on both of her upper eyelids, subtle and child-like. Change nothing else: keep her pose, body, face, hair, clothes, skin and the white background exactly the same. Same illustration style."
+  },
+  {
+   "id": "core_makeuplid_gold",
+   "mode": "edit",
+   "inputs": [
+    "art-src/template/base_haircap_v1.png"
+   ],
+   "seeds": [
+    1,
+    2
+   ],
+   "kind": "diff",
+   "base": "art-src/template/base_haircap_v1.png",
+   "region": [
+    0.3,
+    0.185,
+    0.73,
+    0.265
+   ],
+   "name": "Gold Shimmer",
+   "tags": "makeup,sparkle",
+   "prompt": "Add a light golden shimmer eyeshadow on both of her upper eyelids, subtle and child-like. Change nothing else: keep her pose, body, face, hair, clothes, skin and the white background exactly the same. Same illustration style."
+  },
+  {
+   "id": "core_makeupblush_peach",
+   "mode": "edit",
+   "inputs": [
+    "art-src/template/base_haircap_v1.png"
+   ],
+   "seeds": [
+    1,
+    2
+   ],
+   "kind": "diff",
+   "base": "art-src/template/base_haircap_v1.png",
+   "region": [
+    0.28,
+    0.25,
+    0.74,
+    0.335
+   ],
+   "name": "Peach Blush",
+   "tags": "makeup",
+   "prompt": "Add round soft peach blush on both of her cheeks. Change nothing else: keep her pose, body, face, hair, clothes, skin and the white background exactly the same. Same illustration style."
+  },
+  {
+   "id": "core_makeupblush_rose",
+   "mode": "edit",
+   "inputs": [
+    "art-src/template/base_haircap_v1.png"
+   ],
+   "seeds": [
+    1,
+    2
+   ],
+   "kind": "diff",
+   "base": "art-src/template/base_haircap_v1.png",
+   "region": [
+    0.28,
+    0.25,
+    0.74,
+    0.335
+   ],
+   "name": "Rosy Blush",
+   "tags": "makeup",
+   "prompt": "Add round rosy pink blush on both of her cheeks with a tiny sparkle. Change nothing else: keep her pose, body, face, hair, clothes, skin and the white background exactly the same. Same illustration style."
+  },
+  {
+   "id": "core_makeuplip_cherry",
+   "mode": "edit",
+   "inputs": [
+    "art-src/template/base_haircap_v1.png"
+   ],
+   "seeds": [
+    1,
+    2
+   ],
+   "kind": "diff",
+   "base": "art-src/template/base_haircap_v1.png",
+   "region": [
+    0.4,
+    0.285,
+    0.62,
+    0.35
+   ],
+   "name": "Cherry Gloss",
+   "tags": "makeup",
+   "prompt": "Make her lips a glossy cherry-pink tint, child-like and soft. Change nothing else: keep her pose, body, face, hair, clothes, skin and the white background exactly the same. Same illustration style."
+  },
+  {
+   "id": "core_makeuplip_coral",
+   "mode": "edit",
+   "inputs": [
+    "art-src/template/base_haircap_v1.png"
+   ],
+   "seeds": [
+    1,
+    2
+   ],
+   "kind": "diff",
+   "base": "art-src/template/base_haircap_v1.png",
+   "region": [
+    0.4,
+    0.285,
+    0.62,
+    0.35
+   ],
+   "name": "Coral Tint",
+   "tags": "makeup",
+   "prompt": "Make her lips a soft coral tint, child-like. Change nothing else: keep her pose, body, face, hair, clothes, skin and the white background exactly the same. Same illustration style."
+  },
+  {
+   "id": "core_makeuplip_berry",
+   "mode": "edit",
+   "inputs": [
+    "art-src/template/base_haircap_v1.png"
+   ],
+   "seeds": [
+    1,
+    2
+   ],
+   "kind": "diff",
+   "base": "art-src/template/base_haircap_v1.png",
+   "region": [
+    0.4,
+    0.285,
+    0.62,
+    0.35
+   ],
+   "name": "Berry Gloss",
+   "tags": "makeup",
+   "prompt": "Make her lips a light glossy berry-pink tint, child-like. Change nothing else: keep her pose, body, face, hair, clothes, skin and the white background exactly the same. Same illustration style."
+  },
+  {
+   "id": "core_sticker_heart",
+   "mode": "edit",
+   "inputs": [
+    "art-src/template/base_haircap_v1.png"
+   ],
+   "seeds": [
+    1,
+    2
+   ],
+   "kind": "diff",
+   "base": "art-src/template/base_haircap_v1.png",
+   "region": [
+    0.28,
+    0.17,
+    0.74,
+    0.37
+   ],
+   "name": "Heart Gem",
+   "tags": "sticker,sparkle",
+   "prompt": "Add a tiny shiny pink heart gem sticker on her left cheek. Change nothing else: keep her pose, body, face, hair, clothes, skin and the white background exactly the same. Same illustration style."
+  },
+  {
+   "id": "core_sticker_star",
+   "mode": "edit",
+   "inputs": [
+    "art-src/template/base_haircap_v1.png"
+   ],
+   "seeds": [
+    1,
+    2
+   ],
+   "kind": "diff",
+   "base": "art-src/template/base_haircap_v1.png",
+   "region": [
+    0.28,
+    0.17,
+    0.74,
+    0.37
+   ],
+   "name": "Star Gem",
+   "tags": "sticker,sparkle",
+   "prompt": "Add a tiny shiny gold star sticker next to her right eye. Change nothing else: keep her pose, body, face, hair, clothes, skin and the white background exactly the same. Same illustration style."
+  },
+  {
+   "id": "core_sticker_butterfly",
+   "mode": "edit",
+   "inputs": [
+    "art-src/template/base_haircap_v1.png"
+   ],
+   "seeds": [
+    1,
+    2
+   ],
+   "kind": "diff",
+   "base": "art-src/template/base_haircap_v1.png",
+   "region": [
+    0.28,
+    0.17,
+    0.74,
+    0.37
+   ],
+   "name": "Butterfly",
+   "tags": "sticker,facepaint",
+   "prompt": "Add a tiny blue and purple butterfly face-paint on her right cheek. Change nothing else: keep her pose, body, face, hair, clothes, skin and the white background exactly the same. Same illustration style."
+  },
+  {
+   "id": "in_sticker_bindi",
+   "mode": "edit",
+   "inputs": [
+    "art-src/template/base_haircap_v1.png"
+   ],
+   "seeds": [
+    1,
+    2
+   ],
+   "kind": "diff",
+   "base": "art-src/template/base_haircap_v1.png",
+   "region": [
+    0.28,
+    0.17,
+    0.74,
+    0.37
+   ],
+   "name": "Bindi Gem",
+   "tags": "indian,sticker",
+   "prompt": "Add a tiny round red bindi with a little gold rim between her eyebrows. Change nothing else: keep her pose, body, face, hair, clothes, skin and the white background exactly the same. Same illustration style."
+  }
+ ]
+}

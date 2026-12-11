@@ -1,0 +1,30 @@
+{
+  "id": "we_bottom_jeans_woman_woman20",
+  "collection": "we",
+  "slot": "bottom",
+  "name": "Jeans",
+  "parts": [
+    {
+      "part": "main",
+      "file": "wardrobe/we/we_bottom_jeans_woman_woman20__main.webp",
+      "offset": [
+        311,
+        919
+      ],
+      "size": [
+        415,
+        1019
+      ],
+      "z": 302,
+      "group": "body"
+    }
+  ],
+  "thumb": "wardrobe/we/we_bottom_jeans_woman_woman20__thumb.webp",
+  "tags": [
+    "western",
+    "everyday"
+  ],
+  "bodies": [
+    "woman20"
+  ]
+}

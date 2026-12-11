@@ -1,0 +1,28 @@
+{
+  "id": "jp_dress_yukata_asagao",
+  "collection": "jp",
+  "slot": "dress",
+  "name": "Morning Glory Yukata",
+  "parts": [
+    {
+      "part": "main",
+      "file": "wardrobe/jp/jp_dress_yukata_asagao__main.webp",
+      "offset": [
+        157,
+        670
+      ],
+      "size": [
+        765,
+        1127
+      ],
+      "z": 322,
+      "group": "body"
+    }
+  ],
+  "thumb": "wardrobe/jp/jp_dress_yukata_asagao__thumb.webp",
+  "tags": [
+    "japanese",
+    "cultural",
+    "summer"
+  ]
+}

@@ -1,0 +1,28 @@
+{
+  "id": "pk_dress_sharara_emerald",
+  "collection": "pk",
+  "slot": "dress",
+  "name": "Emerald Sharara",
+  "parts": [
+    {
+      "part": "main",
+      "file": "wardrobe/pk/pk_dress_sharara_emerald__main.webp",
+      "offset": [
+        74,
+        746
+      ],
+      "size": [
+        874,
+        1194
+      ],
+      "z": 322,
+      "group": "body"
+    }
+  ],
+  "thumb": "wardrobe/pk/pk_dress_sharara_emerald__thumb.webp",
+  "tags": [
+    "pakistani",
+    "cultural",
+    "festive"
+  ]
+}

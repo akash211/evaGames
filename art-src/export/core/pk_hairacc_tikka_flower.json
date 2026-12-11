@@ -1,0 +1,29 @@
+{
+  "id": "pk_hairacc_tikka_flower",
+  "collection": "pk",
+  "slot": "hairAcc",
+  "name": "Flower Tikka",
+  "parts": [
+    {
+      "part": "main",
+      "file": "wardrobe/pk/pk_hairacc_tikka_flower__main.webp",
+      "offset": [
+        261,
+        90
+      ],
+      "size": [
+        531,
+        325
+      ],
+      "z": 615,
+      "group": "head"
+    }
+  ],
+  "thumb": "wardrobe/pk/pk_hairacc_tikka_flower__thumb.webp",
+  "tags": [
+    "pakistani",
+    "indian",
+    "jewellery",
+    "festive"
+  ]
+}

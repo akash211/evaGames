@@ -1,0 +1,142 @@
+{
+ "hair_braid_long": {
+  "seed": 2,
+  "penalty": 0.0071,
+  "notes": [
+   "drift 0.001"
+  ],
+  "source": "art-src/gen/13_hairstyles/hair_braid_long_s2.png",
+  "job": {
+   "kind": "hair",
+   "name": "Long Braid",
+   "tags": "long,braid",
+   "base": "art-src/template/base_haircap_v1.png"
+  }
+ },
+ "hair_braids_two": {
+  "seed": 2,
+  "penalty": 0.0063,
+  "notes": [
+   "drift 0.001"
+  ],
+  "source": "art-src/gen/13_hairstyles/hair_braids_two_s2.png",
+  "job": {
+   "kind": "hair",
+   "name": "Two Braids",
+   "tags": "long,braid",
+   "base": "art-src/template/base_haircap_v1.png"
+  }
+ },
+ "hair_ponytail_high": {
+  "seed": 1,
+  "penalty": 0.0131,
+  "notes": [
+   "drift 0.001"
+  ],
+  "source": "art-src/gen/13_hairstyles/hair_ponytail_high_s1.png",
+  "job": {
+   "kind": "hair",
+   "name": "High Ponytail",
+   "tags": "ponytail,sporty",
+   "base": "art-src/template/base_haircap_v1.png"
+  }
+ },
+ "hair_space_buns": {
+  "seed": 1,
+  "penalty": 0.0065,
+  "notes": [
+   "drift 0.001"
+  ],
+  "source": "art-src/gen/13_hairstyles/hair_space_buns_s1.png",
+  "job": {
+   "kind": "hair",
+   "name": "Space Buns",
+   "tags": "updo,buns,playful",
+   "base": "art-src/template/base_haircap_v1.png"
+  }
+ },
+ "hair_afro_curly": {
+  "seed": 1,
+  "penalty": 0.0488,
+  "notes": [
+   "drift 0.005"
+  ],
+  "source": "art-src/gen/13_hairstyles/hair_afro_curly_s1.png",
+  "job": {
+   "kind": "hair",
+   "name": "Curly Afro",
+   "tags": "curly,afro,volume",
+   "base": "art-src/template/base_haircap_v1.png"
+  }
+ },
+ "hair_straight_bangs": {
+  "seed": 1,
+  "penalty": 0.5775,
+  "notes": [
+   "drift 0.058"
+  ],
+  "source": "art-src/gen/13_hairstyles/hair_straight_bangs_s1.png",
+  "job": {
+   "kind": "hair",
+   "name": "Long & Bangs",
+   "tags": "long,straight,bangs",
+   "base": "art-src/template/base_haircap_v1.png"
+  }
+ },
+ "hair_pixie": {
+  "seed": 3,
+  "penalty": 0.005,
+  "notes": [
+   "drift 0.000"
+  ],
+  "source": "art-src/gen/13_hairstyles/hair_pixie_s3.png",
+  "job": {
+   "kind": "hair",
+   "name": "Pixie Cut",
+   "tags": "short,pixie",
+   "base": "art-src/template/base_haircap_v1.png"
+  }
+ },
+ "hair_ponytail_side": {
+  "seed": 1,
+  "penalty": 0.0247,
+  "notes": [
+   "drift 0.002"
+  ],
+  "source": "art-src/gen/13_hairstyles/hair_ponytail_side_s1.png",
+  "job": {
+   "kind": "hair",
+   "name": "Side Ponytail",
+   "tags": "ponytail,playful",
+   "base": "art-src/template/base_haircap_v1.png"
+  }
+ },
+ "hair_halfup_clip": {
+  "seed": 1,
+  "penalty": 0.1425,
+  "notes": [
+   "drift 0.014"
+  ],
+  "source": "art-src/gen/13_hairstyles/hair_halfup_clip_s1.png",
+  "job": {
+   "kind": "hair",
+   "name": "Half-Up",
+   "tags": "long,halfup",
+   "base": "art-src/template/base_haircap_v1.png"
+  }
+ },
+ "hair_wavy_shoulder": {
+  "seed": 1,
+  "penalty": 0.0149,
+  "notes": [
+   "drift 0.001"
+  ],
+  "source": "art-src/gen/13_hairstyles/hair_wavy_shoulder_s1.png",
+  "job": {
+   "kind": "hair",
+   "name": "Shoulder Waves",
+   "tags": "medium,wavy",
+   "base": "art-src/template/base_haircap_v1.png"
+  }
+ }
+}

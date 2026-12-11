@@ -1,0 +1,29 @@
+{
+  "id": "in_bottom_ghagra",
+  "collection": "in",
+  "slot": "bottom",
+  "name": "Ghagra Skirt",
+  "parts": [
+    {
+      "part": "main",
+      "file": "wardrobe/in/in_bottom_ghagra__main.webp",
+      "offset": [
+        27,
+        916
+      ],
+      "size": [
+        980,
+        1043
+      ],
+      "z": 302,
+      "group": "body"
+    }
+  ],
+  "thumb": "wardrobe/in/in_bottom_ghagra__thumb.webp",
+  "tags": [
+    "indian",
+    "rajasthani",
+    "cultural",
+    "festive"
+  ]
+}

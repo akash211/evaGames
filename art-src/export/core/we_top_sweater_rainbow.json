@@ -1,0 +1,28 @@
+{
+  "id": "we_top_sweater_rainbow",
+  "collection": "we",
+  "slot": "top",
+  "name": "Rainbow Sweater",
+  "parts": [
+    {
+      "part": "main",
+      "file": "wardrobe/we/we_top_sweater_rainbow__main.webp",
+      "offset": [
+        128,
+        722
+      ],
+      "size": [
+        795,
+        705
+      ],
+      "z": 312,
+      "group": "body"
+    }
+  ],
+  "thumb": "wardrobe/we/we_top_sweater_rainbow__thumb.webp",
+  "tags": [
+    "western",
+    "winter",
+    "rainbow"
+  ]
+}

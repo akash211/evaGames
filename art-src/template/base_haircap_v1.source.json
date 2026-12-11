@@ -1,0 +1,19 @@
+{
+  "id": "base_haircap_v2",
+  "mode": "edit",
+  "inputs": [
+    "art-src/template/template_v1.png"
+  ],
+  "seeds": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6
+  ],
+  "prompt": "Change only her hair: all of her hair is slicked down smooth and flat into a close-fitting cap that hugs her scalp, following the round outline of her skull, with a visible hairline on her forehead. No bun, no ponytail, no braids, no hair tie, nothing sticking up above or behind her head. Her ears, neck and shoulders are fully visible and no hair falls below her ears. Keep her face, pose, body, clothes and the white background exactly the same. Same illustration style.",
+  "negative": "bun, top knot, ponytail, braid, pigtails, hair tie, scrunchie, hair accessory, long hair, hair on shoulders, photo, 3d render, adult, black outlines, blurry, lowres, extra fingers, text, watermark",
+  "seed": 6,
+  "full_prompt": "Change only her hair: all of her hair is slicked down smooth and flat into a close-fitting cap that hugs her scalp, following the round outline of her skull, with a visible hairline on her forehead. No bun, no ponytail, no braids, no hair tie, nothing sticking up above or behind her head. Her ears, neck and shoulders are fully visible and no hair falls below her ears. Keep her face, pose, body, clothes and the white background exactly the same. Same illustration style., soft modern 2D storybook fashion-doll illustration, cute child character about 7 years old, big expressive eyes with two catchlights, rosy cheeks, soft cel shading with gentle gradients, coloured tapered lineart (not black), painted hair highlights, delicate fabric folds, rich decorative detail, light from the upper left with a warm rim light, vibrant pastel and jewel colours, plain pure white background, full body, centred, nothing cropped"
+}

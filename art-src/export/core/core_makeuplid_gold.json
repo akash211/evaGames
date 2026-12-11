@@ -1,0 +1,28 @@
+{
+  "id": "core_makeuplid_gold",
+  "collection": "core",
+  "slot": "makeupLid",
+  "name": "Gold Shimmer",
+  "parts": [
+    {
+      "part": "main",
+      "file": "wardrobe/core/core_makeuplid_gold__main.webp",
+      "offset": [
+        354,
+        410
+      ],
+      "size": [
+        358,
+        79
+      ],
+      "z": 498,
+      "group": "head"
+    }
+  ],
+  "thumb": "wardrobe/core/core_makeuplid_gold__thumb.webp",
+  "tags": [
+    "makeup",
+    "sparkle"
+  ],
+  "hideInViews": true
+}

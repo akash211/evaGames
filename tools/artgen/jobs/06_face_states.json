@@ -1,0 +1,18 @@
+{
+  "name": "06_face_states",
+  "notes": "Face states for the living face (ARCHITECTURE 5.1): blink frames (half, closed), giggle (closed happy eyes + big smile) and big smile (open eyes). Edited from the locked base so only the eyes/mouth change; the asset tool cuts small eye/mouth sub-layers out by difference inside the face mask.",
+  "jobs": [
+    {"id": "face_eyes_half", "mode": "edit", "inputs": ["art-src/template/base_haircap_v1.png"], "seeds": [1, 2, 3, 4],
+     "prompt": "Change only her eyes: both eyelids are half closed, mid-blink, the upper eyelids covering the top half of her irises, lashes on the lowered lid edge. Keep her mouth, eyebrows, face shape, skin colour, hair, pose, body, clothes, lighting and the white background exactly the same, pixel for pixel. Same illustration style.",
+     "negative": "open eyes, wide eyes, sleepy sad face, frown, changed mouth, changed hair, photo, 3d render, adult, black outlines, blurry, lowres, text, watermark"},
+    {"id": "face_eyes_closed", "mode": "edit", "inputs": ["art-src/template/base_haircap_v1.png"], "seeds": [1, 2, 3, 4],
+     "prompt": "Change only her eyes: both eyes gently closed in a relaxed blink, smooth skin-coloured eyelids with a soft curved lash line and small lashes pointing down. Keep her mouth, eyebrows, face shape, skin colour, hair, pose, body, clothes, lighting and the white background exactly the same, pixel for pixel. Same illustration style.",
+     "negative": "open eyes, visible iris, crying, tears, sad face, frown, changed mouth, changed hair, photo, 3d render, adult, black outlines, blurry, lowres, text, watermark"},
+    {"id": "face_giggle", "mode": "edit", "inputs": ["art-src/template/base_haircap_v1.png"], "seeds": [1, 2, 3, 4],
+     "prompt": "Change only her expression to a happy giggle: both eyes closed in joyful upward-curved arcs like smiling crescents with small lashes, and a big open happy smile showing a little row of top teeth and a small pink tongue. Keep her eyebrows, face shape, rosy cheeks, skin colour, hair, pose, body, clothes, lighting and the white background exactly the same. Same illustration style.",
+     "negative": "open eyes, visible iris, crying, tears, sad, angry, screaming, changed hair, changed body, photo, 3d render, adult, black outlines, blurry, lowres, text, watermark"},
+    {"id": "face_bigsmile", "mode": "edit", "inputs": ["art-src/template/base_haircap_v1.png"], "seeds": [1, 2, 3, 4],
+     "prompt": "Change only her mouth to a big bright open smile showing a little row of top teeth, delighted. Her eyes stay open and exactly the same. Keep her eyes, eyebrows, face shape, rosy cheeks, skin colour, hair, pose, body, clothes, lighting and the white background exactly the same, pixel for pixel. Same illustration style.",
+     "negative": "closed eyes, squinting, crying, sad, angry, screaming, changed hair, changed body, photo, 3d render, adult, black outlines, blurry, lowres, text, watermark"}
+  ]
+}

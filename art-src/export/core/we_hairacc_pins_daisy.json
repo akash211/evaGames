@@ -1,0 +1,27 @@
+{
+  "id": "we_hairacc_pins_daisy",
+  "collection": "we",
+  "slot": "hairAcc",
+  "name": "Daisy Pins",
+  "parts": [
+    {
+      "part": "main",
+      "file": "wardrobe/we/we_hairacc_pins_daisy__main.webp",
+      "offset": [
+        656,
+        218
+      ],
+      "size": [
+        170,
+        197
+      ],
+      "z": 615,
+      "group": "head"
+    }
+  ],
+  "thumb": "wardrobe/we/we_hairacc_pins_daisy__thumb.webp",
+  "tags": [
+    "cute",
+    "flowers"
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "id": "ma_top_kaftan",
+  "collection": "ma",
+  "slot": "top",
+  "name": "Kaftan Top",
+  "parts": [
+    {
+      "part": "main",
+      "file": "wardrobe/ma/ma_top_kaftan__main.webp",
+      "offset": [
+        132,
+        735
+      ],
+      "size": [
+        792,
+        1047
+      ],
+      "z": 312,
+      "group": "body"
+    }
+  ],
+  "thumb": "wardrobe/ma/ma_top_kaftan__thumb.webp",
+  "tags": [
+    "moroccan",
+    "cultural"
+  ]
+}

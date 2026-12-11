@@ -1,0 +1,27 @@
+{
+  "id": "cn_dress_qipao_jade",
+  "collection": "cn",
+  "slot": "dress",
+  "name": "Jade Blossom Qipao",
+  "parts": [
+    {
+      "part": "main",
+      "file": "wardrobe/cn/cn_dress_qipao_jade__main.webp",
+      "offset": [
+        266,
+        677
+      ],
+      "size": [
+        524,
+        1119
+      ],
+      "z": 322,
+      "group": "body"
+    }
+  ],
+  "thumb": "wardrobe/cn/cn_dress_qipao_jade__thumb.webp",
+  "tags": [
+    "chinese",
+    "cultural"
+  ]
+}

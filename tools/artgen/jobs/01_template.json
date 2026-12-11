@@ -1,0 +1,10 @@
+{
+  "name": "01_template",
+  "notes": "Body template candidates. Akash picks one; it becomes art-src/template/template_v1.png and every later edit job uses it as input.",
+  "jobs": [
+    {"id": "tpl_a", "mode": "t2i", "seeds": [11, 12, 13, 14, 15, 16, 17, 18],
+     "prompt": "a cheerful little girl doll character standing front-facing with a slight three-quarter turn of the hips, arms relaxed slightly away from the body, right hand at hip height, feet together on the ground, wearing a modest soft pastel pink camisole and matching knee-length shorts, barefoot, medium-brown skin, dark brown eyes, long straight black hair tied back neatly, gentle closed-mouth smile, head about one quarter of total height"},
+    {"id": "tpl_b", "mode": "t2i", "seeds": [21, 22, 23, 24, 25, 26, 27, 28],
+     "prompt": "a sweet little girl doll character in a neutral standing pose, front view, arms slightly away from the sides, hands open, wearing a modest soft lilac camisole and knee-length lilac shorts, barefoot, light-tan skin, hazel eyes, short wavy chestnut bob hair, soft smile, large head chibi-leaning proportions"}
+  ]
+}

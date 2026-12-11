@@ -1,0 +1,27 @@
+{
+  "id": "we_bag_handbag_bow",
+  "collection": "we",
+  "slot": "handheld",
+  "name": "Bow Handbag",
+  "parts": [
+    {
+      "part": "main",
+      "file": "wardrobe/we/we_bag_handbag_bow__main.webp",
+      "offset": [
+        56,
+        1026
+      ],
+      "size": [
+        316,
+        586
+      ],
+      "z": 382,
+      "group": "body"
+    }
+  ],
+  "thumb": "wardrobe/we/we_bag_handbag_bow__thumb.webp",
+  "tags": [
+    "western",
+    "party"
+  ]
+}

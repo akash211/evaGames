@@ -1,0 +1,908 @@
+{
+ "name": "14_accessories",
+ "notes": "0.2: tops, bottoms, shoes, jewellery, hair accessories, bags/handhelds (fronts, 2 seeds).",
+ "jobs": [
+  {
+   "id": "we_top_tee_star",
+   "mode": "edit",
+   "inputs": [
+    "art-src/template/template_v1.png"
+   ],
+   "seeds": [
+    1,
+    2
+   ],
+   "kind": "clothes",
+   "base": "art-src/template/template_v1.png",
+   "region": [
+    0.1,
+    0.17,
+    0.9,
+    0.52
+   ],
+   "name": "Star Tee",
+   "tags": "western,everyday",
+   "prompt": "Put a short-sleeved white t-shirt with a big yellow star print on this exact girl, covering her camisole, tucked in at the waist. Change nothing else: keep her pose, body, face, hair, clothes, skin and the white background exactly the same. Same illustration style."
+  },
+  {
+   "id": "we_top_blouse_frill",
+   "mode": "edit",
+   "inputs": [
+    "art-src/template/template_v1.png"
+   ],
+   "seeds": [
+    1,
+    2
+   ],
+   "kind": "clothes",
+   "base": "art-src/template/template_v1.png",
+   "region": [
+    0.1,
+    0.17,
+    0.9,
+    0.52
+   ],
+   "name": "Frilly Blouse",
+   "tags": "western,party",
+   "prompt": "Put a pale pink blouse with a frilled Peter Pan collar and short puff sleeves on this exact girl, covering her camisole. Change nothing else: keep her pose, body, face, hair, clothes, skin and the white background exactly the same. Same illustration style."
+  },
+  {
+   "id": "we_top_sweater_heart",
+   "mode": "edit",
+   "inputs": [
+    "art-src/template/template_v1.png"
+   ],
+   "seeds": [
+    1,
+    2
+   ],
+   "kind": "clothes",
+   "base": "art-src/template/template_v1.png",
+   "region": [
+    0.1,
+    0.17,
+    0.9,
+    0.52
+   ],
+   "name": "Heart Sweater",
+   "tags": "western,winter",
+   "prompt": "Put a cosy lilac knitted sweater with a red heart on the front and long sleeves on this exact girl, ending at her hips. Change nothing else: keep her pose, body, face, hair, clothes, skin and the white background exactly the same. Same illustration style."
+  },
+  {
+   "id": "we_top_hoodie_bunny",
+   "mode": "edit",
+   "inputs": [
+    "art-src/template/template_v1.png"
+   ],
+   "seeds": [
+    1,
+    2
+   ],
+   "kind": "clothes",
+   "base": "art-src/template/template_v1.png",
+   "region": [
+    0.1,
+    0.17,
+    0.9,
+    0.52
+   ],
+   "name": "Bunny Hoodie",
+   "tags": "western,everyday,playful",
+   "prompt": "Put a mint-green hoodie with long sleeves and a front pocket on this exact girl, the hood down behind her neck with little bunny ears on it, ending at her hips. Change nothing else: keep her pose, body, face, hair, clothes, skin and the white background exactly the same. Same illustration style."
+  },
+  {
+   "id": "in_top_kurti_print",
+   "mode": "edit",
+   "inputs": [
+    "art-src/template/template_v1.png"
+   ],
+   "seeds": [
+    1,
+    2
+   ],
+   "kind": "clothes",
+   "base": "art-src/template/template_v1.png",
+   "region": [
+    0.1,
+    0.17,
+    0.9,
+    0.52
+   ],
+   "name": "Block-Print Kurti",
+   "tags": "indian,everyday",
+   "prompt": "Put a short Indian kurti on this exact girl: white cotton with indigo block-print flowers, three-quarter sleeves, mid-thigh length. Change nothing else: keep her pose, body, face, hair, clothes, skin and the white background exactly the same. Same illustration style."
+  },
+  {
+   "id": "pk_top_kurta_embroidered",
+   "mode": "edit",
+   "inputs": [
+    "art-src/template/template_v1.png"
+   ],
+   "seeds": [
+    1,
+    2
+   ],
+   "kind": "clothes",
+   "base": "art-src/template/template_v1.png",
+   "region": [
+    0.1,
+    0.17,
+    0.9,
+    0.52
+   ],
+   "name": "Embroidered Kurta",
+   "tags": "pakistani,everyday",
+   "prompt": "Put a short Pakistani kurta on this exact girl: lemon-yellow with white thread embroidery at the neckline, short sleeves, mid-thigh length. Change nothing else: keep her pose, body, face, hair, clothes, skin and the white background exactly the same. Same illustration style."
+  },
+  {
+   "id": "we_bottom_jeans_blue",
+   "mode": "edit",
+   "inputs": [
+    "art-src/template/template_v1.png"
+   ],
+   "seeds": [
+    1,
+    2
+   ],
+   "kind": "clothes",
+   "base": "art-src/template/template_v1.png",
+   "region": [
+    0.1,
+    0.38,
+    0.9,
+    0.95
+   ],
+   "name": "Blue Jeans",
+   "tags": "western,everyday",
+   "prompt": "Put full-length blue denim jeans with turned-up cuffs on this exact girl, covering her shorts. Change nothing else: keep her pose, body, face, hair, clothes, skin and the white background exactly the same. Same illustration style."
+  },
+  {
+   "id": "we_bottom_culottes_denim",
+   "mode": "edit",
+   "inputs": [
+    "art-src/template/template_v1.png"
+   ],
+   "seeds": [
+    1,
+    2
+   ],
+   "kind": "clothes",
+   "base": "art-src/template/template_v1.png",
+   "region": [
+    0.1,
+    0.38,
+    0.9,
+    0.95
+   ],
+   "name": "Denim Culottes",
+   "tags": "western,summer",
+   "prompt": "Put wide knee-length light-blue denim culottes on this exact girl, covering her shorts. Change nothing else: keep her pose, body, face, hair, clothes, skin and the white background exactly the same. Same illustration style."
+  },
+  {
+   "id": "we_bottom_skirt_pleated",
+   "mode": "edit",
+   "inputs": [
+    "art-src/template/template_v1.png"
+   ],
+   "seeds": [
+    1,
+    2
+   ],
+   "kind": "clothes",
+   "base": "art-src/template/template_v1.png",
+   "region": [
+    0.1,
+    0.38,
+    0.9,
+    0.95
+   ],
+   "name": "Plaid Pleated Skirt",
+   "tags": "western,school",
+   "prompt": "Put a red and navy plaid pleated skirt to the knees on this exact girl, covering her shorts. Change nothing else: keep her pose, body, face, hair, clothes, skin and the white background exactly the same. Same illustration style."
+  },
+  {
+   "id": "we_bottom_skirt_twirl",
+   "mode": "edit",
+   "inputs": [
+    "art-src/template/template_v1.png"
+   ],
+   "seeds": [
+    1,
+    2
+   ],
+   "kind": "clothes",
+   "base": "art-src/template/template_v1.png",
+   "region": [
+    0.1,
+    0.38,
+    0.9,
+    0.95
+   ],
+   "name": "Twirly Floral Skirt",
+   "tags": "western,party",
+   "prompt": "Put a full twirly knee-length skirt with a pink and yellow flower print on this exact girl, covering her shorts. Change nothing else: keep her pose, body, face, hair, clothes, skin and the white background exactly the same. Same illustration style."
+  },
+  {
+   "id": "in_bottom_salwar_patiala",
+   "mode": "edit",
+   "inputs": [
+    "art-src/template/template_v1.png"
+   ],
+   "seeds": [
+    1,
+    2
+   ],
+   "kind": "clothes",
+   "base": "art-src/template/template_v1.png",
+   "region": [
+    0.1,
+    0.38,
+    0.9,
+    0.95
+   ],
+   "name": "Patiala Salwar",
+   "tags": "indian,cultural",
+   "prompt": "Put white Patiala salwar trousers with deep soft pleats gathered at the ankles on this exact girl, covering her shorts. Change nothing else: keep her pose, body, face, hair, clothes, skin and the white background exactly the same. Same illustration style."
+  },
+  {
+   "id": "pk_bottom_shalwar_mint",
+   "mode": "edit",
+   "inputs": [
+    "art-src/template/template_v1.png"
+   ],
+   "seeds": [
+    1,
+    2
+   ],
+   "kind": "clothes",
+   "base": "art-src/template/template_v1.png",
+   "region": [
+    0.1,
+    0.38,
+    0.9,
+    0.95
+   ],
+   "name": "Mint Shalwar",
+   "tags": "pakistani,cultural",
+   "prompt": "Put loose mint-green shalwar trousers gathered at the ankles with a small lace trim on this exact girl, covering her shorts. Change nothing else: keep her pose, body, face, hair, clothes, skin and the white background exactly the same. Same illustration style."
+  },
+  {
+   "id": "we_shoes_sneakers_pink",
+   "mode": "edit",
+   "inputs": [
+    "art-src/template/template_v1.png"
+   ],
+   "seeds": [
+    1,
+    2
+   ],
+   "kind": "clothes",
+   "base": "art-src/template/template_v1.png",
+   "region": [
+    0.15,
+    0.85,
+    0.85,
+    1.0
+   ],
+   "name": "Pink Sneakers",
+   "tags": "western,sporty",
+   "prompt": "Put pink sneakers with white laces and white soles on her bare feet. Change nothing else: keep her pose, body, face, hair, clothes, skin and the white background exactly the same. Same illustration style."
+  },
+  {
+   "id": "we_shoes_maryjane_red",
+   "mode": "edit",
+   "inputs": [
+    "art-src/template/template_v1.png"
+   ],
+   "seeds": [
+    1,
+    2
+   ],
+   "kind": "clothes",
+   "base": "art-src/template/template_v1.png",
+   "region": [
+    0.15,
+    0.85,
+    0.85,
+    1.0
+   ],
+   "name": "Red Mary-Janes",
+   "tags": "western,party",
+   "prompt": "Put shiny red Mary-Jane shoes with a strap and white ankle socks on her bare feet. Change nothing else: keep her pose, body, face, hair, clothes, skin and the white background exactly the same. Same illustration style."
+  },
+  {
+   "id": "we_shoes_boots_brown",
+   "mode": "edit",
+   "inputs": [
+    "art-src/template/template_v1.png"
+   ],
+   "seeds": [
+    1,
+    2
+   ],
+   "kind": "clothes",
+   "base": "art-src/template/template_v1.png",
+   "region": [
+    0.15,
+    0.85,
+    0.85,
+    1.0
+   ],
+   "name": "Ankle Boots",
+   "tags": "western,winter",
+   "prompt": "Put brown ankle boots with a soft cream fur trim on her bare feet. Change nothing else: keep her pose, body, face, hair, clothes, skin and the white background exactly the same. Same illustration style."
+  },
+  {
+   "id": "we_shoes_flats_sparkly",
+   "mode": "edit",
+   "inputs": [
+    "art-src/template/template_v1.png"
+   ],
+   "seeds": [
+    1,
+    2
+   ],
+   "kind": "clothes",
+   "base": "art-src/template/template_v1.png",
+   "region": [
+    0.15,
+    0.85,
+    0.85,
+    1.0
+   ],
+   "name": "Sparkly Flats",
+   "tags": "western,party,sparkle",
+   "prompt": "Put silver glitter ballet flats with a little bow on her bare feet. Change nothing else: keep her pose, body, face, hair, clothes, skin and the white background exactly the same. Same illustration style."
+  },
+  {
+   "id": "in_shoes_jutti_gold",
+   "mode": "edit",
+   "inputs": [
+    "art-src/template/template_v1.png"
+   ],
+   "seeds": [
+    1,
+    2
+   ],
+   "kind": "clothes",
+   "base": "art-src/template/template_v1.png",
+   "region": [
+    0.15,
+    0.85,
+    0.85,
+    1.0
+   ],
+   "name": "Gold Juttis",
+   "tags": "indian,cultural",
+   "prompt": "Put gold embroidered Indian juttis (flat slip-on shoes with a pointed toe) on her bare feet. Change nothing else: keep her pose, body, face, hair, clothes, skin and the white background exactly the same. Same illustration style."
+  },
+  {
+   "id": "pk_shoes_khussa_emerald",
+   "mode": "edit",
+   "inputs": [
+    "art-src/template/template_v1.png"
+   ],
+   "seeds": [
+    1,
+    2
+   ],
+   "kind": "clothes",
+   "base": "art-src/template/template_v1.png",
+   "region": [
+    0.15,
+    0.85,
+    0.85,
+    1.0
+   ],
+   "name": "Emerald Khussas",
+   "tags": "pakistani,cultural",
+   "prompt": "Put emerald-green Pakistani khussa shoes with gold embroidery and a curled toe on her bare feet. Change nothing else: keep her pose, body, face, hair, clothes, skin and the white background exactly the same. Same illustration style."
+  },
+  {
+   "id": "jp_shoes_geta_red",
+   "mode": "edit",
+   "inputs": [
+    "art-src/template/template_v1.png"
+   ],
+   "seeds": [
+    1,
+    2
+   ],
+   "kind": "clothes",
+   "base": "art-src/template/template_v1.png",
+   "region": [
+    0.15,
+    0.85,
+    0.85,
+    1.0
+   ],
+   "name": "Geta Sandals",
+   "tags": "japanese,cultural",
+   "prompt": "Put white tabi socks and low wooden geta sandals with red thongs on her bare feet. Change nothing else: keep her pose, body, face, hair, clothes, skin and the white background exactly the same. Same illustration style."
+  },
+  {
+   "id": "cn_shoes_slippers_silk",
+   "mode": "edit",
+   "inputs": [
+    "art-src/template/template_v1.png"
+   ],
+   "seeds": [
+    1,
+    2
+   ],
+   "kind": "clothes",
+   "base": "art-src/template/template_v1.png",
+   "region": [
+    0.15,
+    0.85,
+    0.85,
+    1.0
+   ],
+   "name": "Silk Slippers",
+   "tags": "chinese,cultural",
+   "prompt": "Put red silk Chinese slippers with flower embroidery on her bare feet. Change nothing else: keep her pose, body, face, hair, clothes, skin and the white background exactly the same. Same illustration style."
+  },
+  {
+   "id": "in_earrings_jhumka_gold",
+   "mode": "edit",
+   "inputs": [
+    "art-src/template/template_v1.png"
+   ],
+   "seeds": [
+    1,
+    2
+   ],
+   "kind": "diff",
+   "base": "art-src/template/template_v1.png",
+   "region": [
+    0.2,
+    0.12,
+    0.8,
+    0.3
+   ],
+   "name": "Gold Jhumkas",
+   "tags": "indian,jewellery",
+   "prompt": "Give this exact girl small gold jhumka earrings (little bell-shaped drops) on both earlobes. Change nothing else: keep her pose, body, face, hair, clothes, skin and the white background exactly the same. Same illustration style."
+  },
+  {
+   "id": "in_earrings_jhumka_pearl",
+   "mode": "edit",
+   "inputs": [
+    "art-src/template/template_v1.png"
+   ],
+   "seeds": [
+    1,
+    2
+   ],
+   "kind": "diff",
+   "base": "art-src/template/template_v1.png",
+   "region": [
+    0.2,
+    0.12,
+    0.8,
+    0.3
+   ],
+   "name": "Pearl Jhumkas",
+   "tags": "indian,jewellery",
+   "prompt": "Give this exact girl small silver jhumka earrings with tiny pearls on both earlobes. Change nothing else: keep her pose, body, face, hair, clothes, skin and the white background exactly the same. Same illustration style."
+  },
+  {
+   "id": "we_earrings_star",
+   "mode": "edit",
+   "inputs": [
+    "art-src/template/template_v1.png"
+   ],
+   "seeds": [
+    1,
+    2
+   ],
+   "kind": "diff",
+   "base": "art-src/template/template_v1.png",
+   "region": [
+    0.2,
+    0.12,
+    0.8,
+    0.3
+   ],
+   "name": "Star Studs",
+   "tags": "western,jewellery",
+   "prompt": "Give this exact girl tiny yellow star stud earrings on both earlobes. Change nothing else: keep her pose, body, face, hair, clothes, skin and the white background exactly the same. Same illustration style."
+  },
+  {
+   "id": "we_necklace_pearls",
+   "mode": "edit",
+   "inputs": [
+    "art-src/template/template_v1.png"
+   ],
+   "seeds": [
+    1,
+    2
+   ],
+   "kind": "diff",
+   "base": "art-src/template/template_v1.png",
+   "region": [
+    0.3,
+    0.17,
+    0.7,
+    0.38
+   ],
+   "name": "Pearl Necklace",
+   "tags": "western,jewellery",
+   "prompt": "Give this exact girl a short necklace of small white pearls around her neck. Change nothing else: keep her pose, body, face, hair, clothes, skin and the white background exactly the same. Same illustration style."
+  },
+  {
+   "id": "we_necklace_locket",
+   "mode": "edit",
+   "inputs": [
+    "art-src/template/template_v1.png"
+   ],
+   "seeds": [
+    1,
+    2
+   ],
+   "kind": "diff",
+   "base": "art-src/template/template_v1.png",
+   "region": [
+    0.3,
+    0.17,
+    0.7,
+    0.38
+   ],
+   "name": "Heart Locket",
+   "tags": "western,jewellery",
+   "prompt": "Give this exact girl a thin gold chain necklace with a small heart locket. Change nothing else: keep her pose, body, face, hair, clothes, skin and the white background exactly the same. Same illustration style."
+  },
+  {
+   "id": "in_necklace_kundan",
+   "mode": "edit",
+   "inputs": [
+    "art-src/template/template_v1.png"
+   ],
+   "seeds": [
+    1,
+    2
+   ],
+   "kind": "diff",
+   "base": "art-src/template/template_v1.png",
+   "region": [
+    0.3,
+    0.17,
+    0.7,
+    0.38
+   ],
+   "name": "Kundan Necklace",
+   "tags": "indian,jewellery,festive",
+   "prompt": "Give this exact girl a small child-sized gold kundan necklace with little red and green stones. Change nothing else: keep her pose, body, face, hair, clothes, skin and the white background exactly the same. Same illustration style."
+  },
+  {
+   "id": "in_bangles_glass",
+   "mode": "edit",
+   "inputs": [
+    "art-src/template/template_v1.png"
+   ],
+   "seeds": [
+    1,
+    2
+   ],
+   "kind": "diff",
+   "base": "art-src/template/template_v1.png",
+   "region": [
+    0.0,
+    0.3,
+    1.0,
+    0.62
+   ],
+   "name": "Glass Bangles",
+   "tags": "indian,jewellery",
+   "prompt": "Give this exact girl a stack of colourful glass bangles in pink, green and gold on both wrists. Change nothing else: keep her pose, body, face, hair, clothes, skin and the white background exactly the same. Same illustration style."
+  },
+  {
+   "id": "we_bangles_charm",
+   "mode": "edit",
+   "inputs": [
+    "art-src/template/template_v1.png"
+   ],
+   "seeds": [
+    1,
+    2
+   ],
+   "kind": "diff",
+   "base": "art-src/template/template_v1.png",
+   "region": [
+    0.0,
+    0.3,
+    1.0,
+    0.62
+   ],
+   "name": "Charm Bracelets",
+   "tags": "western,jewellery",
+   "prompt": "Give this exact girl silver charm bracelets with tiny stars and hearts on both wrists. Change nothing else: keep her pose, body, face, hair, clothes, skin and the white background exactly the same. Same illustration style."
+  },
+  {
+   "id": "we_hairacc_tiara_silver",
+   "mode": "edit",
+   "inputs": [
+    "art-src/template/template_v1.png"
+   ],
+   "seeds": [
+    1,
+    2
+   ],
+   "kind": "diff",
+   "base": "art-src/template/template_v1.png",
+   "region": [
+    0.15,
+    0.0,
+    0.85,
+    0.2
+   ],
+   "name": "Silver Tiara",
+   "tags": "princess,sparkle",
+   "prompt": "Put a small sparkly silver tiara with pale blue gems on top of her head. Change nothing else: keep her pose, body, face, hair, clothes, skin and the white background exactly the same. Same illustration style."
+  },
+  {
+   "id": "we_hairacc_tiara_rose",
+   "mode": "edit",
+   "inputs": [
+    "art-src/template/template_v1.png"
+   ],
+   "seeds": [
+    1,
+    2
+   ],
+   "kind": "diff",
+   "base": "art-src/template/template_v1.png",
+   "region": [
+    0.15,
+    0.0,
+    0.85,
+    0.2
+   ],
+   "name": "Rose Gold Tiara",
+   "tags": "princess,sparkle",
+   "prompt": "Put a small rose-gold tiara with pink heart gems on top of her head. Change nothing else: keep her pose, body, face, hair, clothes, skin and the white background exactly the same. Same illustration style."
+  },
+  {
+   "id": "we_hairacc_bow_pink",
+   "mode": "edit",
+   "inputs": [
+    "art-src/template/template_v1.png"
+   ],
+   "seeds": [
+    1,
+    2
+   ],
+   "kind": "diff",
+   "base": "art-src/template/template_v1.png",
+   "region": [
+    0.15,
+    0.0,
+    0.85,
+    0.2
+   ],
+   "name": "Big Pink Bow",
+   "tags": "cute",
+   "prompt": "Put a big pink satin hair bow on the top-left side of her head. Change nothing else: keep her pose, body, face, hair, clothes, skin and the white background exactly the same. Same illustration style."
+  },
+  {
+   "id": "we_hairacc_bow_polka",
+   "mode": "edit",
+   "inputs": [
+    "art-src/template/template_v1.png"
+   ],
+   "seeds": [
+    1,
+    2
+   ],
+   "kind": "diff",
+   "base": "art-src/template/template_v1.png",
+   "region": [
+    0.15,
+    0.0,
+    0.85,
+    0.2
+   ],
+   "name": "Polka Dot Bow",
+   "tags": "cute",
+   "prompt": "Put a yellow hair bow with white polka dots on the top-right side of her head. Change nothing else: keep her pose, body, face, hair, clothes, skin and the white background exactly the same. Same illustration style."
+  },
+  {
+   "id": "jp_hairacc_kanzashi_sakura",
+   "mode": "edit",
+   "inputs": [
+    "art-src/template/template_v1.png"
+   ],
+   "seeds": [
+    1,
+    2
+   ],
+   "kind": "diff",
+   "base": "art-src/template/template_v1.png",
+   "region": [
+    0.15,
+    0.0,
+    0.85,
+    0.2
+   ],
+   "name": "Sakura Kanzashi",
+   "tags": "japanese,cultural",
+   "prompt": "Put a Japanese kanzashi hair ornament with pink cherry-blossom flowers and small dangling strands on the left side of her head. Change nothing else: keep her pose, body, face, hair, clothes, skin and the white background exactly the same. Same illustration style."
+  },
+  {
+   "id": "we_hairacc_pins_daisy",
+   "mode": "edit",
+   "inputs": [
+    "art-src/template/template_v1.png"
+   ],
+   "seeds": [
+    1,
+    2
+   ],
+   "kind": "diff",
+   "base": "art-src/template/template_v1.png",
+   "region": [
+    0.15,
+    0.0,
+    0.85,
+    0.2
+   ],
+   "name": "Daisy Pins",
+   "tags": "cute,flowers",
+   "prompt": "Put three little white daisy hair pins along the right side of her hair. Change nothing else: keep her pose, body, face, hair, clothes, skin and the white background exactly the same. Same illustration style."
+  },
+  {
+   "id": "we_hairacc_flower_crown",
+   "mode": "edit",
+   "inputs": [
+    "art-src/template/template_v1.png"
+   ],
+   "seeds": [
+    1,
+    2
+   ],
+   "kind": "diff",
+   "base": "art-src/template/template_v1.png",
+   "region": [
+    0.15,
+    0.0,
+    0.85,
+    0.2
+   ],
+   "name": "Flower Crown",
+   "tags": "flowers,fairy",
+   "prompt": "Put a flower crown of small pink, white and yellow flowers with green leaves on her head. Change nothing else: keep her pose, body, face, hair, clothes, skin and the white background exactly the same. Same illustration style."
+  },
+  {
+   "id": "in_hairacc_maang_tikka",
+   "mode": "edit",
+   "inputs": [
+    "art-src/template/template_v1.png"
+   ],
+   "seeds": [
+    1,
+    2
+   ],
+   "kind": "diff",
+   "base": "art-src/template/template_v1.png",
+   "region": [
+    0.15,
+    0.0,
+    0.85,
+    0.2
+   ],
+   "name": "Maang Tikka",
+   "tags": "indian,jewellery,festive",
+   "prompt": "Give this exact girl a small child-sized gold maang tikka: a thin chain along her centre parting with a small round pendant resting on the middle of her forehead. Change nothing else: keep her pose, body, face, hair, clothes, skin and the white background exactly the same. Same illustration style."
+  },
+  {
+   "id": "we_handheld_purse_heart",
+   "mode": "edit",
+   "inputs": [
+    "art-src/template/template_v1.png"
+   ],
+   "seeds": [
+    1,
+    2
+   ],
+   "kind": "diff",
+   "base": "art-src/template/template_v1.png",
+   "region": [
+    0.0,
+    0.3,
+    1.0,
+    0.75
+   ],
+   "name": "Heart Purse",
+   "tags": "western,cute",
+   "prompt": "Put a small red heart-shaped purse with a short handle in her right hand. Change nothing else: keep her pose, body, face, hair, clothes, skin and the white background exactly the same. Same illustration style."
+  },
+  {
+   "id": "in_handheld_potli",
+   "mode": "edit",
+   "inputs": [
+    "art-src/template/template_v1.png"
+   ],
+   "seeds": [
+    1,
+    2
+   ],
+   "kind": "diff",
+   "base": "art-src/template/template_v1.png",
+   "region": [
+    0.0,
+    0.3,
+    1.0,
+    0.75
+   ],
+   "name": "Potli Bag",
+   "tags": "indian,cultural",
+   "prompt": "Put a small pink and gold embroidered Indian potli drawstring bag hanging from her right hand. Change nothing else: keep her pose, body, face, hair, clothes, skin and the white background exactly the same. Same illustration style."
+  },
+  {
+   "id": "cn_handheld_fan_silk",
+   "mode": "edit",
+   "inputs": [
+    "art-src/template/template_v1.png"
+   ],
+   "seeds": [
+    1,
+    2
+   ],
+   "kind": "diff",
+   "base": "art-src/template/template_v1.png",
+   "region": [
+    0.0,
+    0.3,
+    1.0,
+    0.75
+   ],
+   "name": "Silk Fan",
+   "tags": "chinese,cultural",
+   "prompt": "Put a small open Chinese silk folding fan with a painted blossom branch in her right hand. Change nothing else: keep her pose, body, face, hair, clothes, skin and the white background exactly the same. Same illustration style."
+  },
+  {
+   "id": "jp_handheld_uchiwa",
+   "mode": "edit",
+   "inputs": [
+    "art-src/template/template_v1.png"
+   ],
+   "seeds": [
+    1,
+    2
+   ],
+   "kind": "diff",
+   "base": "art-src/template/template_v1.png",
+   "region": [
+    0.0,
+    0.3,
+    1.0,
+    0.75
+   ],
+   "name": "Uchiwa Fan",
+   "tags": "japanese,cultural,summer",
+   "prompt": "Put a small round Japanese uchiwa paper fan with a goldfish picture in her right hand. Change nothing else: keep her pose, body, face, hair, clothes, skin and the white background exactly the same. Same illustration style."
+  },
+  {
+   "id": "we_handheld_basket",
+   "mode": "edit",
+   "inputs": [
+    "art-src/template/template_v1.png"
+   ],
+   "seeds": [
+    1,
+    2
+   ],
+   "kind": "diff",
+   "base": "art-src/template/template_v1.png",
+   "region": [
+    0.0,
+    0.3,
+    1.0,
+    0.75
+   ],
+   "name": "Flower Basket",
+   "tags": "western,flowers",
+   "prompt": "Put a small wicker basket full of colourful flowers hanging from her right hand. Change nothing else: keep her pose, body, face, hair, clothes, skin and the white background exactly the same. Same illustration style."
+  }
+ ]
+}

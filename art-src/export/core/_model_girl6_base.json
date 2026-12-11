@@ -1,0 +1,15 @@
+{
+  "part": "base",
+  "file": "avatar/model_girl6__base.webp",
+  "offset": [
+    75,
+    109
+  ],
+  "size": [
+    892,
+    1887
+  ],
+  "z": 200,
+  "group": "body",
+  "includesInnerwear": true
+}

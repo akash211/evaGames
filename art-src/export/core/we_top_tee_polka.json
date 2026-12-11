@@ -1,0 +1,27 @@
+{
+  "id": "we_top_tee_polka",
+  "collection": "we",
+  "slot": "top",
+  "name": "Polka-Dot Tee",
+  "parts": [
+    {
+      "part": "main",
+      "file": "wardrobe/we/we_top_tee_polka__main.webp",
+      "offset": [
+        258,
+        735
+      ],
+      "size": [
+        540,
+        597
+      ],
+      "z": 312,
+      "group": "body"
+    }
+  ],
+  "thumb": "wardrobe/we/we_top_tee_polka__thumb.webp",
+  "tags": [
+    "western",
+    "everyday"
+  ]
+}

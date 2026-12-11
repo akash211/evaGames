@@ -1,0 +1,186 @@
+{
+ "name": "13_hairstyles",
+ "notes": "0.2: 10 hairstyles on the hair-cap base (fronts, 3 seeds).",
+ "jobs": [
+  {
+   "id": "hair_braid_long",
+   "mode": "edit",
+   "inputs": [
+    "art-src/template/base_haircap_v1.png"
+   ],
+   "seeds": [
+    1,
+    2,
+    3
+   ],
+   "kind": "hair",
+   "base": "art-src/template/base_haircap_v1.png",
+   "name": "Long Braid",
+   "tags": "long,braid",
+   "negative": "photo, 3d render, adult, black outlines, blurry, lowres, extra fingers, text, watermark, hat, hair accessory, bald patches",
+   "prompt": "Give this exact girl a new hairstyle: one long thick braid starting at the nape and falling forward over her right shoulder to her waist, with a smooth top, glossy painted hair with soft highlights. Keep her face, pose, body, clothes and the white background exactly the same. Same illustration style."
+  },
+  {
+   "id": "hair_braids_two",
+   "mode": "edit",
+   "inputs": [
+    "art-src/template/base_haircap_v1.png"
+   ],
+   "seeds": [
+    1,
+    2,
+    3
+   ],
+   "kind": "hair",
+   "base": "art-src/template/base_haircap_v1.png",
+   "name": "Two Braids",
+   "tags": "long,braid",
+   "negative": "photo, 3d render, adult, black outlines, blurry, lowres, extra fingers, text, watermark, hat, hair accessory, bald patches",
+   "prompt": "Give this exact girl a new hairstyle: two neat braids, one behind each ear, falling forward over her shoulders to her chest, with a centre part, glossy painted hair with soft highlights. Keep her face, pose, body, clothes and the white background exactly the same. Same illustration style."
+  },
+  {
+   "id": "hair_ponytail_high",
+   "mode": "edit",
+   "inputs": [
+    "art-src/template/base_haircap_v1.png"
+   ],
+   "seeds": [
+    1,
+    2,
+    3
+   ],
+   "kind": "hair",
+   "base": "art-src/template/base_haircap_v1.png",
+   "name": "High Ponytail",
+   "tags": "ponytail,sporty",
+   "negative": "photo, 3d render, adult, black outlines, blurry, lowres, extra fingers, text, watermark, hat, hair accessory, bald patches",
+   "prompt": "Give this exact girl a new hairstyle: a high bouncy ponytail on the top-back of her head with a plain hair tie, smooth sides, a few wispy baby hairs, glossy painted hair with soft highlights. Keep her face, pose, body, clothes and the white background exactly the same. Same illustration style."
+  },
+  {
+   "id": "hair_space_buns",
+   "mode": "edit",
+   "inputs": [
+    "art-src/template/base_haircap_v1.png"
+   ],
+   "seeds": [
+    1,
+    2,
+    3
+   ],
+   "kind": "hair",
+   "base": "art-src/template/base_haircap_v1.png",
+   "name": "Space Buns",
+   "tags": "updo,buns,playful",
+   "negative": "photo, 3d render, adult, black outlines, blurry, lowres, extra fingers, text, watermark, hat, hair accessory, bald patches",
+   "prompt": "Give this exact girl a new hairstyle: two round space buns high on top of her head, one on each side, with a zig-zag centre part, glossy painted hair with soft highlights. Keep her face, pose, body, clothes and the white background exactly the same. Same illustration style."
+  },
+  {
+   "id": "hair_afro_curly",
+   "mode": "edit",
+   "inputs": [
+    "art-src/template/base_haircap_v1.png"
+   ],
+   "seeds": [
+    1,
+    2,
+    3
+   ],
+   "kind": "hair",
+   "base": "art-src/template/base_haircap_v1.png",
+   "name": "Curly Afro",
+   "tags": "curly,afro,volume",
+   "negative": "photo, 3d render, adult, black outlines, blurry, lowres, extra fingers, text, watermark, hat, hair accessory, bald patches",
+   "prompt": "Give this exact girl a new hairstyle: a big round soft curly afro with lots of springy coily curls framing her face, glossy painted hair with soft highlights. Keep her face, pose, body, clothes and the white background exactly the same. Same illustration style."
+  },
+  {
+   "id": "hair_straight_bangs",
+   "mode": "edit",
+   "inputs": [
+    "art-src/template/base_haircap_v1.png"
+   ],
+   "seeds": [
+    1,
+    2,
+    3
+   ],
+   "kind": "hair",
+   "base": "art-src/template/base_haircap_v1.png",
+   "name": "Long & Bangs",
+   "tags": "long,straight,bangs",
+   "negative": "photo, 3d render, adult, black outlines, blurry, lowres, extra fingers, text, watermark, hat, hair accessory, bald patches",
+   "prompt": "Give this exact girl a new hairstyle: long straight hair to the middle of her back with a full straight fringe of bangs, glossy painted hair with soft highlights. Keep her face, pose, body, clothes and the white background exactly the same. Same illustration style."
+  },
+  {
+   "id": "hair_pixie",
+   "mode": "edit",
+   "inputs": [
+    "art-src/template/base_haircap_v1.png"
+   ],
+   "seeds": [
+    1,
+    2,
+    3
+   ],
+   "kind": "hair",
+   "base": "art-src/template/base_haircap_v1.png",
+   "name": "Pixie Cut",
+   "tags": "short,pixie",
+   "negative": "photo, 3d render, adult, black outlines, blurry, lowres, extra fingers, text, watermark, hat, hair accessory, bald patches",
+   "prompt": "Give this exact girl a new hairstyle: a cute short pixie cut with soft side-swept fringe and short tapered sides, ears visible, glossy painted hair with soft highlights. Keep her face, pose, body, clothes and the white background exactly the same. Same illustration style."
+  },
+  {
+   "id": "hair_ponytail_side",
+   "mode": "edit",
+   "inputs": [
+    "art-src/template/base_haircap_v1.png"
+   ],
+   "seeds": [
+    1,
+    2,
+    3
+   ],
+   "kind": "hair",
+   "base": "art-src/template/base_haircap_v1.png",
+   "name": "Side Ponytail",
+   "tags": "ponytail,playful",
+   "negative": "photo, 3d render, adult, black outlines, blurry, lowres, extra fingers, text, watermark, hat, hair accessory, bald patches",
+   "prompt": "Give this exact girl a new hairstyle: a side ponytail tied above her left ear and falling over her shoulder with soft waves, glossy painted hair with soft highlights. Keep her face, pose, body, clothes and the white background exactly the same. Same illustration style."
+  },
+  {
+   "id": "hair_halfup_clip",
+   "mode": "edit",
+   "inputs": [
+    "art-src/template/base_haircap_v1.png"
+   ],
+   "seeds": [
+    1,
+    2,
+    3
+   ],
+   "kind": "hair",
+   "base": "art-src/template/base_haircap_v1.png",
+   "name": "Half-Up",
+   "tags": "long,halfup",
+   "negative": "photo, 3d render, adult, black outlines, blurry, lowres, extra fingers, text, watermark, hat, hair accessory, bald patches",
+   "prompt": "Give this exact girl a new hairstyle: half-up hairstyle: the top section gathered at the back of her head with a small plain clip, the rest long and loose past her shoulders, with soft waves, glossy painted hair with soft highlights. Keep her face, pose, body, clothes and the white background exactly the same. Same illustration style."
+  },
+  {
+   "id": "hair_wavy_shoulder",
+   "mode": "edit",
+   "inputs": [
+    "art-src/template/base_haircap_v1.png"
+   ],
+   "seeds": [
+    1,
+    2,
+    3
+   ],
+   "kind": "hair",
+   "base": "art-src/template/base_haircap_v1.png",
+   "name": "Shoulder Waves",
+   "tags": "medium,wavy",
+   "negative": "photo, 3d render, adult, black outlines, blurry, lowres, extra fingers, text, watermark, hat, hair accessory, bald patches",
+   "prompt": "Give this exact girl a new hairstyle: shoulder-length wavy hair with a side part and gentle bouncy waves, glossy painted hair with soft highlights. Keep her face, pose, body, clothes and the white background exactly the same. Same illustration style."
+  }
+ ]
+}

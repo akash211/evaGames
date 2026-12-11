@@ -1,0 +1,27 @@
+{
+  "id": "we_bottom_culottes_linen",
+  "collection": "we",
+  "slot": "bottom",
+  "name": "Linen Culottes",
+  "parts": [
+    {
+      "part": "main",
+      "file": "wardrobe/we/we_bottom_culottes_linen__main.webp",
+      "offset": [
+        234,
+        916
+      ],
+      "size": [
+        585,
+        864
+      ],
+      "z": 302,
+      "group": "body"
+    }
+  ],
+  "thumb": "wardrobe/we/we_bottom_culottes_linen__thumb.webp",
+  "tags": [
+    "western",
+    "summer"
+  ]
+}

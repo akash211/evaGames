@@ -1,0 +1,30 @@
+{
+  "id": "in_dress_salwar_coral_girl11",
+  "collection": "in",
+  "slot": "dress",
+  "name": "Coral Salwar Suit",
+  "parts": [
+    {
+      "part": "main",
+      "file": "wardrobe/in/in_dress_salwar_coral_girl11__main.webp",
+      "offset": [
+        132,
+        627
+      ],
+      "size": [
+        776,
+        1250
+      ],
+      "z": 322,
+      "group": "body"
+    }
+  ],
+  "thumb": "wardrobe/in/in_dress_salwar_coral_girl11__thumb.webp",
+  "tags": [
+    "indian",
+    "cultural"
+  ],
+  "bodies": [
+    "girl11"
+  ]
+}

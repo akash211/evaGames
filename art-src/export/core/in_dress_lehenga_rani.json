@@ -1,0 +1,28 @@
+{
+  "id": "in_dress_lehenga_rani",
+  "collection": "in",
+  "slot": "dress",
+  "name": "Rani Pink Lehenga",
+  "parts": [
+    {
+      "part": "main",
+      "file": "wardrobe/in/in_dress_lehenga_rani__main.webp",
+      "offset": [
+        91,
+        750
+      ],
+      "size": [
+        864,
+        1200
+      ],
+      "z": 322,
+      "group": "body"
+    }
+  ],
+  "thumb": "wardrobe/in/in_dress_lehenga_rani__thumb.webp",
+  "tags": [
+    "indian",
+    "cultural",
+    "festive"
+  ]
+}

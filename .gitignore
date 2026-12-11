@@ -1,0 +1,44 @@
+# Python / uv
+.venv/
+__pycache__/
+*.pyc
+.cache/
+
+# Flutter / Android build output (app/.gitignore covers the rest)
+app/build/
+app/.dart_tool/
+**/.gradle/
+**/.kotlin/
+**/local.properties
+*.iml
+.idea/
+
+# Signing keys (never commit; the release key lives in C:/dev/keystores)
+*.jks
+*.keystore
+key.properties
+*-key.properties
+.env
+*.env
+
+# APKs go to GitHub Releases, not git (the notes .md files stay)
+releases/*.apk
+*.apk
+*.aab
+
+# Raw and bulky art: generation output, full-canvas cuts, review sheets, backups, voice renders.
+# The shipped art is in app/assets; templates, job files and picks are kept.
+art-src/gen/
+art-src/items/
+art-src/review/
+art-src/_removed_*/
+art-src/voice/
+art-src/voice_samples/
+
+# Local GPU tools: model weights, run logs, status files
+tools/localgen/.cache/
+tools/localgen/logs/
+*.log
+status.json
+progress.json
+pause.flag

@@ -1,0 +1,27 @@
+{
+  "id": "we_bag_basket_flowers",
+  "collection": "we",
+  "slot": "handheld",
+  "name": "Flower Basket",
+  "parts": [
+    {
+      "part": "main",
+      "file": "wardrobe/we/we_bag_basket_flowers__main.webp",
+      "offset": [
+        2,
+        968
+      ],
+      "size": [
+        424,
+        675
+      ],
+      "z": 382,
+      "group": "body"
+    }
+  ],
+  "thumb": "wardrobe/we/we_bag_basket_flowers__thumb.webp",
+  "tags": [
+    "western",
+    "flowers"
+  ]
+}

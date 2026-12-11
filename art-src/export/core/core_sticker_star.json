@@ -1,0 +1,28 @@
+{
+  "id": "core_sticker_star",
+  "collection": "core",
+  "slot": "sticker",
+  "name": "Star Gem",
+  "parts": [
+    {
+      "part": "main",
+      "file": "wardrobe/core/core_sticker_star__main.webp",
+      "offset": [
+        629,
+        514
+      ],
+      "size": [
+        94,
+        105
+      ],
+      "z": 562,
+      "group": "head"
+    }
+  ],
+  "thumb": "wardrobe/core/core_sticker_star__thumb.webp",
+  "tags": [
+    "sticker",
+    "sparkle"
+  ],
+  "hideInViews": true
+}

@@ -1,0 +1,27 @@
+{
+  "id": "ev_dress_winter_coat",
+  "collection": "ev",
+  "slot": "dress",
+  "name": "Winter Coat Dress",
+  "parts": [
+    {
+      "part": "main",
+      "file": "wardrobe/ev/ev_dress_winter_coat__main.webp",
+      "offset": [
+        168,
+        645
+      ],
+      "size": [
+        779,
+        1216
+      ],
+      "z": 322,
+      "group": "body"
+    }
+  ],
+  "thumb": "wardrobe/ev/ev_dress_winter_coat__thumb.webp",
+  "tags": [
+    "winter",
+    "cosy"
+  ]
+}

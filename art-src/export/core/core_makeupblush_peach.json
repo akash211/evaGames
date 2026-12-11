@@ -1,0 +1,27 @@
+{
+  "id": "core_makeupblush_peach",
+  "collection": "core",
+  "slot": "makeupBlush",
+  "name": "Peach Blush",
+  "parts": [
+    {
+      "part": "main",
+      "file": "wardrobe/core/core_makeupblush_peach__main.webp",
+      "offset": [
+        352,
+        537
+      ],
+      "size": [
+        356,
+        102
+      ],
+      "z": 530,
+      "group": "head"
+    }
+  ],
+  "thumb": "wardrobe/core/core_makeupblush_peach__thumb.webp",
+  "tags": [
+    "makeup"
+  ],
+  "hideInViews": true
+}

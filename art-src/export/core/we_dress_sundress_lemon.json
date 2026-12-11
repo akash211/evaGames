@@ -1,0 +1,28 @@
+{
+  "id": "we_dress_sundress_lemon",
+  "collection": "we",
+  "slot": "dress",
+  "name": "Lemon Sundress",
+  "parts": [
+    {
+      "part": "main",
+      "file": "wardrobe/we/we_dress_sundress_lemon__main.webp",
+      "offset": [
+        167,
+        734
+      ],
+      "size": [
+        694,
+        874
+      ],
+      "z": 322,
+      "group": "body"
+    }
+  ],
+  "thumb": "wardrobe/we/we_dress_sundress_lemon__thumb.webp",
+  "tags": [
+    "western",
+    "summer",
+    "everyday"
+  ]
+}

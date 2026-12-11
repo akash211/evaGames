@@ -1,0 +1,28 @@
+{
+  "id": "in_earrings_jhumka_pearl",
+  "collection": "in",
+  "slot": "earrings",
+  "name": "Pearl Jhumkas",
+  "parts": [
+    {
+      "part": "main",
+      "file": "wardrobe/in/in_earrings_jhumka_pearl__main.webp",
+      "offset": [
+        302,
+        551
+      ],
+      "size": [
+        459,
+        111
+      ],
+      "z": 612,
+      "group": "head"
+    }
+  ],
+  "thumb": "wardrobe/in/in_earrings_jhumka_pearl__thumb.webp",
+  "tags": [
+    "indian",
+    "jewellery"
+  ],
+  "hideInViews": true
+}

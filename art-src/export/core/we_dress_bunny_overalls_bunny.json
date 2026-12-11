@@ -1,0 +1,30 @@
+{
+  "id": "we_dress_bunny_overalls_bunny",
+  "collection": "we",
+  "slot": "dress",
+  "name": "Overalls",
+  "parts": [
+    {
+      "part": "main",
+      "file": "wardrobe/we/we_dress_bunny_overalls_bunny__main.webp",
+      "offset": [
+        198,
+        526
+      ],
+      "size": [
+        646,
+        1387
+      ],
+      "z": 322,
+      "group": "body"
+    }
+  ],
+  "thumb": "wardrobe/we/we_dress_bunny_overalls_bunny__thumb.webp",
+  "tags": [
+    "western",
+    "playful"
+  ],
+  "bodies": [
+    "bunny"
+  ]
+}

@@ -1,0 +1,365 @@
+{
+ "we_bottom_skirt_pleated_navy": {
+  "seed": 3,
+  "penalty": 0.694,
+  "notes": [
+   "drift 0.069",
+   "above waist 0.00"
+  ],
+  "source": "art-src/gen/20_bottoms/we_bottom_skirt_pleated_navy_s3.png",
+  "job": {
+   "kind": "clothes",
+   "name": "Pleated Skirt",
+   "tags": "western,school",
+   "base": "art-src/template/base_haircap_v1.png"
+  }
+ },
+ "we_bottom_skirt_tiered": {
+  "seed": 3,
+  "penalty": 0.7097,
+  "notes": [
+   "drift 0.071",
+   "above waist 0.00"
+  ],
+  "source": "art-src/gen/20_bottoms/we_bottom_skirt_tiered_s3.png",
+  "job": {
+   "kind": "clothes",
+   "name": "Tiered Skirt",
+   "tags": "western,boho",
+   "base": "art-src/template/base_haircap_v1.png"
+  }
+ },
+ "we_bottom_tutu": {
+  "seed": 2,
+  "penalty": 1.0226,
+  "notes": [
+   "drift 0.099",
+   "above waist 0.00"
+  ],
+  "source": "art-src/gen/20_bottoms/we_bottom_tutu_s2.png",
+  "job": {
+   "kind": "clothes",
+   "name": "Tutu Skirt",
+   "tags": "western,dance,party",
+   "base": "art-src/template/base_haircap_v1.png"
+  }
+ },
+ "we_bottom_skirt_denim": {
+  "seed": 2,
+  "penalty": 1.1485,
+  "notes": [
+   "drift 0.115",
+   "above waist 0.00"
+  ],
+  "source": "art-src/gen/20_bottoms/we_bottom_skirt_denim_s2.png",
+  "job": {
+   "kind": "clothes",
+   "name": "Denim Skirt",
+   "tags": "western,everyday",
+   "base": "art-src/template/base_haircap_v1.png"
+  }
+ },
+ "we_bottom_jeans_flower": {
+  "seed": 3,
+  "penalty": 0.6703,
+  "notes": [
+   "drift 0.067",
+   "above waist 0.00"
+  ],
+  "source": "art-src/gen/20_bottoms/we_bottom_jeans_flower_s3.png",
+  "job": {
+   "kind": "clothes",
+   "name": "Flower Jeans",
+   "tags": "western,everyday",
+   "base": "art-src/template/base_haircap_v1.png"
+  }
+ },
+ "we_bottom_leggings": {
+  "seed": 3,
+  "penalty": 0.7675,
+  "notes": [
+   "drift 0.077",
+   "above waist 0.00"
+  ],
+  "source": "art-src/gen/20_bottoms/we_bottom_leggings_s3.png",
+  "job": {
+   "kind": "clothes",
+   "name": "Leggings",
+   "tags": "western,sporty",
+   "base": "art-src/template/base_haircap_v1.png"
+  }
+ },
+ "in_bottom_palazzo": {
+  "seed": 3,
+  "penalty": 1.2879,
+  "notes": [
+   "drift 0.125",
+   "above waist 0.00"
+  ],
+  "source": "art-src/gen/20_bottoms/in_bottom_palazzo_s3.png",
+  "job": {
+   "kind": "clothes",
+   "name": "Palazzo Pants",
+   "tags": "indian,everyday",
+   "base": "art-src/template/base_haircap_v1.png"
+  }
+ },
+ "in_bottom_salwar_pink": {
+  "seed": 3,
+  "penalty": 1.7182,
+  "notes": [
+   "drift 0.137",
+   "above waist 0.03"
+  ],
+  "source": "art-src/gen/20_bottoms/in_bottom_salwar_pink_s3.png",
+  "job": {
+   "kind": "clothes",
+   "name": "Salwar",
+   "tags": "indian,cultural",
+   "base": "art-src/template/base_haircap_v1.png"
+  }
+ },
+ "in_bottom_churidar": {
+  "seed": 3,
+  "penalty": 0.8789,
+  "notes": [
+   "drift 0.088",
+   "above waist 0.00"
+  ],
+  "source": "art-src/gen/20_bottoms/in_bottom_churidar_s3.png",
+  "job": {
+   "kind": "clothes",
+   "name": "Churidar",
+   "tags": "indian,cultural",
+   "base": "art-src/template/base_haircap_v1.png"
+  }
+ },
+ "pk_bottom_sharara": {
+  "seed": 1,
+  "penalty": 1.6363,
+  "notes": [
+   "drift 0.164",
+   "above waist 0.00"
+  ],
+  "source": "art-src/gen/20_bottoms/pk_bottom_sharara_s1.png",
+  "job": {
+   "kind": "clothes",
+   "name": "Sharara Pants",
+   "tags": "pakistani,cultural,festive",
+   "base": "art-src/template/base_haircap_v1.png"
+  }
+ },
+ "kr_bottom_chima": {
+  "seed": 1,
+  "penalty": 7.0448,
+  "notes": [
+   "drift 0.161",
+   "area 0.3263 outside 0.02-0.25",
+   "above waist 0.04"
+  ],
+  "source": "art-src/gen/20_bottoms/kr_bottom_chima_s1.png",
+  "job": {
+   "kind": "clothes",
+   "name": "Hanbok Chima",
+   "tags": "korean,cultural,festive",
+   "base": "art-src/template/base_haircap_v1.png"
+  }
+ },
+ "mx_bottom_folklorico": {
+  "seed": 1,
+  "penalty": 6.8634,
+  "notes": [
+   "drift 0.135",
+   "area 0.3433 outside 0.02-0.25",
+   "above waist 0.05"
+  ],
+  "source": "art-src/gen/20_bottoms/mx_bottom_folklorico_s1.png",
+  "job": {
+   "kind": "clothes",
+   "name": "Folkl\u00f3rico Skirt",
+   "tags": "mexican,cultural,dance",
+   "base": "art-src/template/base_haircap_v1.png"
+  }
+ },
+ "sc_bottom_kilt_skirt": {
+  "seed": 3,
+  "penalty": 1.3287,
+  "notes": [
+   "drift 0.123",
+   "above waist 0.01"
+  ],
+  "source": "art-src/gen/20_bottoms/sc_bottom_kilt_skirt_s3.png",
+  "job": {
+   "kind": "clothes",
+   "name": "Tartan Kilt Skirt",
+   "tags": "scottish,cultural",
+   "base": "art-src/template/base_haircap_v1.png"
+  }
+ },
+ "us_bottom_grass_print": {
+  "seed": 2,
+  "penalty": 1.1235,
+  "notes": [
+   "drift 0.112",
+   "above waist 0.00"
+  ],
+  "source": "art-src/gen/20_bottoms/us_bottom_grass_print_s2.png",
+  "job": {
+   "kind": "clothes",
+   "name": "Island Print Skirt",
+   "tags": "hawaiian,summer",
+   "base": "art-src/template/base_haircap_v1.png"
+  }
+ },
+ "we_bottom_culottes_linen": {
+  "seed": 3,
+  "penalty": 1.9272,
+  "notes": [
+   "drift 0.107",
+   "above waist 0.09"
+  ],
+  "source": "art-src/gen/20_bottoms/we_bottom_culottes_linen_s3.png",
+  "job": {
+   "kind": "clothes",
+   "name": "Linen Culottes",
+   "tags": "western,summer",
+   "base": "art-src/template/base_haircap_v1.png"
+  }
+ },
+ "we_bottom_shorts_tights": {
+  "seed": 3,
+  "penalty": 0.7886,
+  "notes": [
+   "drift 0.079",
+   "above waist 0.00"
+  ],
+  "source": "art-src/gen/20_bottoms/we_bottom_shorts_tights_s3.png",
+  "job": {
+   "kind": "clothes",
+   "name": "Shorts & Tights",
+   "tags": "western,everyday",
+   "base": "art-src/template/base_haircap_v1.png"
+  }
+ },
+ "we_bottom_harem": {
+  "seed": 2,
+  "penalty": 1.126,
+  "notes": [
+   "drift 0.112",
+   "above waist 0.00"
+  ],
+  "source": "art-src/gen/20_bottoms/we_bottom_harem_s2.png",
+  "job": {
+   "kind": "clothes",
+   "name": "Harem Pants",
+   "tags": "boho,everyday",
+   "base": "art-src/template/base_haircap_v1.png"
+  }
+ },
+ "in_bottom_ghagra": {
+  "seed": 2,
+  "penalty": 7.3149,
+  "notes": [
+   "drift 0.168",
+   "area 0.3381 outside 0.02-0.25",
+   "above waist 0.06"
+  ],
+  "source": "art-src/gen/20_bottoms/in_bottom_ghagra_s2.png",
+  "job": {
+   "kind": "clothes",
+   "name": "Ghagra Skirt",
+   "tags": "indian,rajasthani,cultural,festive",
+   "base": "art-src/template/base_haircap_v1.png"
+  }
+ },
+ "in_bottom_dhoti_pants": {
+  "seed": 2,
+  "penalty": 0.852,
+  "notes": [
+   "drift 0.085",
+   "above waist 0.00"
+  ],
+  "source": "art-src/gen/20_bottoms/in_bottom_dhoti_pants_s2.png",
+  "job": {
+   "kind": "clothes",
+   "name": "Dhoti Pants",
+   "tags": "indian,cultural",
+   "base": "art-src/template/base_haircap_v1.png"
+  }
+ },
+ "we_bottom_cargo": {
+  "seed": 3,
+  "penalty": 0.7987,
+  "notes": [
+   "drift 0.080",
+   "above waist 0.00"
+  ],
+  "source": "art-src/gen/20_bottoms/we_bottom_cargo_s3.png",
+  "job": {
+   "kind": "clothes",
+   "name": "Cargo Pants",
+   "tags": "western,sporty",
+   "base": "art-src/template/base_haircap_v1.png"
+  }
+ },
+ "we_bottom_skirt_sequin": {
+  "seed": 2,
+  "penalty": 0.9487,
+  "notes": [
+   "drift 0.092",
+   "above waist 0.00"
+  ],
+  "source": "art-src/gen/20_bottoms/we_bottom_skirt_sequin_s2.png",
+  "job": {
+   "kind": "clothes",
+   "name": "Sequin Skirt",
+   "tags": "western,party,sparkle",
+   "base": "art-src/template/base_haircap_v1.png"
+  }
+ },
+ "we_bottom_skirt_flower": {
+  "seed": 2,
+  "penalty": 1.2675,
+  "notes": [
+   "drift 0.122",
+   "above waist 0.00"
+  ],
+  "source": "art-src/gen/20_bottoms/we_bottom_skirt_flower_s2.png",
+  "job": {
+   "kind": "clothes",
+   "name": "Flower Skirt",
+   "tags": "western,flowers,party",
+   "base": "art-src/template/base_haircap_v1.png"
+  }
+ },
+ "id_bottom_batik_sarong": {
+  "seed": 3,
+  "penalty": 0.8829,
+  "notes": [
+   "drift 0.087",
+   "above waist 0.00"
+  ],
+  "source": "art-src/gen/20_bottoms/id_bottom_batik_sarong_s3.png",
+  "job": {
+   "kind": "clothes",
+   "name": "Batik Wrap Skirt",
+   "tags": "indonesian,cultural",
+   "base": "art-src/template/base_haircap_v1.png"
+  }
+ },
+ "ng_bottom_ankara": {
+  "seed": 3,
+  "penalty": 1.0657,
+  "notes": [
+   "drift 0.106",
+   "above waist 0.00"
+  ],
+  "source": "art-src/gen/20_bottoms/ng_bottom_ankara_s3.png",
+  "job": {
+   "kind": "clothes",
+   "name": "Ankara Skirt",
+   "tags": "nigerian,african,cultural",
+   "base": "art-src/template/base_haircap_v1.png"
+  }
+ }
+}

@@ -1,0 +1,28 @@
+{
+  "id": "in_dress_anarkali_lilac",
+  "collection": "in",
+  "slot": "dress",
+  "name": "Lilac Anarkali",
+  "parts": [
+    {
+      "part": "main",
+      "file": "wardrobe/in/in_dress_anarkali_lilac__main.webp",
+      "offset": [
+        56,
+        742
+      ],
+      "size": [
+        936,
+        1154
+      ],
+      "z": 322,
+      "group": "body"
+    }
+  ],
+  "thumb": "wardrobe/in/in_dress_anarkali_lilac__thumb.webp",
+  "tags": [
+    "indian",
+    "cultural",
+    "party"
+  ]
+}

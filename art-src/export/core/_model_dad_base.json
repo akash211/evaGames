@@ -1,0 +1,15 @@
+{
+  "part": "base",
+  "file": "avatar/model_dad__base.webp",
+  "offset": [
+    182,
+    86
+  ],
+  "size": [
+    684,
+    1903
+  ],
+  "z": 200,
+  "group": "body",
+  "includesInnerwear": true
+}

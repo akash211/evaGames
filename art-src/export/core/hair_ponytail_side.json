@@ -1,0 +1,27 @@
+{
+  "id": "hair_ponytail_side",
+  "collection": "core",
+  "slot": "hair",
+  "name": "Side Ponytail",
+  "parts": [
+    {
+      "part": "front",
+      "file": "hair/core_hair_ponytail_side__front.webp",
+      "offset": [
+        32,
+        83
+      ],
+      "size": [
+        762,
+        970
+      ],
+      "z": 602,
+      "group": "head"
+    }
+  ],
+  "thumb": "hair/core_hair_ponytail_side__thumb.webp",
+  "tags": [
+    "ponytail",
+    "playful"
+  ]
+}

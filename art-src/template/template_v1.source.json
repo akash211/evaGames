@@ -1,0 +1,18 @@
+{
+  "id": "tpl_b",
+  "mode": "t2i",
+  "seeds": [
+    21,
+    22,
+    23,
+    24,
+    25,
+    26,
+    27,
+    28
+  ],
+  "prompt": "a sweet little girl doll character in a neutral standing pose, front view, arms slightly away from the sides, hands open, wearing a modest soft lilac camisole and knee-length lilac shorts, barefoot, light-tan skin, hazel eyes, short wavy chestnut bob hair, soft smile, large head chibi-leaning proportions",
+  "seed": 26,
+  "full_prompt": "a sweet little girl doll character in a neutral standing pose, front view, arms slightly away from the sides, hands open, wearing a modest soft lilac camisole and knee-length lilac shorts, barefoot, light-tan skin, hazel eyes, short wavy chestnut bob hair, soft smile, large head chibi-leaning proportions, soft modern 2D storybook fashion-doll illustration, cute child character about 7 years old, big expressive eyes with two catchlights, rosy cheeks, soft cel shading with gentle gradients, coloured tapered lineart (not black), painted hair highlights, delicate fabric folds, rich decorative detail, light from the upper left with a warm rim light, vibrant pastel and jewel colours, plain pure white background, full body, centred, nothing cropped",
+  "negative": "photo, photorealistic, 3d render, adult, mature, sexualised, makeup heavy, high heels, black outlines, flat vector, clipart, stick figure, blurry, lowres, extra fingers, extra limbs, text, watermark, logo, busy background, cropped feet, cropped head"
+}

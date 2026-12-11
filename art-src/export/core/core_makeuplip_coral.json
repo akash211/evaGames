@@ -1,0 +1,27 @@
+{
+  "id": "core_makeuplip_coral",
+  "collection": "core",
+  "slot": "makeupLip",
+  "name": "Coral Tint",
+  "parts": [
+    {
+      "part": "main",
+      "file": "wardrobe/core/core_makeuplip_coral__main.webp",
+      "offset": [
+        488,
+        594
+      ],
+      "size": [
+        87,
+        66
+      ],
+      "z": 534,
+      "group": "head"
+    }
+  ],
+  "thumb": "wardrobe/core/core_makeuplip_coral__thumb.webp",
+  "tags": [
+    "makeup"
+  ],
+  "hideInViews": true
+}

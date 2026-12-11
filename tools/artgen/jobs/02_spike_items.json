@@ -1,0 +1,16 @@
+{
+  "name": "02_spike_items",
+  "notes": "Run after the template is chosen. Each edit keeps pose and face identical so items can be extracted by difference. Replace TEMPLATE path if needed.",
+  "jobs": [
+    {"id": "in_dress_lehenga_peacock", "mode": "edit", "inputs": ["art-src/template/template_v1.png"], "seeds": [1, 2, 3, 4, 5, 6],
+     "prompt": "Dress this exact girl in a child's Indian lehenga choli: peacock-blue flared ankle-length skirt with gold zari border and small round mirror work, short-sleeved choli in the same blue with gold trim. Keep her pose, body, face, hair, skin and the white background exactly the same. Same illustration style."},
+    {"id": "jp_dress_yukata_goldfish", "mode": "edit", "inputs": ["art-src/template/template_v1.png"], "seeds": [1, 2, 3, 4, 5, 6],
+     "prompt": "Dress this exact girl in a child's summer yukata: cream cotton with red and orange goldfish print, wrapped with the wearer's left side over the right side, a soft red heko obi with a bow, ankle length. Keep her pose, body, face, hair, skin and the white background exactly the same. Same illustration style."},
+    {"id": "we_dress_ballgown_rose", "mode": "edit", "inputs": ["art-src/template/template_v1.png"], "seeds": [1, 2, 3, 4, 5, 6],
+     "prompt": "Dress this exact girl in a child's princess ballgown: blush-pink satin bodice with puff sleeves, full layered tulle skirt to the ankles with tiny sparkles and a satin bow at the waist, modest round neckline. Keep her pose, body, face, hair, skin and the white background exactly the same. Same illustration style."},
+    {"id": "hair_puffs_curly", "mode": "edit", "inputs": ["art-src/template/template_v1.png"], "seeds": [1, 2, 3, 4],
+     "prompt": "Change only her hair to two big fluffy curly afro puffs on top of her head with soft painted highlights. Keep everything else exactly the same."},
+    {"id": "hair_long_wavy", "mode": "edit", "inputs": ["art-src/template/template_v1.png"], "seeds": [1, 2, 3, 4],
+     "prompt": "Change only her hair to long, loose, wavy hair falling to mid-back over her shoulders with a side part and soft painted highlights. Keep everything else exactly the same."}
+  ]
+}

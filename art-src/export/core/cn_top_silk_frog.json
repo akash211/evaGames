@@ -1,0 +1,28 @@
+{
+  "id": "cn_top_silk_frog",
+  "collection": "cn",
+  "slot": "top",
+  "name": "Silk Frog-Button Blouse",
+  "parts": [
+    {
+      "part": "main",
+      "file": "wardrobe/cn/cn_top_silk_frog__main.webp",
+      "offset": [
+        251,
+        671
+      ],
+      "size": [
+        555,
+        742
+      ],
+      "z": 312,
+      "group": "body"
+    }
+  ],
+  "thumb": "wardrobe/cn/cn_top_silk_frog__thumb.webp",
+  "tags": [
+    "chinese",
+    "cultural",
+    "festive"
+  ]
+}

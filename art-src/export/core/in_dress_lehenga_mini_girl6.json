@@ -1,0 +1,30 @@
+{
+  "id": "in_dress_lehenga_mini_girl6",
+  "collection": "in",
+  "slot": "dress",
+  "name": "Mini Lehenga",
+  "parts": [
+    {
+      "part": "main",
+      "file": "wardrobe/in/in_dress_lehenga_mini_girl6__main.webp",
+      "offset": [
+        83,
+        738
+      ],
+      "size": [
+        873,
+        1231
+      ],
+      "z": 322,
+      "group": "body"
+    }
+  ],
+  "thumb": "wardrobe/in/in_dress_lehenga_mini_girl6__thumb.webp",
+  "tags": [
+    "indian",
+    "festive"
+  ],
+  "bodies": [
+    "girl6"
+  ]
+}

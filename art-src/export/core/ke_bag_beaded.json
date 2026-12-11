@@ -1,0 +1,28 @@
+{
+  "id": "ke_bag_beaded",
+  "collection": "ke",
+  "slot": "handheld",
+  "name": "Beaded Purse",
+  "parts": [
+    {
+      "part": "main",
+      "file": "wardrobe/ke/ke_bag_beaded__main.webp",
+      "offset": [
+        67,
+        722
+      ],
+      "size": [
+        902,
+        690
+      ],
+      "z": 382,
+      "group": "body"
+    }
+  ],
+  "thumb": "wardrobe/ke/ke_bag_beaded__thumb.webp",
+  "tags": [
+    "kenyan",
+    "african",
+    "cultural"
+  ]
+}

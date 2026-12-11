@@ -1,0 +1,30 @@
+{
+  "id": "cn_dress_qipao_blue_girl11",
+  "collection": "cn",
+  "slot": "dress",
+  "name": "Blue Qipao",
+  "parts": [
+    {
+      "part": "main",
+      "file": "wardrobe/cn/cn_dress_qipao_blue_girl11__main.webp",
+      "offset": [
+        236,
+        644
+      ],
+      "size": [
+        575,
+        1135
+      ],
+      "z": 322,
+      "group": "body"
+    }
+  ],
+  "thumb": "wardrobe/cn/cn_dress_qipao_blue_girl11__thumb.webp",
+  "tags": [
+    "chinese",
+    "cultural"
+  ],
+  "bodies": [
+    "girl11"
+  ]
+}

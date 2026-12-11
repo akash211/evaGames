@@ -1,0 +1,30 @@
+{
+  "id": "we_dress_suit_dad",
+  "collection": "we",
+  "slot": "dress",
+  "name": "Smart Suit",
+  "parts": [
+    {
+      "part": "main",
+      "file": "wardrobe/we/we_dress_suit_dad__main.webp",
+      "offset": [
+        171,
+        667
+      ],
+      "size": [
+        707,
+        1235
+      ],
+      "z": 322,
+      "group": "body"
+    }
+  ],
+  "thumb": "wardrobe/we/we_dress_suit_dad__thumb.webp",
+  "tags": [
+    "western",
+    "party"
+  ],
+  "bodies": [
+    "dad"
+  ]
+}

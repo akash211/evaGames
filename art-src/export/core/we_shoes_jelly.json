@@ -1,0 +1,28 @@
+{
+  "id": "we_shoes_jelly",
+  "collection": "we",
+  "slot": "shoes",
+  "name": "Jelly Sandals",
+  "parts": [
+    {
+      "part": "main",
+      "file": "wardrobe/we/we_shoes_jelly__main.webp",
+      "offset": [
+        380,
+        1882
+      ],
+      "size": [
+        417,
+        166
+      ],
+      "z": 232,
+      "group": "body"
+    }
+  ],
+  "thumb": "wardrobe/we/we_shoes_jelly__thumb.webp",
+  "tags": [
+    "western",
+    "summer",
+    "sparkle"
+  ]
+}

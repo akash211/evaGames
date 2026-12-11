@@ -1,0 +1,27 @@
+{
+  "id": "we_shoes_winter_boots",
+  "collection": "we",
+  "slot": "shoes",
+  "name": "Snow Boots",
+  "parts": [
+    {
+      "part": "main",
+      "file": "wardrobe/we/we_shoes_winter_boots__main.webp",
+      "offset": [
+        313,
+        1641
+      ],
+      "size": [
+        441,
+        384
+      ],
+      "z": 232,
+      "group": "body"
+    }
+  ],
+  "thumb": "wardrobe/we/we_shoes_winter_boots__thumb.webp",
+  "tags": [
+    "western",
+    "winter"
+  ]
+}

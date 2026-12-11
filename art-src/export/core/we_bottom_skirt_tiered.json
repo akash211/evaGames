@@ -1,0 +1,27 @@
+{
+  "id": "we_bottom_skirt_tiered",
+  "collection": "we",
+  "slot": "bottom",
+  "name": "Tiered Skirt",
+  "parts": [
+    {
+      "part": "main",
+      "file": "wardrobe/we/we_bottom_skirt_tiered__main.webp",
+      "offset": [
+        131,
+        1018
+      ],
+      "size": [
+        788,
+        623
+      ],
+      "z": 302,
+      "group": "body"
+    }
+  ],
+  "thumb": "wardrobe/we/we_bottom_skirt_tiered__thumb.webp",
+  "tags": [
+    "western",
+    "boho"
+  ]
+}

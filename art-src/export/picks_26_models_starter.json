@@ -1,0 +1,678 @@
+{
+ "girl11__we_top_tee_rainbow": {
+  "seed": 3,
+  "penalty": 5.4309,
+  "notes": [
+   "drift 0.043",
+   "area 0.2149 outside 0.02-0.2",
+   "midriff 1.00"
+  ],
+  "source": "art-src/gen/26_models_starter/girl11__we_top_tee_rainbow_s3.png",
+  "job": {
+   "kind": "clothes",
+   "name": "Rainbow Tee",
+   "tags": "western,everyday",
+   "base": "art-src/template/models/girl11/haircap_v1.png"
+  }
+ },
+ "girl11__we_top_hoodie_lilac": {
+  "seed": 2,
+  "penalty": 5.8148,
+  "notes": [
+   "drift 0.081",
+   "area 0.2726 outside 0.02-0.2",
+   "midriff 1.00"
+  ],
+  "source": "art-src/gen/26_models_starter/girl11__we_top_hoodie_lilac_s2.png",
+  "job": {
+   "kind": "clothes",
+   "name": "Lilac Hoodie",
+   "tags": "western,sporty",
+   "base": "art-src/template/models/girl11/haircap_v1.png"
+  }
+ },
+ "girl11__we_bottom_jeans_wide": {
+  "seed": 2,
+  "penalty": 0.5489,
+  "notes": [
+   "drift 0.055",
+   "above waist 0.00"
+  ],
+  "source": "art-src/gen/26_models_starter/girl11__we_bottom_jeans_wide_s2.png",
+  "job": {
+   "kind": "clothes",
+   "name": "Wide Jeans",
+   "tags": "western,everyday",
+   "base": "art-src/template/models/girl11/haircap_v1.png"
+  }
+ },
+ "girl11__we_bottom_skirt_midi": {
+  "seed": 2,
+  "penalty": 0.5577,
+  "notes": [
+   "drift 0.025",
+   "above waist 0.03"
+  ],
+  "source": "art-src/gen/26_models_starter/girl11__we_bottom_skirt_midi_s2.png",
+  "job": {
+   "kind": "clothes",
+   "name": "Midi Skirt",
+   "tags": "western,party",
+   "base": "art-src/template/models/girl11/haircap_v1.png"
+  }
+ },
+ "girl11__we_dress_sundress_mint": {
+  "seed": 2,
+  "penalty": 0.5009,
+  "notes": [
+   "drift 0.050",
+   "midriff 1.00"
+  ],
+  "source": "art-src/gen/26_models_starter/girl11__we_dress_sundress_mint_s2.png",
+  "job": {
+   "kind": "clothes",
+   "name": "Mint Sundress",
+   "tags": "western,summer",
+   "base": "art-src/template/models/girl11/haircap_v1.png"
+  }
+ },
+ "girl11__in_dress_salwar_coral": {
+  "seed": 1,
+  "penalty": 1.2001,
+  "notes": [
+   "drift 0.120",
+   "midriff 0.98"
+  ],
+  "source": "art-src/gen/26_models_starter/girl11__in_dress_salwar_coral_s1.png",
+  "job": {
+   "kind": "clothes",
+   "name": "Coral Salwar Suit",
+   "tags": "indian,cultural",
+   "base": "art-src/template/models/girl11/haircap_v1.png"
+  }
+ },
+ "girl11__cn_dress_qipao_blue": {
+  "seed": 3,
+  "penalty": 0.5304,
+  "notes": [
+   "drift 0.053",
+   "midriff 0.85"
+  ],
+  "source": "art-src/gen/26_models_starter/girl11__cn_dress_qipao_blue_s3.png",
+  "job": {
+   "kind": "clothes",
+   "name": "Blue Qipao",
+   "tags": "chinese,cultural",
+   "base": "art-src/template/models/girl11/haircap_v1.png"
+  }
+ },
+ "girl11__we_shoes_sneakers_white": {
+  "seed": 2,
+  "penalty": 5.4324,
+  "notes": [
+   "drift 0.043",
+   "area 0.0441 outside 0.001-0.03"
+  ],
+  "source": "art-src/gen/26_models_starter/girl11__we_shoes_sneakers_white_s2.png",
+  "job": {
+   "kind": "clothes",
+   "name": "White Sneakers",
+   "tags": "western,sporty",
+   "base": "art-src/template/models/girl11/haircap_v1.png"
+  }
+ },
+ "girl11__we_shoes_flats_gold": {
+  "seed": 1,
+  "penalty": 0.5693,
+  "notes": [
+   "drift 0.057"
+  ],
+  "source": "art-src/gen/26_models_starter/girl11__we_shoes_flats_gold_s1.png",
+  "job": {
+   "kind": "clothes",
+   "name": "Gold Flats",
+   "tags": "western,party",
+   "base": "art-src/template/models/girl11/haircap_v1.png"
+  }
+ },
+ "boy7__we_top_tee_dino": {
+  "seed": 3,
+  "penalty": 0.3198,
+  "notes": [
+   "drift 0.032",
+   "midriff 1.00"
+  ],
+  "source": "art-src/gen/26_models_starter/boy7__we_top_tee_dino_s3.png",
+  "job": {
+   "kind": "clothes",
+   "name": "Dino Tee",
+   "tags": "western,everyday",
+   "base": "art-src/template/models/boy7/haircap_v1.png"
+  }
+ },
+ "boy7__we_top_hoodie_navy": {
+  "seed": 1,
+  "penalty": 6.5395,
+  "notes": [
+   "drift 0.154",
+   "area 0.2052 outside 0.02-0.2",
+   "midriff 1.00"
+  ],
+  "source": "art-src/gen/26_models_starter/boy7__we_top_hoodie_navy_s1.png",
+  "job": {
+   "kind": "clothes",
+   "name": "Navy Hoodie",
+   "tags": "western,sporty",
+   "base": "art-src/template/models/boy7/haircap_v1.png"
+  }
+ },
+ "boy7__we_bottom_shorts_khaki": {
+  "seed": 3,
+  "penalty": 0.3482,
+  "notes": [
+   "drift 0.035",
+   "above waist 0.00"
+  ],
+  "source": "art-src/gen/26_models_starter/boy7__we_bottom_shorts_khaki_s3.png",
+  "job": {
+   "kind": "clothes",
+   "name": "Khaki Shorts",
+   "tags": "western,summer",
+   "base": "art-src/template/models/boy7/haircap_v1.png"
+  }
+ },
+ "boy7__we_bottom_jeans_boy": {
+  "seed": 3,
+  "penalty": 0.3278,
+  "notes": [
+   "drift 0.033",
+   "above waist 0.00"
+  ],
+  "source": "art-src/gen/26_models_starter/boy7__we_bottom_jeans_boy_s3.png",
+  "job": {
+   "kind": "clothes",
+   "name": "Jeans",
+   "tags": "western,everyday",
+   "base": "art-src/template/models/boy7/haircap_v1.png"
+  }
+ },
+ "boy7__in_dress_kurta_pajama": {
+  "seed": 3,
+  "penalty": 1.1267,
+  "notes": [
+   "drift 0.113",
+   "midriff 0.98"
+  ],
+  "source": "art-src/gen/26_models_starter/boy7__in_dress_kurta_pajama_s3.png",
+  "job": {
+   "kind": "clothes",
+   "name": "Kurta Pajama",
+   "tags": "indian,cultural,festive",
+   "base": "art-src/template/models/boy7/haircap_v1.png"
+  }
+ },
+ "boy7__in_dress_sherwani": {
+  "seed": 2,
+  "penalty": 1.5225,
+  "notes": [
+   "drift 0.152",
+   "midriff 0.94"
+  ],
+  "source": "art-src/gen/26_models_starter/boy7__in_dress_sherwani_s2.png",
+  "job": {
+   "kind": "clothes",
+   "name": "Mini Sherwani",
+   "tags": "indian,pakistani,cultural,festive",
+   "base": "art-src/template/models/boy7/haircap_v1.png"
+  }
+ },
+ "boy7__kr_dress_hanbok_boy": {
+  "seed": 3,
+  "penalty": 1.2026,
+  "notes": [
+   "drift 0.120",
+   "midriff 1.00"
+  ],
+  "source": "art-src/gen/26_models_starter/boy7__kr_dress_hanbok_boy_s3.png",
+  "job": {
+   "kind": "clothes",
+   "name": "Boy's Hanbok",
+   "tags": "korean,cultural,festive",
+   "base": "art-src/template/models/boy7/haircap_v1.png"
+  }
+ },
+ "boy7__we_shoes_sneakers_blue": {
+  "seed": 3,
+  "penalty": 5.408,
+  "notes": [
+   "drift 0.041",
+   "area 0.0302 outside 0.001-0.03"
+  ],
+  "source": "art-src/gen/26_models_starter/boy7__we_shoes_sneakers_blue_s3.png",
+  "job": {
+   "kind": "clothes",
+   "name": "Blue Sneakers",
+   "tags": "western,sporty",
+   "base": "art-src/template/models/boy7/haircap_v1.png"
+  }
+ },
+ "boy7__we_shoes_sandals_boy": {
+  "seed": 3,
+  "penalty": 0.4273,
+  "notes": [
+   "drift 0.043"
+  ],
+  "source": "art-src/gen/26_models_starter/boy7__we_shoes_sandals_boy_s3.png",
+  "job": {
+   "kind": "clothes",
+   "name": "Sandals",
+   "tags": "western,summer",
+   "base": "art-src/template/models/boy7/haircap_v1.png"
+  }
+ },
+ "dad__we_top_shirt_check": {
+  "seed": 1,
+  "penalty": 0.1591,
+  "notes": [
+   "drift 0.016",
+   "midriff 1.00"
+  ],
+  "source": "art-src/gen/26_models_starter/dad__we_top_shirt_check_s1.png",
+  "job": {
+   "kind": "clothes",
+   "name": "Check Shirt",
+   "tags": "western,everyday",
+   "base": "art-src/template/models/dad/haircap_v1.png"
+  }
+ },
+ "dad__we_top_polo": {
+  "seed": 1,
+  "penalty": 0.115,
+  "notes": [
+   "drift 0.012",
+   "midriff 1.00"
+  ],
+  "source": "art-src/gen/26_models_starter/dad__we_top_polo_s1.png",
+  "job": {
+   "kind": "clothes",
+   "name": "Polo Shirt",
+   "tags": "western,sporty",
+   "base": "art-src/template/models/dad/haircap_v1.png"
+  }
+ },
+ "dad__we_bottom_jeans_dad": {
+  "seed": 3,
+  "penalty": 0.2164,
+  "notes": [
+   "drift 0.022",
+   "above waist 0.00"
+  ],
+  "source": "art-src/gen/26_models_starter/dad__we_bottom_jeans_dad_s3.png",
+  "job": {
+   "kind": "clothes",
+   "name": "Jeans",
+   "tags": "western,everyday",
+   "base": "art-src/template/models/dad/haircap_v1.png"
+  }
+ },
+ "dad__we_bottom_chinos": {
+  "seed": 1,
+  "penalty": 0.202,
+  "notes": [
+   "drift 0.020",
+   "above waist 0.00"
+  ],
+  "source": "art-src/gen/26_models_starter/dad__we_bottom_chinos_s1.png",
+  "job": {
+   "kind": "clothes",
+   "name": "Chinos",
+   "tags": "western,smart",
+   "base": "art-src/template/models/dad/haircap_v1.png"
+  }
+ },
+ "dad__in_dress_kurta_dad": {
+  "seed": 1,
+  "penalty": 0.0512,
+  "notes": [
+   "drift 0.005",
+   "midriff 0.95"
+  ],
+  "source": "art-src/gen/26_models_starter/dad__in_dress_kurta_dad_s1.png",
+  "job": {
+   "kind": "clothes",
+   "name": "Festive Kurta",
+   "tags": "indian,cultural,festive",
+   "base": "art-src/template/models/dad/haircap_v1.png"
+  }
+ },
+ "dad__we_dress_suit": {
+  "seed": 1,
+  "penalty": 0.0725,
+  "notes": [
+   "drift 0.007",
+   "midriff 1.00"
+  ],
+  "source": "art-src/gen/26_models_starter/dad__we_dress_suit_s1.png",
+  "job": {
+   "kind": "clothes",
+   "name": "Smart Suit",
+   "tags": "western,party",
+   "base": "art-src/template/models/dad/haircap_v1.png"
+  }
+ },
+ "dad__we_top_sweater_dad": {
+  "seed": 1,
+  "penalty": 0.0746,
+  "notes": [
+   "drift 0.007",
+   "midriff 1.00"
+  ],
+  "source": "art-src/gen/26_models_starter/dad__we_top_sweater_dad_s1.png",
+  "job": {
+   "kind": "clothes",
+   "name": "Cosy Jumper",
+   "tags": "western,winter",
+   "base": "art-src/template/models/dad/haircap_v1.png"
+  }
+ },
+ "dad__we_shoes_sneakers_dad": {
+  "seed": 3,
+  "penalty": 0.1703,
+  "notes": [
+   "drift 0.017"
+  ],
+  "source": "art-src/gen/26_models_starter/dad__we_shoes_sneakers_dad_s3.png",
+  "job": {
+   "kind": "clothes",
+   "name": "Sneakers",
+   "tags": "western,sporty",
+   "base": "art-src/template/models/dad/haircap_v1.png"
+  }
+ },
+ "dad__we_shoes_loafers": {
+  "seed": 3,
+  "penalty": 0.1942,
+  "notes": [
+   "drift 0.019"
+  ],
+  "source": "art-src/gen/26_models_starter/dad__we_shoes_loafers_s3.png",
+  "job": {
+   "kind": "clothes",
+   "name": "Loafers",
+   "tags": "western,smart",
+   "base": "art-src/template/models/dad/haircap_v1.png"
+  }
+ },
+ "bunny__we_dress_bunny_floral": {
+  "seed": 3,
+  "penalty": 0.4473,
+  "notes": [
+   "drift 0.045"
+  ],
+  "source": "art-src/gen/26_models_starter/bunny__we_dress_bunny_floral_s3.png",
+  "job": {
+   "kind": "clothes",
+   "name": "Flower Dress",
+   "tags": "western,cute",
+   "base": "art-src/template/models/bunny/haircap_v1.png"
+  }
+ },
+ "bunny__we_dress_bunny_overalls": {
+  "seed": 2,
+  "penalty": 0.3298,
+  "notes": [
+   "drift 0.033"
+  ],
+  "source": "art-src/gen/26_models_starter/bunny__we_dress_bunny_overalls_s2.png",
+  "job": {
+   "kind": "clothes",
+   "name": "Overalls",
+   "tags": "western,playful",
+   "base": "art-src/template/models/bunny/haircap_v1.png"
+  }
+ },
+ "bunny__we_top_bunny_tee": {
+  "seed": 2,
+  "penalty": 0.2735,
+  "notes": [
+   "drift 0.027"
+  ],
+  "source": "art-src/gen/26_models_starter/bunny__we_top_bunny_tee_s2.png",
+  "job": {
+   "kind": "clothes",
+   "name": "Carrot Tee",
+   "tags": "western,everyday",
+   "base": "art-src/template/models/bunny/haircap_v1.png"
+  }
+ },
+ "bunny__we_bottom_bunny_skirt": {
+  "seed": 3,
+  "penalty": 0.8445,
+  "notes": [
+   "drift 0.084",
+   "above waist 0.00"
+  ],
+  "source": "art-src/gen/26_models_starter/bunny__we_bottom_bunny_skirt_s3.png",
+  "job": {
+   "kind": "clothes",
+   "name": "Polka Skirt",
+   "tags": "western,cute",
+   "base": "art-src/template/models/bunny/haircap_v1.png"
+  }
+ },
+ "bunny__we_hairacc_bunny_bow": {
+  "seed": 1,
+  "penalty": 1.1424,
+  "notes": [
+   "drift 0.114"
+  ],
+  "source": "art-src/gen/26_models_starter/bunny__we_hairacc_bunny_bow_s1.png",
+  "job": {
+   "kind": "diff",
+   "name": "Ear Bow",
+   "tags": "cute",
+   "base": "art-src/template/models/bunny/haircap_v1.png"
+  }
+ },
+ "bunny__we_hairacc_bunny_crown": {
+  "seed": 3,
+  "penalty": 1.4688,
+  "notes": [
+   "drift 0.147"
+  ],
+  "source": "art-src/gen/26_models_starter/bunny__we_hairacc_bunny_crown_s3.png",
+  "job": {
+   "kind": "diff",
+   "name": "Flower Crown",
+   "tags": "flowers",
+   "base": "art-src/template/models/bunny/haircap_v1.png"
+  }
+ },
+ "bunny__we_dress_bunny_raincoat": {
+  "seed": 2,
+  "penalty": 0.3264,
+  "notes": [
+   "drift 0.033"
+  ],
+  "source": "art-src/gen/26_models_starter/bunny__we_dress_bunny_raincoat_s2.png",
+  "job": {
+   "kind": "clothes",
+   "name": "Raincoat",
+   "tags": "western,rain",
+   "base": "art-src/template/models/bunny/haircap_v1.png"
+  }
+ },
+ "bunny__we_shoes_bunny_sneakers": {
+  "seed": null,
+  "notes": "cut takes big patches of fur (area 0.16): left out by hand 2026-12-10"
+ },
+ "woman20__in_dress_kurti_teal": {
+  "seed": 3,
+  "penalty": 20.3193,
+  "notes": [
+   "drift 0.032",
+   "midriff 0.58",
+   "MIDRIFF"
+  ],
+  "source": "art-src/gen/26_models_starter/woman20__in_dress_kurti_teal_s3.png",
+  "job": {
+   "kind": "clothes",
+   "name": "Teal Kurti",
+   "tags": "indian,everyday",
+   "base": "art-src/template/models/woman20/haircap_v1.png"
+  }
+ },
+ "woman20__we_dress_maxi_floral": {
+  "seed": 3,
+  "penalty": 0.3801,
+  "notes": [
+   "drift 0.038",
+   "midriff 0.98"
+  ],
+  "source": "art-src/gen/26_models_starter/woman20__we_dress_maxi_floral_s3.png",
+  "job": {
+   "kind": "clothes",
+   "name": "Floral Maxi",
+   "tags": "western,summer",
+   "base": "art-src/template/models/woman20/haircap_v1.png"
+  }
+ },
+ "woman20__we_top_blouse_white": {
+  "seed": null,
+  "notes": "2026-12-11: every seed drew her shifted down and right, so the blouse sits off her shoulders; left out (cut in art-src/_removed_2026-12-11/)"
+ },
+ "woman20__we_bottom_jeans_woman": {
+  "seed": 3,
+  "penalty": 1.093,
+  "notes": [
+   "drift 0.018",
+   "above waist 0.09"
+  ],
+  "source": "art-src/gen/26_models_starter/woman20__we_bottom_jeans_woman_s3.png",
+  "job": {
+   "kind": "clothes",
+   "name": "Jeans",
+   "tags": "western,everyday",
+   "base": "art-src/template/models/woman20/haircap_v1.png"
+  }
+ },
+ "woman20__we_shoes_flats_woman": {
+  "seed": 1,
+  "penalty": 0.3037,
+  "notes": [
+   "drift 0.030",
+   "seed picked by hand: the diff cut missed the shoes; re-cut by recut_shoes.py"
+  ],
+  "source": "art-src/gen/26_models_starter/woman20__we_shoes_flats_woman_s1.png",
+  "job": {
+   "kind": "clothes",
+   "name": "Flats",
+   "tags": "western,everyday",
+   "base": "art-src/template/models/woman20/haircap_v1.png"
+  }
+ },
+ "woman20__in_shoes_juttis_woman": {
+  "seed": 3,
+  "penalty": 0.2895,
+  "notes": [
+   "drift 0.029",
+   "seed picked by hand: the diff cut missed the shoes; re-cut by recut_shoes.py"
+  ],
+  "source": "art-src/gen/26_models_starter/woman20__in_shoes_juttis_woman_s3.png",
+  "job": {
+   "kind": "clothes",
+   "name": "Juttis",
+   "tags": "indian,festive",
+   "base": "art-src/template/models/woman20/haircap_v1.png"
+  }
+ },
+ "girl6__we_dress_pinafore_yellow": {
+  "seed": 3,
+  "penalty": 0.3386,
+  "notes": [
+   "drift 0.034",
+   "midriff 1.00"
+  ],
+  "source": "art-src/gen/26_models_starter/girl6__we_dress_pinafore_yellow_s3.png",
+  "job": {
+   "kind": "clothes",
+   "name": "Yellow Pinafore",
+   "tags": "western,everyday",
+   "base": "art-src/template/models/girl6/haircap_v1.png"
+  }
+ },
+ "girl6__in_dress_lehenga_mini": {
+  "seed": 3,
+  "penalty": 1.4365,
+  "notes": [
+   "drift 0.144",
+   "midriff 1.00"
+  ],
+  "source": "art-src/gen/26_models_starter/girl6__in_dress_lehenga_mini_s3.png",
+  "job": {
+   "kind": "clothes",
+   "name": "Mini Lehenga",
+   "tags": "indian,festive",
+   "base": "art-src/template/models/girl6/haircap_v1.png"
+  }
+ },
+ "girl6__we_top_tee_stars": {
+  "seed": 3,
+  "penalty": 0.3072,
+  "notes": [
+   "drift 0.031",
+   "midriff 1.00"
+  ],
+  "source": "art-src/gen/26_models_starter/girl6__we_top_tee_stars_s3.png",
+  "job": {
+   "kind": "clothes",
+   "name": "Star Tee",
+   "tags": "western,everyday",
+   "base": "art-src/template/models/girl6/haircap_v1.png"
+  }
+ },
+ "girl6__we_bottom_leggings_pink": {
+  "seed": 3,
+  "penalty": 0.3011,
+  "notes": [
+   "drift 0.030",
+   "above waist 0.00"
+  ],
+  "source": "art-src/gen/26_models_starter/girl6__we_bottom_leggings_pink_s3.png",
+  "job": {
+   "kind": "clothes",
+   "name": "Pink Leggings",
+   "tags": "western,sporty",
+   "base": "art-src/template/models/girl6/haircap_v1.png"
+  }
+ },
+ "girl6__we_shoes_sneakers_purple": {
+  "seed": 3,
+  "penalty": 5.3712,
+  "notes": [
+   "drift 0.037",
+   "area 0.0354 outside 0.001-0.03"
+  ],
+  "source": "art-src/gen/26_models_starter/girl6__we_shoes_sneakers_purple_s3.png",
+  "job": {
+   "kind": "clothes",
+   "name": "Purple Sneakers",
+   "tags": "western,sporty",
+   "base": "art-src/template/models/girl6/haircap_v1.png"
+  }
+ },
+ "girl6__we_shoes_sandals_girl6": {
+  "seed": 3,
+  "penalty": 0.4113,
+  "notes": [
+   "drift 0.041"
+  ],
+  "source": "art-src/gen/26_models_starter/girl6__we_shoes_sandals_girl6_s3.png",
+  "job": {
+   "kind": "clothes",
+   "name": "Sandals",
+   "tags": "western,summer",
+   "base": "art-src/template/models/girl6/haircap_v1.png"
+  }
+ }
+}

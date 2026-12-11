@@ -1,0 +1,28 @@
+{
+  "id": "hair_bob_wavy",
+  "collection": "core",
+  "slot": "hair",
+  "name": "Wavy Bob",
+  "parts": [
+    {
+      "part": "front",
+      "file": "hair/core_hair_bob_wavy__front.webp",
+      "offset": [
+        131,
+        88
+      ],
+      "size": [
+        792,
+        675
+      ],
+      "z": 602,
+      "group": "head"
+    }
+  ],
+  "thumb": "hair/core_hair_bob_wavy__thumb.webp",
+  "tags": [
+    "short",
+    "wavy",
+    "bangs"
+  ]
+}

@@ -1,0 +1,30 @@
+{
+  "id": "we_top_polo_dad",
+  "collection": "we",
+  "slot": "top",
+  "name": "Polo Shirt",
+  "parts": [
+    {
+      "part": "main",
+      "file": "wardrobe/we/we_top_polo_dad__main.webp",
+      "offset": [
+        205,
+        672
+      ],
+      "size": [
+        638,
+        889
+      ],
+      "z": 312,
+      "group": "body"
+    }
+  ],
+  "thumb": "wardrobe/we/we_top_polo_dad__thumb.webp",
+  "tags": [
+    "western",
+    "sporty"
+  ],
+  "bodies": [
+    "dad"
+  ]
+}

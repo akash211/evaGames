@@ -1,0 +1,28 @@
+{
+  "id": "jp_dress_kimono_temari",
+  "collection": "jp",
+  "slot": "dress",
+  "name": "Temari Kimono",
+  "parts": [
+    {
+      "part": "main",
+      "file": "wardrobe/jp/jp_dress_kimono_temari__main.webp",
+      "offset": [
+        119,
+        691
+      ],
+      "size": [
+        821,
+        1170
+      ],
+      "z": 322,
+      "group": "body"
+    }
+  ],
+  "thumb": "wardrobe/jp/jp_dress_kimono_temari__thumb.webp",
+  "tags": [
+    "japanese",
+    "cultural",
+    "festive"
+  ]
+}

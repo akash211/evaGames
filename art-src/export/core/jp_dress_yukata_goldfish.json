@@ -1,0 +1,28 @@
+{
+  "id": "jp_dress_yukata_goldfish",
+  "collection": "jp",
+  "slot": "dress",
+  "name": "Goldfish Yukata",
+  "parts": [
+    {
+      "part": "main",
+      "file": "wardrobe/jp/jp_dress_yukata_goldfish__main.webp",
+      "offset": [
+        146,
+        700
+      ],
+      "size": [
+        778,
+        1162
+      ],
+      "z": 322,
+      "group": "body"
+    }
+  ],
+  "thumb": "wardrobe/jp/jp_dress_yukata_goldfish__thumb.webp",
+  "tags": [
+    "japanese",
+    "cultural",
+    "summer"
+  ]
+}

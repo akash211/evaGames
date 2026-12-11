@@ -1,0 +1,204 @@
+{
+  "skinSource": "palettes/palette_skinsrc_base.png",
+  "hairSource": "palettes/palette_hairsrc_cap.png",
+  "region": "avatar/core_body_template__base_region.webp",
+  "skin": [
+    {
+      "id": "skin_01",
+      "name": "Skin 1",
+      "file": "palettes/palette_skin_01.png",
+      "swatch": [
+        "#B08D82",
+        "#FFE0CD",
+        "#FFEED7"
+      ]
+    },
+    {
+      "id": "skin_02",
+      "name": "Skin 2",
+      "file": "palettes/palette_skin_02.png",
+      "swatch": [
+        "#AD8172",
+        "#F5D2BC",
+        "#FFE9D1"
+      ]
+    },
+    {
+      "id": "skin_03",
+      "name": "Skin 3",
+      "file": "palettes/palette_skin_03.png",
+      "swatch": [
+        "#AC735C",
+        "#EEC1A1",
+        "#FFE3C4"
+      ]
+    },
+    {
+      "id": "skin_04",
+      "name": "Skin 4",
+      "file": "palettes/palette_skin_04.png",
+      "swatch": [
+        "#A66548",
+        "#E2AE88",
+        "#FCD4AF"
+      ]
+    },
+    {
+      "id": "skin_05",
+      "name": "Skin 5",
+      "file": "palettes/palette_skin_05.png",
+      "swatch": [
+        "#9B5638",
+        "#D19A72",
+        "#EAC099"
+      ]
+    },
+    {
+      "id": "skin_06",
+      "name": "Skin 6",
+      "file": "palettes/palette_skin_06.png",
+      "swatch": [
+        "#8C442E",
+        "#BB815E",
+        "#D3A682"
+      ]
+    },
+    {
+      "id": "skin_07",
+      "name": "Skin 7",
+      "file": "palettes/palette_skin_07.png",
+      "swatch": [
+        "#753825",
+        "#A06A4A",
+        "#B68C6B"
+      ]
+    },
+    {
+      "id": "skin_08",
+      "name": "Skin 8",
+      "file": "palettes/palette_skin_08.png",
+      "swatch": [
+        "#5F2B1E",
+        "#855439",
+        "#9A7357"
+      ]
+    },
+    {
+      "id": "skin_09",
+      "name": "Skin 9",
+      "file": "palettes/palette_skin_09.png",
+      "swatch": [
+        "#4B2116",
+        "#6A412D",
+        "#7E5D47"
+      ]
+    },
+    {
+      "id": "skin_10",
+      "name": "Skin 10",
+      "file": "palettes/palette_skin_10.png",
+      "swatch": [
+        "#36160E",
+        "#4F2F21",
+        "#624737"
+      ]
+    }
+  ],
+  "hair": [
+    {
+      "id": "hair_black",
+      "name": "Black",
+      "file": "palettes/palette_hair_black.png",
+      "swatch": [
+        "#2A2120"
+      ]
+    },
+    {
+      "id": "hair_darkbrown",
+      "name": "Dark brown",
+      "file": "palettes/palette_hair_darkbrown.png",
+      "swatch": [
+        "#4A2C1D"
+      ]
+    },
+    {
+      "id": "hair_chestnut",
+      "name": "Chestnut",
+      "file": "palettes/palette_hair_chestnut.png",
+      "swatch": [
+        "#7A4126"
+      ]
+    },
+    {
+      "id": "hair_honey",
+      "name": "Honey blonde",
+      "file": "palettes/palette_hair_honey.png",
+      "swatch": [
+        "#C99A55"
+      ]
+    },
+    {
+      "id": "hair_rose",
+      "name": "Rose pink",
+      "file": "palettes/palette_hair_rose.png",
+      "swatch": [
+        "#E48DB0"
+      ]
+    },
+    {
+      "id": "hair_lavender",
+      "name": "Lavender",
+      "file": "palettes/palette_hair_lavender.png",
+      "swatch": [
+        "#A98CD8"
+      ]
+    },
+    {
+      "id": "hair_strawberry",
+      "name": "Strawberry blonde",
+      "file": "palettes/palette_hair_strawberry.png",
+      "swatch": [
+        "#D98F62"
+      ]
+    },
+    {
+      "id": "hair_burgundy",
+      "name": "Deep burgundy",
+      "file": "palettes/palette_hair_burgundy.png",
+      "swatch": [
+        "#5C1F2E"
+      ]
+    },
+    {
+      "id": "hair_caramel",
+      "name": "Caramel",
+      "file": "palettes/palette_hair_caramel.png",
+      "swatch": [
+        "#A9703F"
+      ]
+    },
+    {
+      "id": "hair_silverlilac",
+      "name": "Silver lilac",
+      "file": "palettes/palette_hair_silverlilac.png",
+      "swatch": [
+        "#C9BFDD"
+      ]
+    }
+  ],
+  "hairItemSources": {
+    "hair_afro_curly": "palettes/palette_hairsrc_hair_afro_curly.png",
+    "hair_bob_wavy": "palettes/palette_hairsrc_hair_bob_wavy.png",
+    "hair_braid_long": "palettes/palette_hairsrc_hair_braid_long.png",
+    "hair_braids_two": "palettes/palette_hairsrc_hair_braids_two.png",
+    "hair_halfup_clip": "palettes/palette_hairsrc_hair_halfup_clip.png",
+    "hair_long_wavy": "palettes/palette_hairsrc_hair_long_wavy.png",
+    "hair_pixie": "palettes/palette_hairsrc_hair_pixie.png",
+    "hair_ponytail_high": "palettes/palette_hairsrc_hair_ponytail_high.png",
+    "hair_ponytail_side": "palettes/palette_hairsrc_hair_ponytail_side.png",
+    "hair_puffs_curly": "palettes/palette_hairsrc_hair_puffs_curly.png",
+    "hair_space_buns": "palettes/palette_hairsrc_hair_space_buns.png",
+    "hair_straight_bangs": "palettes/palette_hairsrc_hair_straight_bangs.png",
+    "hair_wavy_shoulder": "palettes/palette_hairsrc_hair_wavy_shoulder.png"
+  }
+}

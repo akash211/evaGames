@@ -1,0 +1,27 @@
+{
+  "id": "nl_top_bodice",
+  "collection": "nl",
+  "slot": "top",
+  "name": "Dutch Embroidered Bodice",
+  "parts": [
+    {
+      "part": "main",
+      "file": "wardrobe/nl/nl_top_bodice__main.webp",
+      "offset": [
+        207,
+        702
+      ],
+      "size": [
+        637,
+        790
+      ],
+      "z": 312,
+      "group": "body"
+    }
+  ],
+  "thumb": "wardrobe/nl/nl_top_bodice__thumb.webp",
+  "tags": [
+    "dutch",
+    "cultural"
+  ]
+}

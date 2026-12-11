@@ -1,0 +1,30 @@
+{
+  "id": "we_dress_bunny_floral_bunny",
+  "collection": "we",
+  "slot": "dress",
+  "name": "Flower Dress",
+  "parts": [
+    {
+      "part": "main",
+      "file": "wardrobe/we/we_dress_bunny_floral_bunny__main.webp",
+      "offset": [
+        198,
+        436
+      ],
+      "size": [
+        644,
+        1360
+      ],
+      "z": 322,
+      "group": "body"
+    }
+  ],
+  "thumb": "wardrobe/we/we_dress_bunny_floral_bunny__thumb.webp",
+  "tags": [
+    "western",
+    "cute"
+  ],
+  "bodies": [
+    "bunny"
+  ]
+}

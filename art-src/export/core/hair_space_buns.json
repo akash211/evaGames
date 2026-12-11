@@ -1,0 +1,28 @@
+{
+  "id": "hair_space_buns",
+  "collection": "core",
+  "slot": "hair",
+  "name": "Space Buns",
+  "parts": [
+    {
+      "part": "front",
+      "file": "hair/core_hair_space_buns__front.webp",
+      "offset": [
+        119,
+        31
+      ],
+      "size": [
+        812,
+        503
+      ],
+      "z": 602,
+      "group": "head"
+    }
+  ],
+  "thumb": "hair/core_hair_space_buns__thumb.webp",
+  "tags": [
+    "updo",
+    "buns",
+    "playful"
+  ]
+}

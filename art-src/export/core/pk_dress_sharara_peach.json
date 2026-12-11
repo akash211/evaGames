@@ -1,0 +1,28 @@
+{
+  "id": "pk_dress_sharara_peach",
+  "collection": "pk",
+  "slot": "dress",
+  "name": "Peach Sharara",
+  "parts": [
+    {
+      "part": "main",
+      "file": "wardrobe/pk/pk_dress_sharara_peach__main.webp",
+      "offset": [
+        62,
+        746
+      ],
+      "size": [
+        822,
+        1196
+      ],
+      "z": 322,
+      "group": "body"
+    }
+  ],
+  "thumb": "wardrobe/pk/pk_dress_sharara_peach__thumb.webp",
+  "tags": [
+    "pakistani",
+    "cultural",
+    "party"
+  ]
+}

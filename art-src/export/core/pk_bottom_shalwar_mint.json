@@ -1,0 +1,27 @@
+{
+  "id": "pk_bottom_shalwar_mint",
+  "collection": "pk",
+  "slot": "bottom",
+  "name": "Mint Shalwar",
+  "parts": [
+    {
+      "part": "main",
+      "file": "wardrobe/pk/pk_bottom_shalwar_mint__main.webp",
+      "offset": [
+        250,
+        1194
+      ],
+      "size": [
+        544,
+        726
+      ],
+      "z": 302,
+      "group": "body"
+    }
+  ],
+  "thumb": "wardrobe/pk/pk_bottom_shalwar_mint__thumb.webp",
+  "tags": [
+    "pakistani",
+    "cultural"
+  ]
+}

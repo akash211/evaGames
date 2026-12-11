@@ -1,0 +1,41 @@
+{
+  "id": "hair_long_wavy",
+  "collection": "core",
+  "slot": "hair",
+  "name": "Long Waves",
+  "parts": [
+    {
+      "part": "back",
+      "file": "hair/core_hair_long_wavy__back.webp",
+      "offset": [
+        66,
+        759
+      ],
+      "size": [
+        900,
+        586
+      ],
+      "z": 102,
+      "group": "head"
+    },
+    {
+      "part": "front",
+      "file": "hair/core_hair_long_wavy__front.webp",
+      "offset": [
+        120,
+        88
+      ],
+      "size": [
+        811,
+        675
+      ],
+      "z": 602,
+      "group": "head"
+    }
+  ],
+  "thumb": "hair/core_hair_long_wavy__thumb.webp",
+  "tags": [
+    "long",
+    "wavy"
+  ]
+}

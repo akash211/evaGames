@@ -1,0 +1,10 @@
+{
+  "name": "04_spike_fixes",
+  "notes": "Fixes from the 02 review: (1) lehenga with no bare midriff (kids' modesty rule), (2) a hair-cap base so any hairstyle can sit on top of the body.",
+  "jobs": [
+    {"id": "in_dress_lehenga_peacock_v2", "mode": "edit", "inputs": ["art-src/template/template_v1.png"], "seeds": [1, 2, 3, 4, 5, 6],
+     "prompt": "Dress this exact girl in a child's Indian lehenga choli: peacock-blue flared ankle-length skirt with gold zari border and small round mirror work, and a short-sleeved choli in the same blue with gold trim that is long enough to meet the skirt waistband, so no tummy shows. Keep her pose, body, face, hair, skin and the white background exactly the same. Same illustration style."},
+    {"id": "base_haircap", "mode": "edit", "inputs": ["art-src/template/template_v1.png"], "seeds": [1, 2, 3, 4, 5, 6],
+     "prompt": "Change only her hair: brush all of it smoothly and tightly back against her head, close to the scalp like a ballet dancer, with a very small neat bun hidden at the back, so her ears, neck and shoulders are fully visible and no hair falls below her ears. Keep her face, pose, body, clothes and the white background exactly the same. Same illustration style."}
+  ]
+}

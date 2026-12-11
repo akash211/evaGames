@@ -1,0 +1,27 @@
+{
+  "id": "jp_hairacc_kanzashi_sakura",
+  "collection": "jp",
+  "slot": "hairAcc",
+  "name": "Sakura Kanzashi",
+  "parts": [
+    {
+      "part": "main",
+      "file": "wardrobe/jp/jp_hairacc_kanzashi_sakura__main.webp",
+      "offset": [
+        166,
+        113
+      ],
+      "size": [
+        292,
+        302
+      ],
+      "z": 615,
+      "group": "head"
+    }
+  ],
+  "thumb": "wardrobe/jp/jp_hairacc_kanzashi_sakura__thumb.webp",
+  "tags": [
+    "japanese",
+    "cultural"
+  ]
+}

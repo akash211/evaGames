@@ -1,0 +1,443 @@
+{
+  "base": {
+    "mirrorable": true,
+    "views": {
+      "fr": {
+        "file": "avatar/core_body_template__base_fr.webp",
+        "offset": [
+          96,
+          107
+        ],
+        "size": [
+          796,
+          1892
+        ],
+        "region": "avatar/core_body_template__base_fr_region.webp"
+      },
+      "r": {
+        "file": "avatar/core_body_template__base_r.webp",
+        "offset": [
+          181,
+          100
+        ],
+        "size": [
+          584,
+          1897
+        ],
+        "region": "avatar/core_body_template__base_r_region.webp"
+      },
+      "br": {
+        "file": "avatar/core_body_template__base_br.webp",
+        "offset": [
+          193,
+          108
+        ],
+        "size": [
+          673,
+          1887
+        ],
+        "region": "avatar/core_body_template__base_br_region.webp"
+      },
+      "b": {
+        "file": "avatar/core_body_template__base_b.webp",
+        "offset": [
+          117,
+          112
+        ],
+        "size": [
+          829,
+          1883
+        ],
+        "region": "avatar/core_body_template__base_b_region.webp"
+      }
+    }
+  },
+  "items": {
+    "we_dress_ballgown_rose": {
+      "mirrorable": true,
+      "views": {
+        "fr": [
+          {
+            "part": "main",
+            "file": "wardrobe/we/we_dress_ballgown_rose__main_fr.webp",
+            "offset": [
+              85,
+              742
+            ],
+            "size": [
+              826,
+              1149
+            ],
+            "z": 322,
+            "group": "body",
+            "source": "art-src/gen/11_turnaround_items_v2/we_dress_ballgown_rose__fr_s2.png"
+          }
+        ],
+        "r": [
+          {
+            "part": "main",
+            "file": "wardrobe/we/we_dress_ballgown_rose__main_r.webp",
+            "offset": [
+              19,
+              725
+            ],
+            "size": [
+              1000,
+              1200
+            ],
+            "z": 322,
+            "group": "body",
+            "source": "art-src/gen/11_turnaround_items_v2/we_dress_ballgown_rose__r_s1.png"
+          }
+        ],
+        "br": [
+          {
+            "part": "main",
+            "file": "wardrobe/we/we_dress_ballgown_rose__main_br.webp",
+            "offset": [
+              21,
+              742
+            ],
+            "size": [
+              999,
+              1195
+            ],
+            "z": 322,
+            "group": "body",
+            "source": "art-src/gen/11_turnaround_items_v2/we_dress_ballgown_rose__br_s1.png"
+          }
+        ],
+        "b": [
+          {
+            "part": "main",
+            "file": "wardrobe/we/we_dress_ballgown_rose__main_b.webp",
+            "offset": [
+              28,
+              718
+            ],
+            "size": [
+              996,
+              1124
+            ],
+            "z": 322,
+            "group": "body",
+            "source": "art-src/gen/11_turnaround_items_v2/we_dress_ballgown_rose__b_s1.png"
+          }
+        ]
+      }
+    },
+    "jp_dress_yukata_goldfish": {
+      "mirrorable": false,
+      "views": {
+        "fr": [
+          {
+            "part": "main",
+            "file": "wardrobe/jp/jp_dress_yukata_goldfish__main_fr.webp",
+            "offset": [
+              109,
+              691
+            ],
+            "size": [
+              771,
+              1175
+            ],
+            "z": 322,
+            "group": "body",
+            "source": "art-src/gen/11_turnaround_items_v2/jp_dress_yukata_goldfish__fr_s1.png"
+          }
+        ],
+        "r": [
+          {
+            "part": "main",
+            "file": "wardrobe/jp/jp_dress_yukata_goldfish__main_r.webp",
+            "offset": [
+              225,
+              688
+            ],
+            "size": [
+              508,
+              1172
+            ],
+            "z": 322,
+            "group": "body",
+            "source": "art-src/gen/11_turnaround_items_v2/jp_dress_yukata_goldfish__r_s1.png"
+          }
+        ],
+        "br": [
+          {
+            "part": "main",
+            "file": "wardrobe/jp/jp_dress_yukata_goldfish__main_br.webp",
+            "offset": [
+              175,
+              653
+            ],
+            "size": [
+              700,
+              883
+            ],
+            "z": 322,
+            "group": "body",
+            "source": "art-src/gen/11_turnaround_items_v2/jp_dress_yukata_goldfish__br_s1.png"
+          }
+        ],
+        "b": [
+          {
+            "part": "main",
+            "file": "wardrobe/jp/jp_dress_yukata_goldfish__main_b.webp",
+            "offset": [
+              138,
+              678
+            ],
+            "size": [
+              787,
+              1185
+            ],
+            "z": 322,
+            "group": "body",
+            "source": "art-src/gen/11_turnaround_items_v2/jp_dress_yukata_goldfish__b_s1.png"
+          }
+        ],
+        "bl": [
+          {
+            "part": "main",
+            "file": "wardrobe/jp/jp_dress_yukata_goldfish__main_bl.webp",
+            "offset": [
+              159,
+              695
+            ],
+            "size": [
+              723,
+              831
+            ],
+            "z": 322,
+            "group": "body",
+            "source": "art-src/gen/11_turnaround_items_v2/jp_dress_yukata_goldfish__bl_s1.png"
+          }
+        ],
+        "l": [
+          {
+            "part": "main",
+            "file": "wardrobe/jp/jp_dress_yukata_goldfish__main_l.webp",
+            "offset": [
+              328,
+              673
+            ],
+            "size": [
+              477,
+              850
+            ],
+            "z": 322,
+            "group": "body",
+            "source": "art-src/gen/11_turnaround_items_v2/jp_dress_yukata_goldfish__l_s1.png"
+          }
+        ],
+        "fl": [
+          {
+            "part": "main",
+            "file": "wardrobe/jp/jp_dress_yukata_goldfish__main_fl.webp",
+            "offset": [
+              147,
+              697
+            ],
+            "size": [
+              781,
+              1153
+            ],
+            "z": 322,
+            "group": "body",
+            "source": "art-src/gen/11_turnaround_items_v2/jp_dress_yukata_goldfish__fl_s1.png"
+          }
+        ]
+      }
+    },
+    "in_dress_lehenga_peacock": {
+      "mirrorable": true,
+      "views": {
+        "fr": [
+          {
+            "part": "main",
+            "file": "wardrobe/in/in_dress_lehenga_peacock__main_fr.webp",
+            "offset": [
+              60,
+              732
+            ],
+            "size": [
+              928,
+              1219
+            ],
+            "z": 322,
+            "group": "body",
+            "source": "art-src/gen/11_turnaround_items_v2/in_dress_lehenga_peacock__fr_s1.png"
+          }
+        ],
+        "r": [
+          {
+            "part": "main",
+            "file": "wardrobe/in/in_dress_lehenga_peacock__main_r.webp",
+            "offset": [
+              60,
+              740
+            ],
+            "size": [
+              899,
+              1232
+            ],
+            "z": 322,
+            "group": "body",
+            "source": "art-src/gen/11_turnaround_items_v2/in_dress_lehenga_peacock__r_s1.png"
+          }
+        ],
+        "br": [
+          {
+            "part": "main",
+            "file": "wardrobe/in/in_dress_lehenga_peacock__main_br.webp",
+            "offset": [
+              74,
+              730
+            ],
+            "size": [
+              882,
+              1242
+            ],
+            "z": 322,
+            "group": "body",
+            "source": "art-src/gen/11_turnaround_items_v2/in_dress_lehenga_peacock__br_s1.png"
+          }
+        ],
+        "b": [
+          {
+            "part": "main",
+            "file": "wardrobe/in/in_dress_lehenga_peacock__main_b.webp",
+            "offset": [
+              50,
+              750
+            ],
+            "size": [
+              968,
+              1236
+            ],
+            "z": 322,
+            "group": "body",
+            "source": "art-src/gen/11_turnaround_items_v2/in_dress_lehenga_peacock__b_s1.png"
+          }
+        ]
+      }
+    },
+    "hair_bob_wavy": {
+      "mirrorable": true,
+      "views": {
+        "fr": [
+          {
+            "part": "front",
+            "file": "hair/core_hair_bob_wavy__front_fr.webp",
+            "offset": [
+              117,
+              98
+            ],
+            "size": [
+              662,
+              671
+            ],
+            "z": 602,
+            "group": "head",
+            "source": "art-src/gen/11_turnaround_items_v2/jp_dress_yukata_goldfish__fr_s2.png"
+          }
+        ],
+        "r": [
+          {
+            "part": "front",
+            "file": "hair/core_hair_bob_wavy__front_r.webp",
+            "offset": [
+              107,
+              91
+            ],
+            "size": [
+              666,
+              614
+            ],
+            "z": 602,
+            "group": "head",
+            "source": "art-src/gen/11_turnaround_items_v2/jp_dress_yukata_goldfish__r_s2.png"
+          }
+        ],
+        "br": [
+          {
+            "part": "front",
+            "file": "hair/core_hair_bob_wavy__front_br.webp",
+            "offset": [
+              100,
+              111
+            ],
+            "size": [
+              819,
+              721
+            ],
+            "z": 602,
+            "group": "head",
+            "source": "art-src/gen/11_turnaround_items_v2/hair_bob_wavy__br_s1.png"
+          }
+        ],
+        "b": [
+          {
+            "part": "front",
+            "file": "hair/core_hair_bob_wavy__front_b.webp",
+            "offset": [
+              127,
+              101
+            ],
+            "size": [
+              811,
+              721
+            ],
+            "z": 602,
+            "group": "head",
+            "source": "art-src/gen/11_turnaround_items_v2/hair_bob_wavy__b_s1.png"
+          }
+        ]
+      }
+    },
+    "hair_puffs_curly": {
+      "mirrorable": true,
+      "views": {}
+    },
+    "hair_long_wavy": {
+      "mirrorable": true,
+      "views": {
+        "fr": [
+          {
+            "part": "front",
+            "file": "hair/core_hair_long_wavy__front_fr.webp",
+            "offset": [
+              36,
+              92
+            ],
+            "size": [
+              877,
+              1276
+            ],
+            "z": 602,
+            "group": "head",
+            "source": "art-src/gen/11_turnaround_items_v2/hair_long_wavy__fr_s1.png"
+          }
+        ],
+        "b": [
+          {
+            "part": "front",
+            "file": "hair/core_hair_long_wavy__front_b.webp",
+            "offset": [
+              78,
+              101
+            ],
+            "size": [
+              889,
+              1234
+            ],
+            "z": 602,
+            "group": "head",
+            "source": "art-src/gen/11_turnaround_items_v2/hair_long_wavy__b_s1.png"
+          }
+        ]
+      }
+    }
+  }
+}

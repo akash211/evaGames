@@ -1,0 +1,41 @@
+{
+  "id": "hair_wavy_shoulder",
+  "collection": "core",
+  "slot": "hair",
+  "name": "Shoulder Waves",
+  "parts": [
+    {
+      "part": "back",
+      "file": "hair/core_hair_wavy_shoulder__back.webp",
+      "offset": [
+        89,
+        759
+      ],
+      "size": [
+        867,
+        241
+      ],
+      "z": 102,
+      "group": "head"
+    },
+    {
+      "part": "front",
+      "file": "hair/core_hair_wavy_shoulder__front.webp",
+      "offset": [
+        97,
+        95
+      ],
+      "size": [
+        865,
+        668
+      ],
+      "z": 602,
+      "group": "head"
+    }
+  ],
+  "thumb": "hair/core_hair_wavy_shoulder__thumb.webp",
+  "tags": [
+    "medium",
+    "wavy"
+  ]
+}

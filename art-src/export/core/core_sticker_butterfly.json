@@ -1,0 +1,28 @@
+{
+  "id": "core_sticker_butterfly",
+  "collection": "core",
+  "slot": "sticker",
+  "name": "Butterfly",
+  "parts": [
+    {
+      "part": "main",
+      "file": "wardrobe/core/core_sticker_butterfly__main.webp",
+      "offset": [
+        359,
+        528
+      ],
+      "size": [
+        350,
+        121
+      ],
+      "z": 562,
+      "group": "head"
+    }
+  ],
+  "thumb": "wardrobe/core/core_sticker_butterfly__thumb.webp",
+  "tags": [
+    "sticker",
+    "facepaint"
+  ],
+  "hideInViews": true
+}

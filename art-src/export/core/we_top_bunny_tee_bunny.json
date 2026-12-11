@@ -1,0 +1,30 @@
+{
+  "id": "we_top_bunny_tee_bunny",
+  "collection": "we",
+  "slot": "top",
+  "name": "Carrot Tee",
+  "parts": [
+    {
+      "part": "main",
+      "file": "wardrobe/we/we_top_bunny_tee_bunny__main.webp",
+      "offset": [
+        195,
+        1005
+      ],
+      "size": [
+        650,
+        828
+      ],
+      "z": 312,
+      "group": "body"
+    }
+  ],
+  "thumb": "wardrobe/we/we_top_bunny_tee_bunny__thumb.webp",
+  "tags": [
+    "western",
+    "everyday"
+  ],
+  "bodies": [
+    "bunny"
+  ]
+}

@@ -1,0 +1,29 @@
+{
+  "id": "we_dress_ballgown_ice",
+  "collection": "we",
+  "slot": "dress",
+  "name": "Ice Blue Ballgown",
+  "parts": [
+    {
+      "part": "main",
+      "file": "wardrobe/we/we_dress_ballgown_ice__main.webp",
+      "offset": [
+        24,
+        742
+      ],
+      "size": [
+        993,
+        1244
+      ],
+      "z": 322,
+      "group": "body"
+    }
+  ],
+  "thumb": "wardrobe/we/we_dress_ballgown_ice__thumb.webp",
+  "tags": [
+    "western",
+    "princess",
+    "party",
+    "sparkle"
+  ]
+}
