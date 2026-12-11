@@ -1,12 +1,10 @@
 import 'package:flutter_riverpod/flutter_riverpod.dart';
-import 'package:go_router/go_router.dart';
 import 'package:material_ui/material_ui.dart';
 
 import '../../core/app_log.dart';
 import '../../core/theme.dart';
 import '../../data/app_state.dart';
 import '../../data/catalog.dart';
-import '../makeme/grown_up_gate.dart';
 import 'studio_providers.dart';
 
 const _modelIcons = {
@@ -55,7 +53,7 @@ Future<void> showModelPicker(BuildContext context, WidgetRef ref) async {
   final current = ref.read(avatarStyleProvider).body;
   await showModalBottomSheet<void>(
     context: context,
-    useRootNavigator: true, // above the bottom tab bar (it hid the Make me button)
+    useRootNavigator: true, // above the bottom tab bar
     useSafeArea: true,
     backgroundColor: Palette.cloudCream,
     shape: const RoundedRectangleBorder(borderRadius: BorderRadius.vertical(top: Radius.circular(32))),
@@ -86,40 +84,6 @@ Future<void> showModelPicker(BuildContext context, WidgetRef ref) async {
                         },
                 ),
             ],
-          ),
-          const SizedBox(height: 18),
-          Semantics(
-            button: true,
-            label: 'Make me from a photo, for grown-ups',
-            child: GestureDetector(
-              key: const Key('makeme_open'),
-              onTap: () async {
-                final router = GoRouter.of(context); // the studio may reload (and unmount us) when Eva comes back
-                if (!await showGrownUpGate(ctx) || !ctx.mounted) return;
-                // "Make me" styles Eva (skin, hair colour, hairstyle): switch back to her first
-                final eva = models.where((m) => m.id == kDefaultBody).firstOrNull;
-                if (eva != null) await chooseModel(ref, eva);
-                if (!ctx.mounted) return;
-                Navigator.of(ctx).pop();
-                router.push('/makeme');
-              },
-              child: Container(
-                height: Sizes.minTap,
-                padding: const EdgeInsets.symmetric(horizontal: 20),
-                decoration: BoxDecoration(color: Palette.amethyst, borderRadius: BorderRadius.circular(28)),
-                child: const Row(
-                  mainAxisSize: MainAxisSize.min,
-                  children: [
-                    Icon(Icons.add_a_photo_rounded, color: Colors.white),
-                    SizedBox(width: 8),
-                    Text(
-                      'Make me from a photo (grown-ups)',
-                      style: TextStyle(fontSize: 16, fontWeight: FontWeight.w900, color: Colors.white),
-                    ),
-                  ],
-                ),
-              ),
-            ),
           ),
         ],
       ),

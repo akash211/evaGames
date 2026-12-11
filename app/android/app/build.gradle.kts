@@ -46,13 +46,7 @@ android {
         }
     }
 
-    // "Make me" (0.3): MediaPipe models are memory-mapped from the APK, so they must stay uncompressed.
-    androidResources {
-        noCompress += listOf("tflite", "task")
-    }
-
-    // Compress native libraries inside the APK (the MediaPipe library is 13 MB stored): a much smaller file to
-    // copy to the phone; Android unpacks them once at install.
+    // Compress native libraries inside the APK: a smaller file to copy to the phone; Android unpacks them at install.
     packaging {
         jniLibs {
             useLegacyPackaging = true
@@ -78,7 +72,3 @@ flutter {
     source = "../.."
 }
 
-dependencies {
-    // On-device face landmarks + hair segmentation for "Make me" (Apache-2.0). Runs offline; no network use.
-    implementation("com.google.mediapipe:tasks-vision:0.10.20")
-}

@@ -1,10 +1,7 @@
 package com.evagames.fashion_studio
 
 import android.Manifest
-import android.app.Activity
 import android.content.ContentValues
-import android.content.Intent
-import android.provider.MediaStore.ACTION_PICK_IMAGES
 import android.content.pm.PackageManager
 import android.media.MediaScannerConnection
 import android.os.Build
@@ -42,18 +39,6 @@ class MainActivity : FlutterActivity() {
             }
             result.success(saveToGallery(bytes, name))
         }
-        MethodChannel(flutterEngine.dartExecutor.binaryMessenger, "evagames/makeme").setMethodCallHandler { call, result ->
-            if (call.method != "pickAndAnalyse") {
-                result.notImplemented()
-                return@setMethodCallHandler
-            }
-            pendingPick?.success(mapOf("error" to "busy"))
-            pendingPick = result
-            // system photo picker: no storage permission; the app sees only the one photo chosen
-            val intent = if (Build.VERSION.SDK_INT >= 33) Intent(ACTION_PICK_IMAGES)
-                         else Intent(Intent.ACTION_GET_CONTENT).setType("image/*").addCategory(Intent.CATEGORY_OPENABLE)
-            startActivityForResult(intent, pickRequest)
-        }
         MethodChannel(flutterEngine.dartExecutor.binaryMessenger, "evagames/sys").setMethodCallHandler { call, result ->
             if (call.method == "info") {
                 val pi = packageManager.getPackageInfo(packageName, 0)
@@ -68,30 +53,7 @@ class MainActivity : FlutterActivity() {
     }
 
     private val saveRequest = 4107
-    private val pickRequest = 4108
-    private var pendingPick: MethodChannel.Result? = null
 
-    @Deprecated("Deprecated in Java")
-    override fun onActivityResult(requestCode: Int, resultCode: Int, data: Intent?) {
-        super.onActivityResult(requestCode, resultCode, data)
-        if (requestCode != pickRequest) return
-        val result = pendingPick ?: return
-        pendingPick = null
-        // some photo pickers return the choice in clipData even for a single photo
-        val uri = data?.data ?: data?.clipData?.takeIf { it.itemCount > 0 }?.getItemAt(0)?.uri
-        if (resultCode != Activity.RESULT_OK || uri == null) {
-            result.success(mapOf("error" to "cancelled"))
-            return
-        }
-        Thread {
-            val out = try { MakeMe.analyse(this, uri) } catch (e: Throwable) {
-                // the reason only (class + message), never the photo
-                android.util.Log.w("EvaMakeMe", "analyse failed", e)
-                mapOf("error" to "failed", "reason" to "${e.javaClass.simpleName}: ${e.message?.take(160)}")
-            }
-            runOnUiThread { result.success(out) }
-        }.start()
-    }
     private var pendingSave: Triple<ByteArray, String, MethodChannel.Result>? = null
 
     override fun onRequestPermissionsResult(requestCode: Int, permissions: Array<out String>, grantResults: IntArray) {

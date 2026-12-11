@@ -9,7 +9,6 @@ import 'core/theme.dart';
 import 'data/app_state.dart';
 import 'features/challenge/challenge_screen.dart';
 import 'features/looks/my_looks_screen.dart';
-import 'features/makeme/make_me_screen.dart';
 import 'features/onboarding/onboarding_screen.dart';
 import 'features/photo/photo_shoot_screen.dart';
 import 'features/shell/shell_screen.dart';
@@ -38,7 +37,6 @@ final routerProvider = Provider<GoRouter>((ref) {
           GoRoute(path: '/looks', builder: (_, _) => const MyLooksScreen()),
         ],
       ),
-      GoRoute(path: '/makeme', builder: (_, _) => const MakeMeScreen()),
       // full screen, above the tab shell (pushed from the studio's Done button)
       GoRoute(
         path: '/photoshoot',
