@@ -1,0 +1,115 @@
+{
+ "name": "35_retries_r4",
+ "notes": "0.4 retries: bunny beanie/tiara drew hair, young woman anarkali drifted, bunny denim bag was doubled",
+ "jobs": [
+  {
+   "id": "bunny__hairacc_bunny_5",
+   "mode": "edit",
+   "inputs": [
+    "art-src/template/models/bunny/haircap_v1.png"
+   ],
+   "seeds": [
+    4,
+    5,
+    6
+   ],
+   "kind": "diff",
+   "base": "art-src/template/models/bunny/haircap_v1.png",
+   "region": [
+    0.1,
+    0.0,
+    0.9,
+    0.5
+   ],
+   "name": "Beanie",
+   "tags": "bunny",
+   "bodies": [
+    "bunny"
+   ],
+   "negative": "photo, 3d render, black outlines, blurry, lowres, extra fingers, extra arm, text, watermark, bare midriff, crop top, cropped feet, cropped head, hair, brown hair, fringe, bangs",
+   "prompt": "Give this exact bunny a tiny knitted beanie between the ears. Keep the ears, face, fur, pose and the white background exactly the same. Same illustration style. The bunny has no hair: only white fur between the ears."
+  },
+  {
+   "id": "bunny__hairacc_bunny_6",
+   "mode": "edit",
+   "inputs": [
+    "art-src/template/models/bunny/haircap_v1.png"
+   ],
+   "seeds": [
+    4,
+    5,
+    6
+   ],
+   "kind": "diff",
+   "base": "art-src/template/models/bunny/haircap_v1.png",
+   "region": [
+    0.1,
+    0.0,
+    0.9,
+    0.5
+   ],
+   "name": "Tiara",
+   "tags": "bunny",
+   "bodies": [
+    "bunny"
+   ],
+   "negative": "photo, 3d render, black outlines, blurry, lowres, extra fingers, extra arm, text, watermark, bare midriff, crop top, cropped feet, cropped head, hair, brown hair, fringe, bangs",
+   "prompt": "Give this exact bunny a sparkly tiara between the ears. Keep the ears, face, fur, pose and the white background exactly the same. Same illustration style. The bunny has no hair: only white fur between the ears."
+  },
+  {
+   "id": "woman20__in_dress_anarkali_w",
+   "mode": "edit",
+   "inputs": [
+    "art-src/template/models/woman20/haircap_v1.png"
+   ],
+   "seeds": [
+    4,
+    5,
+    6
+   ],
+   "kind": "clothes",
+   "base": "art-src/template/models/woman20/haircap_v1.png",
+   "region": [
+    0.05,
+    0.12,
+    0.95,
+    0.97
+   ],
+   "name": "Anarkali",
+   "tags": "indian,festive",
+   "bodies": [
+    "woman20"
+   ],
+   "negative": "photo, 3d render, black outlines, blurry, lowres, extra fingers, extra arm, text, watermark, bare midriff, crop top, cropped feet, cropped head",
+   "prompt": "Put a long peach anarkali suit with gold embroidery and full sleeves, to the ankles, with a light dupatta on this exact young woman. Modest and age-appropriate: no bare midriff, no bare shoulders. Change nothing else: keep her pose, arms, hands, body, face, hair cap, skin and the white background exactly the same. Same illustration style."
+  },
+  {
+   "id": "bunny__we_bag_cross_denim",
+   "mode": "edit",
+   "inputs": [
+    "art-src/template/models/bunny/haircap_v1.png"
+   ],
+   "seeds": [
+    4,
+    5,
+    6
+   ],
+   "kind": "diff",
+   "base": "art-src/template/models/bunny/haircap_v1.png",
+   "region": [
+    0.0,
+    0.45,
+    1.0,
+    0.92
+   ],
+   "name": "Denim Bag",
+   "tags": "bag",
+   "bodies": [
+    "bunny"
+   ],
+   "negative": "photo, 3d render, black outlines, blurry, lowres, extra fingers, extra arm, text, watermark, bare midriff, crop top, cropped feet, cropped head",
+   "prompt": "Give this exact bunny a small denim crossbody bag with a button flap on a strap across the body. Both of its arms and hands stay exactly where they are: do not move, bend or raise either arm, and do not draw a second arm or hand. Change nothing else: keep its pose, arms, hands, body, face, hair cap, skin and the white background exactly the same. Same illustration style. Exactly one bag with one strap.",
+   "armcheck": true
+  }
+ ]
+}

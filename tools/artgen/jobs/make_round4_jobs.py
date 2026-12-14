@@ -20,6 +20,7 @@ import json
 from pathlib import Path
 
 HERE = Path(__file__).parent
+REPO = HERE.parents[2]
 
 
 def mp(m, f):
@@ -33,13 +34,17 @@ CHILD_R = {"upper": [0.1, 0.17, 0.9, 0.52], "lower": [0.1, 0.38, 0.9, 0.95], "fe
 ADULT_R = {"upper": [0.1, 0.12, 0.9, 0.5], "lower": [0.1, 0.4, 0.9, 0.95], "feet": [0.15, 0.88, 0.85, 1.0],
            "head": [0.2, 0.0, 0.8, 0.14], "ears": [0.25, 0.06, 0.75, 0.18], "neck": [0.3, 0.1, 0.7, 0.3],
            "wrists": [0.0, 0.35, 1.0, 0.6], "bag": [0.0, 0.1, 1.0, 0.8], "face": [0.3, 0.02, 0.7, 0.16]}
+# The bunny stands lower in the picture (long ears above a round head): its own regions.
+BUNNY_R = {"upper": [0.1, 0.52, 0.9, 0.76], "lower": [0.1, 0.68, 0.9, 0.95], "feet": [0.15, 0.88, 0.85, 1.0],
+           "head": [0.1, 0.0, 0.9, 0.5], "ears": [0.1, 0.0, 0.9, 0.35], "neck": [0.25, 0.5, 0.75, 0.62],
+           "wrists": [0.0, 0.5, 1.0, 0.75], "bag": [0.0, 0.45, 1.0, 0.92], "face": [0.25, 0.3, 0.75, 0.56]}
 BODIES = {
     "girl6": ("this exact little girl", "her", CHILD_R),
     "girl11": ("this exact girl", "her", CHILD_R),
     "boy7": ("this exact boy", "his", CHILD_R),
     "woman20": ("this exact young woman", "her", ADULT_R),
     "dad": ("this exact man", "his", ADULT_R),
-    "bunny": ("this exact bunny", "its", CHILD_R),
+    "bunny": ("this exact bunny", "its", BUNNY_R),
 }
 NEG = ("photo, 3d render, black outlines, blurry, lowres, extra fingers, extra arm, text, watermark, bare midriff, "
        "crop top, cropped feet, cropped head")
@@ -255,6 +260,25 @@ def hair(m):
     return out
 
 
+def hair_v2(m):
+    """Round 1 (2026-12-13) mostly drew the new hair under the swim cap, which stayed on, and with a rainbow sheen.
+    Seeds 4-6 say plainly that the cap comes off and the colour is natural."""
+    who, pro, R = BODIES[m]
+    out = []
+    for k, desc in enumerate(HAIR[m], 1):
+        prompt = (f"Take the smooth swim cap off {who} completely and give {pro.replace('his', 'him').replace('her', 'her')} "
+                  f"real hair instead: {desc}. Natural dark brown hair with soft, matte painted shading and gentle "
+                  "brown highlights; no cap, no hat, no headband, no purple, blue or rainbow colours in the hair. "
+                  f"Keep {pro} face, ears, pose, body, clothes and the white background exactly the same. "
+                  "Same illustration style.")
+        j = job(m, f"hair_{m}_{k}", desc[0].upper() + desc[1:].split(" with ")[0], "hair", prompt, [0.0, 0.0, 1.0, 0.6],
+                kind="hair")
+        j["seeds"] = [4, 5, 6]
+        j["negative"] = NEG + ", swim cap, cap, hat, beanie, rainbow hair, purple hair, blue hair, iridescent"
+        out.append(j)
+    return out
+
+
 def bags(m):
     who, pro, R = BODIES[m]
     key = "adult" if m in ("woman20", "dad") else "child"
@@ -262,15 +286,46 @@ def bags(m):
                 armcheck=True) for iid, name, desc in BAGS[key]]
 
 
+def body_spec(m):
+    f = REPO / "app/assets/packs/core/bodies.json"
+    return next((x for x in json.loads(f.read_text())["bodies"] if x["id"] == m), None) if f.exists() else None
+
+
+def tight_regions(m, R):
+    """Small items: cut only around the eyes (glasses) or the neck (necklaces, bow ties), so hair the model redraws
+    under the cap is not cut in with them."""
+    b = body_spec(m)
+    if not b:
+        return R
+    L, P = b["lines"], b.get("points", {})
+    ey = (P.get("eyes") or [512, (L["headTop"]["y"] + L["chin"]["y"]) / 2])[1] / 2048
+    fw = (P.get("faceWidth") or [300])[0] / 1024
+    ch, sh, ct = L["chin"]["y"] / 2048, L["shoulders"]["y"] / 2048, L["chest"]["y"] / 2048
+    return dict(R, face=[0.5 - fw * 0.75, ey - fw * 0.35, 0.5 + fw * 0.75, ey + fw * 0.3],
+                neck=[0.3, ch - 0.01, 0.7, sh + 0.4 * (ct - sh)])
+
+
 def jewel(m):
     who, pro, R = BODIES[m]
+    R = tight_regions(m, R)
     key = "bunny" if m == "bunny" else ("boys" if m in ("boy7", "dad") else "girls")
     return [job(m, iid, name, "accessory", f"Give {who} {desc}.{noarm(pro)}{keep(pro)}", R[reg], kind="diff")
             for iid, name, reg, desc in JEWEL[key]]
 
 
+def face_region(m, R):
+    """Head box from bodies.json (head top to chin, face width), so the cut covers the whole face on every body."""
+    f = REPO / "app/assets/packs/core/bodies.json"
+    b = next((x for x in json.loads(f.read_text())["bodies"] if x["id"] == m), None) if f.exists() else None
+    if not b:
+        return R["face"]
+    ht, ch = b["lines"]["headTop"]["y"] / 2048, b["lines"]["chin"]["y"] / 2048
+    return [0.2, max(0.0, ht - 0.01), 0.8, min(1.0, ch + 0.02)]
+
+
 def face(m):
     who, pro, R = BODIES[m]
+    R = dict(R, face=face_region(m, R))
     key = "girls" if m in ("girl6", "girl11", "woman20") else "paint"
     return [job(m, iid, name, "face", f"Give {who} {desc}. Keep {pro} face shape, eyes, expression, hair cap, pose "
                 "and the white background exactly the same. Same illustration style.", R["face"], kind="diff")
@@ -311,6 +366,8 @@ native = ["woman20", "dad", "boy7", "bunny"]
 write("27_body_views", "0.4: base views fr/r/br/b of each body (360 for every model), 3 seeds.",
       [j for m in order for j in body_views(m)])
 write("28_hair_bodies", "0.4: 6 hairstyles per body (bunny: head pieces), 3 seeds.", [j for m in order for j in hair(m)])
+write("28b_hair_bodies_v2", "0.4: hairstyles again for the people (cap off, natural colour), seeds 4-6.",
+      [j for m in order if m != "bunny" for j in hair_v2(m)])
 write("29_wardrobe_bodies", "0.4: clothes and shoes so every body has >= 6 per section, 3 seeds.",
       [j for m in native for j in wardrobe(m)])
 write("30_bags_bodies", "0.4: 4 crossbody bags per body (armcheck), 3 seeds.", [j for m in native for j in bags(m)])

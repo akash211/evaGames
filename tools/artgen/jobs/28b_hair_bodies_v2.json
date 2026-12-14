@@ -1,0 +1,816 @@
+{
+ "name": "28b_hair_bodies_v2",
+ "notes": "0.4: hairstyles again for the people (cap off, natural colour), seeds 4-6.",
+ "jobs": [
+  {
+   "id": "woman20__hair_woman20_1",
+   "mode": "edit",
+   "inputs": [
+    "art-src/template/models/woman20/haircap_v1.png"
+   ],
+   "seeds": [
+    4,
+    5,
+    6
+   ],
+   "kind": "hair",
+   "base": "art-src/template/models/woman20/haircap_v1.png",
+   "region": [
+    0.0,
+    0.0,
+    1.0,
+    0.6
+   ],
+   "name": "A long braid over one shoulder",
+   "tags": "hair",
+   "bodies": [
+    "woman20"
+   ],
+   "negative": "photo, 3d render, black outlines, blurry, lowres, extra fingers, extra arm, text, watermark, bare midriff, crop top, cropped feet, cropped head, swim cap, cap, hat, beanie, rainbow hair, purple hair, blue hair, iridescent",
+   "prompt": "Take the smooth swim cap off this exact young woman completely and give her real hair instead: a long braid over one shoulder. Natural dark brown hair with soft, matte painted shading and gentle brown highlights; no cap, no hat, no headband, no purple, blue or rainbow colours in the hair. Keep her face, ears, pose, body, clothes and the white background exactly the same. Same illustration style."
+  },
+  {
+   "id": "woman20__hair_woman20_2",
+   "mode": "edit",
+   "inputs": [
+    "art-src/template/models/woman20/haircap_v1.png"
+   ],
+   "seeds": [
+    4,
+    5,
+    6
+   ],
+   "kind": "hair",
+   "base": "art-src/template/models/woman20/haircap_v1.png",
+   "region": [
+    0.0,
+    0.0,
+    1.0,
+    0.6
+   ],
+   "name": "A neat low bun",
+   "tags": "hair",
+   "bodies": [
+    "woman20"
+   ],
+   "negative": "photo, 3d render, black outlines, blurry, lowres, extra fingers, extra arm, text, watermark, bare midriff, crop top, cropped feet, cropped head, swim cap, cap, hat, beanie, rainbow hair, purple hair, blue hair, iridescent",
+   "prompt": "Take the smooth swim cap off this exact young woman completely and give her real hair instead: a neat low bun. Natural dark brown hair with soft, matte painted shading and gentle brown highlights; no cap, no hat, no headband, no purple, blue or rainbow colours in the hair. Keep her face, ears, pose, body, clothes and the white background exactly the same. Same illustration style."
+  },
+  {
+   "id": "woman20__hair_woman20_3",
+   "mode": "edit",
+   "inputs": [
+    "art-src/template/models/woman20/haircap_v1.png"
+   ],
+   "seeds": [
+    4,
+    5,
+    6
+   ],
+   "kind": "hair",
+   "base": "art-src/template/models/woman20/haircap_v1.png",
+   "region": [
+    0.0,
+    0.0,
+    1.0,
+    0.6
+   ],
+   "name": "Long straight hair to the middle of the back",
+   "tags": "hair",
+   "bodies": [
+    "woman20"
+   ],
+   "negative": "photo, 3d render, black outlines, blurry, lowres, extra fingers, extra arm, text, watermark, bare midriff, crop top, cropped feet, cropped head, swim cap, cap, hat, beanie, rainbow hair, purple hair, blue hair, iridescent",
+   "prompt": "Take the smooth swim cap off this exact young woman completely and give her real hair instead: long straight hair to the middle of the back. Natural dark brown hair with soft, matte painted shading and gentle brown highlights; no cap, no hat, no headband, no purple, blue or rainbow colours in the hair. Keep her face, ears, pose, body, clothes and the white background exactly the same. Same illustration style."
+  },
+  {
+   "id": "woman20__hair_woman20_4",
+   "mode": "edit",
+   "inputs": [
+    "art-src/template/models/woman20/haircap_v1.png"
+   ],
+   "seeds": [
+    4,
+    5,
+    6
+   ],
+   "kind": "hair",
+   "base": "art-src/template/models/woman20/haircap_v1.png",
+   "region": [
+    0.0,
+    0.0,
+    1.0,
+    0.6
+   ],
+   "name": "A shoulder-length bob",
+   "tags": "hair",
+   "bodies": [
+    "woman20"
+   ],
+   "negative": "photo, 3d render, black outlines, blurry, lowres, extra fingers, extra arm, text, watermark, bare midriff, crop top, cropped feet, cropped head, swim cap, cap, hat, beanie, rainbow hair, purple hair, blue hair, iridescent",
+   "prompt": "Take the smooth swim cap off this exact young woman completely and give her real hair instead: a shoulder-length bob. Natural dark brown hair with soft, matte painted shading and gentle brown highlights; no cap, no hat, no headband, no purple, blue or rainbow colours in the hair. Keep her face, ears, pose, body, clothes and the white background exactly the same. Same illustration style."
+  },
+  {
+   "id": "woman20__hair_woman20_5",
+   "mode": "edit",
+   "inputs": [
+    "art-src/template/models/woman20/haircap_v1.png"
+   ],
+   "seeds": [
+    4,
+    5,
+    6
+   ],
+   "kind": "hair",
+   "base": "art-src/template/models/woman20/haircap_v1.png",
+   "region": [
+    0.0,
+    0.0,
+    1.0,
+    0.6
+   ],
+   "name": "Long curly hair",
+   "tags": "hair",
+   "bodies": [
+    "woman20"
+   ],
+   "negative": "photo, 3d render, black outlines, blurry, lowres, extra fingers, extra arm, text, watermark, bare midriff, crop top, cropped feet, cropped head, swim cap, cap, hat, beanie, rainbow hair, purple hair, blue hair, iridescent",
+   "prompt": "Take the smooth swim cap off this exact young woman completely and give her real hair instead: long curly hair. Natural dark brown hair with soft, matte painted shading and gentle brown highlights; no cap, no hat, no headband, no purple, blue or rainbow colours in the hair. Keep her face, ears, pose, body, clothes and the white background exactly the same. Same illustration style."
+  },
+  {
+   "id": "woman20__hair_woman20_6",
+   "mode": "edit",
+   "inputs": [
+    "art-src/template/models/woman20/haircap_v1.png"
+   ],
+   "seeds": [
+    4,
+    5,
+    6
+   ],
+   "kind": "hair",
+   "base": "art-src/template/models/woman20/haircap_v1.png",
+   "region": [
+    0.0,
+    0.0,
+    1.0,
+    0.6
+   ],
+   "name": "A high ponytail",
+   "tags": "hair",
+   "bodies": [
+    "woman20"
+   ],
+   "negative": "photo, 3d render, black outlines, blurry, lowres, extra fingers, extra arm, text, watermark, bare midriff, crop top, cropped feet, cropped head, swim cap, cap, hat, beanie, rainbow hair, purple hair, blue hair, iridescent",
+   "prompt": "Take the smooth swim cap off this exact young woman completely and give her real hair instead: a high ponytail. Natural dark brown hair with soft, matte painted shading and gentle brown highlights; no cap, no hat, no headband, no purple, blue or rainbow colours in the hair. Keep her face, ears, pose, body, clothes and the white background exactly the same. Same illustration style."
+  },
+  {
+   "id": "dad__hair_dad_1",
+   "mode": "edit",
+   "inputs": [
+    "art-src/template/models/dad/haircap_v1.png"
+   ],
+   "seeds": [
+    4,
+    5,
+    6
+   ],
+   "kind": "hair",
+   "base": "art-src/template/models/dad/haircap_v1.png",
+   "region": [
+    0.0,
+    0.0,
+    1.0,
+    0.6
+   ],
+   "name": "Short neat hair",
+   "tags": "hair",
+   "bodies": [
+    "dad"
+   ],
+   "negative": "photo, 3d render, black outlines, blurry, lowres, extra fingers, extra arm, text, watermark, bare midriff, crop top, cropped feet, cropped head, swim cap, cap, hat, beanie, rainbow hair, purple hair, blue hair, iridescent",
+   "prompt": "Take the smooth swim cap off this exact man completely and give him real hair instead: short neat hair with a side parting. Natural dark brown hair with soft, matte painted shading and gentle brown highlights; no cap, no hat, no headband, no purple, blue or rainbow colours in the hair. Keep his face, ears, pose, body, clothes and the white background exactly the same. Same illustration style."
+  },
+  {
+   "id": "dad__hair_dad_2",
+   "mode": "edit",
+   "inputs": [
+    "art-src/template/models/dad/haircap_v1.png"
+   ],
+   "seeds": [
+    4,
+    5,
+    6
+   ],
+   "kind": "hair",
+   "base": "art-src/template/models/dad/haircap_v1.png",
+   "region": [
+    0.0,
+    0.0,
+    1.0,
+    0.6
+   ],
+   "name": "A short buzz cut",
+   "tags": "hair",
+   "bodies": [
+    "dad"
+   ],
+   "negative": "photo, 3d render, black outlines, blurry, lowres, extra fingers, extra arm, text, watermark, bare midriff, crop top, cropped feet, cropped head, swim cap, cap, hat, beanie, rainbow hair, purple hair, blue hair, iridescent",
+   "prompt": "Take the smooth swim cap off this exact man completely and give him real hair instead: a short buzz cut. Natural dark brown hair with soft, matte painted shading and gentle brown highlights; no cap, no hat, no headband, no purple, blue or rainbow colours in the hair. Keep his face, ears, pose, body, clothes and the white background exactly the same. Same illustration style."
+  },
+  {
+   "id": "dad__hair_dad_3",
+   "mode": "edit",
+   "inputs": [
+    "art-src/template/models/dad/haircap_v1.png"
+   ],
+   "seeds": [
+    4,
+    5,
+    6
+   ],
+   "kind": "hair",
+   "base": "art-src/template/models/dad/haircap_v1.png",
+   "region": [
+    0.0,
+    0.0,
+    1.0,
+    0.6
+   ],
+   "name": "Short curly hair",
+   "tags": "hair",
+   "bodies": [
+    "dad"
+   ],
+   "negative": "photo, 3d render, black outlines, blurry, lowres, extra fingers, extra arm, text, watermark, bare midriff, crop top, cropped feet, cropped head, swim cap, cap, hat, beanie, rainbow hair, purple hair, blue hair, iridescent",
+   "prompt": "Take the smooth swim cap off this exact man completely and give him real hair instead: short curly hair. Natural dark brown hair with soft, matte painted shading and gentle brown highlights; no cap, no hat, no headband, no purple, blue or rainbow colours in the hair. Keep his face, ears, pose, body, clothes and the white background exactly the same. Same illustration style."
+  },
+  {
+   "id": "dad__hair_dad_4",
+   "mode": "edit",
+   "inputs": [
+    "art-src/template/models/dad/haircap_v1.png"
+   ],
+   "seeds": [
+    4,
+    5,
+    6
+   ],
+   "kind": "hair",
+   "base": "art-src/template/models/dad/haircap_v1.png",
+   "region": [
+    0.0,
+    0.0,
+    1.0,
+    0.6
+   ],
+   "name": "Slightly longer swept-back hair",
+   "tags": "hair",
+   "bodies": [
+    "dad"
+   ],
+   "negative": "photo, 3d render, black outlines, blurry, lowres, extra fingers, extra arm, text, watermark, bare midriff, crop top, cropped feet, cropped head, swim cap, cap, hat, beanie, rainbow hair, purple hair, blue hair, iridescent",
+   "prompt": "Take the smooth swim cap off this exact man completely and give him real hair instead: slightly longer swept-back hair. Natural dark brown hair with soft, matte painted shading and gentle brown highlights; no cap, no hat, no headband, no purple, blue or rainbow colours in the hair. Keep his face, ears, pose, body, clothes and the white background exactly the same. Same illustration style."
+  },
+  {
+   "id": "dad__hair_dad_5",
+   "mode": "edit",
+   "inputs": [
+    "art-src/template/models/dad/haircap_v1.png"
+   ],
+   "seeds": [
+    4,
+    5,
+    6
+   ],
+   "kind": "hair",
+   "base": "art-src/template/models/dad/haircap_v1.png",
+   "region": [
+    0.0,
+    0.0,
+    1.0,
+    0.6
+   ],
+   "name": "Short spiky hair",
+   "tags": "hair",
+   "bodies": [
+    "dad"
+   ],
+   "negative": "photo, 3d render, black outlines, blurry, lowres, extra fingers, extra arm, text, watermark, bare midriff, crop top, cropped feet, cropped head, swim cap, cap, hat, beanie, rainbow hair, purple hair, blue hair, iridescent",
+   "prompt": "Take the smooth swim cap off this exact man completely and give him real hair instead: short spiky hair. Natural dark brown hair with soft, matte painted shading and gentle brown highlights; no cap, no hat, no headband, no purple, blue or rainbow colours in the hair. Keep his face, ears, pose, body, clothes and the white background exactly the same. Same illustration style."
+  },
+  {
+   "id": "dad__hair_dad_6",
+   "mode": "edit",
+   "inputs": [
+    "art-src/template/models/dad/haircap_v1.png"
+   ],
+   "seeds": [
+    4,
+    5,
+    6
+   ],
+   "kind": "hair",
+   "base": "art-src/template/models/dad/haircap_v1.png",
+   "region": [
+    0.0,
+    0.0,
+    1.0,
+    0.6
+   ],
+   "name": "Short hair",
+   "tags": "hair",
+   "bodies": [
+    "dad"
+   ],
+   "negative": "photo, 3d render, black outlines, blurry, lowres, extra fingers, extra arm, text, watermark, bare midriff, crop top, cropped feet, cropped head, swim cap, cap, hat, beanie, rainbow hair, purple hair, blue hair, iridescent",
+   "prompt": "Take the smooth swim cap off this exact man completely and give him real hair instead: short hair with a quiff. Natural dark brown hair with soft, matte painted shading and gentle brown highlights; no cap, no hat, no headband, no purple, blue or rainbow colours in the hair. Keep his face, ears, pose, body, clothes and the white background exactly the same. Same illustration style."
+  },
+  {
+   "id": "boy7__hair_boy7_1",
+   "mode": "edit",
+   "inputs": [
+    "art-src/template/models/boy7/haircap_v1.png"
+   ],
+   "seeds": [
+    4,
+    5,
+    6
+   ],
+   "kind": "hair",
+   "base": "art-src/template/models/boy7/haircap_v1.png",
+   "region": [
+    0.0,
+    0.0,
+    1.0,
+    0.6
+   ],
+   "name": "A short neat side parting",
+   "tags": "hair",
+   "bodies": [
+    "boy7"
+   ],
+   "negative": "photo, 3d render, black outlines, blurry, lowres, extra fingers, extra arm, text, watermark, bare midriff, crop top, cropped feet, cropped head, swim cap, cap, hat, beanie, rainbow hair, purple hair, blue hair, iridescent",
+   "prompt": "Take the smooth swim cap off this exact boy completely and give him real hair instead: a short neat side parting. Natural dark brown hair with soft, matte painted shading and gentle brown highlights; no cap, no hat, no headband, no purple, blue or rainbow colours in the hair. Keep his face, ears, pose, body, clothes and the white background exactly the same. Same illustration style."
+  },
+  {
+   "id": "boy7__hair_boy7_2",
+   "mode": "edit",
+   "inputs": [
+    "art-src/template/models/boy7/haircap_v1.png"
+   ],
+   "seeds": [
+    4,
+    5,
+    6
+   ],
+   "kind": "hair",
+   "base": "art-src/template/models/boy7/haircap_v1.png",
+   "region": [
+    0.0,
+    0.0,
+    1.0,
+    0.6
+   ],
+   "name": "Short spiky hair",
+   "tags": "hair",
+   "bodies": [
+    "boy7"
+   ],
+   "negative": "photo, 3d render, black outlines, blurry, lowres, extra fingers, extra arm, text, watermark, bare midriff, crop top, cropped feet, cropped head, swim cap, cap, hat, beanie, rainbow hair, purple hair, blue hair, iridescent",
+   "prompt": "Take the smooth swim cap off this exact boy completely and give him real hair instead: short spiky hair. Natural dark brown hair with soft, matte painted shading and gentle brown highlights; no cap, no hat, no headband, no purple, blue or rainbow colours in the hair. Keep his face, ears, pose, body, clothes and the white background exactly the same. Same illustration style."
+  },
+  {
+   "id": "boy7__hair_boy7_3",
+   "mode": "edit",
+   "inputs": [
+    "art-src/template/models/boy7/haircap_v1.png"
+   ],
+   "seeds": [
+    4,
+    5,
+    6
+   ],
+   "kind": "hair",
+   "base": "art-src/template/models/boy7/haircap_v1.png",
+   "region": [
+    0.0,
+    0.0,
+    1.0,
+    0.6
+   ],
+   "name": "Short curly hair",
+   "tags": "hair",
+   "bodies": [
+    "boy7"
+   ],
+   "negative": "photo, 3d render, black outlines, blurry, lowres, extra fingers, extra arm, text, watermark, bare midriff, crop top, cropped feet, cropped head, swim cap, cap, hat, beanie, rainbow hair, purple hair, blue hair, iridescent",
+   "prompt": "Take the smooth swim cap off this exact boy completely and give him real hair instead: short curly hair. Natural dark brown hair with soft, matte painted shading and gentle brown highlights; no cap, no hat, no headband, no purple, blue or rainbow colours in the hair. Keep his face, ears, pose, body, clothes and the white background exactly the same. Same illustration style."
+  },
+  {
+   "id": "boy7__hair_boy7_4",
+   "mode": "edit",
+   "inputs": [
+    "art-src/template/models/boy7/haircap_v1.png"
+   ],
+   "seeds": [
+    4,
+    5,
+    6
+   ],
+   "kind": "hair",
+   "base": "art-src/template/models/boy7/haircap_v1.png",
+   "region": [
+    0.0,
+    0.0,
+    1.0,
+    0.6
+   ],
+   "name": "A short buzz cut",
+   "tags": "hair",
+   "bodies": [
+    "boy7"
+   ],
+   "negative": "photo, 3d render, black outlines, blurry, lowres, extra fingers, extra arm, text, watermark, bare midriff, crop top, cropped feet, cropped head, swim cap, cap, hat, beanie, rainbow hair, purple hair, blue hair, iridescent",
+   "prompt": "Take the smooth swim cap off this exact boy completely and give him real hair instead: a short buzz cut. Natural dark brown hair with soft, matte painted shading and gentle brown highlights; no cap, no hat, no headband, no purple, blue or rainbow colours in the hair. Keep his face, ears, pose, body, clothes and the white background exactly the same. Same illustration style."
+  },
+  {
+   "id": "boy7__hair_boy7_5",
+   "mode": "edit",
+   "inputs": [
+    "art-src/template/models/boy7/haircap_v1.png"
+   ],
+   "seeds": [
+    4,
+    5,
+    6
+   ],
+   "kind": "hair",
+   "base": "art-src/template/models/boy7/haircap_v1.png",
+   "region": [
+    0.0,
+    0.0,
+    1.0,
+    0.6
+   ],
+   "name": "A little longer hair",
+   "tags": "hair",
+   "bodies": [
+    "boy7"
+   ],
+   "negative": "photo, 3d render, black outlines, blurry, lowres, extra fingers, extra arm, text, watermark, bare midriff, crop top, cropped feet, cropped head, swim cap, cap, hat, beanie, rainbow hair, purple hair, blue hair, iridescent",
+   "prompt": "Take the smooth swim cap off this exact boy completely and give him real hair instead: a little longer hair with a fringe. Natural dark brown hair with soft, matte painted shading and gentle brown highlights; no cap, no hat, no headband, no purple, blue or rainbow colours in the hair. Keep his face, ears, pose, body, clothes and the white background exactly the same. Same illustration style."
+  },
+  {
+   "id": "boy7__hair_boy7_6",
+   "mode": "edit",
+   "inputs": [
+    "art-src/template/models/boy7/haircap_v1.png"
+   ],
+   "seeds": [
+    4,
+    5,
+    6
+   ],
+   "kind": "hair",
+   "base": "art-src/template/models/boy7/haircap_v1.png",
+   "region": [
+    0.0,
+    0.0,
+    1.0,
+    0.6
+   ],
+   "name": "Short hair swept up at the front",
+   "tags": "hair",
+   "bodies": [
+    "boy7"
+   ],
+   "negative": "photo, 3d render, black outlines, blurry, lowres, extra fingers, extra arm, text, watermark, bare midriff, crop top, cropped feet, cropped head, swim cap, cap, hat, beanie, rainbow hair, purple hair, blue hair, iridescent",
+   "prompt": "Take the smooth swim cap off this exact boy completely and give him real hair instead: short hair swept up at the front. Natural dark brown hair with soft, matte painted shading and gentle brown highlights; no cap, no hat, no headband, no purple, blue or rainbow colours in the hair. Keep his face, ears, pose, body, clothes and the white background exactly the same. Same illustration style."
+  },
+  {
+   "id": "girl11__hair_girl11_1",
+   "mode": "edit",
+   "inputs": [
+    "art-src/template/models/girl11/haircap_v1.png"
+   ],
+   "seeds": [
+    4,
+    5,
+    6
+   ],
+   "kind": "hair",
+   "base": "art-src/template/models/girl11/haircap_v1.png",
+   "region": [
+    0.0,
+    0.0,
+    1.0,
+    0.6
+   ],
+   "name": "A long side braid over one shoulder",
+   "tags": "hair",
+   "bodies": [
+    "girl11"
+   ],
+   "negative": "photo, 3d render, black outlines, blurry, lowres, extra fingers, extra arm, text, watermark, bare midriff, crop top, cropped feet, cropped head, swim cap, cap, hat, beanie, rainbow hair, purple hair, blue hair, iridescent",
+   "prompt": "Take the smooth swim cap off this exact girl completely and give her real hair instead: a long side braid over one shoulder. Natural dark brown hair with soft, matte painted shading and gentle brown highlights; no cap, no hat, no headband, no purple, blue or rainbow colours in the hair. Keep her face, ears, pose, body, clothes and the white background exactly the same. Same illustration style."
+  },
+  {
+   "id": "girl11__hair_girl11_2",
+   "mode": "edit",
+   "inputs": [
+    "art-src/template/models/girl11/haircap_v1.png"
+   ],
+   "seeds": [
+    4,
+    5,
+    6
+   ],
+   "kind": "hair",
+   "base": "art-src/template/models/girl11/haircap_v1.png",
+   "region": [
+    0.0,
+    0.0,
+    1.0,
+    0.6
+   ],
+   "name": "A high ponytail",
+   "tags": "hair",
+   "bodies": [
+    "girl11"
+   ],
+   "negative": "photo, 3d render, black outlines, blurry, lowres, extra fingers, extra arm, text, watermark, bare midriff, crop top, cropped feet, cropped head, swim cap, cap, hat, beanie, rainbow hair, purple hair, blue hair, iridescent",
+   "prompt": "Take the smooth swim cap off this exact girl completely and give her real hair instead: a high ponytail with a scrunchie. Natural dark brown hair with soft, matte painted shading and gentle brown highlights; no cap, no hat, no headband, no purple, blue or rainbow colours in the hair. Keep her face, ears, pose, body, clothes and the white background exactly the same. Same illustration style."
+  },
+  {
+   "id": "girl11__hair_girl11_3",
+   "mode": "edit",
+   "inputs": [
+    "art-src/template/models/girl11/haircap_v1.png"
+   ],
+   "seeds": [
+    4,
+    5,
+    6
+   ],
+   "kind": "hair",
+   "base": "art-src/template/models/girl11/haircap_v1.png",
+   "region": [
+    0.0,
+    0.0,
+    1.0,
+    0.6
+   ],
+   "name": "A short bob",
+   "tags": "hair",
+   "bodies": [
+    "girl11"
+   ],
+   "negative": "photo, 3d render, black outlines, blurry, lowres, extra fingers, extra arm, text, watermark, bare midriff, crop top, cropped feet, cropped head, swim cap, cap, hat, beanie, rainbow hair, purple hair, blue hair, iridescent",
+   "prompt": "Take the smooth swim cap off this exact girl completely and give her real hair instead: a short bob. Natural dark brown hair with soft, matte painted shading and gentle brown highlights; no cap, no hat, no headband, no purple, blue or rainbow colours in the hair. Keep her face, ears, pose, body, clothes and the white background exactly the same. Same illustration style."
+  },
+  {
+   "id": "girl11__hair_girl11_4",
+   "mode": "edit",
+   "inputs": [
+    "art-src/template/models/girl11/haircap_v1.png"
+   ],
+   "seeds": [
+    4,
+    5,
+    6
+   ],
+   "kind": "hair",
+   "base": "art-src/template/models/girl11/haircap_v1.png",
+   "region": [
+    0.0,
+    0.0,
+    1.0,
+    0.6
+   ],
+   "name": "Long wavy hair to the middle of the back",
+   "tags": "hair",
+   "bodies": [
+    "girl11"
+   ],
+   "negative": "photo, 3d render, black outlines, blurry, lowres, extra fingers, extra arm, text, watermark, bare midriff, crop top, cropped feet, cropped head, swim cap, cap, hat, beanie, rainbow hair, purple hair, blue hair, iridescent",
+   "prompt": "Take the smooth swim cap off this exact girl completely and give her real hair instead: long wavy hair to the middle of the back. Natural dark brown hair with soft, matte painted shading and gentle brown highlights; no cap, no hat, no headband, no purple, blue or rainbow colours in the hair. Keep her face, ears, pose, body, clothes and the white background exactly the same. Same illustration style."
+  },
+  {
+   "id": "girl11__hair_girl11_5",
+   "mode": "edit",
+   "inputs": [
+    "art-src/template/models/girl11/haircap_v1.png"
+   ],
+   "seeds": [
+    4,
+    5,
+    6
+   ],
+   "kind": "hair",
+   "base": "art-src/template/models/girl11/haircap_v1.png",
+   "region": [
+    0.0,
+    0.0,
+    1.0,
+    0.6
+   ],
+   "name": "A neat bun at the back of the head",
+   "tags": "hair",
+   "bodies": [
+    "girl11"
+   ],
+   "negative": "photo, 3d render, black outlines, blurry, lowres, extra fingers, extra arm, text, watermark, bare midriff, crop top, cropped feet, cropped head, swim cap, cap, hat, beanie, rainbow hair, purple hair, blue hair, iridescent",
+   "prompt": "Take the smooth swim cap off this exact girl completely and give her real hair instead: a neat bun at the back of the head. Natural dark brown hair with soft, matte painted shading and gentle brown highlights; no cap, no hat, no headband, no purple, blue or rainbow colours in the hair. Keep her face, ears, pose, body, clothes and the white background exactly the same. Same illustration style."
+  },
+  {
+   "id": "girl11__hair_girl11_6",
+   "mode": "edit",
+   "inputs": [
+    "art-src/template/models/girl11/haircap_v1.png"
+   ],
+   "seeds": [
+    4,
+    5,
+    6
+   ],
+   "kind": "hair",
+   "base": "art-src/template/models/girl11/haircap_v1.png",
+   "region": [
+    0.0,
+    0.0,
+    1.0,
+    0.6
+   ],
+   "name": "Two long plaits",
+   "tags": "hair",
+   "bodies": [
+    "girl11"
+   ],
+   "negative": "photo, 3d render, black outlines, blurry, lowres, extra fingers, extra arm, text, watermark, bare midriff, crop top, cropped feet, cropped head, swim cap, cap, hat, beanie, rainbow hair, purple hair, blue hair, iridescent",
+   "prompt": "Take the smooth swim cap off this exact girl completely and give her real hair instead: two long plaits. Natural dark brown hair with soft, matte painted shading and gentle brown highlights; no cap, no hat, no headband, no purple, blue or rainbow colours in the hair. Keep her face, ears, pose, body, clothes and the white background exactly the same. Same illustration style."
+  },
+  {
+   "id": "girl6__hair_girl6_1",
+   "mode": "edit",
+   "inputs": [
+    "art-src/template/models/girl6/haircap_v1.png"
+   ],
+   "seeds": [
+    4,
+    5,
+    6
+   ],
+   "kind": "hair",
+   "base": "art-src/template/models/girl6/haircap_v1.png",
+   "region": [
+    0.0,
+    0.0,
+    1.0,
+    0.6
+   ],
+   "name": "Two high pigtails",
+   "tags": "hair",
+   "bodies": [
+    "girl6"
+   ],
+   "negative": "photo, 3d render, black outlines, blurry, lowres, extra fingers, extra arm, text, watermark, bare midriff, crop top, cropped feet, cropped head, swim cap, cap, hat, beanie, rainbow hair, purple hair, blue hair, iridescent",
+   "prompt": "Take the smooth swim cap off this exact little girl completely and give her real hair instead: two high pigtails with pink bobbles. Natural dark brown hair with soft, matte painted shading and gentle brown highlights; no cap, no hat, no headband, no purple, blue or rainbow colours in the hair. Keep her face, ears, pose, body, clothes and the white background exactly the same. Same illustration style."
+  },
+  {
+   "id": "girl6__hair_girl6_2",
+   "mode": "edit",
+   "inputs": [
+    "art-src/template/models/girl6/haircap_v1.png"
+   ],
+   "seeds": [
+    4,
+    5,
+    6
+   ],
+   "kind": "hair",
+   "base": "art-src/template/models/girl6/haircap_v1.png",
+   "region": [
+    0.0,
+    0.0,
+    1.0,
+    0.6
+   ],
+   "name": "A short bob",
+   "tags": "hair",
+   "bodies": [
+    "girl6"
+   ],
+   "negative": "photo, 3d render, black outlines, blurry, lowres, extra fingers, extra arm, text, watermark, bare midriff, crop top, cropped feet, cropped head, swim cap, cap, hat, beanie, rainbow hair, purple hair, blue hair, iridescent",
+   "prompt": "Take the smooth swim cap off this exact little girl completely and give her real hair instead: a short bob with a fringe. Natural dark brown hair with soft, matte painted shading and gentle brown highlights; no cap, no hat, no headband, no purple, blue or rainbow colours in the hair. Keep her face, ears, pose, body, clothes and the white background exactly the same. Same illustration style."
+  },
+  {
+   "id": "girl6__hair_girl6_3",
+   "mode": "edit",
+   "inputs": [
+    "art-src/template/models/girl6/haircap_v1.png"
+   ],
+   "seeds": [
+    4,
+    5,
+    6
+   ],
+   "kind": "hair",
+   "base": "art-src/template/models/girl6/haircap_v1.png",
+   "region": [
+    0.0,
+    0.0,
+    1.0,
+    0.6
+   ],
+   "name": "Two short plaits tied",
+   "tags": "hair",
+   "bodies": [
+    "girl6"
+   ],
+   "negative": "photo, 3d render, black outlines, blurry, lowres, extra fingers, extra arm, text, watermark, bare midriff, crop top, cropped feet, cropped head, swim cap, cap, hat, beanie, rainbow hair, purple hair, blue hair, iridescent",
+   "prompt": "Take the smooth swim cap off this exact little girl completely and give her real hair instead: two short plaits tied with ribbons. Natural dark brown hair with soft, matte painted shading and gentle brown highlights; no cap, no hat, no headband, no purple, blue or rainbow colours in the hair. Keep her face, ears, pose, body, clothes and the white background exactly the same. Same illustration style."
+  },
+  {
+   "id": "girl6__hair_girl6_4",
+   "mode": "edit",
+   "inputs": [
+    "art-src/template/models/girl6/haircap_v1.png"
+   ],
+   "seeds": [
+    4,
+    5,
+    6
+   ],
+   "kind": "hair",
+   "base": "art-src/template/models/girl6/haircap_v1.png",
+   "region": [
+    0.0,
+    0.0,
+    1.0,
+    0.6
+   ],
+   "name": "A high bun",
+   "tags": "hair",
+   "bodies": [
+    "girl6"
+   ],
+   "negative": "photo, 3d render, black outlines, blurry, lowres, extra fingers, extra arm, text, watermark, bare midriff, crop top, cropped feet, cropped head, swim cap, cap, hat, beanie, rainbow hair, purple hair, blue hair, iridescent",
+   "prompt": "Take the smooth swim cap off this exact little girl completely and give her real hair instead: a high bun with a scrunchie. Natural dark brown hair with soft, matte painted shading and gentle brown highlights; no cap, no hat, no headband, no purple, blue or rainbow colours in the hair. Keep her face, ears, pose, body, clothes and the white background exactly the same. Same illustration style."
+  },
+  {
+   "id": "girl6__hair_girl6_5",
+   "mode": "edit",
+   "inputs": [
+    "art-src/template/models/girl6/haircap_v1.png"
+   ],
+   "seeds": [
+    4,
+    5,
+    6
+   ],
+   "kind": "hair",
+   "base": "art-src/template/models/girl6/haircap_v1.png",
+   "region": [
+    0.0,
+    0.0,
+    1.0,
+    0.6
+   ],
+   "name": "Long straight hair to the shoulders",
+   "tags": "hair",
+   "bodies": [
+    "girl6"
+   ],
+   "negative": "photo, 3d render, black outlines, blurry, lowres, extra fingers, extra arm, text, watermark, bare midriff, crop top, cropped feet, cropped head, swim cap, cap, hat, beanie, rainbow hair, purple hair, blue hair, iridescent",
+   "prompt": "Take the smooth swim cap off this exact little girl completely and give her real hair instead: long straight hair to the shoulders with a headband. Natural dark brown hair with soft, matte painted shading and gentle brown highlights; no cap, no hat, no headband, no purple, blue or rainbow colours in the hair. Keep her face, ears, pose, body, clothes and the white background exactly the same. Same illustration style."
+  },
+  {
+   "id": "girl6__hair_girl6_6",
+   "mode": "edit",
+   "inputs": [
+    "art-src/template/models/girl6/haircap_v1.png"
+   ],
+   "seeds": [
+    4,
+    5,
+    6
+   ],
+   "kind": "hair",
+   "base": "art-src/template/models/girl6/haircap_v1.png",
+   "region": [
+    0.0,
+    0.0,
+    1.0,
+    0.6
+   ],
+   "name": "Soft curly hair to the shoulders",
+   "tags": "hair",
+   "bodies": [
+    "girl6"
+   ],
+   "negative": "photo, 3d render, black outlines, blurry, lowres, extra fingers, extra arm, text, watermark, bare midriff, crop top, cropped feet, cropped head, swim cap, cap, hat, beanie, rainbow hair, purple hair, blue hair, iridescent",
+   "prompt": "Take the smooth swim cap off this exact little girl completely and give her real hair instead: soft curly hair to the shoulders. Natural dark brown hair with soft, matte painted shading and gentle brown highlights; no cap, no hat, no headband, no purple, blue or rainbow colours in the hair. Keep her face, ears, pose, body, clothes and the white background exactly the same. Same illustration style."
+  }
+ ]
+}

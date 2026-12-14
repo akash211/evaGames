@@ -1,0 +1,338 @@
+{
+ "woman20__makeup_blush_pink": {
+  "seed": 2,
+  "penalty": 0.0823,
+  "notes": [
+   "drift 0.008"
+  ],
+  "source": "art-src/gen/32_face_bodies/woman20__makeup_blush_pink_s2.png",
+  "job": {
+   "kind": "diff",
+   "name": "Pink Blush",
+   "tags": "face",
+   "base": "art-src/template/models/woman20/haircap_v1.png"
+  }
+ },
+ "woman20__makeup_lip_rose": {
+  "seed": 2,
+  "penalty": 0.1548,
+  "notes": [
+   "drift 0.015"
+  ],
+  "source": "art-src/gen/32_face_bodies/woman20__makeup_lip_rose_s2.png",
+  "job": {
+   "kind": "diff",
+   "name": "Rose Lips",
+   "tags": "face",
+   "base": "art-src/template/models/woman20/haircap_v1.png"
+  }
+ },
+ "woman20__makeup_lid_lilac": {
+  "seed": 2,
+  "penalty": 0.2009,
+  "notes": [
+   "drift 0.020"
+  ],
+  "source": "art-src/gen/32_face_bodies/woman20__makeup_lid_lilac_s2.png",
+  "job": {
+   "kind": "diff",
+   "name": "Lilac Shimmer",
+   "tags": "face",
+   "base": "art-src/template/models/woman20/haircap_v1.png"
+  }
+ },
+ "woman20__makeup_sparkles": {
+  "seed": 3,
+  "penalty": 0.1313,
+  "notes": [
+   "drift 0.013"
+  ],
+  "source": "art-src/gen/32_face_bodies/woman20__makeup_sparkles_s3.png",
+  "job": {
+   "kind": "diff",
+   "name": "Face Sparkles",
+   "tags": "face",
+   "base": "art-src/template/models/woman20/haircap_v1.png"
+  }
+ },
+ "dad__facepaint_tiger": {
+  "seed": 3,
+  "penalty": 0.0183,
+  "notes": [
+   "drift 0.002"
+  ],
+  "source": "art-src/gen/32_face_bodies/dad__facepaint_tiger_s3.png",
+  "job": {
+   "kind": "diff",
+   "name": "Tiger Stripes",
+   "tags": "face",
+   "base": "art-src/template/models/dad/haircap_v1.png"
+  }
+ },
+ "dad__facepaint_superhero": {
+  "seed": 3,
+  "penalty": 0.127,
+  "notes": [
+   "drift 0.013"
+  ],
+  "source": "art-src/gen/32_face_bodies/dad__facepaint_superhero_s3.png",
+  "job": {
+   "kind": "diff",
+   "name": "Hero Mask",
+   "tags": "face",
+   "base": "art-src/template/models/dad/haircap_v1.png"
+  }
+ },
+ "dad__facepaint_stars": {
+  "seed": 3,
+  "penalty": 0.1107,
+  "notes": [
+   "drift 0.011"
+  ],
+  "source": "art-src/gen/32_face_bodies/dad__facepaint_stars_s3.png",
+  "job": {
+   "kind": "diff",
+   "name": "Star Cheeks",
+   "tags": "face",
+   "base": "art-src/template/models/dad/haircap_v1.png"
+  }
+ },
+ "dad__facepaint_rainbow": {
+  "seed": 3,
+  "penalty": 0.0816,
+  "notes": [
+   "drift 0.008"
+  ],
+  "source": "art-src/gen/32_face_bodies/dad__facepaint_rainbow_s3.png",
+  "job": {
+   "kind": "diff",
+   "name": "Rainbow",
+   "tags": "face",
+   "base": "art-src/template/models/dad/haircap_v1.png"
+  }
+ },
+ "boy7__facepaint_tiger": {
+  "seed": 3,
+  "penalty": 0.1934,
+  "notes": [
+   "drift 0.019"
+  ],
+  "source": "art-src/gen/32_face_bodies/boy7__facepaint_tiger_s3.png",
+  "job": {
+   "kind": "diff",
+   "name": "Tiger Stripes",
+   "tags": "face",
+   "base": "art-src/template/models/boy7/haircap_v1.png"
+  }
+ },
+ "boy7__facepaint_superhero": {
+  "seed": 3,
+  "penalty": 0.2601,
+  "notes": [
+   "drift 0.026"
+  ],
+  "source": "art-src/gen/32_face_bodies/boy7__facepaint_superhero_s3.png",
+  "job": {
+   "kind": "diff",
+   "name": "Hero Mask",
+   "tags": "face",
+   "base": "art-src/template/models/boy7/haircap_v1.png"
+  }
+ },
+ "boy7__facepaint_stars": {
+  "seed": 3,
+  "penalty": 0.2728,
+  "notes": [
+   "drift 0.027"
+  ],
+  "source": "art-src/gen/32_face_bodies/boy7__facepaint_stars_s3.png",
+  "job": {
+   "kind": "diff",
+   "name": "Star Cheeks",
+   "tags": "face",
+   "base": "art-src/template/models/boy7/haircap_v1.png"
+  }
+ },
+ "boy7__facepaint_rainbow": {
+  "seed": 1,
+  "penalty": 0.2486,
+  "notes": [
+   "drift 0.025"
+  ],
+  "source": "art-src/gen/32_face_bodies/boy7__facepaint_rainbow_s1.png",
+  "job": {
+   "kind": "diff",
+   "name": "Rainbow",
+   "tags": "face",
+   "base": "art-src/template/models/boy7/haircap_v1.png"
+  }
+ },
+ "girl11__makeup_blush_pink": {
+  "seed": 3,
+  "penalty": 0.3367,
+  "notes": [
+   "drift 0.034"
+  ],
+  "source": "art-src/gen/32_face_bodies/girl11__makeup_blush_pink_s3.png",
+  "job": {
+   "kind": "diff",
+   "name": "Pink Blush",
+   "tags": "face",
+   "base": "art-src/template/models/girl11/haircap_v1.png"
+  }
+ },
+ "girl11__makeup_lip_rose": {
+  "seed": 3,
+  "penalty": 0.3499,
+  "notes": [
+   "drift 0.035"
+  ],
+  "source": "art-src/gen/32_face_bodies/girl11__makeup_lip_rose_s3.png",
+  "job": {
+   "kind": "diff",
+   "name": "Rose Lips",
+   "tags": "face",
+   "base": "art-src/template/models/girl11/haircap_v1.png"
+  }
+ },
+ "girl11__makeup_lid_lilac": {
+  "seed": 3,
+  "penalty": 0.3079,
+  "notes": [
+   "drift 0.031"
+  ],
+  "source": "art-src/gen/32_face_bodies/girl11__makeup_lid_lilac_s3.png",
+  "job": {
+   "kind": "diff",
+   "name": "Lilac Shimmer",
+   "tags": "face",
+   "base": "art-src/template/models/girl11/haircap_v1.png"
+  }
+ },
+ "girl11__makeup_sparkles": {
+  "seed": 3,
+  "penalty": 0.2905,
+  "notes": [
+   "drift 0.029"
+  ],
+  "source": "art-src/gen/32_face_bodies/girl11__makeup_sparkles_s3.png",
+  "job": {
+   "kind": "diff",
+   "name": "Face Sparkles",
+   "tags": "face",
+   "base": "art-src/template/models/girl11/haircap_v1.png"
+  }
+ },
+ "girl6__makeup_blush_pink": {
+  "seed": 3,
+  "penalty": 0.2398,
+  "notes": [
+   "drift 0.024"
+  ],
+  "source": "art-src/gen/32_face_bodies/girl6__makeup_blush_pink_s3.png",
+  "job": {
+   "kind": "diff",
+   "name": "Pink Blush",
+   "tags": "face",
+   "base": "art-src/template/models/girl6/haircap_v1.png"
+  }
+ },
+ "girl6__makeup_lip_rose": {
+  "seed": 3,
+  "penalty": 0.2003,
+  "notes": [
+   "drift 0.020"
+  ],
+  "source": "art-src/gen/32_face_bodies/girl6__makeup_lip_rose_s3.png",
+  "job": {
+   "kind": "diff",
+   "name": "Rose Lips",
+   "tags": "face",
+   "base": "art-src/template/models/girl6/haircap_v1.png"
+  }
+ },
+ "girl6__makeup_lid_lilac": {
+  "seed": 3,
+  "penalty": 0.1458,
+  "notes": [
+   "drift 0.015"
+  ],
+  "source": "art-src/gen/32_face_bodies/girl6__makeup_lid_lilac_s3.png",
+  "job": {
+   "kind": "diff",
+   "name": "Lilac Shimmer",
+   "tags": "face",
+   "base": "art-src/template/models/girl6/haircap_v1.png"
+  }
+ },
+ "girl6__makeup_sparkles": {
+  "seed": 3,
+  "penalty": 0.1774,
+  "notes": [
+   "drift 0.018"
+  ],
+  "source": "art-src/gen/32_face_bodies/girl6__makeup_sparkles_s3.png",
+  "job": {
+   "kind": "diff",
+   "name": "Face Sparkles",
+   "tags": "face",
+   "base": "art-src/template/models/girl6/haircap_v1.png"
+  }
+ },
+ "bunny__facepaint_tiger": {
+  "seed": 2,
+  "penalty": 0.3631,
+  "notes": [
+   "drift 0.036"
+  ],
+  "source": "art-src/gen/32_face_bodies/bunny__facepaint_tiger_s2.png",
+  "job": {
+   "kind": "diff",
+   "name": "Tiger Stripes",
+   "tags": "face",
+   "base": "art-src/template/models/bunny/haircap_v1.png"
+  }
+ },
+ "bunny__facepaint_superhero": {
+  "seed": 2,
+  "penalty": 0.2173,
+  "notes": [
+   "drift 0.022"
+  ],
+  "source": "art-src/gen/32_face_bodies/bunny__facepaint_superhero_s2.png",
+  "job": {
+   "kind": "diff",
+   "name": "Hero Mask",
+   "tags": "face",
+   "base": "art-src/template/models/bunny/haircap_v1.png"
+  }
+ },
+ "bunny__facepaint_stars": {
+  "seed": 2,
+  "penalty": 0.694,
+  "notes": [
+   "drift 0.069"
+  ],
+  "source": "art-src/gen/32_face_bodies/bunny__facepaint_stars_s2.png",
+  "job": {
+   "kind": "diff",
+   "name": "Star Cheeks",
+   "tags": "face",
+   "base": "art-src/template/models/bunny/haircap_v1.png"
+  }
+ },
+ "bunny__facepaint_rainbow": {
+  "seed": 2,
+  "penalty": 0.5822,
+  "notes": [
+   "drift 0.058"
+  ],
+  "source": "art-src/gen/32_face_bodies/bunny__facepaint_rainbow_s2.png",
+  "job": {
+   "kind": "diff",
+   "name": "Rainbow",
+   "tags": "face",
+   "base": "art-src/template/models/bunny/haircap_v1.png"
+  }
+ }
+}

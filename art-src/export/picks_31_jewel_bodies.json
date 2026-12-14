@@ -1,0 +1,233 @@
+{
+ "woman20__we_necklace_heart": {
+  "seed": 2,
+  "penalty": 0.2236,
+  "notes": [
+   "drift 0.022"
+  ],
+  "source": "art-src/gen/31_jewel_bodies/woman20__we_necklace_heart_s2.png",
+  "job": {
+   "kind": "diff",
+   "name": "Heart Necklace",
+   "tags": "accessory",
+   "base": "art-src/template/models/woman20/haircap_v1.png"
+  }
+ },
+ "woman20__we_earrings_studs": {
+  "seed": 2,
+  "penalty": 5.0389,
+  "notes": [
+   "drift 0.004",
+   "area 0.0204 outside 3e-05-0.004"
+  ],
+  "source": "art-src/gen/31_jewel_bodies/woman20__we_earrings_studs_s2.png",
+  "job": {
+   "kind": "diff",
+   "name": "Star Studs",
+   "tags": "accessory",
+   "base": "art-src/template/models/woman20/haircap_v1.png"
+  }
+ },
+ "woman20__in_bangles_glass": {
+  "seed": 2,
+  "penalty": 0.2145,
+  "notes": [
+   "drift 0.021"
+  ],
+  "source": "art-src/gen/31_jewel_bodies/woman20__in_bangles_glass_s2.png",
+  "job": {
+   "kind": "diff",
+   "name": "Glass Bangles",
+   "tags": "accessory",
+   "base": "art-src/template/models/woman20/haircap_v1.png"
+  }
+ },
+ "woman20__we_hairacc_clips": {
+  "seed": 2,
+  "penalty": 0.206,
+  "notes": [
+   "drift 0.021"
+  ],
+  "source": "art-src/gen/31_jewel_bodies/woman20__we_hairacc_clips_s2.png",
+  "job": {
+   "kind": "diff",
+   "name": "Hair Clips",
+   "tags": "accessory",
+   "base": "art-src/template/models/woman20/haircap_v1.png"
+  }
+ },
+ "dad__we_hairacc_cap": {
+  "seed": 3,
+  "penalty": 5.3104,
+  "notes": [
+   "drift 0.031",
+   "area 0.0346 outside 0.0005-0.03"
+  ],
+  "source": "art-src/gen/31_jewel_bodies/dad__we_hairacc_cap_s3.png",
+  "job": {
+   "kind": "diff",
+   "name": "Cap",
+   "tags": "accessory",
+   "base": "art-src/template/models/dad/haircap_v1.png"
+  }
+ },
+ "dad__we_eyewear_sunglasses": {
+  "seed": 3,
+  "penalty": 0.0117,
+  "notes": [
+   "drift 0.001"
+  ],
+  "source": "art-src/gen/31_jewel_bodies/dad__we_eyewear_sunglasses_s3.png",
+  "job": {
+   "kind": "diff",
+   "name": "Sunglasses",
+   "tags": "accessory",
+   "base": "art-src/template/models/dad/haircap_v1.png"
+  }
+ },
+ "dad__we_bracelets_watch": {
+  "seed": 3,
+  "penalty": 0.2291,
+  "notes": [
+   "drift 0.023"
+  ],
+  "source": "art-src/gen/31_jewel_bodies/dad__we_bracelets_watch_s3.png",
+  "job": {
+   "kind": "diff",
+   "name": "Watch",
+   "tags": "accessory",
+   "base": "art-src/template/models/dad/haircap_v1.png"
+  }
+ },
+ "dad__we_necklace_bowtie": {
+  "seed": 3,
+  "penalty": 5.1789,
+  "notes": [
+   "drift 0.018",
+   "area 0.0136 outside 0.0003-0.01"
+  ],
+  "source": "art-src/gen/31_jewel_bodies/dad__we_necklace_bowtie_s3.png",
+  "job": {
+   "kind": "diff",
+   "name": "Bow Tie",
+   "tags": "accessory",
+   "base": "art-src/template/models/dad/haircap_v1.png"
+  }
+ },
+ "boy7__we_hairacc_cap": {
+  "seed": 3,
+  "penalty": 5.1972,
+  "notes": [
+   "drift 0.020",
+   "area 0.0668 outside 0.0005-0.03"
+  ],
+  "source": "art-src/gen/31_jewel_bodies/boy7__we_hairacc_cap_s3.png",
+  "job": {
+   "kind": "diff",
+   "name": "Cap",
+   "tags": "accessory",
+   "base": "art-src/template/models/boy7/haircap_v1.png"
+  }
+ },
+ "boy7__we_eyewear_sunglasses": {
+  "seed": 1,
+  "penalty": 0.08,
+  "notes": [
+   "drift 0.008"
+  ],
+  "source": "art-src/gen/31_jewel_bodies/boy7__we_eyewear_sunglasses_s1.png",
+  "job": {
+   "kind": "diff",
+   "name": "Sunglasses",
+   "tags": "accessory",
+   "base": "art-src/template/models/boy7/haircap_v1.png"
+  }
+ },
+ "boy7__we_bracelets_watch": {
+  "seed": 1,
+  "penalty": 0.3495,
+  "notes": [
+   "drift 0.035"
+  ],
+  "source": "art-src/gen/31_jewel_bodies/boy7__we_bracelets_watch_s1.png",
+  "job": {
+   "kind": "diff",
+   "name": "Watch",
+   "tags": "accessory",
+   "base": "art-src/template/models/boy7/haircap_v1.png"
+  }
+ },
+ "boy7__we_necklace_bowtie": {
+  "seed": 1,
+  "penalty": 5.3914,
+  "notes": [
+   "drift 0.039",
+   "area 0.0154 outside 0.0003-0.01"
+  ],
+  "source": "art-src/gen/31_jewel_bodies/boy7__we_necklace_bowtie_s1.png",
+  "job": {
+   "kind": "diff",
+   "name": "Bow Tie",
+   "tags": "accessory",
+   "base": "art-src/template/models/boy7/haircap_v1.png"
+  }
+ },
+ "bunny__we_necklace_bunny_bell": {
+  "seed": 2,
+  "penalty": 5.3205,
+  "notes": [
+   "drift 0.032",
+   "area 0.0330 outside 0.0003-0.01"
+  ],
+  "source": "art-src/gen/31_jewel_bodies/bunny__we_necklace_bunny_bell_s2.png",
+  "job": {
+   "kind": "diff",
+   "name": "Bell Collar",
+   "tags": "accessory",
+   "base": "art-src/template/models/bunny/haircap_v1.png"
+  }
+ },
+ "bunny__we_eyewear_bunny_glasses": {
+  "seed": 2,
+  "penalty": 0.3444,
+  "notes": [
+   "drift 0.034"
+  ],
+  "source": "art-src/gen/31_jewel_bodies/bunny__we_eyewear_bunny_glasses_s2.png",
+  "job": {
+   "kind": "diff",
+   "name": "Glasses",
+   "tags": "accessory",
+   "base": "art-src/template/models/bunny/haircap_v1.png"
+  }
+ },
+ "bunny__we_bracelets_bunny": {
+  "seed": 2,
+  "penalty": 0.3326,
+  "notes": [
+   "drift 0.033"
+  ],
+  "source": "art-src/gen/31_jewel_bodies/bunny__we_bracelets_bunny_s2.png",
+  "job": {
+   "kind": "diff",
+   "name": "Bracelet",
+   "tags": "accessory",
+   "base": "art-src/template/models/bunny/haircap_v1.png"
+  }
+ },
+ "bunny__we_necklace_bunny_scarf": {
+  "seed": 2,
+  "penalty": 5.5288,
+  "notes": [
+   "drift 0.053",
+   "area 0.0372 outside 0.0003-0.01"
+  ],
+  "source": "art-src/gen/31_jewel_bodies/bunny__we_necklace_bunny_scarf_s2.png",
+  "job": {
+   "kind": "diff",
+   "name": "Scarf",
+   "tags": "accessory",
+   "base": "art-src/template/models/bunny/haircap_v1.png"
+  }
+ }
+}

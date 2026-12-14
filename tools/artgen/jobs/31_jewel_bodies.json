@@ -17,9 +17,9 @@
    "base": "art-src/template/models/woman20/haircap_v1.png",
    "region": [
     0.3,
-    0.1,
+    0.230234375,
     0.7,
-    0.3
+    0.313671875
    ],
    "name": "Heart Necklace",
    "tags": "accessory",
@@ -151,10 +151,10 @@
    "kind": "diff",
    "base": "art-src/template/models/dad/haircap_v1.png",
    "region": [
-    0.3,
-    0.02,
-    0.7,
-    0.16
+    0.17041015625,
+    0.06689453125,
+    0.82958984375,
+    0.3525390625
    ],
    "name": "Sunglasses",
    "tags": "accessory",
@@ -206,9 +206,9 @@
    "base": "art-src/template/models/dad/haircap_v1.png",
    "region": [
     0.3,
-    0.1,
+    0.3308203125,
     0.7,
-    0.3
+    0.4169921875
    ],
    "name": "Bow Tie",
    "tags": "accessory",
@@ -259,10 +259,10 @@
    "kind": "diff",
    "base": "art-src/template/models/boy7/haircap_v1.png",
    "region": [
-    0.25,
-    0.05,
-    0.75,
-    0.25
+    0.128662109375,
+    0.04985351562500001,
+    0.871337890625,
+    0.3716796875
    ],
    "name": "Sunglasses",
    "tags": "accessory",
@@ -314,9 +314,9 @@
    "base": "art-src/template/models/boy7/haircap_v1.png",
    "region": [
     0.3,
-    0.17,
+    0.34107421875,
     0.7,
-    0.38
+    0.42021484375
    ],
    "name": "Bow Tie",
    "tags": "accessory",
@@ -341,9 +341,9 @@
    "base": "art-src/template/models/bunny/haircap_v1.png",
    "region": [
     0.3,
-    0.17,
+    0.5222265625,
     0.7,
-    0.38
+    0.5908203125
    ],
    "name": "Bell Collar",
    "tags": "accessory",
@@ -367,10 +367,10 @@
    "kind": "diff",
    "base": "art-src/template/models/bunny/haircap_v1.png",
    "region": [
-    0.25,
-    0.05,
-    0.75,
-    0.25
+    0.1923828125,
+    0.271484375,
+    0.8076171875,
+    0.5380859375
    ],
    "name": "Glasses",
    "tags": "accessory",
@@ -395,9 +395,9 @@
    "base": "art-src/template/models/bunny/haircap_v1.png",
    "region": [
     0.0,
-    0.3,
+    0.5,
     1.0,
-    0.62
+    0.75
    ],
    "name": "Bracelet",
    "tags": "accessory",
@@ -422,9 +422,9 @@
    "base": "art-src/template/models/bunny/haircap_v1.png",
    "region": [
     0.3,
-    0.17,
+    0.5222265625,
     0.7,
-    0.38
+    0.5908203125
    ],
    "name": "Scarf",
    "tags": "accessory",

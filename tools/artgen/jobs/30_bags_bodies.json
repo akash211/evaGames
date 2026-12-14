@@ -353,9 +353,9 @@
    "base": "art-src/template/models/bunny/haircap_v1.png",
    "region": [
     0.0,
-    0.15,
+    0.45,
     1.0,
-    0.8
+    0.92
    ],
    "name": "Star Bag",
    "tags": "bag",
@@ -381,9 +381,9 @@
    "base": "art-src/template/models/bunny/haircap_v1.png",
    "region": [
     0.0,
-    0.15,
+    0.45,
     1.0,
-    0.8
+    0.92
    ],
    "name": "Strawberry Bag",
    "tags": "bag",
@@ -409,9 +409,9 @@
    "base": "art-src/template/models/bunny/haircap_v1.png",
    "region": [
     0.0,
-    0.15,
+    0.45,
     1.0,
-    0.8
+    0.92
    ],
    "name": "Denim Bag",
    "tags": "bag",
@@ -437,9 +437,9 @@
    "base": "art-src/template/models/bunny/haircap_v1.png",
    "region": [
     0.0,
-    0.15,
+    0.45,
     1.0,
-    0.8
+    0.92
    ],
    "name": "Kitty Bag",
    "tags": "bag",

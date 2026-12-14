@@ -1,0 +1,244 @@
+{
+ "woman20__we_bag_cross_leather": {
+  "seed": 3,
+  "penalty": 0.2505,
+  "notes": [
+   "drift 0.025",
+   "arm new 0.000 lost 0.173"
+  ],
+  "source": "art-src/gen/30_bags_bodies/woman20__we_bag_cross_leather_s3.png",
+  "job": {
+   "kind": "diff",
+   "name": "Crossbody Bag",
+   "tags": "bag",
+   "base": "art-src/template/models/woman20/haircap_v1.png"
+  }
+ },
+ "woman20__we_bag_cross_canvas": {
+  "seed": 3,
+  "penalty": 0.1581,
+  "notes": [
+   "drift 0.016",
+   "arm new 0.000 lost 0.165"
+  ],
+  "source": "art-src/gen/30_bags_bodies/woman20__we_bag_cross_canvas_s3.png",
+  "job": {
+   "kind": "diff",
+   "name": "Canvas Bag",
+   "tags": "bag",
+   "base": "art-src/template/models/woman20/haircap_v1.png"
+  }
+ },
+ "woman20__we_bag_cross_red": {
+  "seed": 3,
+  "penalty": 0.1784,
+  "notes": [
+   "drift 0.018",
+   "arm new 0.000 lost 0.170"
+  ],
+  "source": "art-src/gen/30_bags_bodies/woman20__we_bag_cross_red_s3.png",
+  "job": {
+   "kind": "diff",
+   "name": "Red Bag",
+   "tags": "bag",
+   "base": "art-src/template/models/woman20/haircap_v1.png"
+  }
+ },
+ "woman20__in_bag_cross_embroidered": {
+  "seed": 3,
+  "penalty": 0.1176,
+  "notes": [
+   "drift 0.012",
+   "arm new 0.000 lost 0.064"
+  ],
+  "source": "art-src/gen/30_bags_bodies/woman20__in_bag_cross_embroidered_s3.png",
+  "job": {
+   "kind": "diff",
+   "name": "Embroidered Bag",
+   "tags": "bag",
+   "base": "art-src/template/models/woman20/haircap_v1.png"
+  }
+ },
+ "dad__we_bag_cross_leather": {
+  "seed": 1,
+  "penalty": 0.124,
+  "notes": [
+   "drift 0.012",
+   "arm new 0.037 lost 0.000"
+  ],
+  "source": "art-src/gen/30_bags_bodies/dad__we_bag_cross_leather_s1.png",
+  "job": {
+   "kind": "diff",
+   "name": "Crossbody Bag",
+   "tags": "bag",
+   "base": "art-src/template/models/dad/haircap_v1.png"
+  }
+ },
+ "dad__we_bag_cross_canvas": {
+  "seed": 1,
+  "penalty": 5.1203,
+  "notes": [
+   "drift 0.012",
+   "area 0.0705 outside 0.001-0.06",
+   "arm new 0.036 lost 0.000"
+  ],
+  "source": "art-src/gen/30_bags_bodies/dad__we_bag_cross_canvas_s1.png",
+  "job": {
+   "kind": "diff",
+   "name": "Canvas Bag",
+   "tags": "bag",
+   "base": "art-src/template/models/dad/haircap_v1.png"
+  }
+ },
+ "dad__we_bag_cross_red": {
+  "seed": 3,
+  "penalty": 0.2163,
+  "notes": [
+   "drift 0.022",
+   "arm new 0.012 lost 0.013"
+  ],
+  "source": "art-src/gen/30_bags_bodies/dad__we_bag_cross_red_s3.png",
+  "job": {
+   "kind": "diff",
+   "name": "Red Bag",
+   "tags": "bag",
+   "base": "art-src/template/models/dad/haircap_v1.png"
+  }
+ },
+ "dad__in_bag_cross_embroidered": {
+  "seed": 1,
+  "penalty": 0.2181,
+  "notes": [
+   "drift 0.022",
+   "arm new 0.027 lost 0.000"
+  ],
+  "source": "art-src/gen/30_bags_bodies/dad__in_bag_cross_embroidered_s1.png",
+  "job": {
+   "kind": "diff",
+   "name": "Embroidered Bag",
+   "tags": "bag",
+   "base": "art-src/template/models/dad/haircap_v1.png"
+  }
+ },
+ "boy7__we_bag_cross_star": {
+  "seed": 3,
+  "penalty": 0.2794,
+  "notes": [
+   "drift 0.028",
+   "arm new 0.000 lost 0.005"
+  ],
+  "source": "art-src/gen/30_bags_bodies/boy7__we_bag_cross_star_s3.png",
+  "job": {
+   "kind": "diff",
+   "name": "Star Bag",
+   "tags": "bag",
+   "base": "art-src/template/models/boy7/haircap_v1.png"
+  }
+ },
+ "boy7__we_bag_cross_strawberry": {
+  "seed": 3,
+  "penalty": 0.3259,
+  "notes": [
+   "drift 0.033",
+   "arm new 0.006 lost 0.005"
+  ],
+  "source": "art-src/gen/30_bags_bodies/boy7__we_bag_cross_strawberry_s3.png",
+  "job": {
+   "kind": "diff",
+   "name": "Strawberry Bag",
+   "tags": "bag",
+   "base": "art-src/template/models/boy7/haircap_v1.png"
+  }
+ },
+ "boy7__we_bag_cross_denim": {
+  "seed": 3,
+  "penalty": 0.3511,
+  "notes": [
+   "drift 0.035",
+   "arm new 0.000 lost 0.004"
+  ],
+  "source": "art-src/gen/30_bags_bodies/boy7__we_bag_cross_denim_s3.png",
+  "job": {
+   "kind": "diff",
+   "name": "Denim Bag",
+   "tags": "bag",
+   "base": "art-src/template/models/boy7/haircap_v1.png"
+  }
+ },
+ "boy7__we_bag_cross_cat": {
+  "seed": 3,
+  "penalty": 0.278,
+  "notes": [
+   "drift 0.028",
+   "arm new 0.000 lost 0.005"
+  ],
+  "source": "art-src/gen/30_bags_bodies/boy7__we_bag_cross_cat_s3.png",
+  "job": {
+   "kind": "diff",
+   "name": "Kitty Bag",
+   "tags": "bag",
+   "base": "art-src/template/models/boy7/haircap_v1.png"
+  }
+ },
+ "bunny__we_bag_cross_star": {
+  "seed": 2,
+  "penalty": 0.2388,
+  "notes": [
+   "drift 0.024",
+   "arm new 0.000 lost 0.000"
+  ],
+  "source": "art-src/gen/30_bags_bodies/bunny__we_bag_cross_star_s2.png",
+  "job": {
+   "kind": "diff",
+   "name": "Star Bag",
+   "tags": "bag",
+   "base": "art-src/template/models/bunny/haircap_v1.png"
+  }
+ },
+ "bunny__we_bag_cross_strawberry": {
+  "seed": 2,
+  "penalty": 0.2856,
+  "notes": [
+   "drift 0.029",
+   "arm new 0.000 lost 0.000"
+  ],
+  "source": "art-src/gen/30_bags_bodies/bunny__we_bag_cross_strawberry_s2.png",
+  "job": {
+   "kind": "diff",
+   "name": "Strawberry Bag",
+   "tags": "bag",
+   "base": "art-src/template/models/bunny/haircap_v1.png"
+  }
+ },
+ "bunny__we_bag_cross_denim": {
+  "seed": 2,
+  "penalty": 5.3317,
+  "notes": [
+   "drift 0.033",
+   "area 0.1120 outside 0.001-0.06",
+   "arm new 0.000 lost 0.002"
+  ],
+  "source": "art-src/gen/30_bags_bodies/bunny__we_bag_cross_denim_s2.png",
+  "job": {
+   "kind": "diff",
+   "name": "Denim Bag",
+   "tags": "bag",
+   "base": "art-src/template/models/bunny/haircap_v1.png"
+  }
+ },
+ "bunny__we_bag_cross_cat": {
+  "seed": 2,
+  "penalty": 0.3087,
+  "notes": [
+   "drift 0.031",
+   "arm new 0.000 lost 0.001"
+  ],
+  "source": "art-src/gen/30_bags_bodies/bunny__we_bag_cross_cat_s2.png",
+  "job": {
+   "kind": "diff",
+   "name": "Kitty Bag",
+   "tags": "bag",
+   "base": "art-src/template/models/bunny/haircap_v1.png"
+  }
+ }
+}

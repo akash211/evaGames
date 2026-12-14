@@ -16,10 +16,10 @@
    "kind": "diff",
    "base": "art-src/template/models/woman20/haircap_v1.png",
    "region": [
-    0.3,
-    0.02,
-    0.7,
-    0.16
+    0.2,
+    0.027597656249999998,
+    0.8,
+    0.260234375
    ],
    "name": "Pink Blush",
    "tags": "face",
@@ -43,10 +43,10 @@
    "kind": "diff",
    "base": "art-src/template/models/woman20/haircap_v1.png",
    "region": [
-    0.3,
-    0.02,
-    0.7,
-    0.16
+    0.2,
+    0.027597656249999998,
+    0.8,
+    0.260234375
    ],
    "name": "Rose Lips",
    "tags": "face",
@@ -70,10 +70,10 @@
    "kind": "diff",
    "base": "art-src/template/models/woman20/haircap_v1.png",
    "region": [
-    0.3,
-    0.02,
-    0.7,
-    0.16
+    0.2,
+    0.027597656249999998,
+    0.8,
+    0.260234375
    ],
    "name": "Lilac Shimmer",
    "tags": "face",
@@ -97,10 +97,10 @@
    "kind": "diff",
    "base": "art-src/template/models/woman20/haircap_v1.png",
    "region": [
-    0.3,
-    0.02,
-    0.7,
-    0.16
+    0.2,
+    0.027597656249999998,
+    0.8,
+    0.260234375
    ],
    "name": "Face Sparkles",
    "tags": "face",
@@ -124,10 +124,10 @@
    "kind": "diff",
    "base": "art-src/template/models/dad/haircap_v1.png",
    "region": [
-    0.3,
-    0.02,
-    0.7,
-    0.16
+    0.2,
+    0.04517578125,
+    0.8,
+    0.3608203125
    ],
    "name": "Tiger Stripes",
    "tags": "face",
@@ -151,10 +151,10 @@
    "kind": "diff",
    "base": "art-src/template/models/dad/haircap_v1.png",
    "region": [
-    0.3,
-    0.02,
-    0.7,
-    0.16
+    0.2,
+    0.04517578125,
+    0.8,
+    0.3608203125
    ],
    "name": "Hero Mask",
    "tags": "face",
@@ -178,10 +178,10 @@
    "kind": "diff",
    "base": "art-src/template/models/dad/haircap_v1.png",
    "region": [
-    0.3,
-    0.02,
-    0.7,
-    0.16
+    0.2,
+    0.04517578125,
+    0.8,
+    0.3608203125
    ],
    "name": "Star Cheeks",
    "tags": "face",
@@ -205,10 +205,10 @@
    "kind": "diff",
    "base": "art-src/template/models/dad/haircap_v1.png",
    "region": [
-    0.3,
-    0.02,
-    0.7,
-    0.16
+    0.2,
+    0.04517578125,
+    0.8,
+    0.3608203125
    ],
    "name": "Rainbow",
    "tags": "face",
@@ -232,10 +232,10 @@
    "kind": "diff",
    "base": "art-src/template/models/boy7/haircap_v1.png",
    "region": [
-    0.25,
-    0.05,
-    0.75,
-    0.25
+    0.2,
+    0.036875,
+    0.8,
+    0.37107421875
    ],
    "name": "Tiger Stripes",
    "tags": "face",
@@ -259,10 +259,10 @@
    "kind": "diff",
    "base": "art-src/template/models/boy7/haircap_v1.png",
    "region": [
-    0.25,
-    0.05,
-    0.75,
-    0.25
+    0.2,
+    0.036875,
+    0.8,
+    0.37107421875
    ],
    "name": "Hero Mask",
    "tags": "face",
@@ -286,10 +286,10 @@
    "kind": "diff",
    "base": "art-src/template/models/boy7/haircap_v1.png",
    "region": [
-    0.25,
-    0.05,
-    0.75,
-    0.25
+    0.2,
+    0.036875,
+    0.8,
+    0.37107421875
    ],
    "name": "Star Cheeks",
    "tags": "face",
@@ -313,10 +313,10 @@
    "kind": "diff",
    "base": "art-src/template/models/boy7/haircap_v1.png",
    "region": [
-    0.25,
-    0.05,
-    0.75,
-    0.25
+    0.2,
+    0.036875,
+    0.8,
+    0.37107421875
    ],
    "name": "Rainbow",
    "tags": "face",
@@ -340,10 +340,10 @@
    "kind": "diff",
    "base": "art-src/template/models/girl11/haircap_v1.png",
    "region": [
-    0.25,
-    0.05,
-    0.75,
-    0.25
+    0.2,
+    0.029550781249999998,
+    0.8,
+    0.3569140625
    ],
    "name": "Pink Blush",
    "tags": "face",
@@ -367,10 +367,10 @@
    "kind": "diff",
    "base": "art-src/template/models/girl11/haircap_v1.png",
    "region": [
-    0.25,
-    0.05,
-    0.75,
-    0.25
+    0.2,
+    0.029550781249999998,
+    0.8,
+    0.3569140625
    ],
    "name": "Rose Lips",
    "tags": "face",
@@ -394,10 +394,10 @@
    "kind": "diff",
    "base": "art-src/template/models/girl11/haircap_v1.png",
    "region": [
-    0.25,
-    0.05,
-    0.75,
-    0.25
+    0.2,
+    0.029550781249999998,
+    0.8,
+    0.3569140625
    ],
    "name": "Lilac Shimmer",
    "tags": "face",
@@ -421,10 +421,10 @@
    "kind": "diff",
    "base": "art-src/template/models/girl11/haircap_v1.png",
    "region": [
-    0.25,
-    0.05,
-    0.75,
-    0.25
+    0.2,
+    0.029550781249999998,
+    0.8,
+    0.3569140625
    ],
    "name": "Face Sparkles",
    "tags": "face",
@@ -448,10 +448,10 @@
    "kind": "diff",
    "base": "art-src/template/models/girl6/haircap_v1.png",
    "region": [
-    0.25,
-    0.05,
-    0.75,
-    0.25
+    0.2,
+    0.0495703125,
+    0.8,
+    0.3686328125
    ],
    "name": "Pink Blush",
    "tags": "face",
@@ -475,10 +475,10 @@
    "kind": "diff",
    "base": "art-src/template/models/girl6/haircap_v1.png",
    "region": [
-    0.25,
-    0.05,
-    0.75,
-    0.25
+    0.2,
+    0.0495703125,
+    0.8,
+    0.3686328125
    ],
    "name": "Rose Lips",
    "tags": "face",
@@ -502,10 +502,10 @@
    "kind": "diff",
    "base": "art-src/template/models/girl6/haircap_v1.png",
    "region": [
-    0.25,
-    0.05,
-    0.75,
-    0.25
+    0.2,
+    0.0495703125,
+    0.8,
+    0.3686328125
    ],
    "name": "Lilac Shimmer",
    "tags": "face",
@@ -529,10 +529,10 @@
    "kind": "diff",
    "base": "art-src/template/models/girl6/haircap_v1.png",
    "region": [
-    0.25,
-    0.05,
-    0.75,
-    0.25
+    0.2,
+    0.0495703125,
+    0.8,
+    0.3686328125
    ],
    "name": "Face Sparkles",
    "tags": "face",
@@ -556,10 +556,10 @@
    "kind": "diff",
    "base": "art-src/template/models/bunny/haircap_v1.png",
    "region": [
-    0.25,
-    0.05,
-    0.75,
-    0.25
+    0.2,
+    0.2634375,
+    0.8,
+    0.5522265625
    ],
    "name": "Tiger Stripes",
    "tags": "face",
@@ -583,10 +583,10 @@
    "kind": "diff",
    "base": "art-src/template/models/bunny/haircap_v1.png",
    "region": [
-    0.25,
-    0.05,
-    0.75,
-    0.25
+    0.2,
+    0.2634375,
+    0.8,
+    0.5522265625
    ],
    "name": "Hero Mask",
    "tags": "face",
@@ -610,10 +610,10 @@
    "kind": "diff",
    "base": "art-src/template/models/bunny/haircap_v1.png",
    "region": [
-    0.25,
-    0.05,
-    0.75,
-    0.25
+    0.2,
+    0.2634375,
+    0.8,
+    0.5522265625
    ],
    "name": "Star Cheeks",
    "tags": "face",
@@ -637,10 +637,10 @@
    "kind": "diff",
    "base": "art-src/template/models/bunny/haircap_v1.png",
    "region": [
-    0.25,
-    0.05,
-    0.75,
-    0.25
+    0.2,
+    0.2634375,
+    0.8,
+    0.5522265625
    ],
    "name": "Rainbow",
    "tags": "face",

@@ -28,7 +28,7 @@ def figure_box(base: np.ndarray):
     return rows[0], rows[-1], cols[0], cols[-1]
 
 
-def diff_cut(base_p: Path, img_p: Path, region, threshold: float, drop_head: bool = False):
+def diff_cut(base_p: Path, img_p: Path, region, threshold: float, drop_head: bool = False, drop_hair: bool = False):
     """Small items: pixels that changed, only inside region (canvas fractions).
 
     drop_head: leave out the hair and face of the generated image. The 0.3 items are edits of the hair-cap base and
@@ -47,10 +47,10 @@ def diff_cut(base_p: Path, img_p: Path, region, threshold: float, drop_head: boo
     x0, y0, x1, y1 = region
     box = np.zeros_like(diff, bool); box[int(y0 * h):int(y1 * h), int(x0 * w):int(x1 * w)] = True
     mask = (diff > threshold) & box
-    if drop_head:
+    if drop_head or drop_hair:  # drop_hair (face looks): keep the face, leave out hair drawn back over the cap
         from segment import labels
         lab = labels(img_p, size=(w, h))
-        head = np.isin(lab, [2, 11])
+        head = np.isin(lab, [2, 11] if drop_head else [2])
         head = np.asarray(Image.fromarray((head * 255).astype(np.uint8)).filter(ImageFilter.MaxFilter(9))) > 127
         mask &= ~head
     m = Image.fromarray((mask * 255).astype(np.uint8)).filter(ImageFilter.MaxFilter(5)).filter(ImageFilter.MinFilter(5))
@@ -79,18 +79,34 @@ def drift(base_p: Path, img_p: Path, cut: Image.Image) -> float:
     return float(changed[zone].mean()) if zone.any() else 1.0
 
 
-def midriff_cover(base_p: Path, cut: Image.Image, img_p: Path | None = None) -> float:
+def body_bands(body: str | None):
+    """0.4: (tummy y0, y1, neck y0, y1) as fractions of the height for a body in bodies.json; None = Eva's template
+    fractions. Adults have their tummy and neck much higher than the children."""
+    if not body or body == "girl":
+        return None
+    f = REPO / "app/assets/packs/core/bodies.json"
+    b = next((x for x in json.loads(f.read_text())["bodies"] if x["id"] == body), None) if f.exists() else None
+    if not b:
+        return None
+    L = {k: v["y"] / 2048 for k, v in b["lines"].items()}
+    ch, wa, chin, sh = L["chest"], L["waist"], L["chin"], L["shoulders"]
+    return (ch + 0.45 * (wa - ch), wa - 0.01, chin + 0.25 * (sh - chin), chin + 0.75 * (sh - chin))
+
+
+def midriff_cover(base_p: Path, cut: Image.Image, img_p: Path | None = None, body: str | None = None) -> float:
     """Share of the tummy band (fixed template fractions: y 0.47-0.55, x centre +-0.06) that is covered:
     inside the garment cut AND not skin-coloured. Skin is sampled from the neck of the generated image, so a
     bare gap under a sheer dupatta still counts as bare. figure_box() is unusable here: the template's warm
     background tint makes it return the whole canvas."""
     W, H = Image.open(base_p).size
     a = np.asarray(cut.getchannel("A").resize((W, H)))
-    ys, xs = slice(int(0.47 * H), int(0.55 * H)), slice(int(0.44 * W), int(0.56 * W))
+    bb = body_bands(body)
+    t0, t1, n0, n1 = bb if bb else (0.47, 0.55, 0.365, 0.38)
+    ys, xs = slice(int(t0 * H), int(t1 * H)), slice(int(0.44 * W), int(0.56 * W))
     covered = a[ys, xs] > 128
     if img_p is not None:
         im = np.asarray(Image.open(img_p).convert("RGB").resize((W, H)), np.float32)
-        skin = np.median(im[int(0.365 * H): int(0.38 * H), int(0.48 * W): int(0.52 * W)].reshape(-1, 3), 0)
+        skin = np.median(im[int(n0 * H): max(int(n1 * H), int(n0 * H) + 2), int(0.48 * W): int(0.52 * W)].reshape(-1, 3), 0)
         bare = np.linalg.norm(im[ys, xs] - skin, axis=2) < 28
         covered &= ~bare
     return float(covered.mean())
@@ -181,12 +197,18 @@ def below_chin(cut: Image.Image, base_p: Path) -> Image.Image:
     return out
 
 
-HEAD_ITEMS = {"hair", "hairacc", "earrings", "sticker", "stickers"}
+HEAD_ITEMS = {"hair", "hairacc", "earrings", "sticker", "stickers", "eyewear", "necklace", "makeup"}
 
 
 def category(iid: str) -> str:
     iid = iid.split("__", 1)[-1]  # model starter items are "<model>__<item id>"
-    return "hair" if iid.startswith("hair_") else iid.split("_")[1]
+    if iid.startswith("hair_"):
+        return "hair"
+    if iid.startswith(("makeup_", "facepaint_")):  # 0.4 face looks: keep the head, low threshold
+        return "makeup"
+    if iid.startswith("hairacc_"):                # 0.4 bunny head pieces
+        return "hairacc"
+    return iid.split("_")[1]
 
 
 def main():
@@ -219,7 +241,7 @@ def main():
                 if job["kind"] == "diff":
                     thr = 12.0 if cat.startswith("makeup") else 26.0
                     cut, cov = diff_cut(base, p, job["region"], thr,
-                                        drop_head=cat not in HEAD_ITEMS and not cat.startswith("makeup"))
+                                        drop_head=cat not in HEAD_ITEMS, drop_hair=cat == "makeup")
                 else:
                     cut, cov = extract(base, p, kind=job["kind"], floor_cut=0.02 if cat == "dress" else 0.04)
                     if cat == "bottom":
@@ -247,7 +269,7 @@ def main():
                 hi_share = al[: int(0.5 * h)].sum() / max(1, al.sum())
                 pen += 10 * hi_share; notes.append(f"above waist {hi_share:.2f}")
             if cat in ("dress", "top") and not iid.startswith("bunny__"):  # the tummy check is for people
-                mc = midriff_cover(base, cut, p); notes.append(f"midriff {mc:.2f}")
+                mc = midriff_cover(base, cut, p, (job.get("bodies") or [None])[0]); notes.append(f"midriff {mc:.2f}")
                 if mc < 0.85:
                     pen += 20; notes.append("MIDRIFF")
             cands.append({"seed": seed, "penalty": round(pen, 4), "notes": notes, "cut": cut, "cov": cov})
