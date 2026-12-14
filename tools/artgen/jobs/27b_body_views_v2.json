@@ -1,0 +1,990 @@
+{
+ "name": "27b_body_views_v2",
+ "notes": "0.4: base views again (27 stayed facing front): rotate prompt, and swapped inputs.",
+ "jobs": [
+  {
+   "style": false,
+   "kind": "view",
+   "base": "art-src/template/models/woman20/haircap_v1.png",
+   "bodies": [
+    "woman20"
+   ],
+   "mode": "edit",
+   "negative": "photo, 3d render, black outlines, blurry, lowres, extra fingers, extra arm, text, watermark, bare midriff, crop top, cropped feet, cropped head, front view, facing the viewer, two people, different person, changed clothes",
+   "id": "woman20__base_view2_fr",
+   "inputs": [
+    "art-src/template/models/woman20/haircap_v1.png"
+   ],
+   "seeds": [
+    4,
+    5
+   ],
+   "name": "woman20 fr rotate",
+   "prompt": "Rotate the camera 45 degrees to the left, so we see this exact young woman from a three-quarter front view, the face and body turned towards the right of the picture. Keep her body, proportions, skin, hair cap, underwear, size and the plain white background exactly the same. Full body from head to feet. Same illustration style."
+  },
+  {
+   "style": false,
+   "kind": "view",
+   "base": "art-src/template/models/woman20/haircap_v1.png",
+   "bodies": [
+    "woman20"
+   ],
+   "mode": "edit",
+   "negative": "photo, 3d render, black outlines, blurry, lowres, extra fingers, extra arm, text, watermark, bare midriff, crop top, cropped feet, cropped head, front view, facing the viewer, two people, different person, changed clothes",
+   "id": "woman20__base_view3_fr",
+   "inputs": [
+    "art-src/template/models/woman20/haircap_v1.png",
+    "art-src/template/views/base_fr.png"
+   ],
+   "seeds": [
+    6,
+    7
+   ],
+   "name": "woman20 fr swapped",
+   "prompt": "Image 1 shows exact young woman from the front. Image 2 is a pose guide showing a three-quarter front view, turned to her right. Turn exact young woman from image 1 so the camera angle and pose match image 2 exactly. Keep image 1's face, body, proportions, skin, hair cap, underwear and size. Plain white background, same illustration style."
+  },
+  {
+   "style": false,
+   "kind": "view",
+   "base": "art-src/template/models/woman20/haircap_v1.png",
+   "bodies": [
+    "woman20"
+   ],
+   "mode": "edit",
+   "negative": "photo, 3d render, black outlines, blurry, lowres, extra fingers, extra arm, text, watermark, bare midriff, crop top, cropped feet, cropped head, front view, facing the viewer, two people, different person, changed clothes",
+   "id": "woman20__base_view2_r",
+   "inputs": [
+    "art-src/template/models/woman20/haircap_v1.png"
+   ],
+   "seeds": [
+    4,
+    5
+   ],
+   "name": "woman20 r rotate",
+   "prompt": "Rotate the camera 90 degrees to the left, so we see this exact young woman exactly from the side, in profile, facing the right of the picture. Keep her body, proportions, skin, hair cap, underwear, size and the plain white background exactly the same. Full body from head to feet. Same illustration style."
+  },
+  {
+   "style": false,
+   "kind": "view",
+   "base": "art-src/template/models/woman20/haircap_v1.png",
+   "bodies": [
+    "woman20"
+   ],
+   "mode": "edit",
+   "negative": "photo, 3d render, black outlines, blurry, lowres, extra fingers, extra arm, text, watermark, bare midriff, crop top, cropped feet, cropped head, front view, facing the viewer, two people, different person, changed clothes",
+   "id": "woman20__base_view3_r",
+   "inputs": [
+    "art-src/template/models/woman20/haircap_v1.png",
+    "art-src/template/views/base_r.png"
+   ],
+   "seeds": [
+    6,
+    7
+   ],
+   "name": "woman20 r swapped",
+   "prompt": "Image 1 shows exact young woman from the front. Image 2 is a pose guide showing a side view, facing right. Turn exact young woman from image 1 so the camera angle and pose match image 2 exactly. Keep image 1's face, body, proportions, skin, hair cap, underwear and size. Plain white background, same illustration style."
+  },
+  {
+   "style": false,
+   "kind": "view",
+   "base": "art-src/template/models/woman20/haircap_v1.png",
+   "bodies": [
+    "woman20"
+   ],
+   "mode": "edit",
+   "negative": "photo, 3d render, black outlines, blurry, lowres, extra fingers, extra arm, text, watermark, bare midriff, crop top, cropped feet, cropped head, front view, facing the viewer, two people, different person, changed clothes",
+   "id": "woman20__base_view2_br",
+   "inputs": [
+    "art-src/template/models/woman20/haircap_v1.png"
+   ],
+   "seeds": [
+    4,
+    5
+   ],
+   "name": "woman20 br rotate",
+   "prompt": "Rotate the camera 135 degrees, so we see this exact young woman from a three-quarter back view: mostly the back of the head and the back, the face turned away. Keep her body, proportions, skin, hair cap, underwear, size and the plain white background exactly the same. Full body from head to feet. Same illustration style."
+  },
+  {
+   "style": false,
+   "kind": "view",
+   "base": "art-src/template/models/woman20/haircap_v1.png",
+   "bodies": [
+    "woman20"
+   ],
+   "mode": "edit",
+   "negative": "photo, 3d render, black outlines, blurry, lowres, extra fingers, extra arm, text, watermark, bare midriff, crop top, cropped feet, cropped head, front view, facing the viewer, two people, different person, changed clothes",
+   "id": "woman20__base_view3_br",
+   "inputs": [
+    "art-src/template/models/woman20/haircap_v1.png",
+    "art-src/template/views/base_br.png"
+   ],
+   "seeds": [
+    6,
+    7
+   ],
+   "name": "woman20 br swapped",
+   "prompt": "Image 1 shows exact young woman from the front. Image 2 is a pose guide showing a three-quarter back view. Turn exact young woman from image 1 so the camera angle and pose match image 2 exactly. Keep image 1's face, body, proportions, skin, hair cap, underwear and size. Plain white background, same illustration style."
+  },
+  {
+   "style": false,
+   "kind": "view",
+   "base": "art-src/template/models/woman20/haircap_v1.png",
+   "bodies": [
+    "woman20"
+   ],
+   "mode": "edit",
+   "negative": "photo, 3d render, black outlines, blurry, lowres, extra fingers, extra arm, text, watermark, bare midriff, crop top, cropped feet, cropped head, front view, facing the viewer, two people, different person, changed clothes",
+   "id": "woman20__base_view2_b",
+   "inputs": [
+    "art-src/template/models/woman20/haircap_v1.png"
+   ],
+   "seeds": [
+    4,
+    5
+   ],
+   "name": "woman20 b rotate",
+   "prompt": "Rotate the camera 180 degrees, so we see this exact young woman from directly behind: the back of the head and the back of the body, no face visible. Keep her body, proportions, skin, hair cap, underwear, size and the plain white background exactly the same. Full body from head to feet. Same illustration style."
+  },
+  {
+   "style": false,
+   "kind": "view",
+   "base": "art-src/template/models/woman20/haircap_v1.png",
+   "bodies": [
+    "woman20"
+   ],
+   "mode": "edit",
+   "negative": "photo, 3d render, black outlines, blurry, lowres, extra fingers, extra arm, text, watermark, bare midriff, crop top, cropped feet, cropped head, front view, facing the viewer, two people, different person, changed clothes",
+   "id": "woman20__base_view3_b",
+   "inputs": [
+    "art-src/template/models/woman20/haircap_v1.png",
+    "art-src/template/views/base_b.png"
+   ],
+   "seeds": [
+    6,
+    7
+   ],
+   "name": "woman20 b swapped",
+   "prompt": "Image 1 shows exact young woman from the front. Image 2 is a pose guide showing the back. Turn exact young woman from image 1 so the camera angle and pose match image 2 exactly. Keep image 1's face, body, proportions, skin, hair cap, underwear and size. Plain white background, same illustration style."
+  },
+  {
+   "style": false,
+   "kind": "view",
+   "base": "art-src/template/models/dad/haircap_v1.png",
+   "bodies": [
+    "dad"
+   ],
+   "mode": "edit",
+   "negative": "photo, 3d render, black outlines, blurry, lowres, extra fingers, extra arm, text, watermark, bare midriff, crop top, cropped feet, cropped head, front view, facing the viewer, two people, different person, changed clothes",
+   "id": "dad__base_view2_fr",
+   "inputs": [
+    "art-src/template/models/dad/haircap_v1.png"
+   ],
+   "seeds": [
+    4,
+    5
+   ],
+   "name": "dad fr rotate",
+   "prompt": "Rotate the camera 45 degrees to the left, so we see this exact man from a three-quarter front view, the face and body turned towards the right of the picture. Keep his body, proportions, skin, hair cap, underwear, size and the plain white background exactly the same. Full body from head to feet. Same illustration style."
+  },
+  {
+   "style": false,
+   "kind": "view",
+   "base": "art-src/template/models/dad/haircap_v1.png",
+   "bodies": [
+    "dad"
+   ],
+   "mode": "edit",
+   "negative": "photo, 3d render, black outlines, blurry, lowres, extra fingers, extra arm, text, watermark, bare midriff, crop top, cropped feet, cropped head, front view, facing the viewer, two people, different person, changed clothes",
+   "id": "dad__base_view3_fr",
+   "inputs": [
+    "art-src/template/models/dad/haircap_v1.png",
+    "art-src/template/views/base_fr.png"
+   ],
+   "seeds": [
+    6,
+    7
+   ],
+   "name": "dad fr swapped",
+   "prompt": "Image 1 shows exact man from the front. Image 2 is a pose guide showing a three-quarter front view, turned to her right. Turn exact man from image 1 so the camera angle and pose match image 2 exactly. Keep image 1's face, body, proportions, skin, hair cap, underwear and size. Plain white background, same illustration style."
+  },
+  {
+   "style": false,
+   "kind": "view",
+   "base": "art-src/template/models/dad/haircap_v1.png",
+   "bodies": [
+    "dad"
+   ],
+   "mode": "edit",
+   "negative": "photo, 3d render, black outlines, blurry, lowres, extra fingers, extra arm, text, watermark, bare midriff, crop top, cropped feet, cropped head, front view, facing the viewer, two people, different person, changed clothes",
+   "id": "dad__base_view2_r",
+   "inputs": [
+    "art-src/template/models/dad/haircap_v1.png"
+   ],
+   "seeds": [
+    4,
+    5
+   ],
+   "name": "dad r rotate",
+   "prompt": "Rotate the camera 90 degrees to the left, so we see this exact man exactly from the side, in profile, facing the right of the picture. Keep his body, proportions, skin, hair cap, underwear, size and the plain white background exactly the same. Full body from head to feet. Same illustration style."
+  },
+  {
+   "style": false,
+   "kind": "view",
+   "base": "art-src/template/models/dad/haircap_v1.png",
+   "bodies": [
+    "dad"
+   ],
+   "mode": "edit",
+   "negative": "photo, 3d render, black outlines, blurry, lowres, extra fingers, extra arm, text, watermark, bare midriff, crop top, cropped feet, cropped head, front view, facing the viewer, two people, different person, changed clothes",
+   "id": "dad__base_view3_r",
+   "inputs": [
+    "art-src/template/models/dad/haircap_v1.png",
+    "art-src/template/views/base_r.png"
+   ],
+   "seeds": [
+    6,
+    7
+   ],
+   "name": "dad r swapped",
+   "prompt": "Image 1 shows exact man from the front. Image 2 is a pose guide showing a side view, facing right. Turn exact man from image 1 so the camera angle and pose match image 2 exactly. Keep image 1's face, body, proportions, skin, hair cap, underwear and size. Plain white background, same illustration style."
+  },
+  {
+   "style": false,
+   "kind": "view",
+   "base": "art-src/template/models/dad/haircap_v1.png",
+   "bodies": [
+    "dad"
+   ],
+   "mode": "edit",
+   "negative": "photo, 3d render, black outlines, blurry, lowres, extra fingers, extra arm, text, watermark, bare midriff, crop top, cropped feet, cropped head, front view, facing the viewer, two people, different person, changed clothes",
+   "id": "dad__base_view2_br",
+   "inputs": [
+    "art-src/template/models/dad/haircap_v1.png"
+   ],
+   "seeds": [
+    4,
+    5
+   ],
+   "name": "dad br rotate",
+   "prompt": "Rotate the camera 135 degrees, so we see this exact man from a three-quarter back view: mostly the back of the head and the back, the face turned away. Keep his body, proportions, skin, hair cap, underwear, size and the plain white background exactly the same. Full body from head to feet. Same illustration style."
+  },
+  {
+   "style": false,
+   "kind": "view",
+   "base": "art-src/template/models/dad/haircap_v1.png",
+   "bodies": [
+    "dad"
+   ],
+   "mode": "edit",
+   "negative": "photo, 3d render, black outlines, blurry, lowres, extra fingers, extra arm, text, watermark, bare midriff, crop top, cropped feet, cropped head, front view, facing the viewer, two people, different person, changed clothes",
+   "id": "dad__base_view3_br",
+   "inputs": [
+    "art-src/template/models/dad/haircap_v1.png",
+    "art-src/template/views/base_br.png"
+   ],
+   "seeds": [
+    6,
+    7
+   ],
+   "name": "dad br swapped",
+   "prompt": "Image 1 shows exact man from the front. Image 2 is a pose guide showing a three-quarter back view. Turn exact man from image 1 so the camera angle and pose match image 2 exactly. Keep image 1's face, body, proportions, skin, hair cap, underwear and size. Plain white background, same illustration style."
+  },
+  {
+   "style": false,
+   "kind": "view",
+   "base": "art-src/template/models/dad/haircap_v1.png",
+   "bodies": [
+    "dad"
+   ],
+   "mode": "edit",
+   "negative": "photo, 3d render, black outlines, blurry, lowres, extra fingers, extra arm, text, watermark, bare midriff, crop top, cropped feet, cropped head, front view, facing the viewer, two people, different person, changed clothes",
+   "id": "dad__base_view2_b",
+   "inputs": [
+    "art-src/template/models/dad/haircap_v1.png"
+   ],
+   "seeds": [
+    4,
+    5
+   ],
+   "name": "dad b rotate",
+   "prompt": "Rotate the camera 180 degrees, so we see this exact man from directly behind: the back of the head and the back of the body, no face visible. Keep his body, proportions, skin, hair cap, underwear, size and the plain white background exactly the same. Full body from head to feet. Same illustration style."
+  },
+  {
+   "style": false,
+   "kind": "view",
+   "base": "art-src/template/models/dad/haircap_v1.png",
+   "bodies": [
+    "dad"
+   ],
+   "mode": "edit",
+   "negative": "photo, 3d render, black outlines, blurry, lowres, extra fingers, extra arm, text, watermark, bare midriff, crop top, cropped feet, cropped head, front view, facing the viewer, two people, different person, changed clothes",
+   "id": "dad__base_view3_b",
+   "inputs": [
+    "art-src/template/models/dad/haircap_v1.png",
+    "art-src/template/views/base_b.png"
+   ],
+   "seeds": [
+    6,
+    7
+   ],
+   "name": "dad b swapped",
+   "prompt": "Image 1 shows exact man from the front. Image 2 is a pose guide showing the back. Turn exact man from image 1 so the camera angle and pose match image 2 exactly. Keep image 1's face, body, proportions, skin, hair cap, underwear and size. Plain white background, same illustration style."
+  },
+  {
+   "style": false,
+   "kind": "view",
+   "base": "art-src/template/models/boy7/haircap_v1.png",
+   "bodies": [
+    "boy7"
+   ],
+   "mode": "edit",
+   "negative": "photo, 3d render, black outlines, blurry, lowres, extra fingers, extra arm, text, watermark, bare midriff, crop top, cropped feet, cropped head, front view, facing the viewer, two people, different person, changed clothes",
+   "id": "boy7__base_view2_fr",
+   "inputs": [
+    "art-src/template/models/boy7/haircap_v1.png"
+   ],
+   "seeds": [
+    4,
+    5
+   ],
+   "name": "boy7 fr rotate",
+   "prompt": "Rotate the camera 45 degrees to the left, so we see this exact boy from a three-quarter front view, the face and body turned towards the right of the picture. Keep his body, proportions, skin, hair cap, underwear, size and the plain white background exactly the same. Full body from head to feet. Same illustration style."
+  },
+  {
+   "style": false,
+   "kind": "view",
+   "base": "art-src/template/models/boy7/haircap_v1.png",
+   "bodies": [
+    "boy7"
+   ],
+   "mode": "edit",
+   "negative": "photo, 3d render, black outlines, blurry, lowres, extra fingers, extra arm, text, watermark, bare midriff, crop top, cropped feet, cropped head, front view, facing the viewer, two people, different person, changed clothes",
+   "id": "boy7__base_view3_fr",
+   "inputs": [
+    "art-src/template/models/boy7/haircap_v1.png",
+    "art-src/template/views/base_fr.png"
+   ],
+   "seeds": [
+    6,
+    7
+   ],
+   "name": "boy7 fr swapped",
+   "prompt": "Image 1 shows exact boy from the front. Image 2 is a pose guide showing a three-quarter front view, turned to her right. Turn exact boy from image 1 so the camera angle and pose match image 2 exactly. Keep image 1's face, body, proportions, skin, hair cap, underwear and size. Plain white background, same illustration style."
+  },
+  {
+   "style": false,
+   "kind": "view",
+   "base": "art-src/template/models/boy7/haircap_v1.png",
+   "bodies": [
+    "boy7"
+   ],
+   "mode": "edit",
+   "negative": "photo, 3d render, black outlines, blurry, lowres, extra fingers, extra arm, text, watermark, bare midriff, crop top, cropped feet, cropped head, front view, facing the viewer, two people, different person, changed clothes",
+   "id": "boy7__base_view2_r",
+   "inputs": [
+    "art-src/template/models/boy7/haircap_v1.png"
+   ],
+   "seeds": [
+    4,
+    5
+   ],
+   "name": "boy7 r rotate",
+   "prompt": "Rotate the camera 90 degrees to the left, so we see this exact boy exactly from the side, in profile, facing the right of the picture. Keep his body, proportions, skin, hair cap, underwear, size and the plain white background exactly the same. Full body from head to feet. Same illustration style."
+  },
+  {
+   "style": false,
+   "kind": "view",
+   "base": "art-src/template/models/boy7/haircap_v1.png",
+   "bodies": [
+    "boy7"
+   ],
+   "mode": "edit",
+   "negative": "photo, 3d render, black outlines, blurry, lowres, extra fingers, extra arm, text, watermark, bare midriff, crop top, cropped feet, cropped head, front view, facing the viewer, two people, different person, changed clothes",
+   "id": "boy7__base_view3_r",
+   "inputs": [
+    "art-src/template/models/boy7/haircap_v1.png",
+    "art-src/template/views/base_r.png"
+   ],
+   "seeds": [
+    6,
+    7
+   ],
+   "name": "boy7 r swapped",
+   "prompt": "Image 1 shows exact boy from the front. Image 2 is a pose guide showing a side view, facing right. Turn exact boy from image 1 so the camera angle and pose match image 2 exactly. Keep image 1's face, body, proportions, skin, hair cap, underwear and size. Plain white background, same illustration style."
+  },
+  {
+   "style": false,
+   "kind": "view",
+   "base": "art-src/template/models/boy7/haircap_v1.png",
+   "bodies": [
+    "boy7"
+   ],
+   "mode": "edit",
+   "negative": "photo, 3d render, black outlines, blurry, lowres, extra fingers, extra arm, text, watermark, bare midriff, crop top, cropped feet, cropped head, front view, facing the viewer, two people, different person, changed clothes",
+   "id": "boy7__base_view2_br",
+   "inputs": [
+    "art-src/template/models/boy7/haircap_v1.png"
+   ],
+   "seeds": [
+    4,
+    5
+   ],
+   "name": "boy7 br rotate",
+   "prompt": "Rotate the camera 135 degrees, so we see this exact boy from a three-quarter back view: mostly the back of the head and the back, the face turned away. Keep his body, proportions, skin, hair cap, underwear, size and the plain white background exactly the same. Full body from head to feet. Same illustration style."
+  },
+  {
+   "style": false,
+   "kind": "view",
+   "base": "art-src/template/models/boy7/haircap_v1.png",
+   "bodies": [
+    "boy7"
+   ],
+   "mode": "edit",
+   "negative": "photo, 3d render, black outlines, blurry, lowres, extra fingers, extra arm, text, watermark, bare midriff, crop top, cropped feet, cropped head, front view, facing the viewer, two people, different person, changed clothes",
+   "id": "boy7__base_view3_br",
+   "inputs": [
+    "art-src/template/models/boy7/haircap_v1.png",
+    "art-src/template/views/base_br.png"
+   ],
+   "seeds": [
+    6,
+    7
+   ],
+   "name": "boy7 br swapped",
+   "prompt": "Image 1 shows exact boy from the front. Image 2 is a pose guide showing a three-quarter back view. Turn exact boy from image 1 so the camera angle and pose match image 2 exactly. Keep image 1's face, body, proportions, skin, hair cap, underwear and size. Plain white background, same illustration style."
+  },
+  {
+   "style": false,
+   "kind": "view",
+   "base": "art-src/template/models/boy7/haircap_v1.png",
+   "bodies": [
+    "boy7"
+   ],
+   "mode": "edit",
+   "negative": "photo, 3d render, black outlines, blurry, lowres, extra fingers, extra arm, text, watermark, bare midriff, crop top, cropped feet, cropped head, front view, facing the viewer, two people, different person, changed clothes",
+   "id": "boy7__base_view2_b",
+   "inputs": [
+    "art-src/template/models/boy7/haircap_v1.png"
+   ],
+   "seeds": [
+    4,
+    5
+   ],
+   "name": "boy7 b rotate",
+   "prompt": "Rotate the camera 180 degrees, so we see this exact boy from directly behind: the back of the head and the back of the body, no face visible. Keep his body, proportions, skin, hair cap, underwear, size and the plain white background exactly the same. Full body from head to feet. Same illustration style."
+  },
+  {
+   "style": false,
+   "kind": "view",
+   "base": "art-src/template/models/boy7/haircap_v1.png",
+   "bodies": [
+    "boy7"
+   ],
+   "mode": "edit",
+   "negative": "photo, 3d render, black outlines, blurry, lowres, extra fingers, extra arm, text, watermark, bare midriff, crop top, cropped feet, cropped head, front view, facing the viewer, two people, different person, changed clothes",
+   "id": "boy7__base_view3_b",
+   "inputs": [
+    "art-src/template/models/boy7/haircap_v1.png",
+    "art-src/template/views/base_b.png"
+   ],
+   "seeds": [
+    6,
+    7
+   ],
+   "name": "boy7 b swapped",
+   "prompt": "Image 1 shows exact boy from the front. Image 2 is a pose guide showing the back. Turn exact boy from image 1 so the camera angle and pose match image 2 exactly. Keep image 1's face, body, proportions, skin, hair cap, underwear and size. Plain white background, same illustration style."
+  },
+  {
+   "style": false,
+   "kind": "view",
+   "base": "art-src/template/models/girl11/haircap_v1.png",
+   "bodies": [
+    "girl11"
+   ],
+   "mode": "edit",
+   "negative": "photo, 3d render, black outlines, blurry, lowres, extra fingers, extra arm, text, watermark, bare midriff, crop top, cropped feet, cropped head, front view, facing the viewer, two people, different person, changed clothes",
+   "id": "girl11__base_view2_fr",
+   "inputs": [
+    "art-src/template/models/girl11/haircap_v1.png"
+   ],
+   "seeds": [
+    4,
+    5
+   ],
+   "name": "girl11 fr rotate",
+   "prompt": "Rotate the camera 45 degrees to the left, so we see this exact girl from a three-quarter front view, the face and body turned towards the right of the picture. Keep her body, proportions, skin, hair cap, underwear, size and the plain white background exactly the same. Full body from head to feet. Same illustration style."
+  },
+  {
+   "style": false,
+   "kind": "view",
+   "base": "art-src/template/models/girl11/haircap_v1.png",
+   "bodies": [
+    "girl11"
+   ],
+   "mode": "edit",
+   "negative": "photo, 3d render, black outlines, blurry, lowres, extra fingers, extra arm, text, watermark, bare midriff, crop top, cropped feet, cropped head, front view, facing the viewer, two people, different person, changed clothes",
+   "id": "girl11__base_view3_fr",
+   "inputs": [
+    "art-src/template/models/girl11/haircap_v1.png",
+    "art-src/template/views/base_fr.png"
+   ],
+   "seeds": [
+    6,
+    7
+   ],
+   "name": "girl11 fr swapped",
+   "prompt": "Image 1 shows exact girl from the front. Image 2 is a pose guide showing a three-quarter front view, turned to her right. Turn exact girl from image 1 so the camera angle and pose match image 2 exactly. Keep image 1's face, body, proportions, skin, hair cap, underwear and size. Plain white background, same illustration style."
+  },
+  {
+   "style": false,
+   "kind": "view",
+   "base": "art-src/template/models/girl11/haircap_v1.png",
+   "bodies": [
+    "girl11"
+   ],
+   "mode": "edit",
+   "negative": "photo, 3d render, black outlines, blurry, lowres, extra fingers, extra arm, text, watermark, bare midriff, crop top, cropped feet, cropped head, front view, facing the viewer, two people, different person, changed clothes",
+   "id": "girl11__base_view2_r",
+   "inputs": [
+    "art-src/template/models/girl11/haircap_v1.png"
+   ],
+   "seeds": [
+    4,
+    5
+   ],
+   "name": "girl11 r rotate",
+   "prompt": "Rotate the camera 90 degrees to the left, so we see this exact girl exactly from the side, in profile, facing the right of the picture. Keep her body, proportions, skin, hair cap, underwear, size and the plain white background exactly the same. Full body from head to feet. Same illustration style."
+  },
+  {
+   "style": false,
+   "kind": "view",
+   "base": "art-src/template/models/girl11/haircap_v1.png",
+   "bodies": [
+    "girl11"
+   ],
+   "mode": "edit",
+   "negative": "photo, 3d render, black outlines, blurry, lowres, extra fingers, extra arm, text, watermark, bare midriff, crop top, cropped feet, cropped head, front view, facing the viewer, two people, different person, changed clothes",
+   "id": "girl11__base_view3_r",
+   "inputs": [
+    "art-src/template/models/girl11/haircap_v1.png",
+    "art-src/template/views/base_r.png"
+   ],
+   "seeds": [
+    6,
+    7
+   ],
+   "name": "girl11 r swapped",
+   "prompt": "Image 1 shows exact girl from the front. Image 2 is a pose guide showing a side view, facing right. Turn exact girl from image 1 so the camera angle and pose match image 2 exactly. Keep image 1's face, body, proportions, skin, hair cap, underwear and size. Plain white background, same illustration style."
+  },
+  {
+   "style": false,
+   "kind": "view",
+   "base": "art-src/template/models/girl11/haircap_v1.png",
+   "bodies": [
+    "girl11"
+   ],
+   "mode": "edit",
+   "negative": "photo, 3d render, black outlines, blurry, lowres, extra fingers, extra arm, text, watermark, bare midriff, crop top, cropped feet, cropped head, front view, facing the viewer, two people, different person, changed clothes",
+   "id": "girl11__base_view2_br",
+   "inputs": [
+    "art-src/template/models/girl11/haircap_v1.png"
+   ],
+   "seeds": [
+    4,
+    5
+   ],
+   "name": "girl11 br rotate",
+   "prompt": "Rotate the camera 135 degrees, so we see this exact girl from a three-quarter back view: mostly the back of the head and the back, the face turned away. Keep her body, proportions, skin, hair cap, underwear, size and the plain white background exactly the same. Full body from head to feet. Same illustration style."
+  },
+  {
+   "style": false,
+   "kind": "view",
+   "base": "art-src/template/models/girl11/haircap_v1.png",
+   "bodies": [
+    "girl11"
+   ],
+   "mode": "edit",
+   "negative": "photo, 3d render, black outlines, blurry, lowres, extra fingers, extra arm, text, watermark, bare midriff, crop top, cropped feet, cropped head, front view, facing the viewer, two people, different person, changed clothes",
+   "id": "girl11__base_view3_br",
+   "inputs": [
+    "art-src/template/models/girl11/haircap_v1.png",
+    "art-src/template/views/base_br.png"
+   ],
+   "seeds": [
+    6,
+    7
+   ],
+   "name": "girl11 br swapped",
+   "prompt": "Image 1 shows exact girl from the front. Image 2 is a pose guide showing a three-quarter back view. Turn exact girl from image 1 so the camera angle and pose match image 2 exactly. Keep image 1's face, body, proportions, skin, hair cap, underwear and size. Plain white background, same illustration style."
+  },
+  {
+   "style": false,
+   "kind": "view",
+   "base": "art-src/template/models/girl11/haircap_v1.png",
+   "bodies": [
+    "girl11"
+   ],
+   "mode": "edit",
+   "negative": "photo, 3d render, black outlines, blurry, lowres, extra fingers, extra arm, text, watermark, bare midriff, crop top, cropped feet, cropped head, front view, facing the viewer, two people, different person, changed clothes",
+   "id": "girl11__base_view2_b",
+   "inputs": [
+    "art-src/template/models/girl11/haircap_v1.png"
+   ],
+   "seeds": [
+    4,
+    5
+   ],
+   "name": "girl11 b rotate",
+   "prompt": "Rotate the camera 180 degrees, so we see this exact girl from directly behind: the back of the head and the back of the body, no face visible. Keep her body, proportions, skin, hair cap, underwear, size and the plain white background exactly the same. Full body from head to feet. Same illustration style."
+  },
+  {
+   "style": false,
+   "kind": "view",
+   "base": "art-src/template/models/girl11/haircap_v1.png",
+   "bodies": [
+    "girl11"
+   ],
+   "mode": "edit",
+   "negative": "photo, 3d render, black outlines, blurry, lowres, extra fingers, extra arm, text, watermark, bare midriff, crop top, cropped feet, cropped head, front view, facing the viewer, two people, different person, changed clothes",
+   "id": "girl11__base_view3_b",
+   "inputs": [
+    "art-src/template/models/girl11/haircap_v1.png",
+    "art-src/template/views/base_b.png"
+   ],
+   "seeds": [
+    6,
+    7
+   ],
+   "name": "girl11 b swapped",
+   "prompt": "Image 1 shows exact girl from the front. Image 2 is a pose guide showing the back. Turn exact girl from image 1 so the camera angle and pose match image 2 exactly. Keep image 1's face, body, proportions, skin, hair cap, underwear and size. Plain white background, same illustration style."
+  },
+  {
+   "style": false,
+   "kind": "view",
+   "base": "art-src/template/models/girl6/haircap_v1.png",
+   "bodies": [
+    "girl6"
+   ],
+   "mode": "edit",
+   "negative": "photo, 3d render, black outlines, blurry, lowres, extra fingers, extra arm, text, watermark, bare midriff, crop top, cropped feet, cropped head, front view, facing the viewer, two people, different person, changed clothes",
+   "id": "girl6__base_view2_fr",
+   "inputs": [
+    "art-src/template/models/girl6/haircap_v1.png"
+   ],
+   "seeds": [
+    4,
+    5
+   ],
+   "name": "girl6 fr rotate",
+   "prompt": "Rotate the camera 45 degrees to the left, so we see this exact little girl from a three-quarter front view, the face and body turned towards the right of the picture. Keep her body, proportions, skin, hair cap, underwear, size and the plain white background exactly the same. Full body from head to feet. Same illustration style."
+  },
+  {
+   "style": false,
+   "kind": "view",
+   "base": "art-src/template/models/girl6/haircap_v1.png",
+   "bodies": [
+    "girl6"
+   ],
+   "mode": "edit",
+   "negative": "photo, 3d render, black outlines, blurry, lowres, extra fingers, extra arm, text, watermark, bare midriff, crop top, cropped feet, cropped head, front view, facing the viewer, two people, different person, changed clothes",
+   "id": "girl6__base_view3_fr",
+   "inputs": [
+    "art-src/template/models/girl6/haircap_v1.png",
+    "art-src/template/views/base_fr.png"
+   ],
+   "seeds": [
+    6,
+    7
+   ],
+   "name": "girl6 fr swapped",
+   "prompt": "Image 1 shows exact little girl from the front. Image 2 is a pose guide showing a three-quarter front view, turned to her right. Turn exact little girl from image 1 so the camera angle and pose match image 2 exactly. Keep image 1's face, body, proportions, skin, hair cap, underwear and size. Plain white background, same illustration style."
+  },
+  {
+   "style": false,
+   "kind": "view",
+   "base": "art-src/template/models/girl6/haircap_v1.png",
+   "bodies": [
+    "girl6"
+   ],
+   "mode": "edit",
+   "negative": "photo, 3d render, black outlines, blurry, lowres, extra fingers, extra arm, text, watermark, bare midriff, crop top, cropped feet, cropped head, front view, facing the viewer, two people, different person, changed clothes",
+   "id": "girl6__base_view2_r",
+   "inputs": [
+    "art-src/template/models/girl6/haircap_v1.png"
+   ],
+   "seeds": [
+    4,
+    5
+   ],
+   "name": "girl6 r rotate",
+   "prompt": "Rotate the camera 90 degrees to the left, so we see this exact little girl exactly from the side, in profile, facing the right of the picture. Keep her body, proportions, skin, hair cap, underwear, size and the plain white background exactly the same. Full body from head to feet. Same illustration style."
+  },
+  {
+   "style": false,
+   "kind": "view",
+   "base": "art-src/template/models/girl6/haircap_v1.png",
+   "bodies": [
+    "girl6"
+   ],
+   "mode": "edit",
+   "negative": "photo, 3d render, black outlines, blurry, lowres, extra fingers, extra arm, text, watermark, bare midriff, crop top, cropped feet, cropped head, front view, facing the viewer, two people, different person, changed clothes",
+   "id": "girl6__base_view3_r",
+   "inputs": [
+    "art-src/template/models/girl6/haircap_v1.png",
+    "art-src/template/views/base_r.png"
+   ],
+   "seeds": [
+    6,
+    7
+   ],
+   "name": "girl6 r swapped",
+   "prompt": "Image 1 shows exact little girl from the front. Image 2 is a pose guide showing a side view, facing right. Turn exact little girl from image 1 so the camera angle and pose match image 2 exactly. Keep image 1's face, body, proportions, skin, hair cap, underwear and size. Plain white background, same illustration style."
+  },
+  {
+   "style": false,
+   "kind": "view",
+   "base": "art-src/template/models/girl6/haircap_v1.png",
+   "bodies": [
+    "girl6"
+   ],
+   "mode": "edit",
+   "negative": "photo, 3d render, black outlines, blurry, lowres, extra fingers, extra arm, text, watermark, bare midriff, crop top, cropped feet, cropped head, front view, facing the viewer, two people, different person, changed clothes",
+   "id": "girl6__base_view2_br",
+   "inputs": [
+    "art-src/template/models/girl6/haircap_v1.png"
+   ],
+   "seeds": [
+    4,
+    5
+   ],
+   "name": "girl6 br rotate",
+   "prompt": "Rotate the camera 135 degrees, so we see this exact little girl from a three-quarter back view: mostly the back of the head and the back, the face turned away. Keep her body, proportions, skin, hair cap, underwear, size and the plain white background exactly the same. Full body from head to feet. Same illustration style."
+  },
+  {
+   "style": false,
+   "kind": "view",
+   "base": "art-src/template/models/girl6/haircap_v1.png",
+   "bodies": [
+    "girl6"
+   ],
+   "mode": "edit",
+   "negative": "photo, 3d render, black outlines, blurry, lowres, extra fingers, extra arm, text, watermark, bare midriff, crop top, cropped feet, cropped head, front view, facing the viewer, two people, different person, changed clothes",
+   "id": "girl6__base_view3_br",
+   "inputs": [
+    "art-src/template/models/girl6/haircap_v1.png",
+    "art-src/template/views/base_br.png"
+   ],
+   "seeds": [
+    6,
+    7
+   ],
+   "name": "girl6 br swapped",
+   "prompt": "Image 1 shows exact little girl from the front. Image 2 is a pose guide showing a three-quarter back view. Turn exact little girl from image 1 so the camera angle and pose match image 2 exactly. Keep image 1's face, body, proportions, skin, hair cap, underwear and size. Plain white background, same illustration style."
+  },
+  {
+   "style": false,
+   "kind": "view",
+   "base": "art-src/template/models/girl6/haircap_v1.png",
+   "bodies": [
+    "girl6"
+   ],
+   "mode": "edit",
+   "negative": "photo, 3d render, black outlines, blurry, lowres, extra fingers, extra arm, text, watermark, bare midriff, crop top, cropped feet, cropped head, front view, facing the viewer, two people, different person, changed clothes",
+   "id": "girl6__base_view2_b",
+   "inputs": [
+    "art-src/template/models/girl6/haircap_v1.png"
+   ],
+   "seeds": [
+    4,
+    5
+   ],
+   "name": "girl6 b rotate",
+   "prompt": "Rotate the camera 180 degrees, so we see this exact little girl from directly behind: the back of the head and the back of the body, no face visible. Keep her body, proportions, skin, hair cap, underwear, size and the plain white background exactly the same. Full body from head to feet. Same illustration style."
+  },
+  {
+   "style": false,
+   "kind": "view",
+   "base": "art-src/template/models/girl6/haircap_v1.png",
+   "bodies": [
+    "girl6"
+   ],
+   "mode": "edit",
+   "negative": "photo, 3d render, black outlines, blurry, lowres, extra fingers, extra arm, text, watermark, bare midriff, crop top, cropped feet, cropped head, front view, facing the viewer, two people, different person, changed clothes",
+   "id": "girl6__base_view3_b",
+   "inputs": [
+    "art-src/template/models/girl6/haircap_v1.png",
+    "art-src/template/views/base_b.png"
+   ],
+   "seeds": [
+    6,
+    7
+   ],
+   "name": "girl6 b swapped",
+   "prompt": "Image 1 shows exact little girl from the front. Image 2 is a pose guide showing the back. Turn exact little girl from image 1 so the camera angle and pose match image 2 exactly. Keep image 1's face, body, proportions, skin, hair cap, underwear and size. Plain white background, same illustration style."
+  },
+  {
+   "style": false,
+   "kind": "view",
+   "base": "art-src/template/models/bunny/haircap_v1.png",
+   "bodies": [
+    "bunny"
+   ],
+   "mode": "edit",
+   "negative": "photo, 3d render, black outlines, blurry, lowres, extra fingers, extra arm, text, watermark, bare midriff, crop top, cropped feet, cropped head, front view, facing the viewer, two people, different person, changed clothes",
+   "id": "bunny__base_view2_fr",
+   "inputs": [
+    "art-src/template/models/bunny/haircap_v1.png"
+   ],
+   "seeds": [
+    4,
+    5
+   ],
+   "name": "bunny fr rotate",
+   "prompt": "Rotate the camera 45 degrees to the left, so we see this exact bunny from a three-quarter front view, the face and body turned towards the right of the picture. Keep its body, proportions, skin, hair cap, underwear, size and the plain white background exactly the same. Full body from head to feet. Same illustration style."
+  },
+  {
+   "style": false,
+   "kind": "view",
+   "base": "art-src/template/models/bunny/haircap_v1.png",
+   "bodies": [
+    "bunny"
+   ],
+   "mode": "edit",
+   "negative": "photo, 3d render, black outlines, blurry, lowres, extra fingers, extra arm, text, watermark, bare midriff, crop top, cropped feet, cropped head, front view, facing the viewer, two people, different person, changed clothes",
+   "id": "bunny__base_view3_fr",
+   "inputs": [
+    "art-src/template/models/bunny/haircap_v1.png",
+    "art-src/template/views/base_fr.png"
+   ],
+   "seeds": [
+    6,
+    7
+   ],
+   "name": "bunny fr swapped",
+   "prompt": "Image 1 shows exact bunny from the front. Image 2 is a pose guide showing a three-quarter front view, turned to her right. Turn exact bunny from image 1 so the camera angle and pose match image 2 exactly. Keep image 1's face, body, proportions, skin, hair cap, underwear and size. Plain white background, same illustration style."
+  },
+  {
+   "style": false,
+   "kind": "view",
+   "base": "art-src/template/models/bunny/haircap_v1.png",
+   "bodies": [
+    "bunny"
+   ],
+   "mode": "edit",
+   "negative": "photo, 3d render, black outlines, blurry, lowres, extra fingers, extra arm, text, watermark, bare midriff, crop top, cropped feet, cropped head, front view, facing the viewer, two people, different person, changed clothes",
+   "id": "bunny__base_view2_r",
+   "inputs": [
+    "art-src/template/models/bunny/haircap_v1.png"
+   ],
+   "seeds": [
+    4,
+    5
+   ],
+   "name": "bunny r rotate",
+   "prompt": "Rotate the camera 90 degrees to the left, so we see this exact bunny exactly from the side, in profile, facing the right of the picture. Keep its body, proportions, skin, hair cap, underwear, size and the plain white background exactly the same. Full body from head to feet. Same illustration style."
+  },
+  {
+   "style": false,
+   "kind": "view",
+   "base": "art-src/template/models/bunny/haircap_v1.png",
+   "bodies": [
+    "bunny"
+   ],
+   "mode": "edit",
+   "negative": "photo, 3d render, black outlines, blurry, lowres, extra fingers, extra arm, text, watermark, bare midriff, crop top, cropped feet, cropped head, front view, facing the viewer, two people, different person, changed clothes",
+   "id": "bunny__base_view3_r",
+   "inputs": [
+    "art-src/template/models/bunny/haircap_v1.png",
+    "art-src/template/views/base_r.png"
+   ],
+   "seeds": [
+    6,
+    7
+   ],
+   "name": "bunny r swapped",
+   "prompt": "Image 1 shows exact bunny from the front. Image 2 is a pose guide showing a side view, facing right. Turn exact bunny from image 1 so the camera angle and pose match image 2 exactly. Keep image 1's face, body, proportions, skin, hair cap, underwear and size. Plain white background, same illustration style."
+  },
+  {
+   "style": false,
+   "kind": "view",
+   "base": "art-src/template/models/bunny/haircap_v1.png",
+   "bodies": [
+    "bunny"
+   ],
+   "mode": "edit",
+   "negative": "photo, 3d render, black outlines, blurry, lowres, extra fingers, extra arm, text, watermark, bare midriff, crop top, cropped feet, cropped head, front view, facing the viewer, two people, different person, changed clothes",
+   "id": "bunny__base_view2_br",
+   "inputs": [
+    "art-src/template/models/bunny/haircap_v1.png"
+   ],
+   "seeds": [
+    4,
+    5
+   ],
+   "name": "bunny br rotate",
+   "prompt": "Rotate the camera 135 degrees, so we see this exact bunny from a three-quarter back view: mostly the back of the head and the back, the face turned away. Keep its body, proportions, skin, hair cap, underwear, size and the plain white background exactly the same. Full body from head to feet. Same illustration style."
+  },
+  {
+   "style": false,
+   "kind": "view",
+   "base": "art-src/template/models/bunny/haircap_v1.png",
+   "bodies": [
+    "bunny"
+   ],
+   "mode": "edit",
+   "negative": "photo, 3d render, black outlines, blurry, lowres, extra fingers, extra arm, text, watermark, bare midriff, crop top, cropped feet, cropped head, front view, facing the viewer, two people, different person, changed clothes",
+   "id": "bunny__base_view3_br",
+   "inputs": [
+    "art-src/template/models/bunny/haircap_v1.png",
+    "art-src/template/views/base_br.png"
+   ],
+   "seeds": [
+    6,
+    7
+   ],
+   "name": "bunny br swapped",
+   "prompt": "Image 1 shows exact bunny from the front. Image 2 is a pose guide showing a three-quarter back view. Turn exact bunny from image 1 so the camera angle and pose match image 2 exactly. Keep image 1's face, body, proportions, skin, hair cap, underwear and size. Plain white background, same illustration style."
+  },
+  {
+   "style": false,
+   "kind": "view",
+   "base": "art-src/template/models/bunny/haircap_v1.png",
+   "bodies": [
+    "bunny"
+   ],
+   "mode": "edit",
+   "negative": "photo, 3d render, black outlines, blurry, lowres, extra fingers, extra arm, text, watermark, bare midriff, crop top, cropped feet, cropped head, front view, facing the viewer, two people, different person, changed clothes",
+   "id": "bunny__base_view2_b",
+   "inputs": [
+    "art-src/template/models/bunny/haircap_v1.png"
+   ],
+   "seeds": [
+    4,
+    5
+   ],
+   "name": "bunny b rotate",
+   "prompt": "Rotate the camera 180 degrees, so we see this exact bunny from directly behind: the back of the head and the back of the body, no face visible. Keep its body, proportions, skin, hair cap, underwear, size and the plain white background exactly the same. Full body from head to feet. Same illustration style."
+  },
+  {
+   "style": false,
+   "kind": "view",
+   "base": "art-src/template/models/bunny/haircap_v1.png",
+   "bodies": [
+    "bunny"
+   ],
+   "mode": "edit",
+   "negative": "photo, 3d render, black outlines, blurry, lowres, extra fingers, extra arm, text, watermark, bare midriff, crop top, cropped feet, cropped head, front view, facing the viewer, two people, different person, changed clothes",
+   "id": "bunny__base_view3_b",
+   "inputs": [
+    "art-src/template/models/bunny/haircap_v1.png",
+    "art-src/template/views/base_b.png"
+   ],
+   "seeds": [
+    6,
+    7
+   ],
+   "name": "bunny b swapped",
+   "prompt": "Image 1 shows exact bunny from the front. Image 2 is a pose guide showing the back. Turn exact bunny from image 1 so the camera angle and pose match image 2 exactly. Keep image 1's face, body, proportions, skin, hair cap, underwear and size. Plain white background, same illustration style."
+  }
+ ]
+}

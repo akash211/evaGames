@@ -352,6 +352,38 @@ def body_views(m):
     return out
 
 
+ROTATE = {"fr": "Rotate the camera 45 degrees to the left, so we see {who} from a three-quarter front view, "
+                "the face and body turned towards the right of the picture",
+          "r": "Rotate the camera 90 degrees to the left, so we see {who} exactly from the side, in profile, "
+               "facing the right of the picture",
+          "br": "Rotate the camera 135 degrees, so we see {who} from a three-quarter back view: mostly the back "
+                "of the head and the back, the face turned away",
+          "b": "Rotate the camera 180 degrees, so we see {who} from directly behind: the back of the head and the "
+               "back of the body, no face visible"}
+
+
+def body_views_v2(m):
+    """Round 1 (27) kept every body facing front. v2 tries two ways: a one-image camera rotation, and the two images
+    swapped (the body first, Eva's view as the pose guide)."""
+    who, pro, R = BODIES[m]
+    hc = mp(m, "haircap_v1.png")
+    out = []
+    for v, words in VIEW_WORD.items():
+        base = {"style": False, "kind": "view", "base": hc, "bodies": [m], "mode": "edit",
+                "negative": NEG + ", front view, facing the viewer, two people, different person, changed clothes"}
+        out.append(dict(base, id=f"{m}__base_view2_{v}", inputs=[hc], seeds=[4, 5], name=f"{m} {v} rotate",
+                        prompt=ROTATE[v].format(who=who) + f". Keep {pro} body, proportions, skin, hair cap, "
+                        "underwear, size and the plain white background exactly the same. Full body from head to "
+                        "feet. Same illustration style."))
+        out.append(dict(base, id=f"{m}__base_view3_{v}", inputs=[hc, f"art-src/template/views/base_{v}.png"],
+                        seeds=[6, 7], name=f"{m} {v} swapped",
+                        prompt=(f"Image 1 shows {who[5:]} from the front. Image 2 is a pose guide showing {words}. "
+                                f"Turn {who[5:]} from image 1 so the camera angle and pose match image 2 exactly. "
+                                f"Keep image 1's face, body, proportions, skin, hair cap, underwear and size. "
+                                "Plain white background, same illustration style.")))
+    return out
+
+
 def write(name, notes, jobs):
     (HERE / f"{name}.json").write_text(json.dumps({"name": name, "notes": notes, "jobs": jobs}, indent=1,
                                                   ensure_ascii=False), encoding="utf-8")
@@ -368,6 +400,8 @@ write("27_body_views", "0.4: base views fr/r/br/b of each body (360 for every mo
 write("28_hair_bodies", "0.4: 6 hairstyles per body (bunny: head pieces), 3 seeds.", [j for m in order for j in hair(m)])
 write("28b_hair_bodies_v2", "0.4: hairstyles again for the people (cap off, natural colour), seeds 4-6.",
       [j for m in order if m != "bunny" for j in hair_v2(m)])
+write("27b_body_views_v2", "0.4: base views again (27 stayed facing front): rotate prompt, and swapped inputs.",
+      [j for m in order for j in body_views_v2(m)])
 write("29_wardrobe_bodies", "0.4: clothes and shoes so every body has >= 6 per section, 3 seeds.",
       [j for m in native for j in wardrobe(m)])
 write("30_bags_bodies", "0.4: 4 crossbody bags per body (armcheck), 3 seeds.", [j for m in native for j in bags(m)])

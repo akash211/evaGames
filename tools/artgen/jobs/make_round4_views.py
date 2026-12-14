@@ -102,5 +102,5 @@ if a.bodies:
     name, jobs, note = "34_views_bodies", body_jobs(), "0.4: 360 views of the native items on their own bodies"
 else:
     name, jobs, note = "33_views_eva", eva_jobs(), "0.4: 360 views of Eva's tops, bottoms, shoes, bags, jewellery"
-(HERE / f"{name}.json").write_text(json.dumps({"name": name, "notes": note, "jobs": jobs}, indent=1), encoding="utf-8")
+(HERE / f"{name}{'b' if name == '33_views_eva' else ''}.json").write_text(json.dumps({"name": name, "notes": note, "jobs": jobs}, indent=1), encoding="utf-8")
 print(name, len(jobs), "jobs,", len(jobs), "images")

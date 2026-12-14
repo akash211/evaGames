@@ -13,7 +13,8 @@
 5 tools/artgen/jobs/32_face_bodies.json
 6 tools/artgen/jobs/27_body_views.json
 1 tools/artgen/jobs/35_retries_r4.json
-7 tools/artgen/jobs/33_views_eva.json
+2 tools/artgen/jobs/27b_body_views_v2.json
+7 tools/artgen/jobs/33b_views_eva.json
 # 0.3.0 wardrobe (fronts on the hair-cap base, 3 seeds each)
 10 tools/artgen/jobs/19_tops.json
 20 tools/artgen/jobs/20_bottoms.json
