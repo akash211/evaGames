@@ -1,0 +1,87 @@
+{
+ "name": "35b_retries_r4",
+ "notes": "0.4 retries 2: bunny party hat and flower crown (beanie/tiara kept adding hair), anarkali full length",
+ "jobs": [
+  {
+   "id": "bunny__hairacc_bunny_5",
+   "mode": "edit",
+   "inputs": [
+    "art-src/template/models/bunny/haircap_v1.png"
+   ],
+   "seeds": [
+    7,
+    8,
+    9
+   ],
+   "kind": "diff",
+   "base": "art-src/template/models/bunny/haircap_v1.png",
+   "region": [
+    0.1,
+    0.0,
+    0.9,
+    0.5
+   ],
+   "name": "Party Hat",
+   "tags": "bunny",
+   "bodies": [
+    "bunny"
+   ],
+   "negative": "photo, 3d render, black outlines, blurry, lowres, extra fingers, extra arm, text, watermark, bare midriff, crop top, cropped feet, cropped head, hair, brown hair, fringe, bangs",
+   "prompt": "Give this exact bunny a small striped party hat with a pom-pom, held by a thin elastic. The bunny has no hair at all, only white fur. Keep the ears, face, fur, pose and the white background exactly the same. Same illustration style."
+  },
+  {
+   "id": "bunny__hairacc_bunny_6",
+   "mode": "edit",
+   "inputs": [
+    "art-src/template/models/bunny/haircap_v1.png"
+   ],
+   "seeds": [
+    7,
+    8,
+    9
+   ],
+   "kind": "diff",
+   "base": "art-src/template/models/bunny/haircap_v1.png",
+   "region": [
+    0.1,
+    0.0,
+    0.9,
+    0.5
+   ],
+   "name": "Flower Crown",
+   "tags": "bunny",
+   "bodies": [
+    "bunny"
+   ],
+   "negative": "photo, 3d render, black outlines, blurry, lowres, extra fingers, extra arm, text, watermark, bare midriff, crop top, cropped feet, cropped head, hair, brown hair, fringe, bangs",
+   "prompt": "Give this exact bunny a crown of tiny pink and white flowers resting between the ears. The bunny has no hair at all, only white fur. Keep the ears, face, fur, pose and the white background exactly the same. Same illustration style."
+  },
+  {
+   "id": "woman20__in_dress_anarkali_w",
+   "mode": "edit",
+   "inputs": [
+    "art-src/template/models/woman20/haircap_v1.png"
+   ],
+   "seeds": [
+    7,
+    8,
+    9
+   ],
+   "kind": "clothes",
+   "base": "art-src/template/models/woman20/haircap_v1.png",
+   "region": [
+    0.05,
+    0.12,
+    0.95,
+    0.97
+   ],
+   "name": "Anarkali",
+   "tags": "indian,festive",
+   "bodies": [
+    "woman20"
+   ],
+   "negative": "photo, 3d render, black outlines, blurry, lowres, extra fingers, extra arm, text, watermark, bare midriff, crop top, cropped feet, cropped head",
+   "prompt": "Put a long peach anarkali suit with gold embroidery and full sleeves, to the ankles, with a light dupatta on this exact young woman. Modest and age-appropriate: no bare midriff, no bare shoulders. Change nothing else: keep her pose, arms, hands, body, face, hair cap, skin and the white background exactly the same. Same illustration style. The anarkali is one long piece from the neck to the ankles with sleeves, covering the tummy completely."
+  }
+ ]
+}

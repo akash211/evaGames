@@ -1,0 +1,422 @@
+{
+ "woman20__hair_woman20_1": {
+  "seed": 4,
+  "penalty": 0.0465,
+  "notes": [
+   "drift 0.005"
+  ],
+  "source": "art-src/gen/28b_hair_bodies_v2/woman20__hair_woman20_1_s4.png",
+  "job": {
+   "kind": "hair",
+   "name": "A long braid over one shoulder",
+   "tags": "hair",
+   "base": "art-src/template/models/woman20/haircap_v1.png"
+  }
+ },
+ "woman20__hair_woman20_2": {
+  "seed": 4,
+  "penalty": 0.0021,
+  "notes": [
+   "drift 0.000"
+  ],
+  "source": "art-src/gen/28b_hair_bodies_v2/woman20__hair_woman20_2_s4.png",
+  "job": {
+   "kind": "hair",
+   "name": "A neat low bun",
+   "tags": "hair",
+   "base": "art-src/template/models/woman20/haircap_v1.png"
+  }
+ },
+ "woman20__hair_woman20_3": {
+  "seed": 4,
+  "penalty": 0.0203,
+  "notes": [
+   "drift 0.002"
+  ],
+  "source": "art-src/gen/28b_hair_bodies_v2/woman20__hair_woman20_3_s4.png",
+  "job": {
+   "kind": "hair",
+   "name": "Long straight hair to the middle of the back",
+   "tags": "hair",
+   "base": "art-src/template/models/woman20/haircap_v1.png"
+  }
+ },
+ "woman20__hair_woman20_4": {
+  "seed": 4,
+  "penalty": 0.0023,
+  "notes": [
+   "drift 0.000"
+  ],
+  "source": "art-src/gen/28b_hair_bodies_v2/woman20__hair_woman20_4_s4.png",
+  "job": {
+   "kind": "hair",
+   "name": "A shoulder-length bob",
+   "tags": "hair",
+   "base": "art-src/template/models/woman20/haircap_v1.png"
+  }
+ },
+ "woman20__hair_woman20_5": {
+  "seed": 4,
+  "penalty": 0.0175,
+  "notes": [
+   "drift 0.002"
+  ],
+  "source": "art-src/gen/28b_hair_bodies_v2/woman20__hair_woman20_5_s4.png",
+  "job": {
+   "kind": "hair",
+   "name": "Long curly hair",
+   "tags": "hair",
+   "base": "art-src/template/models/woman20/haircap_v1.png"
+  }
+ },
+ "woman20__hair_woman20_6": {
+  "seed": 4,
+  "penalty": 0.0041,
+  "notes": [
+   "drift 0.000"
+  ],
+  "source": "art-src/gen/28b_hair_bodies_v2/woman20__hair_woman20_6_s4.png",
+  "job": {
+   "kind": "hair",
+   "name": "A high ponytail",
+   "tags": "hair",
+   "base": "art-src/template/models/woman20/haircap_v1.png"
+  }
+ },
+ "dad__hair_dad_1": {
+  "seed": 5,
+  "penalty": 0.0822,
+  "notes": [
+   "drift 0.008"
+  ],
+  "source": "art-src/gen/28b_hair_bodies_v2/dad__hair_dad_1_s5.png",
+  "job": {
+   "kind": "hair",
+   "name": "Short neat hair",
+   "tags": "hair",
+   "base": "art-src/template/models/dad/haircap_v1.png"
+  }
+ },
+ "dad__hair_dad_2": {
+  "seed": 5,
+  "penalty": 0.055,
+  "notes": [
+   "drift 0.006"
+  ],
+  "source": "art-src/gen/28b_hair_bodies_v2/dad__hair_dad_2_s5.png",
+  "job": {
+   "kind": "hair",
+   "name": "A short buzz cut",
+   "tags": "hair",
+   "base": "art-src/template/models/dad/haircap_v1.png"
+  }
+ },
+ "dad__hair_dad_3": {
+  "seed": 6,
+  "penalty": 0.0616,
+  "notes": [
+   "drift 0.006"
+  ],
+  "source": "art-src/gen/28b_hair_bodies_v2/dad__hair_dad_3_s6.png",
+  "job": {
+   "kind": "hair",
+   "name": "Short curly hair",
+   "tags": "hair",
+   "base": "art-src/template/models/dad/haircap_v1.png"
+  }
+ },
+ "dad__hair_dad_4": {
+  "seed": 6,
+  "penalty": 0.0366,
+  "notes": [
+   "drift 0.004"
+  ],
+  "source": "art-src/gen/28b_hair_bodies_v2/dad__hair_dad_4_s6.png",
+  "job": {
+   "kind": "hair",
+   "name": "Slightly longer swept-back hair",
+   "tags": "hair",
+   "base": "art-src/template/models/dad/haircap_v1.png"
+  }
+ },
+ "dad__hair_dad_5": {
+  "seed": 5,
+  "penalty": 0.0569,
+  "notes": [
+   "drift 0.006"
+  ],
+  "source": "art-src/gen/28b_hair_bodies_v2/dad__hair_dad_5_s5.png",
+  "job": {
+   "kind": "hair",
+   "name": "Short spiky hair",
+   "tags": "hair",
+   "base": "art-src/template/models/dad/haircap_v1.png"
+  }
+ },
+ "dad__hair_dad_6": {
+  "seed": 5,
+  "penalty": 0.079,
+  "notes": [
+   "drift 0.008"
+  ],
+  "source": "art-src/gen/28b_hair_bodies_v2/dad__hair_dad_6_s5.png",
+  "job": {
+   "kind": "hair",
+   "name": "Short hair",
+   "tags": "hair",
+   "base": "art-src/template/models/dad/haircap_v1.png"
+  }
+ },
+ "boy7__hair_boy7_1": {
+  "seed": 4,
+  "penalty": 0.0641,
+  "notes": [
+   "drift 0.006"
+  ],
+  "source": "art-src/gen/28b_hair_bodies_v2/boy7__hair_boy7_1_s4.png",
+  "job": {
+   "kind": "hair",
+   "name": "A short neat side parting",
+   "tags": "hair",
+   "base": "art-src/template/models/boy7/haircap_v1.png"
+  }
+ },
+ "boy7__hair_boy7_2": {
+  "seed": 4,
+  "penalty": 0.0309,
+  "notes": [
+   "drift 0.003"
+  ],
+  "source": "art-src/gen/28b_hair_bodies_v2/boy7__hair_boy7_2_s4.png",
+  "job": {
+   "kind": "hair",
+   "name": "Short spiky hair",
+   "tags": "hair",
+   "base": "art-src/template/models/boy7/haircap_v1.png"
+  }
+ },
+ "boy7__hair_boy7_3": {
+  "seed": 4,
+  "penalty": 0.0885,
+  "notes": [
+   "drift 0.009"
+  ],
+  "source": "art-src/gen/28b_hair_bodies_v2/boy7__hair_boy7_3_s4.png",
+  "job": {
+   "kind": "hair",
+   "name": "Short curly hair",
+   "tags": "hair",
+   "base": "art-src/template/models/boy7/haircap_v1.png"
+  }
+ },
+ "boy7__hair_boy7_4": {
+  "seed": 4,
+  "penalty": 0.0821,
+  "notes": [
+   "drift 0.008"
+  ],
+  "source": "art-src/gen/28b_hair_bodies_v2/boy7__hair_boy7_4_s4.png",
+  "job": {
+   "kind": "hair",
+   "name": "A short buzz cut",
+   "tags": "hair",
+   "base": "art-src/template/models/boy7/haircap_v1.png"
+  }
+ },
+ "boy7__hair_boy7_5": {
+  "seed": 4,
+  "penalty": 0.0246,
+  "notes": [
+   "drift 0.002"
+  ],
+  "source": "art-src/gen/28b_hair_bodies_v2/boy7__hair_boy7_5_s4.png",
+  "job": {
+   "kind": "hair",
+   "name": "A little longer hair",
+   "tags": "hair",
+   "base": "art-src/template/models/boy7/haircap_v1.png"
+  }
+ },
+ "boy7__hair_boy7_6": {
+  "seed": 4,
+  "penalty": 0.043,
+  "notes": [
+   "drift 0.004"
+  ],
+  "source": "art-src/gen/28b_hair_bodies_v2/boy7__hair_boy7_6_s4.png",
+  "job": {
+   "kind": "hair",
+   "name": "Short hair swept up at the front",
+   "tags": "hair",
+   "base": "art-src/template/models/boy7/haircap_v1.png"
+  }
+ },
+ "girl11__hair_girl11_1": {
+  "seed": 5,
+  "penalty": 0.077,
+  "notes": [
+   "drift 0.008"
+  ],
+  "source": "art-src/gen/28b_hair_bodies_v2/girl11__hair_girl11_1_s5.png",
+  "job": {
+   "kind": "hair",
+   "name": "A long side braid over one shoulder",
+   "tags": "hair",
+   "base": "art-src/template/models/girl11/haircap_v1.png"
+  }
+ },
+ "girl11__hair_girl11_2": {
+  "seed": 5,
+  "penalty": 0.4987,
+  "notes": [
+   "drift 0.050"
+  ],
+  "source": "art-src/gen/28b_hair_bodies_v2/girl11__hair_girl11_2_s5.png",
+  "job": {
+   "kind": "hair",
+   "name": "A high ponytail",
+   "tags": "hair",
+   "base": "art-src/template/models/girl11/haircap_v1.png"
+  }
+ },
+ "girl11__hair_girl11_3": {
+  "seed": 5,
+  "penalty": 0.1252,
+  "notes": [
+   "drift 0.013"
+  ],
+  "source": "art-src/gen/28b_hair_bodies_v2/girl11__hair_girl11_3_s5.png",
+  "job": {
+   "kind": "hair",
+   "name": "A short bob",
+   "tags": "hair",
+   "base": "art-src/template/models/girl11/haircap_v1.png"
+  }
+ },
+ "girl11__hair_girl11_4": {
+  "seed": 5,
+  "penalty": 0.0846,
+  "notes": [
+   "drift 0.008"
+  ],
+  "source": "art-src/gen/28b_hair_bodies_v2/girl11__hair_girl11_4_s5.png",
+  "job": {
+   "kind": "hair",
+   "name": "Long wavy hair to the middle of the back",
+   "tags": "hair",
+   "base": "art-src/template/models/girl11/haircap_v1.png"
+  }
+ },
+ "girl11__hair_girl11_5": {
+  "seed": 5,
+  "penalty": 0.2783,
+  "notes": [
+   "drift 0.028"
+  ],
+  "source": "art-src/gen/28b_hair_bodies_v2/girl11__hair_girl11_5_s5.png",
+  "job": {
+   "kind": "hair",
+   "name": "A neat bun at the back of the head",
+   "tags": "hair",
+   "base": "art-src/template/models/girl11/haircap_v1.png"
+  }
+ },
+ "girl11__hair_girl11_6": {
+  "seed": 5,
+  "penalty": 0.1035,
+  "notes": [
+   "drift 0.010"
+  ],
+  "source": "art-src/gen/28b_hair_bodies_v2/girl11__hair_girl11_6_s5.png",
+  "job": {
+   "kind": "hair",
+   "name": "Two long plaits",
+   "tags": "hair",
+   "base": "art-src/template/models/girl11/haircap_v1.png"
+  }
+ },
+ "girl6__hair_girl6_1": {
+  "seed": 4,
+  "penalty": 0.0421,
+  "notes": [
+   "drift 0.004"
+  ],
+  "source": "art-src/gen/28b_hair_bodies_v2/girl6__hair_girl6_1_s4.png",
+  "job": {
+   "kind": "hair",
+   "name": "Two high pigtails",
+   "tags": "hair",
+   "base": "art-src/template/models/girl6/haircap_v1.png"
+  }
+ },
+ "girl6__hair_girl6_2": {
+  "seed": 4,
+  "penalty": 0.1039,
+  "notes": [
+   "drift 0.010"
+  ],
+  "source": "art-src/gen/28b_hair_bodies_v2/girl6__hair_girl6_2_s4.png",
+  "job": {
+   "kind": "hair",
+   "name": "A short bob",
+   "tags": "hair",
+   "base": "art-src/template/models/girl6/haircap_v1.png"
+  }
+ },
+ "girl6__hair_girl6_3": {
+  "seed": 4,
+  "penalty": 0.082,
+  "notes": [
+   "drift 0.008"
+  ],
+  "source": "art-src/gen/28b_hair_bodies_v2/girl6__hair_girl6_3_s4.png",
+  "job": {
+   "kind": "hair",
+   "name": "Two short plaits tied",
+   "tags": "hair",
+   "base": "art-src/template/models/girl6/haircap_v1.png"
+  }
+ },
+ "girl6__hair_girl6_4": {
+  "seed": 4,
+  "penalty": 0.1383,
+  "notes": [
+   "drift 0.014"
+  ],
+  "source": "art-src/gen/28b_hair_bodies_v2/girl6__hair_girl6_4_s4.png",
+  "job": {
+   "kind": "hair",
+   "name": "A high bun",
+   "tags": "hair",
+   "base": "art-src/template/models/girl6/haircap_v1.png"
+  }
+ },
+ "girl6__hair_girl6_5": {
+  "seed": 4,
+  "penalty": 0.2522,
+  "notes": [
+   "drift 0.025"
+  ],
+  "source": "art-src/gen/28b_hair_bodies_v2/girl6__hair_girl6_5_s4.png",
+  "job": {
+   "kind": "hair",
+   "name": "Long straight hair to the shoulders",
+   "tags": "hair",
+   "base": "art-src/template/models/girl6/haircap_v1.png"
+  }
+ },
+ "girl6__hair_girl6_6": {
+  "seed": 4,
+  "penalty": 0.099,
+  "notes": [
+   "drift 0.010"
+  ],
+  "source": "art-src/gen/28b_hair_bodies_v2/girl6__hair_girl6_6_s4.png",
+  "job": {
+   "kind": "hair",
+   "name": "Soft curly hair to the shoulders",
+   "tags": "hair",
+   "base": "art-src/template/models/girl6/haircap_v1.png"
+  }
+ }
+}

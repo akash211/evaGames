@@ -1,0 +1,52 @@
+{
+ "bunny__hairacc_bunny_5": {
+  "seed": 5,
+  "penalty": 5.0641,
+  "notes": [
+   "drift 0.006",
+   "area 0.0989 outside 0.0005-0.03"
+  ],
+  "source": "art-src/gen/35_retries_r4/bunny__hairacc_bunny_5_s5.png",
+  "job": {
+   "kind": "diff",
+   "name": "Beanie",
+   "tags": "bunny",
+   "base": "art-src/template/models/bunny/haircap_v1.png"
+  }
+ },
+ "bunny__hairacc_bunny_6": {
+  "seed": 5,
+  "penalty": 5.4198,
+  "notes": [
+   "drift 0.042",
+   "area 0.1418 outside 0.0005-0.03"
+  ],
+  "source": "art-src/gen/35_retries_r4/bunny__hairacc_bunny_6_s5.png",
+  "job": {
+   "kind": "diff",
+   "name": "Tiara",
+   "tags": "bunny",
+   "base": "art-src/template/models/bunny/haircap_v1.png"
+  }
+ },
+ "woman20__in_dress_anarkali_w": {
+  "seed": null,
+  "notes": "no usable seed"
+ },
+ "bunny__we_bag_cross_denim": {
+  "seed": 5,
+  "penalty": 5.1822,
+  "notes": [
+   "drift 0.018",
+   "area 0.0636 outside 0.001-0.06",
+   "arm new 0.000 lost 0.003"
+  ],
+  "source": "art-src/gen/35_retries_r4/bunny__we_bag_cross_denim_s5.png",
+  "job": {
+   "kind": "diff",
+   "name": "Denim Bag",
+   "tags": "bag",
+   "base": "art-src/template/models/bunny/haircap_v1.png"
+  }
+ }
+}

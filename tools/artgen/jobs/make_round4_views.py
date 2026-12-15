@@ -48,7 +48,11 @@ def view_jobs(iid, name, front, base_for_view, who_note=""):
         if v not in TMPL:
             continue
         prompt, phrase, neg = TMPL[v]
-        prompt = prompt.replace(phrase, phrase_for(iid, name)) + who_note
+        prompt = prompt.replace(phrase, phrase_for(iid, name))
+        if who_note:  # the templates were written for Eva
+            for g, w in (("a little girl", "the figure"), ("the same girl", "the same figure"), ("girl", "figure")):
+                prompt = prompt.replace(g, w)
+            prompt += who_note
         if wrapped:
             prompt += " The robe stays wrapped with the wearer's left side over the right side."
         j = {"id": f"{iid}__{v}", "mode": "edit", "style": False, "inputs": [base_for_view(v), front],
@@ -79,21 +83,31 @@ BODY_NOTE = {"woman20": " The person is a young woman, not a child.", "dad": " T
              "boy7": " The child is a little boy.", "bunny": " The figure is a cartoon bunny, not a person."}
 
 
+SISTERS = ("girl6", "girl11")  # their clothes bend from Eva's views, but their hairstyles are their own
+
+
 def body_jobs():
     out = []
     for pf in ["picks_29_wardrobe_bodies.json", "picks_30_bags_bodies.json", "picks_31_jewel_bodies.json",
-               "picks_28_hair_bodies.json"]:
+               "picks_28b_hair_bodies_v2.json", "picks_28_hair_bodies.json", "picks_35_retries_r4.json"]:
         f = REPO / "art-src/export" / pf
         if not f.exists():
             continue
         for iid, p in json.loads(f.read_text(encoding="utf-8")).items():
             body = iid.split("__")[0]
-            if not p.get("seed") or body not in BODY_NOTE:
+            hair = "__hair_" in iid
+            if not p.get("seed") or (body not in BODY_NOTE and not (hair and body in SISTERS)):
                 continue
+            if iid in ("bunny__hairacc_bunny_5", "bunny__hairacc_bunny_6"):
+                continue  # drew human hair: replaced by 35b
+            if pf == "picks_28_hair_bodies.json" and body != "bunny":
+                continue  # round-1 hairstyles kept the cap: the people use 28b
+            if any(j["id"].startswith(iid + "__") for j in out):
+                continue  # a later retry of an item already done
             if not (REPO / f"art-src/template/models/{body}/view_fr.png").exists():
                 continue
             out += view_jobs(iid, p["job"]["name"], p["source"],
-                             lambda v, b=body: f"art-src/template/models/{b}/view_{v}.png", BODY_NOTE[body])
+                             lambda v, b=body: f"art-src/template/models/{b}/view_{v}.png", BODY_NOTE.get(body, ""))
     return out
 
 
