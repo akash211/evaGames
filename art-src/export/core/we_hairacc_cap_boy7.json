@@ -1,0 +1,29 @@
+{
+  "id": "we_hairacc_cap_boy7",
+  "collection": "we",
+  "slot": "hairAcc",
+  "name": "Cap",
+  "parts": [
+    {
+      "part": "main",
+      "file": "wardrobe/we/we_hairacc_cap_boy7__main.webp",
+      "offset": [
+        256,
+        70
+      ],
+      "size": [
+        545,
+        344
+      ],
+      "z": 615,
+      "group": "head"
+    }
+  ],
+  "thumb": "wardrobe/we/we_hairacc_cap_boy7__thumb.webp",
+  "tags": [
+    "accessory"
+  ],
+  "bodies": [
+    "boy7"
+  ]
+}

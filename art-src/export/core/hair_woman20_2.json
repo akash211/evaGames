@@ -1,0 +1,29 @@
+{
+  "id": "hair_woman20_2",
+  "collection": "core",
+  "slot": "hair",
+  "name": "A neat low bun",
+  "parts": [
+    {
+      "part": "front",
+      "file": "hair/core_hair_woman20_2__front.webp",
+      "offset": [
+        358,
+        68
+      ],
+      "size": [
+        332,
+        422
+      ],
+      "z": 602,
+      "group": "head"
+    }
+  ],
+  "thumb": "hair/core_hair_woman20_2__thumb.webp",
+  "tags": [
+    "hair"
+  ],
+  "bodies": [
+    "woman20"
+  ]
+}

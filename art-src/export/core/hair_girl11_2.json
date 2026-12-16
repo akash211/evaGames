@@ -1,0 +1,29 @@
+{
+  "id": "hair_girl11_2",
+  "collection": "core",
+  "slot": "hair",
+  "name": "A high ponytail",
+  "parts": [
+    {
+      "part": "front",
+      "file": "hair/core_hair_girl11_2__front.webp",
+      "offset": [
+        146,
+        29
+      ],
+      "size": [
+        760,
+        777
+      ],
+      "z": 602,
+      "group": "head"
+    }
+  ],
+  "thumb": "hair/core_hair_girl11_2__thumb.webp",
+  "tags": [
+    "hair"
+  ],
+  "bodies": [
+    "girl11"
+  ]
+}

@@ -1,0 +1,29 @@
+{
+  "id": "we_necklace_bowtie_dad",
+  "collection": "we",
+  "slot": "necklace",
+  "name": "Bow Tie",
+  "parts": [
+    {
+      "part": "main",
+      "file": "wardrobe/we/we_necklace_bowtie_dad__main.webp",
+      "offset": [
+        396,
+        672
+      ],
+      "size": [
+        275,
+        180
+      ],
+      "z": 362,
+      "group": "body"
+    }
+  ],
+  "thumb": "wardrobe/we/we_necklace_bowtie_dad__thumb.webp",
+  "tags": [
+    "accessory"
+  ],
+  "bodies": [
+    "dad"
+  ]
+}

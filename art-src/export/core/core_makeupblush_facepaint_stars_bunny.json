@@ -1,0 +1,30 @@
+{
+  "id": "core_makeupblush_facepaint_stars_bunny",
+  "collection": "core",
+  "slot": "makeupBlush",
+  "name": "Star Cheeks",
+  "parts": [
+    {
+      "part": "main",
+      "file": "wardrobe/core/core_makeupblush_facepaint_stars_bunny__main.webp",
+      "offset": [
+        210,
+        535
+      ],
+      "size": [
+        613,
+        600
+      ],
+      "z": 530,
+      "group": "head"
+    }
+  ],
+  "thumb": "wardrobe/core/core_makeupblush_facepaint_stars_bunny__thumb.webp",
+  "tags": [
+    "face"
+  ],
+  "bodies": [
+    "bunny"
+  ],
+  "hideInViews": true
+}

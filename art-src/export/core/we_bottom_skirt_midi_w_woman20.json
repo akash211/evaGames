@@ -1,0 +1,30 @@
+{
+  "id": "we_bottom_skirt_midi_w_woman20",
+  "collection": "we",
+  "slot": "bottom",
+  "name": "Midi Skirt",
+  "parts": [
+    {
+      "part": "main",
+      "file": "wardrobe/we/we_bottom_skirt_midi_w_woman20__main.webp",
+      "offset": [
+        219,
+        916
+      ],
+      "size": [
+        599,
+        837
+      ],
+      "z": 302,
+      "group": "body"
+    }
+  ],
+  "thumb": "wardrobe/we/we_bottom_skirt_midi_w_woman20__thumb.webp",
+  "tags": [
+    "western",
+    "everyday"
+  ],
+  "bodies": [
+    "woman20"
+  ]
+}

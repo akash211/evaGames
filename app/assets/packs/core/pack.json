@@ -6674,6 +6674,4710 @@
    "bodies": [
     "woman20"
    ]
+  },
+  {
+   "id": "we_hairacc_bunny_1_bunny",
+   "collection": "we",
+   "slot": "hairAcc",
+   "name": "Fur Tuft",
+   "parts": [
+    {
+     "part": "main",
+     "file": "wardrobe/we/we_hairacc_bunny_1_bunny__main.webp",
+     "offset": [
+      164,
+      98
+     ],
+     "size": [
+      702,
+      930
+     ],
+     "z": 615,
+     "group": "head"
+    }
+   ],
+   "thumb": "wardrobe/we/we_hairacc_bunny_1_bunny__thumb.webp",
+   "tags": [
+    "bunny"
+   ],
+   "bodies": [
+    "bunny"
+   ]
+  },
+  {
+   "id": "we_hairacc_bunny_2_bunny",
+   "collection": "we",
+   "slot": "hairAcc",
+   "name": "Pink Bow",
+   "parts": [
+    {
+     "part": "main",
+     "file": "wardrobe/we/we_hairacc_bunny_2_bunny__main.webp",
+     "offset": [
+      142,
+      80
+     ],
+     "size": [
+      784,
+      948
+     ],
+     "z": 615,
+     "group": "head"
+    }
+   ],
+   "thumb": "wardrobe/we/we_hairacc_bunny_2_bunny__thumb.webp",
+   "tags": [
+    "bunny"
+   ],
+   "bodies": [
+    "bunny"
+   ]
+  },
+  {
+   "id": "we_hairacc_bunny_3_bunny",
+   "collection": "we",
+   "slot": "hairAcc",
+   "name": "Sun Hat",
+   "parts": [
+    {
+     "part": "main",
+     "file": "wardrobe/we/we_hairacc_bunny_3_bunny__main.webp",
+     "offset": [
+      97,
+      97
+     ],
+     "size": [
+      829,
+      931
+     ],
+     "z": 615,
+     "group": "head"
+    }
+   ],
+   "thumb": "wardrobe/we/we_hairacc_bunny_3_bunny__thumb.webp",
+   "tags": [
+    "bunny"
+   ],
+   "bodies": [
+    "bunny"
+   ]
+  },
+  {
+   "id": "we_hairacc_bunny_4_bunny",
+   "collection": "we",
+   "slot": "hairAcc",
+   "name": "Daisy",
+   "parts": [
+    {
+     "part": "main",
+     "file": "wardrobe/we/we_hairacc_bunny_4_bunny__main.webp",
+     "offset": [
+      143,
+      84
+     ],
+     "size": [
+      779,
+      944
+     ],
+     "z": 615,
+     "group": "head"
+    }
+   ],
+   "thumb": "wardrobe/we/we_hairacc_bunny_4_bunny__thumb.webp",
+   "tags": [
+    "bunny"
+   ],
+   "bodies": [
+    "bunny"
+   ]
+  },
+  {
+   "id": "hair_woman20_1",
+   "collection": "core",
+   "slot": "hair",
+   "name": "A long braid over one shoulder",
+   "parts": [
+    {
+     "part": "front",
+     "file": "hair/core_hair_woman20_1__front.webp",
+     "offset": [
+      317,
+      65
+     ],
+     "size": [
+      386,
+      979
+     ],
+     "z": 602,
+     "group": "head"
+    }
+   ],
+   "thumb": "hair/core_hair_woman20_1__thumb.webp",
+   "tags": [
+    "hair"
+   ],
+   "bodies": [
+    "woman20"
+   ]
+  },
+  {
+   "id": "hair_woman20_2",
+   "collection": "core",
+   "slot": "hair",
+   "name": "A neat low bun",
+   "parts": [
+    {
+     "part": "front",
+     "file": "hair/core_hair_woman20_2__front.webp",
+     "offset": [
+      358,
+      68
+     ],
+     "size": [
+      332,
+      422
+     ],
+     "z": 602,
+     "group": "head"
+    }
+   ],
+   "thumb": "hair/core_hair_woman20_2__thumb.webp",
+   "tags": [
+    "hair"
+   ],
+   "bodies": [
+    "woman20"
+   ]
+  },
+  {
+   "id": "hair_woman20_3",
+   "collection": "core",
+   "slot": "hair",
+   "name": "Long straight hair to the middle of the back",
+   "parts": [
+    {
+     "part": "front",
+     "file": "hair/core_hair_woman20_3__front.webp",
+     "offset": [
+      196,
+      68
+     ],
+     "size": [
+      650,
+      1059
+     ],
+     "z": 602,
+     "group": "head"
+    }
+   ],
+   "thumb": "hair/core_hair_woman20_3__thumb.webp",
+   "tags": [
+    "hair"
+   ],
+   "bodies": [
+    "woman20"
+   ]
+  },
+  {
+   "id": "hair_woman20_4",
+   "collection": "core",
+   "slot": "hair",
+   "name": "A shoulder-length bob",
+   "parts": [
+    {
+     "part": "front",
+     "file": "hair/core_hair_woman20_4__front.webp",
+     "offset": [
+      260,
+      59
+     ],
+     "size": [
+      524,
+      547
+     ],
+     "z": 602,
+     "group": "head"
+    }
+   ],
+   "thumb": "hair/core_hair_woman20_4__thumb.webp",
+   "tags": [
+    "hair"
+   ],
+   "bodies": [
+    "woman20"
+   ]
+  },
+  {
+   "id": "hair_woman20_5",
+   "collection": "core",
+   "slot": "hair",
+   "name": "Long curly hair",
+   "parts": [
+    {
+     "part": "front",
+     "file": "hair/core_hair_woman20_5__front.webp",
+     "offset": [
+      154,
+      66
+     ],
+     "size": [
+      749,
+      907
+     ],
+     "z": 602,
+     "group": "head"
+    }
+   ],
+   "thumb": "hair/core_hair_woman20_5__thumb.webp",
+   "tags": [
+    "hair"
+   ],
+   "bodies": [
+    "woman20"
+   ]
+  },
+  {
+   "id": "hair_woman20_6",
+   "collection": "core",
+   "slot": "hair",
+   "name": "A high ponytail",
+   "parts": [
+    {
+     "part": "front",
+     "file": "hair/core_hair_woman20_6__front.webp",
+     "offset": [
+      364,
+      0
+     ],
+     "size": [
+      455,
+      740
+     ],
+     "z": 602,
+     "group": "head"
+    }
+   ],
+   "thumb": "hair/core_hair_woman20_6__thumb.webp",
+   "tags": [
+    "hair"
+   ],
+   "bodies": [
+    "woman20"
+   ]
+  },
+  {
+   "id": "hair_dad_1",
+   "collection": "core",
+   "slot": "hair",
+   "name": "Short neat hair",
+   "parts": [
+    {
+     "part": "front",
+     "file": "hair/core_hair_dad_1__front.webp",
+     "offset": [
+      242,
+      64
+     ],
+     "size": [
+      543,
+      464
+     ],
+     "z": 602,
+     "group": "head"
+    }
+   ],
+   "thumb": "hair/core_hair_dad_1__thumb.webp",
+   "tags": [
+    "hair"
+   ],
+   "bodies": [
+    "dad"
+   ]
+  },
+  {
+   "id": "hair_dad_2",
+   "collection": "core",
+   "slot": "hair",
+   "name": "A short buzz cut",
+   "parts": [
+    {
+     "part": "front",
+     "file": "hair/core_hair_dad_2__front.webp",
+     "offset": [
+      260,
+      62
+     ],
+     "size": [
+      509,
+      408
+     ],
+     "z": 602,
+     "group": "head"
+    }
+   ],
+   "thumb": "hair/core_hair_dad_2__thumb.webp",
+   "tags": [
+    "hair"
+   ],
+   "bodies": [
+    "dad"
+   ]
+  },
+  {
+   "id": "hair_dad_3",
+   "collection": "core",
+   "slot": "hair",
+   "name": "Short curly hair",
+   "parts": [
+    {
+     "part": "front",
+     "file": "hair/core_hair_dad_3__front.webp",
+     "offset": [
+      213,
+      61
+     ],
+     "size": [
+      613,
+      560
+     ],
+     "z": 602,
+     "group": "head"
+    }
+   ],
+   "thumb": "hair/core_hair_dad_3__thumb.webp",
+   "tags": [
+    "hair"
+   ],
+   "bodies": [
+    "dad"
+   ]
+  },
+  {
+   "id": "hair_dad_4",
+   "collection": "core",
+   "slot": "hair",
+   "name": "Slightly longer swept-back hair",
+   "parts": [
+    {
+     "part": "front",
+     "file": "hair/core_hair_dad_4__front.webp",
+     "offset": [
+      213,
+      63
+     ],
+     "size": [
+      617,
+      615
+     ],
+     "z": 602,
+     "group": "head"
+    }
+   ],
+   "thumb": "hair/core_hair_dad_4__thumb.webp",
+   "tags": [
+    "hair"
+   ],
+   "bodies": [
+    "dad"
+   ]
+  },
+  {
+   "id": "hair_dad_5",
+   "collection": "core",
+   "slot": "hair",
+   "name": "Short spiky hair",
+   "parts": [
+    {
+     "part": "front",
+     "file": "hair/core_hair_dad_5__front.webp",
+     "offset": [
+      236,
+      56
+     ],
+     "size": [
+      565,
+      460
+     ],
+     "z": 602,
+     "group": "head"
+    }
+   ],
+   "thumb": "hair/core_hair_dad_5__thumb.webp",
+   "tags": [
+    "hair"
+   ],
+   "bodies": [
+    "dad"
+   ]
+  },
+  {
+   "id": "hair_dad_6",
+   "collection": "core",
+   "slot": "hair",
+   "name": "Short hair",
+   "parts": [
+    {
+     "part": "front",
+     "file": "hair/core_hair_dad_6__front.webp",
+     "offset": [
+      228,
+      62
+     ],
+     "size": [
+      557,
+      467
+     ],
+     "z": 602,
+     "group": "head"
+    }
+   ],
+   "thumb": "hair/core_hair_dad_6__thumb.webp",
+   "tags": [
+    "hair"
+   ],
+   "bodies": [
+    "dad"
+   ]
+  },
+  {
+   "id": "hair_boy7_1",
+   "collection": "core",
+   "slot": "hair",
+   "name": "A short neat side parting",
+   "parts": [
+    {
+     "part": "front",
+     "file": "hair/core_hair_boy7_1__front.webp",
+     "offset": [
+      226,
+      66
+     ],
+     "size": [
+      591,
+      471
+     ],
+     "z": 602,
+     "group": "head"
+    }
+   ],
+   "thumb": "hair/core_hair_boy7_1__thumb.webp",
+   "tags": [
+    "hair"
+   ],
+   "bodies": [
+    "boy7"
+   ]
+  },
+  {
+   "id": "hair_boy7_2",
+   "collection": "core",
+   "slot": "hair",
+   "name": "Short spiky hair",
+   "parts": [
+    {
+     "part": "front",
+     "file": "hair/core_hair_boy7_2__front.webp",
+     "offset": [
+      220,
+      48
+     ],
+     "size": [
+      639,
+      488
+     ],
+     "z": 602,
+     "group": "head"
+    }
+   ],
+   "thumb": "hair/core_hair_boy7_2__thumb.webp",
+   "tags": [
+    "hair"
+   ],
+   "bodies": [
+    "boy7"
+   ]
+  },
+  {
+   "id": "hair_boy7_3",
+   "collection": "core",
+   "slot": "hair",
+   "name": "Short curly hair",
+   "parts": [
+    {
+     "part": "front",
+     "file": "hair/core_hair_boy7_3__front.webp",
+     "offset": [
+      175,
+      54
+     ],
+     "size": [
+      714,
+      619
+     ],
+     "z": 602,
+     "group": "head"
+    }
+   ],
+   "thumb": "hair/core_hair_boy7_3__thumb.webp",
+   "tags": [
+    "hair"
+   ],
+   "bodies": [
+    "boy7"
+   ]
+  },
+  {
+   "id": "hair_boy7_4",
+   "collection": "core",
+   "slot": "hair",
+   "name": "A short buzz cut",
+   "parts": [
+    {
+     "part": "front",
+     "file": "hair/core_hair_boy7_4__front.webp",
+     "offset": [
+      239,
+      66
+     ],
+     "size": [
+      584,
+      462
+     ],
+     "z": 602,
+     "group": "head"
+    }
+   ],
+   "thumb": "hair/core_hair_boy7_4__thumb.webp",
+   "tags": [
+    "hair"
+   ],
+   "bodies": [
+    "boy7"
+   ]
+  },
+  {
+   "id": "hair_boy7_5",
+   "collection": "core",
+   "slot": "hair",
+   "name": "A little longer hair",
+   "parts": [
+    {
+     "part": "front",
+     "file": "hair/core_hair_boy7_5__front.webp",
+     "offset": [
+      160,
+      61
+     ],
+     "size": [
+      729,
+      665
+     ],
+     "z": 602,
+     "group": "head"
+    }
+   ],
+   "thumb": "hair/core_hair_boy7_5__thumb.webp",
+   "tags": [
+    "hair"
+   ],
+   "bodies": [
+    "boy7"
+   ]
+  },
+  {
+   "id": "hair_boy7_6",
+   "collection": "core",
+   "slot": "hair",
+   "name": "Short hair swept up at the front",
+   "parts": [
+    {
+     "part": "front",
+     "file": "hair/core_hair_boy7_6__front.webp",
+     "offset": [
+      224,
+      64
+     ],
+     "size": [
+      605,
+      477
+     ],
+     "z": 602,
+     "group": "head"
+    }
+   ],
+   "thumb": "hair/core_hair_boy7_6__thumb.webp",
+   "tags": [
+    "hair"
+   ],
+   "bodies": [
+    "boy7"
+   ]
+  },
+  {
+   "id": "hair_girl11_1",
+   "collection": "core",
+   "slot": "hair",
+   "name": "A long side braid over one shoulder",
+   "parts": [
+    {
+     "part": "front",
+     "file": "hair/core_hair_girl11_1__front.webp",
+     "offset": [
+      189,
+      64
+     ],
+     "size": [
+      630,
+      1173
+     ],
+     "z": 602,
+     "group": "head"
+    }
+   ],
+   "thumb": "hair/core_hair_girl11_1__thumb.webp",
+   "tags": [
+    "hair"
+   ],
+   "bodies": [
+    "girl11"
+   ]
+  },
+  {
+   "id": "hair_girl11_2",
+   "collection": "core",
+   "slot": "hair",
+   "name": "A high ponytail",
+   "parts": [
+    {
+     "part": "front",
+     "file": "hair/core_hair_girl11_2__front.webp",
+     "offset": [
+      146,
+      29
+     ],
+     "size": [
+      760,
+      777
+     ],
+     "z": 602,
+     "group": "head"
+    }
+   ],
+   "thumb": "hair/core_hair_girl11_2__thumb.webp",
+   "tags": [
+    "hair"
+   ],
+   "bodies": [
+    "girl11"
+   ]
+  },
+  {
+   "id": "hair_girl11_3",
+   "collection": "core",
+   "slot": "hair",
+   "name": "A short bob",
+   "parts": [
+    {
+     "part": "front",
+     "file": "hair/core_hair_girl11_3__front.webp",
+     "offset": [
+      152,
+      66
+     ],
+     "size": [
+      742,
+      641
+     ],
+     "z": 602,
+     "group": "head"
+    }
+   ],
+   "thumb": "hair/core_hair_girl11_3__thumb.webp",
+   "tags": [
+    "hair"
+   ],
+   "bodies": [
+    "girl11"
+   ]
+  },
+  {
+   "id": "hair_girl11_4",
+   "collection": "core",
+   "slot": "hair",
+   "name": "Long wavy hair to the middle of the back",
+   "parts": [
+    {
+     "part": "front",
+     "file": "hair/core_hair_girl11_4__front.webp",
+     "offset": [
+      103,
+      67
+     ],
+     "size": [
+      846,
+      1005
+     ],
+     "z": 602,
+     "group": "head"
+    }
+   ],
+   "thumb": "hair/core_hair_girl11_4__thumb.webp",
+   "tags": [
+    "hair"
+   ],
+   "bodies": [
+    "girl11"
+   ]
+  },
+  {
+   "id": "hair_girl11_5",
+   "collection": "core",
+   "slot": "hair",
+   "name": "A neat bun at the back of the head",
+   "parts": [
+    {
+     "part": "front",
+     "file": "hair/core_hair_girl11_5__front.webp",
+     "offset": [
+      248,
+      24
+     ],
+     "size": [
+      538,
+      662
+     ],
+     "z": 602,
+     "group": "head"
+    }
+   ],
+   "thumb": "hair/core_hair_girl11_5__thumb.webp",
+   "tags": [
+    "hair"
+   ],
+   "bodies": [
+    "girl11"
+   ]
+  },
+  {
+   "id": "hair_girl11_6",
+   "collection": "core",
+   "slot": "hair",
+   "name": "Two long plaits",
+   "parts": [
+    {
+     "part": "front",
+     "file": "hair/core_hair_girl11_6__front.webp",
+     "offset": [
+      237,
+      70
+     ],
+     "size": [
+      580,
+      1187
+     ],
+     "z": 602,
+     "group": "head"
+    }
+   ],
+   "thumb": "hair/core_hair_girl11_6__thumb.webp",
+   "tags": [
+    "hair"
+   ],
+   "bodies": [
+    "girl11"
+   ]
+  },
+  {
+   "id": "hair_girl6_1",
+   "collection": "core",
+   "slot": "hair",
+   "name": "Two high pigtails",
+   "parts": [
+    {
+     "part": "front",
+     "file": "hair/core_hair_girl6_1__front.webp",
+     "offset": [
+      69,
+      96
+     ],
+     "size": [
+      903,
+      755
+     ],
+     "z": 602,
+     "group": "head"
+    }
+   ],
+   "thumb": "hair/core_hair_girl6_1__thumb.webp",
+   "tags": [
+    "hair"
+   ],
+   "bodies": [
+    "girl6"
+   ]
+  },
+  {
+   "id": "hair_girl6_2",
+   "collection": "core",
+   "slot": "hair",
+   "name": "A short bob",
+   "parts": [
+    {
+     "part": "front",
+     "file": "hair/core_hair_girl6_2__front.webp",
+     "offset": [
+      199,
+      108
+     ],
+     "size": [
+      659,
+      633
+     ],
+     "z": 602,
+     "group": "head"
+    }
+   ],
+   "thumb": "hair/core_hair_girl6_2__thumb.webp",
+   "tags": [
+    "hair"
+   ],
+   "bodies": [
+    "girl6"
+   ]
+  },
+  {
+   "id": "hair_girl6_3",
+   "collection": "core",
+   "slot": "hair",
+   "name": "Two short plaits tied",
+   "parts": [
+    {
+     "part": "front",
+     "file": "hair/core_hair_girl6_3__front.webp",
+     "offset": [
+      237,
+      116
+     ],
+     "size": [
+      575,
+      920
+     ],
+     "z": 602,
+     "group": "head"
+    }
+   ],
+   "thumb": "hair/core_hair_girl6_3__thumb.webp",
+   "tags": [
+    "hair"
+   ],
+   "bodies": [
+    "girl6"
+   ]
+  },
+  {
+   "id": "hair_girl6_4",
+   "collection": "core",
+   "slot": "hair",
+   "name": "A high bun",
+   "parts": [
+    {
+     "part": "front",
+     "file": "hair/core_hair_girl6_4__front.webp",
+     "offset": [
+      272,
+      2
+     ],
+     "size": [
+      515,
+      717
+     ],
+     "z": 602,
+     "group": "head"
+    }
+   ],
+   "thumb": "hair/core_hair_girl6_4__thumb.webp",
+   "tags": [
+    "hair"
+   ],
+   "bodies": [
+    "girl6"
+   ]
+  },
+  {
+   "id": "hair_girl6_5",
+   "collection": "core",
+   "slot": "hair",
+   "name": "Long straight hair to the shoulders",
+   "parts": [
+    {
+     "part": "front",
+     "file": "hair/core_hair_girl6_5__front.webp",
+     "offset": [
+      104,
+      116
+     ],
+     "size": [
+      840,
+      1072
+     ],
+     "z": 602,
+     "group": "head"
+    }
+   ],
+   "thumb": "hair/core_hair_girl6_5__thumb.webp",
+   "tags": [
+    "hair"
+   ],
+   "bodies": [
+    "girl6"
+   ]
+  },
+  {
+   "id": "hair_girl6_6",
+   "collection": "core",
+   "slot": "hair",
+   "name": "Soft curly hair to the shoulders",
+   "parts": [
+    {
+     "part": "front",
+     "file": "hair/core_hair_girl6_6__front.webp",
+     "offset": [
+      123,
+      108
+     ],
+     "size": [
+      814,
+      754
+     ],
+     "z": 602,
+     "group": "head"
+    }
+   ],
+   "thumb": "hair/core_hair_girl6_6__thumb.webp",
+   "tags": [
+    "hair"
+   ],
+   "bodies": [
+    "girl6"
+   ]
+  },
+  {
+   "id": "we_top_tee_stripe_woman20",
+   "collection": "we",
+   "slot": "top",
+   "name": "Stripy Tee",
+   "parts": [
+    {
+     "part": "main",
+     "file": "wardrobe/we/we_top_tee_stripe_woman20__main.webp",
+     "offset": [
+      260,
+      503
+     ],
+     "size": [
+      520,
+      661
+     ],
+     "z": 312,
+     "group": "body"
+    }
+   ],
+   "thumb": "wardrobe/we/we_top_tee_stripe_woman20__thumb.webp",
+   "tags": [
+    "western",
+    "everyday"
+   ],
+   "bodies": [
+    "woman20"
+   ]
+  },
+  {
+   "id": "we_top_sweater_woman_woman20",
+   "collection": "we",
+   "slot": "top",
+   "name": "Cosy Jumper",
+   "parts": [
+    {
+     "part": "main",
+     "file": "wardrobe/we/we_top_sweater_woman_woman20__main.webp",
+     "offset": [
+      208,
+      489
+     ],
+     "size": [
+      618,
+      713
+     ],
+     "z": 312,
+     "group": "body"
+    }
+   ],
+   "thumb": "wardrobe/we/we_top_sweater_woman_woman20__thumb.webp",
+   "tags": [
+    "western",
+    "winter"
+   ],
+   "bodies": [
+    "woman20"
+   ]
+  },
+  {
+   "id": "we_top_shirt_denim_w_woman20",
+   "collection": "we",
+   "slot": "top",
+   "name": "Denim Shirt",
+   "parts": [
+    {
+     "part": "main",
+     "file": "wardrobe/we/we_top_shirt_denim_w_woman20__main.webp",
+     "offset": [
+      243,
+      466
+     ],
+     "size": [
+      557,
+      833
+     ],
+     "z": 312,
+     "group": "body"
+    }
+   ],
+   "thumb": "wardrobe/we/we_top_shirt_denim_w_woman20__thumb.webp",
+   "tags": [
+    "western",
+    "everyday"
+   ],
+   "bodies": [
+    "woman20"
+   ]
+  },
+  {
+   "id": "in_top_kurti_short_woman20",
+   "collection": "in",
+   "slot": "top",
+   "name": "Short Kurti",
+   "parts": [
+    {
+     "part": "main",
+     "file": "wardrobe/in/in_top_kurti_short_woman20__main.webp",
+     "offset": [
+      240,
+      512
+     ],
+     "size": [
+      563,
+      1243
+     ],
+     "z": 312,
+     "group": "body"
+    }
+   ],
+   "thumb": "wardrobe/in/in_top_kurti_short_woman20__thumb.webp",
+   "tags": [
+    "indian",
+    "everyday"
+   ],
+   "bodies": [
+    "woman20"
+   ]
+  },
+  {
+   "id": "we_top_cardigan_woman_woman20",
+   "collection": "we",
+   "slot": "top",
+   "name": "Cardigan",
+   "parts": [
+    {
+     "part": "main",
+     "file": "wardrobe/we/we_top_cardigan_woman_woman20__main.webp",
+     "offset": [
+      210,
+      496
+     ],
+     "size": [
+      617,
+      894
+     ],
+     "z": 312,
+     "group": "body"
+    }
+   ],
+   "thumb": "wardrobe/we/we_top_cardigan_woman_woman20__thumb.webp",
+   "tags": [
+    "western",
+    "smart"
+   ],
+   "bodies": [
+    "woman20"
+   ]
+  },
+  {
+   "id": "we_top_hoodie_woman_woman20",
+   "collection": "we",
+   "slot": "top",
+   "name": "Hoodie",
+   "parts": [
+    {
+     "part": "main",
+     "file": "wardrobe/we/we_top_hoodie_woman_woman20__main.webp",
+     "offset": [
+      207,
+      429
+     ],
+     "size": [
+      624,
+      932
+     ],
+     "z": 312,
+     "group": "body"
+    }
+   ],
+   "thumb": "wardrobe/we/we_top_hoodie_woman_woman20__thumb.webp",
+   "tags": [
+    "western",
+    "sporty"
+   ],
+   "bodies": [
+    "woman20"
+   ]
+  },
+  {
+   "id": "we_bottom_skirt_midi_w_woman20",
+   "collection": "we",
+   "slot": "bottom",
+   "name": "Midi Skirt",
+   "parts": [
+    {
+     "part": "main",
+     "file": "wardrobe/we/we_bottom_skirt_midi_w_woman20__main.webp",
+     "offset": [
+      219,
+      916
+     ],
+     "size": [
+      599,
+      837
+     ],
+     "z": 302,
+     "group": "body"
+    }
+   ],
+   "thumb": "wardrobe/we/we_bottom_skirt_midi_w_woman20__thumb.webp",
+   "tags": [
+    "western",
+    "everyday"
+   ],
+   "bodies": [
+    "woman20"
+   ]
+  },
+  {
+   "id": "we_bottom_trousers_wide_woman20",
+   "collection": "we",
+   "slot": "bottom",
+   "name": "Wide Trousers",
+   "parts": [
+    {
+     "part": "main",
+     "file": "wardrobe/we/we_bottom_trousers_wide_woman20__main.webp",
+     "offset": [
+      262,
+      916
+     ],
+     "size": [
+      518,
+      1008
+     ],
+     "z": 302,
+     "group": "body"
+    }
+   ],
+   "thumb": "wardrobe/we/we_bottom_trousers_wide_woman20__thumb.webp",
+   "tags": [
+    "western",
+    "smart"
+   ],
+   "bodies": [
+    "woman20"
+   ]
+  },
+  {
+   "id": "in_bottom_palazzo_w_woman20",
+   "collection": "in",
+   "slot": "bottom",
+   "name": "Palazzo",
+   "parts": [
+    {
+     "part": "main",
+     "file": "wardrobe/in/in_bottom_palazzo_w_woman20__main.webp",
+     "offset": [
+      301,
+      1022
+     ],
+     "size": [
+      433,
+      920
+     ],
+     "z": 302,
+     "group": "body"
+    }
+   ],
+   "thumb": "wardrobe/in/in_bottom_palazzo_w_woman20__thumb.webp",
+   "tags": [
+    "indian",
+    "everyday"
+   ],
+   "bodies": [
+    "woman20"
+   ]
+  },
+  {
+   "id": "we_bottom_joggers_w_woman20",
+   "collection": "we",
+   "slot": "bottom",
+   "name": "Joggers",
+   "parts": [
+    {
+     "part": "main",
+     "file": "wardrobe/we/we_bottom_joggers_w_woman20__main.webp",
+     "offset": [
+      304,
+      1016
+     ],
+     "size": [
+      487,
+      875
+     ],
+     "z": 302,
+     "group": "body"
+    }
+   ],
+   "thumb": "wardrobe/we/we_bottom_joggers_w_woman20__thumb.webp",
+   "tags": [
+    "western",
+    "sporty"
+   ],
+   "bodies": [
+    "woman20"
+   ]
+  },
+  {
+   "id": "we_bottom_skirt_denim_w_woman20",
+   "collection": "we",
+   "slot": "bottom",
+   "name": "Denim Skirt",
+   "parts": [
+    {
+     "part": "main",
+     "file": "wardrobe/we/we_bottom_skirt_denim_w_woman20__main.webp",
+     "offset": [
+      233,
+      916
+     ],
+     "size": [
+      575,
+      659
+     ],
+     "z": 302,
+     "group": "body"
+    }
+   ],
+   "thumb": "wardrobe/we/we_bottom_skirt_denim_w_woman20__thumb.webp",
+   "tags": [
+    "western",
+    "everyday"
+   ],
+   "bodies": [
+    "woman20"
+   ]
+  },
+  {
+   "id": "in_dress_saree_blue_woman20",
+   "collection": "in",
+   "slot": "dress",
+   "name": "Saree",
+   "parts": [
+    {
+     "part": "main",
+     "file": "wardrobe/in/in_dress_saree_blue_woman20__main.webp",
+     "offset": [
+      283,
+      502
+     ],
+     "size": [
+      513,
+      1488
+     ],
+     "z": 322,
+     "group": "body"
+    }
+   ],
+   "thumb": "wardrobe/in/in_dress_saree_blue_woman20__thumb.webp",
+   "tags": [
+    "indian",
+    "cultural",
+    "festive"
+   ],
+   "bodies": [
+    "woman20"
+   ]
+  },
+  {
+   "id": "jp_dress_kimono_w_woman20",
+   "collection": "jp",
+   "slot": "dress",
+   "name": "Kimono",
+   "parts": [
+    {
+     "part": "main",
+     "file": "wardrobe/jp/jp_dress_kimono_w_woman20__main.webp",
+     "offset": [
+      169,
+      470
+     ],
+     "size": [
+      707,
+      1411
+     ],
+     "z": 322,
+     "group": "body"
+    }
+   ],
+   "thumb": "wardrobe/jp/jp_dress_kimono_w_woman20__thumb.webp",
+   "tags": [
+    "japanese",
+    "cultural"
+   ],
+   "bodies": [
+    "woman20"
+   ]
+  },
+  {
+   "id": "we_dress_shirtdress_woman20",
+   "collection": "we",
+   "slot": "dress",
+   "name": "Shirt Dress",
+   "parts": [
+    {
+     "part": "main",
+     "file": "wardrobe/we/we_dress_shirtdress_woman20__main.webp",
+     "offset": [
+      240,
+      510
+     ],
+     "size": [
+      566,
+      1238
+     ],
+     "z": 322,
+     "group": "body"
+    }
+   ],
+   "thumb": "wardrobe/we/we_dress_shirtdress_woman20__thumb.webp",
+   "tags": [
+    "western",
+    "smart"
+   ],
+   "bodies": [
+    "woman20"
+   ]
+  },
+  {
+   "id": "we_shoes_sneakers_w_woman20",
+   "collection": "we",
+   "slot": "shoes",
+   "name": "White Sneakers",
+   "parts": [
+    {
+     "part": "main",
+     "file": "wardrobe/we/we_shoes_sneakers_w_woman20__main.webp",
+     "offset": [
+      406,
+      820
+     ],
+     "size": [
+      280,
+      1173
+     ],
+     "z": 232,
+     "group": "body"
+    }
+   ],
+   "thumb": "wardrobe/we/we_shoes_sneakers_w_woman20__thumb.webp",
+   "tags": [
+    "western",
+    "sporty"
+   ],
+   "bodies": [
+    "woman20"
+   ]
+  },
+  {
+   "id": "we_shoes_boots_w_woman20",
+   "collection": "we",
+   "slot": "shoes",
+   "name": "Ankle Boots",
+   "parts": [
+    {
+     "part": "main",
+     "file": "wardrobe/we/we_shoes_boots_w_woman20__main.webp",
+     "offset": [
+      267,
+      605
+     ],
+     "size": [
+      506,
+      1391
+     ],
+     "z": 232,
+     "group": "body"
+    }
+   ],
+   "thumb": "wardrobe/we/we_shoes_boots_w_woman20__thumb.webp",
+   "tags": [
+    "western",
+    "winter"
+   ],
+   "bodies": [
+    "woman20"
+   ]
+  },
+  {
+   "id": "we_shoes_sandals_w_woman20",
+   "collection": "we",
+   "slot": "shoes",
+   "name": "Sandals",
+   "parts": [
+    {
+     "part": "main",
+     "file": "wardrobe/we/we_shoes_sandals_w_woman20__main.webp",
+     "offset": [
+      393,
+      1912
+     ],
+     "size": [
+      40,
+      53
+     ],
+     "z": 232,
+     "group": "body"
+    }
+   ],
+   "thumb": "wardrobe/we/we_shoes_sandals_w_woman20__thumb.webp",
+   "tags": [
+    "western",
+    "summer"
+   ],
+   "bodies": [
+    "woman20"
+   ]
+  },
+  {
+   "id": "in_shoes_kolhapuri_w_woman20",
+   "collection": "in",
+   "slot": "shoes",
+   "name": "Kolhapuris",
+   "parts": [
+    {
+     "part": "main",
+     "file": "wardrobe/in/in_shoes_kolhapuri_w_woman20__main.webp",
+     "offset": [
+      403,
+      1157
+     ],
+     "size": [
+      226,
+      817
+     ],
+     "z": 232,
+     "group": "body"
+    }
+   ],
+   "thumb": "wardrobe/in/in_shoes_kolhapuri_w_woman20__thumb.webp",
+   "tags": [
+    "indian",
+    "everyday"
+   ],
+   "bodies": [
+    "woman20"
+   ]
+  },
+  {
+   "id": "we_top_tee_dad_dad",
+   "collection": "we",
+   "slot": "top",
+   "name": "Plain Tee",
+   "parts": [
+    {
+     "part": "main",
+     "file": "wardrobe/we/we_top_tee_dad_dad__main.webp",
+     "offset": [
+      204,
+      704
+     ],
+     "size": [
+      641,
+      857
+     ],
+     "z": 312,
+     "group": "body"
+    }
+   ],
+   "thumb": "wardrobe/we/we_top_tee_dad_dad__thumb.webp",
+   "tags": [
+    "western",
+    "everyday"
+   ],
+   "bodies": [
+    "dad"
+   ]
+  },
+  {
+   "id": "we_top_hoodie_dad_dad",
+   "collection": "we",
+   "slot": "top",
+   "name": "Hoodie",
+   "parts": [
+    {
+     "part": "main",
+     "file": "wardrobe/we/we_top_hoodie_dad_dad__main.webp",
+     "offset": [
+      154,
+      635
+     ],
+     "size": [
+      740,
+      868
+     ],
+     "z": 312,
+     "group": "body"
+    }
+   ],
+   "thumb": "wardrobe/we/we_top_hoodie_dad_dad__thumb.webp",
+   "tags": [
+    "western",
+    "sporty"
+   ],
+   "bodies": [
+    "dad"
+   ]
+  },
+  {
+   "id": "we_top_shirt_white_dad",
+   "collection": "we",
+   "slot": "top",
+   "name": "White Shirt",
+   "parts": [
+    {
+     "part": "main",
+     "file": "wardrobe/we/we_top_shirt_white_dad__main.webp",
+     "offset": [
+      165,
+      672
+     ],
+     "size": [
+      718,
+      881
+     ],
+     "z": 312,
+     "group": "body"
+    }
+   ],
+   "thumb": "wardrobe/we/we_top_shirt_white_dad__thumb.webp",
+   "tags": [
+    "western",
+    "smart"
+   ],
+   "bodies": [
+    "dad"
+   ]
+  },
+  {
+   "id": "we_bottom_shorts_dad_dad",
+   "collection": "we",
+   "slot": "bottom",
+   "name": "Shorts",
+   "parts": [
+    {
+     "part": "main",
+     "file": "wardrobe/we/we_bottom_shorts_dad_dad__main.webp",
+     "offset": [
+      291,
+      1256
+     ],
+     "size": [
+      472,
+      363
+     ],
+     "z": 302,
+     "group": "body"
+    }
+   ],
+   "thumb": "wardrobe/we/we_bottom_shorts_dad_dad__thumb.webp",
+   "tags": [
+    "western",
+    "summer"
+   ],
+   "bodies": [
+    "dad"
+   ]
+  },
+  {
+   "id": "we_bottom_joggers_dad_dad",
+   "collection": "we",
+   "slot": "bottom",
+   "name": "Joggers",
+   "parts": [
+    {
+     "part": "main",
+     "file": "wardrobe/we/we_bottom_joggers_dad_dad__main.webp",
+     "offset": [
+      306,
+      1215
+     ],
+     "size": [
+      436,
+      672
+     ],
+     "z": 302,
+     "group": "body"
+    }
+   ],
+   "thumb": "wardrobe/we/we_bottom_joggers_dad_dad__thumb.webp",
+   "tags": [
+    "western",
+    "sporty"
+   ],
+   "bodies": [
+    "dad"
+   ]
+  },
+  {
+   "id": "we_bottom_trousers_grey_dad",
+   "collection": "we",
+   "slot": "bottom",
+   "name": "Smart Trousers",
+   "parts": [
+    {
+     "part": "main",
+     "file": "wardrobe/we/we_bottom_trousers_grey_dad__main.webp",
+     "offset": [
+      311,
+      1143
+     ],
+     "size": [
+      426,
+      767
+     ],
+     "z": 302,
+     "group": "body"
+    }
+   ],
+   "thumb": "wardrobe/we/we_bottom_trousers_grey_dad__thumb.webp",
+   "tags": [
+    "western",
+    "smart"
+   ],
+   "bodies": [
+    "dad"
+   ]
+  },
+  {
+   "id": "in_bottom_pajama_dad_dad",
+   "collection": "in",
+   "slot": "bottom",
+   "name": "Pajama",
+   "parts": [
+    {
+     "part": "main",
+     "file": "wardrobe/in/in_bottom_pajama_dad_dad__main.webp",
+     "offset": [
+      295,
+      1094
+     ],
+     "size": [
+      466,
+      846
+     ],
+     "z": 302,
+     "group": "body"
+    }
+   ],
+   "thumb": "wardrobe/in/in_bottom_pajama_dad_dad__thumb.webp",
+   "tags": [
+    "indian",
+    "everyday"
+   ],
+   "bodies": [
+    "dad"
+   ]
+  },
+  {
+   "id": "in_dress_sherwani_dad_dad",
+   "collection": "in",
+   "slot": "dress",
+   "name": "Sherwani",
+   "parts": [
+    {
+     "part": "main",
+     "file": "wardrobe/in/in_dress_sherwani_dad_dad__main.webp",
+     "offset": [
+      157,
+      663
+     ],
+     "size": [
+      734,
+      1211
+     ],
+     "z": 322,
+     "group": "body"
+    }
+   ],
+   "thumb": "wardrobe/in/in_dress_sherwani_dad_dad__thumb.webp",
+   "tags": [
+    "indian",
+    "festive"
+   ],
+   "bodies": [
+    "dad"
+   ]
+  },
+  {
+   "id": "jp_dress_yukata_dad_dad",
+   "collection": "jp",
+   "slot": "dress",
+   "name": "Yukata",
+   "parts": [
+    {
+     "part": "main",
+     "file": "wardrobe/jp/jp_dress_yukata_dad_dad__main.webp",
+     "offset": [
+      101,
+      676
+     ],
+     "size": [
+      847,
+      1133
+     ],
+     "z": 322,
+     "group": "body"
+    }
+   ],
+   "thumb": "wardrobe/jp/jp_dress_yukata_dad_dad__thumb.webp",
+   "tags": [
+    "japanese",
+    "summer"
+   ],
+   "bodies": [
+    "dad"
+   ]
+  },
+  {
+   "id": "we_dress_tracksuit_dad_dad",
+   "collection": "we",
+   "slot": "dress",
+   "name": "Tracksuit",
+   "parts": [
+    {
+     "part": "main",
+     "file": "wardrobe/we/we_dress_tracksuit_dad_dad__main.webp",
+     "offset": [
+      160,
+      640
+     ],
+     "size": [
+      725,
+      1258
+     ],
+     "z": 322,
+     "group": "body"
+    }
+   ],
+   "thumb": "wardrobe/we/we_dress_tracksuit_dad_dad__thumb.webp",
+   "tags": [
+    "western",
+    "sporty"
+   ],
+   "bodies": [
+    "dad"
+   ]
+  },
+  {
+   "id": "we_dress_raincoat_dad_dad",
+   "collection": "we",
+   "slot": "dress",
+   "name": "Raincoat",
+   "parts": [
+    {
+     "part": "main",
+     "file": "wardrobe/we/we_dress_raincoat_dad_dad__main.webp",
+     "offset": [
+      140,
+      635
+     ],
+     "size": [
+      767,
+      1104
+     ],
+     "z": 322,
+     "group": "body"
+    }
+   ],
+   "thumb": "wardrobe/we/we_dress_raincoat_dad_dad__thumb.webp",
+   "tags": [
+    "western",
+    "rain"
+   ],
+   "bodies": [
+    "dad"
+   ]
+  },
+  {
+   "id": "we_shoes_boots_dad_dad",
+   "collection": "we",
+   "slot": "shoes",
+   "name": "Boots",
+   "parts": [
+    {
+     "part": "main",
+     "file": "wardrobe/we/we_shoes_boots_dad_dad__main.webp",
+     "offset": [
+      307,
+      1647
+     ],
+     "size": [
+      438,
+      340
+     ],
+     "z": 232,
+     "group": "body"
+    }
+   ],
+   "thumb": "wardrobe/we/we_shoes_boots_dad_dad__thumb.webp",
+   "tags": [
+    "western",
+    "winter"
+   ],
+   "bodies": [
+    "dad"
+   ]
+  },
+  {
+   "id": "we_shoes_sandals_dad_dad",
+   "collection": "we",
+   "slot": "shoes",
+   "name": "Sandals",
+   "parts": [
+    {
+     "part": "main",
+     "file": "wardrobe/we/we_shoes_sandals_dad_dad__main.webp",
+     "offset": [
+      295,
+      1252
+     ],
+     "size": [
+      413,
+      705
+     ],
+     "z": 232,
+     "group": "body"
+    }
+   ],
+   "thumb": "wardrobe/we/we_shoes_sandals_dad_dad__thumb.webp",
+   "tags": [
+    "western",
+    "summer"
+   ],
+   "bodies": [
+    "dad"
+   ]
+  },
+  {
+   "id": "in_shoes_mojari_dad_dad",
+   "collection": "in",
+   "slot": "shoes",
+   "name": "Mojaris",
+   "parts": [
+    {
+     "part": "main",
+     "file": "wardrobe/in/in_shoes_mojari_dad_dad__main.webp",
+     "offset": [
+      328,
+      1858
+     ],
+     "size": [
+      376,
+      124
+     ],
+     "z": 232,
+     "group": "body"
+    }
+   ],
+   "thumb": "wardrobe/in/in_shoes_mojari_dad_dad__thumb.webp",
+   "tags": [
+    "indian",
+    "festive"
+   ],
+   "bodies": [
+    "dad"
+   ]
+  },
+  {
+   "id": "we_shoes_oxford_dad_dad",
+   "collection": "we",
+   "slot": "shoes",
+   "name": "Smart Shoes",
+   "parts": [
+    {
+     "part": "main",
+     "file": "wardrobe/we/we_shoes_oxford_dad_dad__main.webp",
+     "offset": [
+      323,
+      1816
+     ],
+     "size": [
+      400,
+      171
+     ],
+     "z": 232,
+     "group": "body"
+    }
+   ],
+   "thumb": "wardrobe/we/we_shoes_oxford_dad_dad__thumb.webp",
+   "tags": [
+    "western",
+    "smart"
+   ],
+   "bodies": [
+    "dad"
+   ]
+  },
+  {
+   "id": "we_top_shirt_check_boy_boy7",
+   "collection": "we",
+   "slot": "top",
+   "name": "Check Shirt",
+   "parts": [
+    {
+     "part": "main",
+     "file": "wardrobe/we/we_top_shirt_check_boy_boy7__main.webp",
+     "offset": [
+      228,
+      690
+     ],
+     "size": [
+      606,
+      847
+     ],
+     "z": 312,
+     "group": "body"
+    }
+   ],
+   "thumb": "wardrobe/we/we_top_shirt_check_boy_boy7__thumb.webp",
+   "tags": [
+    "western",
+    "everyday"
+   ],
+   "bodies": [
+    "boy7"
+   ]
+  },
+  {
+   "id": "we_top_polo_boy_boy7",
+   "collection": "we",
+   "slot": "top",
+   "name": "Polo Shirt",
+   "parts": [
+    {
+     "part": "main",
+     "file": "wardrobe/we/we_top_polo_boy_boy7__main.webp",
+     "offset": [
+      247,
+      703
+     ],
+     "size": [
+      566,
+      829
+     ],
+     "z": 312,
+     "group": "body"
+    }
+   ],
+   "thumb": "wardrobe/we/we_top_polo_boy_boy7__thumb.webp",
+   "tags": [
+    "western",
+    "sporty"
+   ],
+   "bodies": [
+    "boy7"
+   ]
+  },
+  {
+   "id": "we_top_sweater_boy_boy7",
+   "collection": "we",
+   "slot": "top",
+   "name": "Stripy Jumper",
+   "parts": [
+    {
+     "part": "main",
+     "file": "wardrobe/we/we_top_sweater_boy_boy7__main.webp",
+     "offset": [
+      196,
+      708
+     ],
+     "size": [
+      661,
+      824
+     ],
+     "z": 312,
+     "group": "body"
+    }
+   ],
+   "thumb": "wardrobe/we/we_top_sweater_boy_boy7__thumb.webp",
+   "tags": [
+    "western",
+    "winter"
+   ],
+   "bodies": [
+    "boy7"
+   ]
+  },
+  {
+   "id": "we_top_tee_rocket_boy7",
+   "collection": "we",
+   "slot": "top",
+   "name": "Rocket Tee",
+   "parts": [
+    {
+     "part": "main",
+     "file": "wardrobe/we/we_top_tee_rocket_boy7__main.webp",
+     "offset": [
+      248,
+      734
+     ],
+     "size": [
+      565,
+      798
+     ],
+     "z": 312,
+     "group": "body"
+    }
+   ],
+   "thumb": "wardrobe/we/we_top_tee_rocket_boy7__thumb.webp",
+   "tags": [
+    "western",
+    "everyday"
+   ],
+   "bodies": [
+    "boy7"
+   ]
+  },
+  {
+   "id": "we_bottom_joggers_grey_boy7",
+   "collection": "we",
+   "slot": "bottom",
+   "name": "Joggers",
+   "parts": [
+    {
+     "part": "main",
+     "file": "wardrobe/we/we_bottom_joggers_grey_boy7__main.webp",
+     "offset": [
+      193,
+      919
+     ],
+     "size": [
+      653,
+      965
+     ],
+     "z": 302,
+     "group": "body"
+    }
+   ],
+   "thumb": "wardrobe/we/we_bottom_joggers_grey_boy7__thumb.webp",
+   "tags": [
+    "western",
+    "sporty"
+   ],
+   "bodies": [
+    "boy7"
+   ]
+  },
+  {
+   "id": "we_bottom_shorts_denim_boy_boy7",
+   "collection": "we",
+   "slot": "bottom",
+   "name": "Denim Shorts",
+   "parts": [
+    {
+     "part": "main",
+     "file": "wardrobe/we/we_bottom_shorts_denim_boy_boy7__main.webp",
+     "offset": [
+      293,
+      1213
+     ],
+     "size": [
+      475,
+      410
+     ],
+     "z": 302,
+     "group": "body"
+    }
+   ],
+   "thumb": "wardrobe/we/we_bottom_shorts_denim_boy_boy7__thumb.webp",
+   "tags": [
+    "western",
+    "summer"
+   ],
+   "bodies": [
+    "boy7"
+   ]
+  },
+  {
+   "id": "we_bottom_chinos_boy_boy7",
+   "collection": "we",
+   "slot": "bottom",
+   "name": "Chinos",
+   "parts": [
+    {
+     "part": "main",
+     "file": "wardrobe/we/we_bottom_chinos_boy_boy7__main.webp",
+     "offset": [
+      317,
+      1134
+     ],
+     "size": [
+      427,
+      752
+     ],
+     "z": 302,
+     "group": "body"
+    }
+   ],
+   "thumb": "wardrobe/we/we_bottom_chinos_boy_boy7__thumb.webp",
+   "tags": [
+    "western",
+    "smart"
+   ],
+   "bodies": [
+    "boy7"
+   ]
+  },
+  {
+   "id": "in_bottom_dhoti_boy_boy7",
+   "collection": "in",
+   "slot": "bottom",
+   "name": "Dhoti Pants",
+   "parts": [
+    {
+     "part": "main",
+     "file": "wardrobe/in/in_bottom_dhoti_boy_boy7__main.webp",
+     "offset": [
+      306,
+      1214
+     ],
+     "size": [
+      447,
+      699
+     ],
+     "z": 302,
+     "group": "body"
+    }
+   ],
+   "thumb": "wardrobe/in/in_bottom_dhoti_boy_boy7__thumb.webp",
+   "tags": [
+    "indian",
+    "festive"
+   ],
+   "bodies": [
+    "boy7"
+   ]
+  },
+  {
+   "id": "jp_dress_jinbei_boy_boy7",
+   "collection": "jp",
+   "slot": "dress",
+   "name": "Jinbei",
+   "parts": [
+    {
+     "part": "main",
+     "file": "wardrobe/jp/jp_dress_jinbei_boy_boy7__main.webp",
+     "offset": [
+      175,
+      699
+     ],
+     "size": [
+      714,
+      891
+     ],
+     "z": 322,
+     "group": "body"
+    }
+   ],
+   "thumb": "wardrobe/jp/jp_dress_jinbei_boy_boy7__thumb.webp",
+   "tags": [
+    "japanese",
+    "summer"
+   ],
+   "bodies": [
+    "boy7"
+   ]
+  },
+  {
+   "id": "we_dress_dungarees_boy_boy7",
+   "collection": "we",
+   "slot": "dress",
+   "name": "Dungarees",
+   "parts": [
+    {
+     "part": "main",
+     "file": "wardrobe/we/we_dress_dungarees_boy_boy7__main.webp",
+     "offset": [
+      245,
+      734
+     ],
+     "size": [
+      575,
+      804
+     ],
+     "z": 322,
+     "group": "body"
+    }
+   ],
+   "thumb": "wardrobe/we/we_dress_dungarees_boy_boy7__thumb.webp",
+   "tags": [
+    "western",
+    "playful"
+   ],
+   "bodies": [
+    "boy7"
+   ]
+  },
+  {
+   "id": "we_dress_raincoat_boy_boy7",
+   "collection": "we",
+   "slot": "dress",
+   "name": "Raincoat",
+   "parts": [
+    {
+     "part": "main",
+     "file": "wardrobe/we/we_dress_raincoat_boy_boy7__main.webp",
+     "offset": [
+      157,
+      656
+     ],
+     "size": [
+      737,
+      1298
+     ],
+     "z": 322,
+     "group": "body"
+    }
+   ],
+   "thumb": "wardrobe/we/we_dress_raincoat_boy_boy7__thumb.webp",
+   "tags": [
+    "western",
+    "rain"
+   ],
+   "bodies": [
+    "boy7"
+   ]
+  },
+  {
+   "id": "we_shoes_wellies_boy_boy7",
+   "collection": "we",
+   "slot": "shoes",
+   "name": "Wellies",
+   "parts": [
+    {
+     "part": "main",
+     "file": "wardrobe/we/we_shoes_wellies_boy_boy7__main.webp",
+     "offset": [
+      301,
+      739
+     ],
+     "size": [
+      453,
+      1246
+     ],
+     "z": 232,
+     "group": "body"
+    }
+   ],
+   "thumb": "wardrobe/we/we_shoes_wellies_boy_boy7__thumb.webp",
+   "tags": [
+    "western",
+    "rain"
+   ],
+   "bodies": [
+    "boy7"
+   ]
+  },
+  {
+   "id": "we_shoes_boots_boy_boy7",
+   "collection": "we",
+   "slot": "shoes",
+   "name": "Boots",
+   "parts": [
+    {
+     "part": "main",
+     "file": "wardrobe/we/we_shoes_boots_boy_boy7__main.webp",
+     "offset": [
+      301,
+      738
+     ],
+     "size": [
+      454,
+      1248
+     ],
+     "z": 232,
+     "group": "body"
+    }
+   ],
+   "thumb": "wardrobe/we/we_shoes_boots_boy_boy7__thumb.webp",
+   "tags": [
+    "western",
+    "winter"
+   ],
+   "bodies": [
+    "boy7"
+   ]
+  },
+  {
+   "id": "in_shoes_mojari_boy_boy7",
+   "collection": "in",
+   "slot": "shoes",
+   "name": "Mojaris",
+   "parts": [
+    {
+     "part": "main",
+     "file": "wardrobe/in/in_shoes_mojari_boy_boy7__main.webp",
+     "offset": [
+      301,
+      738
+     ],
+     "size": [
+      454,
+      1244
+     ],
+     "z": 232,
+     "group": "body"
+    }
+   ],
+   "thumb": "wardrobe/in/in_shoes_mojari_boy_boy7__thumb.webp",
+   "tags": [
+    "indian",
+    "festive"
+   ],
+   "bodies": [
+    "boy7"
+   ]
+  },
+  {
+   "id": "we_shoes_slipons_boy_boy7",
+   "collection": "we",
+   "slot": "shoes",
+   "name": "Slip-ons",
+   "parts": [
+    {
+     "part": "main",
+     "file": "wardrobe/we/we_shoes_slipons_boy_boy7__main.webp",
+     "offset": [
+      301,
+      738
+     ],
+     "size": [
+      454,
+      1242
+     ],
+     "z": 232,
+     "group": "body"
+    }
+   ],
+   "thumb": "wardrobe/we/we_shoes_slipons_boy_boy7__thumb.webp",
+   "tags": [
+    "western",
+    "everyday"
+   ],
+   "bodies": [
+    "boy7"
+   ]
+  },
+  {
+   "id": "we_top_bunny_hoodie_bunny",
+   "collection": "we",
+   "slot": "top",
+   "name": "Hoodie",
+   "parts": [
+    {
+     "part": "main",
+     "file": "wardrobe/we/we_top_bunny_hoodie_bunny__main.webp",
+     "offset": [
+      158,
+      546
+     ],
+     "size": [
+      727,
+      1285
+     ],
+     "z": 312,
+     "group": "body"
+    }
+   ],
+   "thumb": "wardrobe/we/we_top_bunny_hoodie_bunny__thumb.webp",
+   "tags": [
+    "western",
+    "sporty"
+   ],
+   "bodies": [
+    "bunny"
+   ]
+  },
+  {
+   "id": "we_top_bunny_sweater_bunny",
+   "collection": "we",
+   "slot": "top",
+   "name": "Jumper",
+   "parts": [
+    {
+     "part": "main",
+     "file": "wardrobe/we/we_top_bunny_sweater_bunny__main.webp",
+     "offset": [
+      151,
+      1053
+     ],
+     "size": [
+      742,
+      779
+     ],
+     "z": 312,
+     "group": "body"
+    }
+   ],
+   "thumb": "wardrobe/we/we_top_bunny_sweater_bunny__thumb.webp",
+   "tags": [
+    "western",
+    "winter"
+   ],
+   "bodies": [
+    "bunny"
+   ]
+  },
+  {
+   "id": "we_top_bunny_shirt_bunny",
+   "collection": "we",
+   "slot": "top",
+   "name": "Check Shirt",
+   "parts": [
+    {
+     "part": "main",
+     "file": "wardrobe/we/we_top_bunny_shirt_bunny__main.webp",
+     "offset": [
+      195,
+      1078
+     ],
+     "size": [
+      650,
+      623
+     ],
+     "z": 312,
+     "group": "body"
+    }
+   ],
+   "thumb": "wardrobe/we/we_top_bunny_shirt_bunny__thumb.webp",
+   "tags": [
+    "western",
+    "everyday"
+   ],
+   "bodies": [
+    "bunny"
+   ]
+  },
+  {
+   "id": "we_top_bunny_cardigan_bunny",
+   "collection": "we",
+   "slot": "top",
+   "name": "Cardigan",
+   "parts": [
+    {
+     "part": "main",
+     "file": "wardrobe/we/we_top_bunny_cardigan_bunny__main.webp",
+     "offset": [
+      141,
+      1007
+     ],
+     "size": [
+      760,
+      821
+     ],
+     "z": 312,
+     "group": "body"
+    }
+   ],
+   "thumb": "wardrobe/we/we_top_bunny_cardigan_bunny__thumb.webp",
+   "tags": [
+    "western",
+    "cosy"
+   ],
+   "bodies": [
+    "bunny"
+   ]
+  },
+  {
+   "id": "we_top_bunny_tee_heart_bunny",
+   "collection": "we",
+   "slot": "top",
+   "name": "Heart Tee",
+   "parts": [
+    {
+     "part": "main",
+     "file": "wardrobe/we/we_top_bunny_tee_heart_bunny__main.webp",
+     "offset": [
+      187,
+      941
+     ],
+     "size": [
+      654,
+      873
+     ],
+     "z": 312,
+     "group": "body"
+    }
+   ],
+   "thumb": "wardrobe/we/we_top_bunny_tee_heart_bunny__thumb.webp",
+   "tags": [
+    "western",
+    "everyday"
+   ],
+   "bodies": [
+    "bunny"
+   ]
+  },
+  {
+   "id": "we_bottom_bunny_shorts_bunny",
+   "collection": "we",
+   "slot": "bottom",
+   "name": "Shorts",
+   "parts": [
+    {
+     "part": "main",
+     "file": "wardrobe/we/we_bottom_bunny_shorts_bunny__main.webp",
+     "offset": [
+      246,
+      919
+     ],
+     "size": [
+      571,
+      939
+     ],
+     "z": 302,
+     "group": "body"
+    }
+   ],
+   "thumb": "wardrobe/we/we_bottom_bunny_shorts_bunny__thumb.webp",
+   "tags": [
+    "western",
+    "summer"
+   ],
+   "bodies": [
+    "bunny"
+   ]
+  },
+  {
+   "id": "we_bottom_bunny_jeans_bunny",
+   "collection": "we",
+   "slot": "bottom",
+   "name": "Jeans",
+   "parts": [
+    {
+     "part": "main",
+     "file": "wardrobe/we/we_bottom_bunny_jeans_bunny__main.webp",
+     "offset": [
+      257,
+      1323
+     ],
+     "size": [
+      550,
+      551
+     ],
+     "z": 302,
+     "group": "body"
+    }
+   ],
+   "thumb": "wardrobe/we/we_bottom_bunny_jeans_bunny__thumb.webp",
+   "tags": [
+    "western",
+    "everyday"
+   ],
+   "bodies": [
+    "bunny"
+   ]
+  },
+  {
+   "id": "we_bottom_bunny_tutu_bunny",
+   "collection": "we",
+   "slot": "bottom",
+   "name": "Tutu",
+   "parts": [
+    {
+     "part": "main",
+     "file": "wardrobe/we/we_bottom_bunny_tutu_bunny__main.webp",
+     "offset": [
+      67,
+      1331
+     ],
+     "size": [
+      922,
+      528
+     ],
+     "z": 302,
+     "group": "body"
+    }
+   ],
+   "thumb": "wardrobe/we/we_bottom_bunny_tutu_bunny__thumb.webp",
+   "tags": [
+    "western",
+    "party"
+   ],
+   "bodies": [
+    "bunny"
+   ]
+  },
+  {
+   "id": "we_bottom_bunny_dungaree_shorts_bunny",
+   "collection": "we",
+   "slot": "bottom",
+   "name": "Check Shorts",
+   "parts": [
+    {
+     "part": "main",
+     "file": "wardrobe/we/we_bottom_bunny_dungaree_shorts_bunny__main.webp",
+     "offset": [
+      225,
+      1390
+     ],
+     "size": [
+      594,
+      437
+     ],
+     "z": 302,
+     "group": "body"
+    }
+   ],
+   "thumb": "wardrobe/we/we_bottom_bunny_dungaree_shorts_bunny__thumb.webp",
+   "tags": [
+    "western",
+    "playful"
+   ],
+   "bodies": [
+    "bunny"
+   ]
+  },
+  {
+   "id": "we_bottom_bunny_leggings_bunny",
+   "collection": "we",
+   "slot": "bottom",
+   "name": "Leggings",
+   "parts": [
+    {
+     "part": "main",
+     "file": "wardrobe/we/we_bottom_bunny_leggings_bunny__main.webp",
+     "offset": [
+      249,
+      1379
+     ],
+     "size": [
+      566,
+      490
+     ],
+     "z": 302,
+     "group": "body"
+    }
+   ],
+   "thumb": "wardrobe/we/we_bottom_bunny_leggings_bunny__thumb.webp",
+   "tags": [
+    "western",
+    "sporty"
+   ],
+   "bodies": [
+    "bunny"
+   ]
+  },
+  {
+   "id": "we_dress_bunny_party_bunny",
+   "collection": "we",
+   "slot": "dress",
+   "name": "Party Dress",
+   "parts": [
+    {
+     "part": "main",
+     "file": "wardrobe/we/we_dress_bunny_party_bunny__main.webp",
+     "offset": [
+      188,
+      779
+     ],
+     "size": [
+      698,
+      1130
+     ],
+     "z": 322,
+     "group": "body"
+    }
+   ],
+   "thumb": "wardrobe/we/we_dress_bunny_party_bunny__thumb.webp",
+   "tags": [
+    "western",
+    "party"
+   ],
+   "bodies": [
+    "bunny"
+   ]
+  },
+  {
+   "id": "jp_dress_bunny_kimono_bunny",
+   "collection": "jp",
+   "slot": "dress",
+   "name": "Kimono",
+   "parts": [
+    {
+     "part": "main",
+     "file": "wardrobe/jp/jp_dress_bunny_kimono_bunny__main.webp",
+     "offset": [
+      151,
+      1087
+     ],
+     "size": [
+      739,
+      815
+     ],
+     "z": 322,
+     "group": "body"
+    }
+   ],
+   "thumb": "wardrobe/jp/jp_dress_bunny_kimono_bunny__thumb.webp",
+   "tags": [
+    "japanese",
+    "cultural"
+   ],
+   "bodies": [
+    "bunny"
+   ]
+  },
+  {
+   "id": "we_dress_bunny_pyjamas_bunny",
+   "collection": "we",
+   "slot": "dress",
+   "name": "Pyjamas",
+   "parts": [
+    {
+     "part": "main",
+     "file": "wardrobe/we/we_dress_bunny_pyjamas_bunny__main.webp",
+     "offset": [
+      147,
+      662
+     ],
+     "size": [
+      754,
+      1240
+     ],
+     "z": 322,
+     "group": "body"
+    }
+   ],
+   "thumb": "wardrobe/we/we_dress_bunny_pyjamas_bunny__thumb.webp",
+   "tags": [
+    "western",
+    "cosy"
+   ],
+   "bodies": [
+    "bunny"
+   ]
+  },
+  {
+   "id": "we_shoes_bunny_wellies_bunny",
+   "collection": "we",
+   "slot": "shoes",
+   "name": "Wellies",
+   "parts": [
+    {
+     "part": "main",
+     "file": "wardrobe/we/we_shoes_bunny_wellies_bunny__main.webp",
+     "offset": [
+      262,
+      1759
+     ],
+     "size": [
+      611,
+      204
+     ],
+     "z": 232,
+     "group": "body"
+    }
+   ],
+   "thumb": "wardrobe/we/we_shoes_bunny_wellies_bunny__thumb.webp",
+   "tags": [
+    "western",
+    "rain"
+   ],
+   "bodies": [
+    "bunny"
+   ]
+  },
+  {
+   "id": "we_shoes_bunny_boots_bunny",
+   "collection": "we",
+   "slot": "shoes",
+   "name": "Boots",
+   "parts": [
+    {
+     "part": "main",
+     "file": "wardrobe/we/we_shoes_bunny_boots_bunny__main.webp",
+     "offset": [
+      269,
+      1759
+     ],
+     "size": [
+      604,
+      201
+     ],
+     "z": 232,
+     "group": "body"
+    }
+   ],
+   "thumb": "wardrobe/we/we_shoes_bunny_boots_bunny__thumb.webp",
+   "tags": [
+    "western",
+    "winter"
+   ],
+   "bodies": [
+    "bunny"
+   ]
+  },
+  {
+   "id": "we_shoes_bunny_sandals_bunny",
+   "collection": "we",
+   "slot": "shoes",
+   "name": "Sandals",
+   "parts": [
+    {
+     "part": "main",
+     "file": "wardrobe/we/we_shoes_bunny_sandals_bunny__main.webp",
+     "offset": [
+      257,
+      1759
+     ],
+     "size": [
+      634,
+      188
+     ],
+     "z": 232,
+     "group": "body"
+    }
+   ],
+   "thumb": "wardrobe/we/we_shoes_bunny_sandals_bunny__thumb.webp",
+   "tags": [
+    "western",
+    "summer"
+   ],
+   "bodies": [
+    "bunny"
+   ]
+  },
+  {
+   "id": "we_shoes_bunny_slippers_bunny",
+   "collection": "we",
+   "slot": "shoes",
+   "name": "Slippers",
+   "parts": [
+    {
+     "part": "main",
+     "file": "wardrobe/we/we_shoes_bunny_slippers_bunny__main.webp",
+     "offset": [
+      196,
+      1759
+     ],
+     "size": [
+      629,
+      189
+     ],
+     "z": 232,
+     "group": "body"
+    }
+   ],
+   "thumb": "wardrobe/we/we_shoes_bunny_slippers_bunny__thumb.webp",
+   "tags": [
+    "western",
+    "cosy"
+   ],
+   "bodies": [
+    "bunny"
+   ]
+  },
+  {
+   "id": "we_shoes_bunny_maryjane_bunny",
+   "collection": "we",
+   "slot": "shoes",
+   "name": "Mary Janes",
+   "parts": [
+    {
+     "part": "main",
+     "file": "wardrobe/we/we_shoes_bunny_maryjane_bunny__main.webp",
+     "offset": [
+      292,
+      1759
+     ],
+     "size": [
+      590,
+      204
+     ],
+     "z": 232,
+     "group": "body"
+    }
+   ],
+   "thumb": "wardrobe/we/we_shoes_bunny_maryjane_bunny__thumb.webp",
+   "tags": [
+    "western",
+    "party"
+   ],
+   "bodies": [
+    "bunny"
+   ]
+  },
+  {
+   "id": "we_shoes_bunny_sneakers2_bunny",
+   "collection": "we",
+   "slot": "shoes",
+   "name": "Sneakers",
+   "parts": [
+    {
+     "part": "main",
+     "file": "wardrobe/we/we_shoes_bunny_sneakers2_bunny__main.webp",
+     "offset": [
+      276,
+      1759
+     ],
+     "size": [
+      582,
+      166
+     ],
+     "z": 232,
+     "group": "body"
+    }
+   ],
+   "thumb": "wardrobe/we/we_shoes_bunny_sneakers2_bunny__thumb.webp",
+   "tags": [
+    "western",
+    "sporty"
+   ],
+   "bodies": [
+    "bunny"
+   ]
+  },
+  {
+   "id": "we_bag_cross_leather_woman20",
+   "collection": "we",
+   "slot": "handheld",
+   "name": "Crossbody Bag",
+   "parts": [
+    {
+     "part": "main",
+     "file": "wardrobe/we/we_bag_cross_leather_woman20__main.webp",
+     "offset": [
+      225,
+      503
+     ],
+     "size": [
+      446,
+      1021
+     ],
+     "z": 382,
+     "group": "body"
+    }
+   ],
+   "thumb": "wardrobe/we/we_bag_cross_leather_woman20__thumb.webp",
+   "tags": [
+    "bag"
+   ],
+   "bodies": [
+    "woman20"
+   ]
+  },
+  {
+   "id": "we_bag_cross_canvas_woman20",
+   "collection": "we",
+   "slot": "handheld",
+   "name": "Canvas Bag",
+   "parts": [
+    {
+     "part": "main",
+     "file": "wardrobe/we/we_bag_cross_canvas_woman20__main.webp",
+     "offset": [
+      208,
+      504
+     ],
+     "size": [
+      577,
+      1139
+     ],
+     "z": 382,
+     "group": "body"
+    }
+   ],
+   "thumb": "wardrobe/we/we_bag_cross_canvas_woman20__thumb.webp",
+   "tags": [
+    "bag"
+   ],
+   "bodies": [
+    "woman20"
+   ]
+  },
+  {
+   "id": "we_bag_cross_red_woman20",
+   "collection": "we",
+   "slot": "handheld",
+   "name": "Red Bag",
+   "parts": [
+    {
+     "part": "main",
+     "file": "wardrobe/we/we_bag_cross_red_woman20__main.webp",
+     "offset": [
+      276,
+      504
+     ],
+     "size": [
+      458,
+      864
+     ],
+     "z": 382,
+     "group": "body"
+    }
+   ],
+   "thumb": "wardrobe/we/we_bag_cross_red_woman20__thumb.webp",
+   "tags": [
+    "bag"
+   ],
+   "bodies": [
+    "woman20"
+   ]
+  },
+  {
+   "id": "in_bag_cross_embroidered_woman20",
+   "collection": "in",
+   "slot": "handheld",
+   "name": "Embroidered Bag",
+   "parts": [
+    {
+     "part": "main",
+     "file": "wardrobe/in/in_bag_cross_embroidered_woman20__main.webp",
+     "offset": [
+      372,
+      504
+     ],
+     "size": [
+      434,
+      716
+     ],
+     "z": 382,
+     "group": "body"
+    }
+   ],
+   "thumb": "wardrobe/in/in_bag_cross_embroidered_woman20__thumb.webp",
+   "tags": [
+    "bag"
+   ],
+   "bodies": [
+    "woman20"
+   ]
+  },
+  {
+   "id": "we_bag_cross_leather_dad",
+   "collection": "we",
+   "slot": "handheld",
+   "name": "Crossbody Bag",
+   "parts": [
+    {
+     "part": "main",
+     "file": "wardrobe/we/we_bag_cross_leather_dad__main.webp",
+     "offset": [
+      173,
+      712
+     ],
+     "size": [
+      701,
+      930
+     ],
+     "z": 382,
+     "group": "body"
+    }
+   ],
+   "thumb": "wardrobe/we/we_bag_cross_leather_dad__thumb.webp",
+   "tags": [
+    "bag"
+   ],
+   "bodies": [
+    "dad"
+   ]
+  },
+  {
+   "id": "we_bag_cross_canvas_dad",
+   "collection": "we",
+   "slot": "handheld",
+   "name": "Canvas Bag",
+   "parts": [
+    {
+     "part": "main",
+     "file": "wardrobe/we/we_bag_cross_canvas_dad__main.webp",
+     "offset": [
+      173,
+      710
+     ],
+     "size": [
+      651,
+      932
+     ],
+     "z": 382,
+     "group": "body"
+    }
+   ],
+   "thumb": "wardrobe/we/we_bag_cross_canvas_dad__thumb.webp",
+   "tags": [
+    "bag"
+   ],
+   "bodies": [
+    "dad"
+   ]
+  },
+  {
+   "id": "we_bag_cross_red_dad",
+   "collection": "we",
+   "slot": "handheld",
+   "name": "Red Bag",
+   "parts": [
+    {
+     "part": "main",
+     "file": "wardrobe/we/we_bag_cross_red_dad__main.webp",
+     "offset": [
+      249,
+      711
+     ],
+     "size": [
+      626,
+      806
+     ],
+     "z": 382,
+     "group": "body"
+    }
+   ],
+   "thumb": "wardrobe/we/we_bag_cross_red_dad__thumb.webp",
+   "tags": [
+    "bag"
+   ],
+   "bodies": [
+    "dad"
+   ]
+  },
+  {
+   "id": "in_bag_cross_embroidered_dad",
+   "collection": "in",
+   "slot": "handheld",
+   "name": "Embroidered Bag",
+   "parts": [
+    {
+     "part": "main",
+     "file": "wardrobe/in/in_bag_cross_embroidered_dad__main.webp",
+     "offset": [
+      173,
+      711
+     ],
+     "size": [
+      701,
+      931
+     ],
+     "z": 382,
+     "group": "body"
+    }
+   ],
+   "thumb": "wardrobe/in/in_bag_cross_embroidered_dad__thumb.webp",
+   "tags": [
+    "bag"
+   ],
+   "bodies": [
+    "dad"
+   ]
+  },
+  {
+   "id": "we_bag_cross_star_boy7",
+   "collection": "we",
+   "slot": "handheld",
+   "name": "Star Bag",
+   "parts": [
+    {
+     "part": "main",
+     "file": "wardrobe/we/we_bag_cross_star_boy7__main.webp",
+     "offset": [
+      199,
+      728
+     ],
+     "size": [
+      653,
+      914
+     ],
+     "z": 382,
+     "group": "body"
+    }
+   ],
+   "thumb": "wardrobe/we/we_bag_cross_star_boy7__thumb.webp",
+   "tags": [
+    "bag"
+   ],
+   "bodies": [
+    "boy7"
+   ]
+  },
+  {
+   "id": "we_bag_cross_strawberry_boy7",
+   "collection": "we",
+   "slot": "handheld",
+   "name": "Strawberry Bag",
+   "parts": [
+    {
+     "part": "main",
+     "file": "wardrobe/we/we_bag_cross_strawberry_boy7__main.webp",
+     "offset": [
+      199,
+      729
+     ],
+     "size": [
+      579,
+      913
+     ],
+     "z": 382,
+     "group": "body"
+    }
+   ],
+   "thumb": "wardrobe/we/we_bag_cross_strawberry_boy7__thumb.webp",
+   "tags": [
+    "bag"
+   ],
+   "bodies": [
+    "boy7"
+   ]
+  },
+  {
+   "id": "we_bag_cross_denim_boy7",
+   "collection": "we",
+   "slot": "handheld",
+   "name": "Denim Bag",
+   "parts": [
+    {
+     "part": "main",
+     "file": "wardrobe/we/we_bag_cross_denim_boy7__main.webp",
+     "offset": [
+      199,
+      724
+     ],
+     "size": [
+      579,
+      918
+     ],
+     "z": 382,
+     "group": "body"
+    }
+   ],
+   "thumb": "wardrobe/we/we_bag_cross_denim_boy7__thumb.webp",
+   "tags": [
+    "bag"
+   ],
+   "bodies": [
+    "boy7"
+   ]
+  },
+  {
+   "id": "we_bag_cross_cat_boy7",
+   "collection": "we",
+   "slot": "handheld",
+   "name": "Kitty Bag",
+   "parts": [
+    {
+     "part": "main",
+     "file": "wardrobe/we/we_bag_cross_cat_boy7__main.webp",
+     "offset": [
+      199,
+      728
+     ],
+     "size": [
+      653,
+      914
+     ],
+     "z": 382,
+     "group": "body"
+    }
+   ],
+   "thumb": "wardrobe/we/we_bag_cross_cat_boy7__thumb.webp",
+   "tags": [
+    "bag"
+   ],
+   "bodies": [
+    "boy7"
+   ]
+  },
+  {
+   "id": "we_bag_cross_star_bunny",
+   "collection": "we",
+   "slot": "handheld",
+   "name": "Star Bag",
+   "parts": [
+    {
+     "part": "main",
+     "file": "wardrobe/we/we_bag_cross_star_bunny__main.webp",
+     "offset": [
+      214,
+      917
+     ],
+     "size": [
+      682,
+      971
+     ],
+     "z": 382,
+     "group": "body"
+    }
+   ],
+   "thumb": "wardrobe/we/we_bag_cross_star_bunny__thumb.webp",
+   "tags": [
+    "bag"
+   ],
+   "bodies": [
+    "bunny"
+   ]
+  },
+  {
+   "id": "we_bag_cross_strawberry_bunny",
+   "collection": "we",
+   "slot": "handheld",
+   "name": "Strawberry Bag",
+   "parts": [
+    {
+     "part": "main",
+     "file": "wardrobe/we/we_bag_cross_strawberry_bunny__main.webp",
+     "offset": [
+      192,
+      916
+     ],
+     "size": [
+      709,
+      972
+     ],
+     "z": 382,
+     "group": "body"
+    }
+   ],
+   "thumb": "wardrobe/we/we_bag_cross_strawberry_bunny__thumb.webp",
+   "tags": [
+    "bag"
+   ],
+   "bodies": [
+    "bunny"
+   ]
+  },
+  {
+   "id": "we_bag_cross_denim_bunny",
+   "collection": "we",
+   "slot": "handheld",
+   "name": "Denim Bag",
+   "parts": [
+    {
+     "part": "main",
+     "file": "wardrobe/we/we_bag_cross_denim_bunny__main.webp",
+     "offset": [
+      161,
+      1052
+     ],
+     "size": [
+      741,
+      836
+     ],
+     "z": 382,
+     "group": "body"
+    }
+   ],
+   "thumb": "wardrobe/we/we_bag_cross_denim_bunny__thumb.webp",
+   "tags": [
+    "bag"
+   ],
+   "bodies": [
+    "bunny"
+   ]
+  },
+  {
+   "id": "we_bag_cross_cat_bunny",
+   "collection": "we",
+   "slot": "handheld",
+   "name": "Kitty Bag",
+   "parts": [
+    {
+     "part": "main",
+     "file": "wardrobe/we/we_bag_cross_cat_bunny__main.webp",
+     "offset": [
+      223,
+      917
+     ],
+     "size": [
+      677,
+      971
+     ],
+     "z": 382,
+     "group": "body"
+    }
+   ],
+   "thumb": "wardrobe/we/we_bag_cross_cat_bunny__thumb.webp",
+   "tags": [
+    "bag"
+   ],
+   "bodies": [
+    "bunny"
+   ]
+  },
+  {
+   "id": "we_necklace_heart_woman20",
+   "collection": "we",
+   "slot": "necklace",
+   "name": "Heart Necklace",
+   "parts": [
+    {
+     "part": "main",
+     "file": "wardrobe/we/we_necklace_heart_woman20__main.webp",
+     "offset": [
+      484,
+      582
+     ],
+     "size": [
+      79,
+      37
+     ],
+     "z": 362,
+     "group": "body"
+    }
+   ],
+   "thumb": "wardrobe/we/we_necklace_heart_woman20__thumb.webp",
+   "tags": [
+    "accessory"
+   ],
+   "bodies": [
+    "woman20"
+   ]
+  },
+  {
+   "id": "we_earrings_studs_woman20",
+   "collection": "we",
+   "slot": "earrings",
+   "name": "Star Studs",
+   "parts": [
+    {
+     "part": "main",
+     "file": "wardrobe/we/we_earrings_studs_woman20__main.webp",
+     "offset": [
+      350,
+      117
+     ],
+     "size": [
+      348,
+      256
+     ],
+     "z": 612,
+     "group": "head"
+    }
+   ],
+   "thumb": "wardrobe/we/we_earrings_studs_woman20__thumb.webp",
+   "tags": [
+    "accessory"
+   ],
+   "bodies": [
+    "woman20"
+   ],
+   "hideInViews": true
+  },
+  {
+   "id": "in_bangles_glass_woman20",
+   "collection": "in",
+   "slot": "bangles",
+   "name": "Glass Bangles",
+   "parts": [
+    {
+     "part": "main",
+     "file": "wardrobe/in/in_bangles_glass_woman20__main.webp",
+     "offset": [
+      226,
+      782
+     ],
+     "size": [
+      584,
+      452
+     ],
+     "z": 352,
+     "group": "body"
+    }
+   ],
+   "thumb": "wardrobe/in/in_bangles_glass_woman20__thumb.webp",
+   "tags": [
+    "accessory"
+   ],
+   "bodies": [
+    "woman20"
+   ]
+  },
+  {
+   "id": "we_hairacc_clips_woman20",
+   "collection": "we",
+   "slot": "hairAcc",
+   "name": "Hair Clips",
+   "parts": [
+    {
+     "part": "main",
+     "file": "wardrobe/we/we_hairacc_clips_woman20__main.webp",
+     "offset": [
+      350,
+      53
+     ],
+     "size": [
+      364,
+      238
+     ],
+     "z": 615,
+     "group": "head"
+    }
+   ],
+   "thumb": "wardrobe/we/we_hairacc_clips_woman20__thumb.webp",
+   "tags": [
+    "accessory"
+   ],
+   "bodies": [
+    "woman20"
+   ]
+  },
+  {
+   "id": "we_hairacc_cap_dad",
+   "collection": "we",
+   "slot": "hairAcc",
+   "name": "Cap",
+   "parts": [
+    {
+     "part": "main",
+     "file": "wardrobe/we/we_hairacc_cap_dad__main.webp",
+     "offset": [
+      273,
+      72
+     ],
+     "size": [
+      483,
+      218
+     ],
+     "z": 615,
+     "group": "head"
+    }
+   ],
+   "thumb": "wardrobe/we/we_hairacc_cap_dad__thumb.webp",
+   "tags": [
+    "accessory"
+   ],
+   "bodies": [
+    "dad"
+   ]
+  },
+  {
+   "id": "we_eyewear_sunglasses_dad",
+   "collection": "we",
+   "slot": "eyewear",
+   "name": "Sunglasses",
+   "parts": [
+    {
+     "part": "main",
+     "file": "wardrobe/we/we_eyewear_sunglasses_dad__main.webp",
+     "offset": [
+      254,
+      132
+     ],
+     "size": [
+      516,
+      531
+     ],
+     "z": 622,
+     "group": "head"
+    }
+   ],
+   "thumb": "wardrobe/we/we_eyewear_sunglasses_dad__thumb.webp",
+   "tags": [
+    "accessory"
+   ],
+   "bodies": [
+    "dad"
+   ]
+  },
+  {
+   "id": "we_bangles_watch_dad",
+   "collection": "we",
+   "slot": "bangles",
+   "name": "Watch",
+   "parts": [
+    {
+     "part": "main",
+     "file": "wardrobe/we/we_bangles_watch_dad__main.webp",
+     "offset": [
+      176,
+      712
+     ],
+     "size": [
+      699,
+      521
+     ],
+     "z": 352,
+     "group": "body"
+    }
+   ],
+   "thumb": "wardrobe/we/we_bangles_watch_dad__thumb.webp",
+   "tags": [
+    "accessory"
+   ],
+   "bodies": [
+    "dad"
+   ]
+  },
+  {
+   "id": "we_necklace_bowtie_dad",
+   "collection": "we",
+   "slot": "necklace",
+   "name": "Bow Tie",
+   "parts": [
+    {
+     "part": "main",
+     "file": "wardrobe/we/we_necklace_bowtie_dad__main.webp",
+     "offset": [
+      396,
+      672
+     ],
+     "size": [
+      275,
+      180
+     ],
+     "z": 362,
+     "group": "body"
+    }
+   ],
+   "thumb": "wardrobe/we/we_necklace_bowtie_dad__thumb.webp",
+   "tags": [
+    "accessory"
+   ],
+   "bodies": [
+    "dad"
+   ]
+  },
+  {
+   "id": "we_hairacc_cap_boy7",
+   "collection": "we",
+   "slot": "hairAcc",
+   "name": "Cap",
+   "parts": [
+    {
+     "part": "main",
+     "file": "wardrobe/we/we_hairacc_cap_boy7__main.webp",
+     "offset": [
+      256,
+      70
+     ],
+     "size": [
+      545,
+      344
+     ],
+     "z": 615,
+     "group": "head"
+    }
+   ],
+   "thumb": "wardrobe/we/we_hairacc_cap_boy7__thumb.webp",
+   "tags": [
+    "accessory"
+   ],
+   "bodies": [
+    "boy7"
+   ]
+  },
+  {
+   "id": "we_eyewear_sunglasses_boy7",
+   "collection": "we",
+   "slot": "eyewear",
+   "name": "Sunglasses",
+   "parts": [
+    {
+     "part": "main",
+     "file": "wardrobe/we/we_eyewear_sunglasses_boy7__main.webp",
+     "offset": [
+      207,
+      97
+     ],
+     "size": [
+      644,
+      669
+     ],
+     "z": 622,
+     "group": "head"
+    }
+   ],
+   "thumb": "wardrobe/we/we_eyewear_sunglasses_boy7__thumb.webp",
+   "tags": [
+    "accessory"
+   ],
+   "bodies": [
+    "boy7"
+   ]
+  },
+  {
+   "id": "we_bangles_watch_boy7",
+   "collection": "we",
+   "slot": "bangles",
+   "name": "Watch",
+   "parts": [
+    {
+     "part": "main",
+     "file": "wardrobe/we/we_bangles_watch_boy7__main.webp",
+     "offset": [
+      207,
+      656
+     ],
+     "size": [
+      647,
+      618
+     ],
+     "z": 352,
+     "group": "body"
+    }
+   ],
+   "thumb": "wardrobe/we/we_bangles_watch_boy7__thumb.webp",
+   "tags": [
+    "accessory"
+   ],
+   "bodies": [
+    "boy7"
+   ]
+  },
+  {
+   "id": "we_necklace_bowtie_boy7",
+   "collection": "we",
+   "slot": "necklace",
+   "name": "Bow Tie",
+   "parts": [
+    {
+     "part": "main",
+     "file": "wardrobe/we/we_necklace_bowtie_boy7__main.webp",
+     "offset": [
+      339,
+      694
+     ],
+     "size": [
+      334,
+      171
+     ],
+     "z": 362,
+     "group": "body"
+    }
+   ],
+   "thumb": "wardrobe/we/we_necklace_bowtie_boy7__thumb.webp",
+   "tags": [
+    "accessory"
+   ],
+   "bodies": [
+    "boy7"
+   ]
+  },
+  {
+   "id": "we_necklace_bunny_bell_bunny",
+   "collection": "we",
+   "slot": "necklace",
+   "name": "Bell Collar",
+   "parts": [
+    {
+     "part": "main",
+     "file": "wardrobe/we/we_necklace_bunny_bell_bunny__main.webp",
+     "offset": [
+      252,
+      1051
+     ],
+     "size": [
+      520,
+      223
+     ],
+     "z": 362,
+     "group": "body"
+    }
+   ],
+   "thumb": "wardrobe/we/we_necklace_bunny_bell_bunny__thumb.webp",
+   "tags": [
+    "accessory"
+   ],
+   "bodies": [
+    "bunny"
+   ]
+  },
+  {
+   "id": "we_eyewear_bunny_glasses_bunny",
+   "collection": "we",
+   "slot": "eyewear",
+   "name": "Glasses",
+   "parts": [
+    {
+     "part": "main",
+     "file": "wardrobe/we/we_eyewear_bunny_glasses_bunny__main.webp",
+     "offset": [
+      252,
+      609
+     ],
+     "size": [
+      520,
+      535
+     ],
+     "z": 622,
+     "group": "head"
+    }
+   ],
+   "thumb": "wardrobe/we/we_eyewear_bunny_glasses_bunny__thumb.webp",
+   "tags": [
+    "accessory"
+   ],
+   "bodies": [
+    "bunny"
+   ]
+  },
+  {
+   "id": "we_bangles_bunny_bunny",
+   "collection": "we",
+   "slot": "bangles",
+   "name": "Bracelet",
+   "parts": [
+    {
+     "part": "main",
+     "file": "wardrobe/we/we_bangles_bunny_bunny__main.webp",
+     "offset": [
+      114,
+      1020
+     ],
+     "size": [
+      796,
+      520
+     ],
+     "z": 352,
+     "group": "body"
+    }
+   ],
+   "thumb": "wardrobe/we/we_bangles_bunny_bunny__thumb.webp",
+   "tags": [
+    "accessory"
+   ],
+   "bodies": [
+    "bunny"
+   ]
+  },
+  {
+   "id": "we_necklace_bunny_scarf_bunny",
+   "collection": "we",
+   "slot": "necklace",
+   "name": "Scarf",
+   "parts": [
+    {
+     "part": "main",
+     "file": "wardrobe/we/we_necklace_bunny_scarf_bunny__main.webp",
+     "offset": [
+      252,
+      1053
+     ],
+     "size": [
+      520,
+      221
+     ],
+     "z": 362,
+     "group": "body"
+    }
+   ],
+   "thumb": "wardrobe/we/we_necklace_bunny_scarf_bunny__thumb.webp",
+   "tags": [
+    "accessory"
+   ],
+   "bodies": [
+    "bunny"
+   ]
+  },
+  {
+   "id": "core_makeupblush_pink_woman20",
+   "collection": "core",
+   "slot": "makeupBlush",
+   "name": "Pink Blush",
+   "parts": [
+    {
+     "part": "main",
+     "file": "wardrobe/core/core_makeupblush_pink_woman20__main.webp",
+     "offset": [
+      354,
+      53
+     ],
+     "size": [
+      341,
+      484
+     ],
+     "z": 530,
+     "group": "head"
+    }
+   ],
+   "thumb": "wardrobe/core/core_makeupblush_pink_woman20__thumb.webp",
+   "tags": [
+    "face"
+   ],
+   "bodies": [
+    "woman20"
+   ],
+   "hideInViews": true
+  },
+  {
+   "id": "core_makeuplip_rose_woman20",
+   "collection": "core",
+   "slot": "makeupLip",
+   "name": "Rose Lips",
+   "parts": [
+    {
+     "part": "main",
+     "file": "wardrobe/core/core_makeuplip_rose_woman20__main.webp",
+     "offset": [
+      355,
+      53
+     ],
+     "size": [
+      340,
+      484
+     ],
+     "z": 534,
+     "group": "head"
+    }
+   ],
+   "thumb": "wardrobe/core/core_makeuplip_rose_woman20__thumb.webp",
+   "tags": [
+    "face"
+   ],
+   "bodies": [
+    "woman20"
+   ],
+   "hideInViews": true
+  },
+  {
+   "id": "core_makeuplid_lilac_woman20",
+   "collection": "core",
+   "slot": "makeupLid",
+   "name": "Lilac Shimmer",
+   "parts": [
+    {
+     "part": "main",
+     "file": "wardrobe/core/core_makeuplid_lilac_woman20__main.webp",
+     "offset": [
+      355,
+      53
+     ],
+     "size": [
+      339,
+      484
+     ],
+     "z": 498,
+     "group": "head"
+    }
+   ],
+   "thumb": "wardrobe/core/core_makeuplid_lilac_woman20__thumb.webp",
+   "tags": [
+    "face"
+   ],
+   "bodies": [
+    "woman20"
+   ],
+   "hideInViews": true
+  },
+  {
+   "id": "core_makeupblush_makeup_sparkles_woman20",
+   "collection": "core",
+   "slot": "makeupBlush",
+   "name": "Face Sparkles",
+   "parts": [
+    {
+     "part": "main",
+     "file": "wardrobe/core/core_makeupblush_makeup_sparkles_woman20__main.webp",
+     "offset": [
+      346,
+      58
+     ],
+     "size": [
+      359,
+      479
+     ],
+     "z": 530,
+     "group": "head"
+    }
+   ],
+   "thumb": "wardrobe/core/core_makeupblush_makeup_sparkles_woman20__thumb.webp",
+   "tags": [
+    "face"
+   ],
+   "bodies": [
+    "woman20"
+   ],
+   "hideInViews": true
+  },
+  {
+   "id": "core_makeupblush_facepaint_tiger_dad",
+   "collection": "core",
+   "slot": "makeupBlush",
+   "name": "Tiger Stripes",
+   "parts": [
+    {
+     "part": "main",
+     "file": "wardrobe/core/core_makeupblush_facepaint_tiger_dad__main.webp",
+     "offset": [
+      264,
+      105
+     ],
+     "size": [
+      504,
+      638
+     ],
+     "z": 530,
+     "group": "head"
+    }
+   ],
+   "thumb": "wardrobe/core/core_makeupblush_facepaint_tiger_dad__thumb.webp",
+   "tags": [
+    "face"
+   ],
+   "bodies": [
+    "dad"
+   ],
+   "hideInViews": true
+  },
+  {
+   "id": "core_makeupblush_facepaint_superhero_dad",
+   "collection": "core",
+   "slot": "makeupBlush",
+   "name": "Hero Mask",
+   "parts": [
+    {
+     "part": "main",
+     "file": "wardrobe/core/core_makeupblush_facepaint_superhero_dad__main.webp",
+     "offset": [
+      265,
+      105
+     ],
+     "size": [
+      508,
+      638
+     ],
+     "z": 530,
+     "group": "head"
+    }
+   ],
+   "thumb": "wardrobe/core/core_makeupblush_facepaint_superhero_dad__thumb.webp",
+   "tags": [
+    "face"
+   ],
+   "bodies": [
+    "dad"
+   ],
+   "hideInViews": true
+  },
+  {
+   "id": "core_makeupblush_facepaint_stars_dad",
+   "collection": "core",
+   "slot": "makeupBlush",
+   "name": "Star Cheeks",
+   "parts": [
+    {
+     "part": "main",
+     "file": "wardrobe/core/core_makeupblush_facepaint_stars_dad__main.webp",
+     "offset": [
+      200,
+      87
+     ],
+     "size": [
+      542,
+      656
+     ],
+     "z": 530,
+     "group": "head"
+    }
+   ],
+   "thumb": "wardrobe/core/core_makeupblush_facepaint_stars_dad__thumb.webp",
+   "tags": [
+    "face"
+   ],
+   "bodies": [
+    "dad"
+   ],
+   "hideInViews": true
+  },
+  {
+   "id": "core_makeupblush_facepaint_rainbow_dad",
+   "collection": "core",
+   "slot": "makeupBlush",
+   "name": "Rainbow",
+   "parts": [
+    {
+     "part": "main",
+     "file": "wardrobe/core/core_makeupblush_facepaint_rainbow_dad__main.webp",
+     "offset": [
+      282,
+      105
+     ],
+     "size": [
+      485,
+      638
+     ],
+     "z": 530,
+     "group": "head"
+    }
+   ],
+   "thumb": "wardrobe/core/core_makeupblush_facepaint_rainbow_dad__thumb.webp",
+   "tags": [
+    "face"
+   ],
+   "bodies": [
+    "dad"
+   ],
+   "hideInViews": true
+  },
+  {
+   "id": "core_makeupblush_facepaint_tiger_boy7",
+   "collection": "core",
+   "slot": "makeupBlush",
+   "name": "Tiger Stripes",
+   "parts": [
+    {
+     "part": "main",
+     "file": "wardrobe/core/core_makeupblush_facepaint_tiger_boy7__main.webp",
+     "offset": [
+      247,
+      87
+     ],
+     "size": [
+      569,
+      676
+     ],
+     "z": 530,
+     "group": "head"
+    }
+   ],
+   "thumb": "wardrobe/core/core_makeupblush_facepaint_tiger_boy7__thumb.webp",
+   "tags": [
+    "face"
+   ],
+   "bodies": [
+    "boy7"
+   ],
+   "hideInViews": true
+  },
+  {
+   "id": "core_makeupblush_facepaint_superhero_boy7",
+   "collection": "core",
+   "slot": "makeupBlush",
+   "name": "Hero Mask",
+   "parts": [
+    {
+     "part": "main",
+     "file": "wardrobe/core/core_makeupblush_facepaint_superhero_boy7__main.webp",
+     "offset": [
+      247,
+      87
+     ],
+     "size": [
+      569,
+      676
+     ],
+     "z": 530,
+     "group": "head"
+    }
+   ],
+   "thumb": "wardrobe/core/core_makeupblush_facepaint_superhero_boy7__thumb.webp",
+   "tags": [
+    "face"
+   ],
+   "bodies": [
+    "boy7"
+   ],
+   "hideInViews": true
+  },
+  {
+   "id": "core_makeupblush_facepaint_stars_boy7",
+   "collection": "core",
+   "slot": "makeupBlush",
+   "name": "Star Cheeks",
+   "parts": [
+    {
+     "part": "main",
+     "file": "wardrobe/core/core_makeupblush_facepaint_stars_boy7__main.webp",
+     "offset": [
+      247,
+      87
+     ],
+     "size": [
+      569,
+      676
+     ],
+     "z": 530,
+     "group": "head"
+    }
+   ],
+   "thumb": "wardrobe/core/core_makeupblush_facepaint_stars_boy7__thumb.webp",
+   "tags": [
+    "face"
+   ],
+   "bodies": [
+    "boy7"
+   ],
+   "hideInViews": true
+  },
+  {
+   "id": "core_makeupblush_facepaint_rainbow_boy7",
+   "collection": "core",
+   "slot": "makeupBlush",
+   "name": "Rainbow",
+   "parts": [
+    {
+     "part": "main",
+     "file": "wardrobe/core/core_makeupblush_facepaint_rainbow_boy7__main.webp",
+     "offset": [
+      256,
+      87
+     ],
+     "size": [
+      528,
+      676
+     ],
+     "z": 530,
+     "group": "head"
+    }
+   ],
+   "thumb": "wardrobe/core/core_makeupblush_facepaint_rainbow_boy7__thumb.webp",
+   "tags": [
+    "face"
+   ],
+   "bodies": [
+    "boy7"
+   ],
+   "hideInViews": true
+  },
+  {
+   "id": "core_makeupblush_pink_girl11",
+   "collection": "core",
+   "slot": "makeupBlush",
+   "name": "Pink Blush",
+   "parts": [
+    {
+     "part": "main",
+     "file": "wardrobe/core/core_makeupblush_pink_girl11__main.webp",
+     "offset": [
+      240,
+      55
+     ],
+     "size": [
+      568,
+      680
+     ],
+     "z": 530,
+     "group": "head"
+    }
+   ],
+   "thumb": "wardrobe/core/core_makeupblush_pink_girl11__thumb.webp",
+   "tags": [
+    "face"
+   ],
+   "bodies": [
+    "girl11"
+   ],
+   "hideInViews": true
+  },
+  {
+   "id": "core_makeuplip_rose_girl11",
+   "collection": "core",
+   "slot": "makeupLip",
+   "name": "Rose Lips",
+   "parts": [
+    {
+     "part": "main",
+     "file": "wardrobe/core/core_makeuplip_rose_girl11__main.webp",
+     "offset": [
+      240,
+      55
+     ],
+     "size": [
+      568,
+      680
+     ],
+     "z": 534,
+     "group": "head"
+    }
+   ],
+   "thumb": "wardrobe/core/core_makeuplip_rose_girl11__thumb.webp",
+   "tags": [
+    "face"
+   ],
+   "bodies": [
+    "girl11"
+   ],
+   "hideInViews": true
+  },
+  {
+   "id": "core_makeuplid_lilac_girl11",
+   "collection": "core",
+   "slot": "makeupLid",
+   "name": "Lilac Shimmer",
+   "parts": [
+    {
+     "part": "main",
+     "file": "wardrobe/core/core_makeuplid_lilac_girl11__main.webp",
+     "offset": [
+      240,
+      55
+     ],
+     "size": [
+      568,
+      680
+     ],
+     "z": 498,
+     "group": "head"
+    }
+   ],
+   "thumb": "wardrobe/core/core_makeuplid_lilac_girl11__thumb.webp",
+   "tags": [
+    "face"
+   ],
+   "bodies": [
+    "girl11"
+   ],
+   "hideInViews": true
+  },
+  {
+   "id": "core_makeupblush_makeup_sparkles_girl11",
+   "collection": "core",
+   "slot": "makeupBlush",
+   "name": "Face Sparkles",
+   "parts": [
+    {
+     "part": "main",
+     "file": "wardrobe/core/core_makeupblush_makeup_sparkles_girl11__main.webp",
+     "offset": [
+      240,
+      55
+     ],
+     "size": [
+      568,
+      680
+     ],
+     "z": 530,
+     "group": "head"
+    }
+   ],
+   "thumb": "wardrobe/core/core_makeupblush_makeup_sparkles_girl11__thumb.webp",
+   "tags": [
+    "face"
+   ],
+   "bodies": [
+    "girl11"
+   ],
+   "hideInViews": true
+  },
+  {
+   "id": "core_makeupblush_pink_girl6",
+   "collection": "core",
+   "slot": "makeupBlush",
+   "name": "Pink Blush",
+   "parts": [
+    {
+     "part": "main",
+     "file": "wardrobe/core/core_makeupblush_pink_girl6__main.webp",
+     "offset": [
+      257,
+      119
+     ],
+     "size": [
+      481,
+      640
+     ],
+     "z": 530,
+     "group": "head"
+    }
+   ],
+   "thumb": "wardrobe/core/core_makeupblush_pink_girl6__thumb.webp",
+   "tags": [
+    "face"
+   ],
+   "bodies": [
+    "girl6"
+   ],
+   "hideInViews": true
+  },
+  {
+   "id": "core_makeuplip_rose_girl6",
+   "collection": "core",
+   "slot": "makeupLip",
+   "name": "Rose Lips",
+   "parts": [
+    {
+     "part": "main",
+     "file": "wardrobe/core/core_makeuplip_rose_girl6__main.webp",
+     "offset": [
+      271,
+      112
+     ],
+     "size": [
+      521,
+      647
+     ],
+     "z": 534,
+     "group": "head"
+    }
+   ],
+   "thumb": "wardrobe/core/core_makeuplip_rose_girl6__thumb.webp",
+   "tags": [
+    "face"
+   ],
+   "bodies": [
+    "girl6"
+   ],
+   "hideInViews": true
+  },
+  {
+   "id": "core_makeuplid_lilac_girl6",
+   "collection": "core",
+   "slot": "makeupLid",
+   "name": "Lilac Shimmer",
+   "parts": [
+    {
+     "part": "main",
+     "file": "wardrobe/core/core_makeuplid_lilac_girl6__main.webp",
+     "offset": [
+      254,
+      99
+     ],
+     "size": [
+      538,
+      660
+     ],
+     "z": 498,
+     "group": "head"
+    }
+   ],
+   "thumb": "wardrobe/core/core_makeuplid_lilac_girl6__thumb.webp",
+   "tags": [
+    "face"
+   ],
+   "bodies": [
+    "girl6"
+   ],
+   "hideInViews": true
+  },
+  {
+   "id": "core_makeupblush_makeup_sparkles_girl6",
+   "collection": "core",
+   "slot": "makeupBlush",
+   "name": "Face Sparkles",
+   "parts": [
+    {
+     "part": "main",
+     "file": "wardrobe/core/core_makeupblush_makeup_sparkles_girl6__main.webp",
+     "offset": [
+      272,
+      119
+     ],
+     "size": [
+      498,
+      640
+     ],
+     "z": 530,
+     "group": "head"
+    }
+   ],
+   "thumb": "wardrobe/core/core_makeupblush_makeup_sparkles_girl6__thumb.webp",
+   "tags": [
+    "face"
+   ],
+   "bodies": [
+    "girl6"
+   ],
+   "hideInViews": true
+  },
+  {
+   "id": "core_makeupblush_facepaint_tiger_bunny",
+   "collection": "core",
+   "slot": "makeupBlush",
+   "name": "Tiger Stripes",
+   "parts": [
+    {
+     "part": "main",
+     "file": "wardrobe/core/core_makeupblush_facepaint_tiger_bunny__main.webp",
+     "offset": [
+      200,
+      535
+     ],
+     "size": [
+      623,
+      600
+     ],
+     "z": 530,
+     "group": "head"
+    }
+   ],
+   "thumb": "wardrobe/core/core_makeupblush_facepaint_tiger_bunny__thumb.webp",
+   "tags": [
+    "face"
+   ],
+   "bodies": [
+    "bunny"
+   ],
+   "hideInViews": true
+  },
+  {
+   "id": "core_makeupblush_facepaint_superhero_bunny",
+   "collection": "core",
+   "slot": "makeupBlush",
+   "name": "Hero Mask",
+   "parts": [
+    {
+     "part": "main",
+     "file": "wardrobe/core/core_makeupblush_facepaint_superhero_bunny__main.webp",
+     "offset": [
+      200,
+      535
+     ],
+     "size": [
+      623,
+      600
+     ],
+     "z": 530,
+     "group": "head"
+    }
+   ],
+   "thumb": "wardrobe/core/core_makeupblush_facepaint_superhero_bunny__thumb.webp",
+   "tags": [
+    "face"
+   ],
+   "bodies": [
+    "bunny"
+   ],
+   "hideInViews": true
+  },
+  {
+   "id": "core_makeupblush_facepaint_stars_bunny",
+   "collection": "core",
+   "slot": "makeupBlush",
+   "name": "Star Cheeks",
+   "parts": [
+    {
+     "part": "main",
+     "file": "wardrobe/core/core_makeupblush_facepaint_stars_bunny__main.webp",
+     "offset": [
+      210,
+      535
+     ],
+     "size": [
+      613,
+      600
+     ],
+     "z": 530,
+     "group": "head"
+    }
+   ],
+   "thumb": "wardrobe/core/core_makeupblush_facepaint_stars_bunny__thumb.webp",
+   "tags": [
+    "face"
+   ],
+   "bodies": [
+    "bunny"
+   ],
+   "hideInViews": true
+  },
+  {
+   "id": "core_makeupblush_facepaint_rainbow_bunny",
+   "collection": "core",
+   "slot": "makeupBlush",
+   "name": "Rainbow",
+   "parts": [
+    {
+     "part": "main",
+     "file": "wardrobe/core/core_makeupblush_facepaint_rainbow_bunny__main.webp",
+     "offset": [
+      200,
+      535
+     ],
+     "size": [
+      623,
+      600
+     ],
+     "z": 530,
+     "group": "head"
+    }
+   ],
+   "thumb": "wardrobe/core/core_makeupblush_facepaint_rainbow_bunny__thumb.webp",
+   "tags": [
+    "face"
+   ],
+   "bodies": [
+    "bunny"
+   ],
+   "hideInViews": true
+  },
+  {
+   "id": "we_hairacc_bunny_5_bunny",
+   "collection": "we",
+   "slot": "hairAcc",
+   "name": "Beanie",
+   "parts": [
+    {
+     "part": "main",
+     "file": "wardrobe/we/we_hairacc_bunny_5_bunny__main.webp",
+     "offset": [
+      176,
+      105
+     ],
+     "size": [
+      683,
+      809
+     ],
+     "z": 615,
+     "group": "head"
+    }
+   ],
+   "thumb": "wardrobe/we/we_hairacc_bunny_5_bunny__thumb.webp",
+   "tags": [
+    "bunny"
+   ],
+   "bodies": [
+    "bunny"
+   ]
+  },
+  {
+   "id": "we_hairacc_bunny_6_bunny",
+   "collection": "we",
+   "slot": "hairAcc",
+   "name": "Tiara",
+   "parts": [
+    {
+     "part": "main",
+     "file": "wardrobe/we/we_hairacc_bunny_6_bunny__main.webp",
+     "offset": [
+      114,
+      105
+     ],
+     "size": [
+      807,
+      923
+     ],
+     "z": 615,
+     "group": "head"
+    }
+   ],
+   "thumb": "wardrobe/we/we_hairacc_bunny_6_bunny__thumb.webp",
+   "tags": [
+    "bunny"
+   ],
+   "bodies": [
+    "bunny"
+   ]
   }
  ],
  "face": {

@@ -1,0 +1,30 @@
+{
+  "id": "core_makeupblush_facepaint_stars_dad",
+  "collection": "core",
+  "slot": "makeupBlush",
+  "name": "Star Cheeks",
+  "parts": [
+    {
+      "part": "main",
+      "file": "wardrobe/core/core_makeupblush_facepaint_stars_dad__main.webp",
+      "offset": [
+        200,
+        87
+      ],
+      "size": [
+        542,
+        656
+      ],
+      "z": 530,
+      "group": "head"
+    }
+  ],
+  "thumb": "wardrobe/core/core_makeupblush_facepaint_stars_dad__thumb.webp",
+  "tags": [
+    "face"
+  ],
+  "bodies": [
+    "dad"
+  ],
+  "hideInViews": true
+}

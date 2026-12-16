@@ -1,0 +1,29 @@
+{
+  "id": "hair_girl6_6",
+  "collection": "core",
+  "slot": "hair",
+  "name": "Soft curly hair to the shoulders",
+  "parts": [
+    {
+      "part": "front",
+      "file": "hair/core_hair_girl6_6__front.webp",
+      "offset": [
+        123,
+        108
+      ],
+      "size": [
+        814,
+        754
+      ],
+      "z": 602,
+      "group": "head"
+    }
+  ],
+  "thumb": "hair/core_hair_girl6_6__thumb.webp",
+  "tags": [
+    "hair"
+  ],
+  "bodies": [
+    "girl6"
+  ]
+}

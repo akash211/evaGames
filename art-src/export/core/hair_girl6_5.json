@@ -1,0 +1,29 @@
+{
+  "id": "hair_girl6_5",
+  "collection": "core",
+  "slot": "hair",
+  "name": "Long straight hair to the shoulders",
+  "parts": [
+    {
+      "part": "front",
+      "file": "hair/core_hair_girl6_5__front.webp",
+      "offset": [
+        104,
+        116
+      ],
+      "size": [
+        840,
+        1072
+      ],
+      "z": 602,
+      "group": "head"
+    }
+  ],
+  "thumb": "hair/core_hair_girl6_5__thumb.webp",
+  "tags": [
+    "hair"
+  ],
+  "bodies": [
+    "girl6"
+  ]
+}

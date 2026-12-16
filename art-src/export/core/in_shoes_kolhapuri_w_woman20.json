@@ -1,0 +1,30 @@
+{
+  "id": "in_shoes_kolhapuri_w_woman20",
+  "collection": "in",
+  "slot": "shoes",
+  "name": "Kolhapuris",
+  "parts": [
+    {
+      "part": "main",
+      "file": "wardrobe/in/in_shoes_kolhapuri_w_woman20__main.webp",
+      "offset": [
+        403,
+        1157
+      ],
+      "size": [
+        226,
+        817
+      ],
+      "z": 232,
+      "group": "body"
+    }
+  ],
+  "thumb": "wardrobe/in/in_shoes_kolhapuri_w_woman20__thumb.webp",
+  "tags": [
+    "indian",
+    "everyday"
+  ],
+  "bodies": [
+    "woman20"
+  ]
+}

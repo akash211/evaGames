@@ -1,0 +1,29 @@
+{
+  "id": "we_eyewear_bunny_glasses_bunny",
+  "collection": "we",
+  "slot": "eyewear",
+  "name": "Glasses",
+  "parts": [
+    {
+      "part": "main",
+      "file": "wardrobe/we/we_eyewear_bunny_glasses_bunny__main.webp",
+      "offset": [
+        252,
+        609
+      ],
+      "size": [
+        520,
+        535
+      ],
+      "z": 622,
+      "group": "head"
+    }
+  ],
+  "thumb": "wardrobe/we/we_eyewear_bunny_glasses_bunny__thumb.webp",
+  "tags": [
+    "accessory"
+  ],
+  "bodies": [
+    "bunny"
+  ]
+}

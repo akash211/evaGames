@@ -1,0 +1,29 @@
+{
+  "id": "hair_dad_1",
+  "collection": "core",
+  "slot": "hair",
+  "name": "Short neat hair",
+  "parts": [
+    {
+      "part": "front",
+      "file": "hair/core_hair_dad_1__front.webp",
+      "offset": [
+        242,
+        64
+      ],
+      "size": [
+        543,
+        464
+      ],
+      "z": 602,
+      "group": "head"
+    }
+  ],
+  "thumb": "hair/core_hair_dad_1__thumb.webp",
+  "tags": [
+    "hair"
+  ],
+  "bodies": [
+    "dad"
+  ]
+}

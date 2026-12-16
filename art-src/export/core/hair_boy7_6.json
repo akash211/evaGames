@@ -1,0 +1,29 @@
+{
+  "id": "hair_boy7_6",
+  "collection": "core",
+  "slot": "hair",
+  "name": "Short hair swept up at the front",
+  "parts": [
+    {
+      "part": "front",
+      "file": "hair/core_hair_boy7_6__front.webp",
+      "offset": [
+        224,
+        64
+      ],
+      "size": [
+        605,
+        477
+      ],
+      "z": 602,
+      "group": "head"
+    }
+  ],
+  "thumb": "hair/core_hair_boy7_6__thumb.webp",
+  "tags": [
+    "hair"
+  ],
+  "bodies": [
+    "boy7"
+  ]
+}

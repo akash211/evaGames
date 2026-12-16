@@ -1,0 +1,30 @@
+{
+  "id": "jp_dress_jinbei_boy_boy7",
+  "collection": "jp",
+  "slot": "dress",
+  "name": "Jinbei",
+  "parts": [
+    {
+      "part": "main",
+      "file": "wardrobe/jp/jp_dress_jinbei_boy_boy7__main.webp",
+      "offset": [
+        175,
+        699
+      ],
+      "size": [
+        714,
+        891
+      ],
+      "z": 322,
+      "group": "body"
+    }
+  ],
+  "thumb": "wardrobe/jp/jp_dress_jinbei_boy_boy7__thumb.webp",
+  "tags": [
+    "japanese",
+    "summer"
+  ],
+  "bodies": [
+    "boy7"
+  ]
+}

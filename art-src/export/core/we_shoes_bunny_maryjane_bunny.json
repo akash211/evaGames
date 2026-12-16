@@ -1,0 +1,30 @@
+{
+  "id": "we_shoes_bunny_maryjane_bunny",
+  "collection": "we",
+  "slot": "shoes",
+  "name": "Mary Janes",
+  "parts": [
+    {
+      "part": "main",
+      "file": "wardrobe/we/we_shoes_bunny_maryjane_bunny__main.webp",
+      "offset": [
+        292,
+        1759
+      ],
+      "size": [
+        590,
+        204
+      ],
+      "z": 232,
+      "group": "body"
+    }
+  ],
+  "thumb": "wardrobe/we/we_shoes_bunny_maryjane_bunny__thumb.webp",
+  "tags": [
+    "western",
+    "party"
+  ],
+  "bodies": [
+    "bunny"
+  ]
+}

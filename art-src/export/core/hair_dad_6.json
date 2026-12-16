@@ -1,0 +1,29 @@
+{
+  "id": "hair_dad_6",
+  "collection": "core",
+  "slot": "hair",
+  "name": "Short hair",
+  "parts": [
+    {
+      "part": "front",
+      "file": "hair/core_hair_dad_6__front.webp",
+      "offset": [
+        228,
+        62
+      ],
+      "size": [
+        557,
+        467
+      ],
+      "z": 602,
+      "group": "head"
+    }
+  ],
+  "thumb": "hair/core_hair_dad_6__thumb.webp",
+  "tags": [
+    "hair"
+  ],
+  "bodies": [
+    "dad"
+  ]
+}

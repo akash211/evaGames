@@ -1,0 +1,30 @@
+{
+  "id": "we_dress_dungarees_boy_boy7",
+  "collection": "we",
+  "slot": "dress",
+  "name": "Dungarees",
+  "parts": [
+    {
+      "part": "main",
+      "file": "wardrobe/we/we_dress_dungarees_boy_boy7__main.webp",
+      "offset": [
+        245,
+        734
+      ],
+      "size": [
+        575,
+        804
+      ],
+      "z": 322,
+      "group": "body"
+    }
+  ],
+  "thumb": "wardrobe/we/we_dress_dungarees_boy_boy7__thumb.webp",
+  "tags": [
+    "western",
+    "playful"
+  ],
+  "bodies": [
+    "boy7"
+  ]
+}

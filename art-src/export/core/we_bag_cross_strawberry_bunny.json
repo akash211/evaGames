@@ -1,0 +1,29 @@
+{
+  "id": "we_bag_cross_strawberry_bunny",
+  "collection": "we",
+  "slot": "handheld",
+  "name": "Strawberry Bag",
+  "parts": [
+    {
+      "part": "main",
+      "file": "wardrobe/we/we_bag_cross_strawberry_bunny__main.webp",
+      "offset": [
+        192,
+        916
+      ],
+      "size": [
+        709,
+        972
+      ],
+      "z": 382,
+      "group": "body"
+    }
+  ],
+  "thumb": "wardrobe/we/we_bag_cross_strawberry_bunny__thumb.webp",
+  "tags": [
+    "bag"
+  ],
+  "bodies": [
+    "bunny"
+  ]
+}

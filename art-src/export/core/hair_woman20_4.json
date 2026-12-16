@@ -1,0 +1,29 @@
+{
+  "id": "hair_woman20_4",
+  "collection": "core",
+  "slot": "hair",
+  "name": "A shoulder-length bob",
+  "parts": [
+    {
+      "part": "front",
+      "file": "hair/core_hair_woman20_4__front.webp",
+      "offset": [
+        260,
+        59
+      ],
+      "size": [
+        524,
+        547
+      ],
+      "z": 602,
+      "group": "head"
+    }
+  ],
+  "thumb": "hair/core_hair_woman20_4__thumb.webp",
+  "tags": [
+    "hair"
+  ],
+  "bodies": [
+    "woman20"
+  ]
+}

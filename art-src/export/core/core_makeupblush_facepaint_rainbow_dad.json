@@ -1,0 +1,30 @@
+{
+  "id": "core_makeupblush_facepaint_rainbow_dad",
+  "collection": "core",
+  "slot": "makeupBlush",
+  "name": "Rainbow",
+  "parts": [
+    {
+      "part": "main",
+      "file": "wardrobe/core/core_makeupblush_facepaint_rainbow_dad__main.webp",
+      "offset": [
+        282,
+        105
+      ],
+      "size": [
+        485,
+        638
+      ],
+      "z": 530,
+      "group": "head"
+    }
+  ],
+  "thumb": "wardrobe/core/core_makeupblush_facepaint_rainbow_dad__thumb.webp",
+  "tags": [
+    "face"
+  ],
+  "bodies": [
+    "dad"
+  ],
+  "hideInViews": true
+}

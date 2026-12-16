@@ -1,0 +1,30 @@
+{
+  "id": "we_shoes_bunny_slippers_bunny",
+  "collection": "we",
+  "slot": "shoes",
+  "name": "Slippers",
+  "parts": [
+    {
+      "part": "main",
+      "file": "wardrobe/we/we_shoes_bunny_slippers_bunny__main.webp",
+      "offset": [
+        196,
+        1759
+      ],
+      "size": [
+        629,
+        189
+      ],
+      "z": 232,
+      "group": "body"
+    }
+  ],
+  "thumb": "wardrobe/we/we_shoes_bunny_slippers_bunny__thumb.webp",
+  "tags": [
+    "western",
+    "cosy"
+  ],
+  "bodies": [
+    "bunny"
+  ]
+}

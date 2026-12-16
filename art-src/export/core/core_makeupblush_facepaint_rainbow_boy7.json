@@ -1,0 +1,30 @@
+{
+  "id": "core_makeupblush_facepaint_rainbow_boy7",
+  "collection": "core",
+  "slot": "makeupBlush",
+  "name": "Rainbow",
+  "parts": [
+    {
+      "part": "main",
+      "file": "wardrobe/core/core_makeupblush_facepaint_rainbow_boy7__main.webp",
+      "offset": [
+        256,
+        87
+      ],
+      "size": [
+        528,
+        676
+      ],
+      "z": 530,
+      "group": "head"
+    }
+  ],
+  "thumb": "wardrobe/core/core_makeupblush_facepaint_rainbow_boy7__thumb.webp",
+  "tags": [
+    "face"
+  ],
+  "bodies": [
+    "boy7"
+  ],
+  "hideInViews": true
+}

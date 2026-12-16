@@ -1,0 +1,30 @@
+{
+  "id": "we_bottom_bunny_leggings_bunny",
+  "collection": "we",
+  "slot": "bottom",
+  "name": "Leggings",
+  "parts": [
+    {
+      "part": "main",
+      "file": "wardrobe/we/we_bottom_bunny_leggings_bunny__main.webp",
+      "offset": [
+        249,
+        1379
+      ],
+      "size": [
+        566,
+        490
+      ],
+      "z": 302,
+      "group": "body"
+    }
+  ],
+  "thumb": "wardrobe/we/we_bottom_bunny_leggings_bunny__thumb.webp",
+  "tags": [
+    "western",
+    "sporty"
+  ],
+  "bodies": [
+    "bunny"
+  ]
+}

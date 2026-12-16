@@ -1,0 +1,30 @@
+{
+  "id": "in_bottom_dhoti_boy_boy7",
+  "collection": "in",
+  "slot": "bottom",
+  "name": "Dhoti Pants",
+  "parts": [
+    {
+      "part": "main",
+      "file": "wardrobe/in/in_bottom_dhoti_boy_boy7__main.webp",
+      "offset": [
+        306,
+        1214
+      ],
+      "size": [
+        447,
+        699
+      ],
+      "z": 302,
+      "group": "body"
+    }
+  ],
+  "thumb": "wardrobe/in/in_bottom_dhoti_boy_boy7__thumb.webp",
+  "tags": [
+    "indian",
+    "festive"
+  ],
+  "bodies": [
+    "boy7"
+  ]
+}

@@ -1,0 +1,15 @@
+{
+  "part": "base",
+  "file": "avatar/model_girl11__haircap.webp",
+  "offset": [
+    143,
+    72
+  ],
+  "size": [
+    748,
+    1933
+  ],
+  "z": 200,
+  "group": "body",
+  "includesInnerwear": true
+}

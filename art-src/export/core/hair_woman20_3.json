@@ -1,0 +1,29 @@
+{
+  "id": "hair_woman20_3",
+  "collection": "core",
+  "slot": "hair",
+  "name": "Long straight hair to the middle of the back",
+  "parts": [
+    {
+      "part": "front",
+      "file": "hair/core_hair_woman20_3__front.webp",
+      "offset": [
+        196,
+        68
+      ],
+      "size": [
+        650,
+        1059
+      ],
+      "z": 602,
+      "group": "head"
+    }
+  ],
+  "thumb": "hair/core_hair_woman20_3__thumb.webp",
+  "tags": [
+    "hair"
+  ],
+  "bodies": [
+    "woman20"
+  ]
+}

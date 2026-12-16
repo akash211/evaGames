@@ -1,0 +1,29 @@
+{
+  "id": "hair_boy7_5",
+  "collection": "core",
+  "slot": "hair",
+  "name": "A little longer hair",
+  "parts": [
+    {
+      "part": "front",
+      "file": "hair/core_hair_boy7_5__front.webp",
+      "offset": [
+        160,
+        61
+      ],
+      "size": [
+        729,
+        665
+      ],
+      "z": 602,
+      "group": "head"
+    }
+  ],
+  "thumb": "hair/core_hair_boy7_5__thumb.webp",
+  "tags": [
+    "hair"
+  ],
+  "bodies": [
+    "boy7"
+  ]
+}

@@ -1,0 +1,30 @@
+{
+  "id": "in_shoes_mojari_boy_boy7",
+  "collection": "in",
+  "slot": "shoes",
+  "name": "Mojaris",
+  "parts": [
+    {
+      "part": "main",
+      "file": "wardrobe/in/in_shoes_mojari_boy_boy7__main.webp",
+      "offset": [
+        301,
+        738
+      ],
+      "size": [
+        454,
+        1244
+      ],
+      "z": 232,
+      "group": "body"
+    }
+  ],
+  "thumb": "wardrobe/in/in_shoes_mojari_boy_boy7__thumb.webp",
+  "tags": [
+    "indian",
+    "festive"
+  ],
+  "bodies": [
+    "boy7"
+  ]
+}

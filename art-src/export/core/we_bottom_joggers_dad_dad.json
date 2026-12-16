@@ -1,0 +1,30 @@
+{
+  "id": "we_bottom_joggers_dad_dad",
+  "collection": "we",
+  "slot": "bottom",
+  "name": "Joggers",
+  "parts": [
+    {
+      "part": "main",
+      "file": "wardrobe/we/we_bottom_joggers_dad_dad__main.webp",
+      "offset": [
+        306,
+        1215
+      ],
+      "size": [
+        436,
+        672
+      ],
+      "z": 302,
+      "group": "body"
+    }
+  ],
+  "thumb": "wardrobe/we/we_bottom_joggers_dad_dad__thumb.webp",
+  "tags": [
+    "western",
+    "sporty"
+  ],
+  "bodies": [
+    "dad"
+  ]
+}

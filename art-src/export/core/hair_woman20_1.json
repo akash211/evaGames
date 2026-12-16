@@ -1,0 +1,29 @@
+{
+  "id": "hair_woman20_1",
+  "collection": "core",
+  "slot": "hair",
+  "name": "A long braid over one shoulder",
+  "parts": [
+    {
+      "part": "front",
+      "file": "hair/core_hair_woman20_1__front.webp",
+      "offset": [
+        317,
+        65
+      ],
+      "size": [
+        386,
+        979
+      ],
+      "z": 602,
+      "group": "head"
+    }
+  ],
+  "thumb": "hair/core_hair_woman20_1__thumb.webp",
+  "tags": [
+    "hair"
+  ],
+  "bodies": [
+    "woman20"
+  ]
+}

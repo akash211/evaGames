@@ -1,0 +1,30 @@
+{
+  "id": "we_top_bunny_hoodie_bunny",
+  "collection": "we",
+  "slot": "top",
+  "name": "Hoodie",
+  "parts": [
+    {
+      "part": "main",
+      "file": "wardrobe/we/we_top_bunny_hoodie_bunny__main.webp",
+      "offset": [
+        158,
+        546
+      ],
+      "size": [
+        727,
+        1285
+      ],
+      "z": 312,
+      "group": "body"
+    }
+  ],
+  "thumb": "wardrobe/we/we_top_bunny_hoodie_bunny__thumb.webp",
+  "tags": [
+    "western",
+    "sporty"
+  ],
+  "bodies": [
+    "bunny"
+  ]
+}

@@ -1,0 +1,29 @@
+{
+  "id": "we_bangles_bunny_bunny",
+  "collection": "we",
+  "slot": "bangles",
+  "name": "Bracelet",
+  "parts": [
+    {
+      "part": "main",
+      "file": "wardrobe/we/we_bangles_bunny_bunny__main.webp",
+      "offset": [
+        114,
+        1020
+      ],
+      "size": [
+        796,
+        520
+      ],
+      "z": 352,
+      "group": "body"
+    }
+  ],
+  "thumb": "wardrobe/we/we_bangles_bunny_bunny__thumb.webp",
+  "tags": [
+    "accessory"
+  ],
+  "bodies": [
+    "bunny"
+  ]
+}

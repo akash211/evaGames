@@ -669,7 +669,9 @@ class _StudioScreenState extends ConsumerState<StudioScreen> with SingleTickerPr
   }
 
   Widget _content(Catalog c, Look look, bool roomy) {
-    final cat = studioCategories.firstWhere((k) => k.id == _category);
+    var cat = studioCategories.firstWhere((k) => k.id == _category);
+    // a section that does not work for this model (e.g. hair colour after switching from Eva): show the first that does
+    if (!cat.isLive(c)) cat = studioCategories.firstWhere((k) => k.isLive(c), orElse: () => cat);
     final style = ref.read(avatarStyleProvider);
     switch (cat.kind) {
       case CategoryKind.items:
@@ -696,6 +698,18 @@ class _StudioScreenState extends ConsumerState<StudioScreen> with SingleTickerPr
             size: t,
             onTap: skin ? _setSkin : _setHairColor,
           ),
+        );
+      case CategoryKind.makeup when c.face == null:
+        final looks = [
+          for (final i in c.items)
+            if (kFaceLookSlots.contains(i.slot)) i,
+        ];
+        return ItemCarousel(
+          key: const Key('items_facelooks'),
+          grid: roomy,
+          count: looks.length,
+          tileBuilder: (context, i, t) =>
+              _ItemTile(item: looks[i], worn: look.isWearing(looks[i].id), size: t, onTap: _onTap),
         );
       case CategoryKind.makeup:
         return MakeupPanel(

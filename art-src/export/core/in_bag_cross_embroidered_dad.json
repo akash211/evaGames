@@ -1,0 +1,29 @@
+{
+  "id": "in_bag_cross_embroidered_dad",
+  "collection": "in",
+  "slot": "handheld",
+  "name": "Embroidered Bag",
+  "parts": [
+    {
+      "part": "main",
+      "file": "wardrobe/in/in_bag_cross_embroidered_dad__main.webp",
+      "offset": [
+        173,
+        711
+      ],
+      "size": [
+        701,
+        931
+      ],
+      "z": 382,
+      "group": "body"
+    }
+  ],
+  "thumb": "wardrobe/in/in_bag_cross_embroidered_dad__thumb.webp",
+  "tags": [
+    "bag"
+  ],
+  "bodies": [
+    "dad"
+  ]
+}

@@ -1,0 +1,30 @@
+{
+  "id": "we_earrings_studs_woman20",
+  "collection": "we",
+  "slot": "earrings",
+  "name": "Star Studs",
+  "parts": [
+    {
+      "part": "main",
+      "file": "wardrobe/we/we_earrings_studs_woman20__main.webp",
+      "offset": [
+        350,
+        117
+      ],
+      "size": [
+        348,
+        256
+      ],
+      "z": 612,
+      "group": "head"
+    }
+  ],
+  "thumb": "wardrobe/we/we_earrings_studs_woman20__thumb.webp",
+  "tags": [
+    "accessory"
+  ],
+  "bodies": [
+    "woman20"
+  ],
+  "hideInViews": true
+}

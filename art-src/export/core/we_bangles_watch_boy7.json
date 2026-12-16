@@ -1,0 +1,29 @@
+{
+  "id": "we_bangles_watch_boy7",
+  "collection": "we",
+  "slot": "bangles",
+  "name": "Watch",
+  "parts": [
+    {
+      "part": "main",
+      "file": "wardrobe/we/we_bangles_watch_boy7__main.webp",
+      "offset": [
+        207,
+        656
+      ],
+      "size": [
+        647,
+        618
+      ],
+      "z": 352,
+      "group": "body"
+    }
+  ],
+  "thumb": "wardrobe/we/we_bangles_watch_boy7__thumb.webp",
+  "tags": [
+    "accessory"
+  ],
+  "bodies": [
+    "boy7"
+  ]
+}

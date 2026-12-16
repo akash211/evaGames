@@ -1,0 +1,30 @@
+{
+  "id": "core_makeupblush_facepaint_superhero_dad",
+  "collection": "core",
+  "slot": "makeupBlush",
+  "name": "Hero Mask",
+  "parts": [
+    {
+      "part": "main",
+      "file": "wardrobe/core/core_makeupblush_facepaint_superhero_dad__main.webp",
+      "offset": [
+        265,
+        105
+      ],
+      "size": [
+        508,
+        638
+      ],
+      "z": 530,
+      "group": "head"
+    }
+  ],
+  "thumb": "wardrobe/core/core_makeupblush_facepaint_superhero_dad__thumb.webp",
+  "tags": [
+    "face"
+  ],
+  "bodies": [
+    "dad"
+  ],
+  "hideInViews": true
+}

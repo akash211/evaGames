@@ -1,0 +1,29 @@
+{
+  "id": "hair_girl6_1",
+  "collection": "core",
+  "slot": "hair",
+  "name": "Two high pigtails",
+  "parts": [
+    {
+      "part": "front",
+      "file": "hair/core_hair_girl6_1__front.webp",
+      "offset": [
+        69,
+        96
+      ],
+      "size": [
+        903,
+        755
+      ],
+      "z": 602,
+      "group": "head"
+    }
+  ],
+  "thumb": "hair/core_hair_girl6_1__thumb.webp",
+  "tags": [
+    "hair"
+  ],
+  "bodies": [
+    "girl6"
+  ]
+}

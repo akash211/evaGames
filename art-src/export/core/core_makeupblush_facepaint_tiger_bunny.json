@@ -1,0 +1,30 @@
+{
+  "id": "core_makeupblush_facepaint_tiger_bunny",
+  "collection": "core",
+  "slot": "makeupBlush",
+  "name": "Tiger Stripes",
+  "parts": [
+    {
+      "part": "main",
+      "file": "wardrobe/core/core_makeupblush_facepaint_tiger_bunny__main.webp",
+      "offset": [
+        200,
+        535
+      ],
+      "size": [
+        623,
+        600
+      ],
+      "z": 530,
+      "group": "head"
+    }
+  ],
+  "thumb": "wardrobe/core/core_makeupblush_facepaint_tiger_bunny__thumb.webp",
+  "tags": [
+    "face"
+  ],
+  "bodies": [
+    "bunny"
+  ],
+  "hideInViews": true
+}

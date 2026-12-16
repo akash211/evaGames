@@ -1,0 +1,30 @@
+{
+  "id": "core_makeupblush_facepaint_stars_boy7",
+  "collection": "core",
+  "slot": "makeupBlush",
+  "name": "Star Cheeks",
+  "parts": [
+    {
+      "part": "main",
+      "file": "wardrobe/core/core_makeupblush_facepaint_stars_boy7__main.webp",
+      "offset": [
+        247,
+        87
+      ],
+      "size": [
+        569,
+        676
+      ],
+      "z": 530,
+      "group": "head"
+    }
+  ],
+  "thumb": "wardrobe/core/core_makeupblush_facepaint_stars_boy7__thumb.webp",
+  "tags": [
+    "face"
+  ],
+  "bodies": [
+    "boy7"
+  ],
+  "hideInViews": true
+}

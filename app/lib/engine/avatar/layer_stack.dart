@@ -1,3 +1,4 @@
+import 'body_warp.dart';
 import '../../data/catalog.dart';
 import 'slot.dart';
 import 'slot_rules.dart';
@@ -11,7 +12,11 @@ class Layer {
     this.faceChannel,
     this.flip = false,
     this.overlay,
+    this.bend,
   });
+
+  /// 0.4: draw this part bent from one body onto another (ItemSpec.bend).
+  final ({BodySpec from, BodySpec to})? bend;
 
   final PartSpec part;
 
@@ -91,7 +96,7 @@ List<Layer> _buildViewLayers(Catalog catalog, Look look, String view) {
     if (vp == null) continue;
     for (final p in vp.parts) {
       if (p.z >= 200 && p.z < 220) continue; // reserved for body + innerwear
-      layers.add(Layer(part: p, order: Slot.values.indexOf(entry.key), itemId: item.id, flip: vp.flip));
+      layers.add(Layer(part: p, order: Slot.values.indexOf(entry.key), itemId: item.id, bend: item.bend, flip: vp.flip));
     }
   }
   layers.sort((a, b) {
@@ -116,7 +121,7 @@ List<Layer> _buildFrontLayers(Catalog catalog, Look look, [Map<String, int> over
     if (item == null || item.slot != entry.key) continue;
     for (final p in item.parts) {
       if (p.z >= 200 && p.z < 220) continue; // reserved for body + innerwear
-      layers.add(Layer(part: p, order: Slot.values.indexOf(entry.key), itemId: item.id));
+      layers.add(Layer(part: p, order: Slot.values.indexOf(entry.key), itemId: item.id, bend: item.bend));
     }
   }
   layers.sort((a, b) {

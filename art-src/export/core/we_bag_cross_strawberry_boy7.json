@@ -1,0 +1,29 @@
+{
+  "id": "we_bag_cross_strawberry_boy7",
+  "collection": "we",
+  "slot": "handheld",
+  "name": "Strawberry Bag",
+  "parts": [
+    {
+      "part": "main",
+      "file": "wardrobe/we/we_bag_cross_strawberry_boy7__main.webp",
+      "offset": [
+        199,
+        729
+      ],
+      "size": [
+        579,
+        913
+      ],
+      "z": 382,
+      "group": "body"
+    }
+  ],
+  "thumb": "wardrobe/we/we_bag_cross_strawberry_boy7__thumb.webp",
+  "tags": [
+    "bag"
+  ],
+  "bodies": [
+    "boy7"
+  ]
+}

@@ -1,0 +1,30 @@
+{
+  "id": "in_bottom_palazzo_w_woman20",
+  "collection": "in",
+  "slot": "bottom",
+  "name": "Palazzo",
+  "parts": [
+    {
+      "part": "main",
+      "file": "wardrobe/in/in_bottom_palazzo_w_woman20__main.webp",
+      "offset": [
+        301,
+        1022
+      ],
+      "size": [
+        433,
+        920
+      ],
+      "z": 302,
+      "group": "body"
+    }
+  ],
+  "thumb": "wardrobe/in/in_bottom_palazzo_w_woman20__thumb.webp",
+  "tags": [
+    "indian",
+    "everyday"
+  ],
+  "bodies": [
+    "woman20"
+  ]
+}

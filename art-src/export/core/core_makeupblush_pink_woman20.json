@@ -1,0 +1,30 @@
+{
+  "id": "core_makeupblush_pink_woman20",
+  "collection": "core",
+  "slot": "makeupBlush",
+  "name": "Pink Blush",
+  "parts": [
+    {
+      "part": "main",
+      "file": "wardrobe/core/core_makeupblush_pink_woman20__main.webp",
+      "offset": [
+        354,
+        53
+      ],
+      "size": [
+        341,
+        484
+      ],
+      "z": 530,
+      "group": "head"
+    }
+  ],
+  "thumb": "wardrobe/core/core_makeupblush_pink_woman20__thumb.webp",
+  "tags": [
+    "face"
+  ],
+  "bodies": [
+    "woman20"
+  ],
+  "hideInViews": true
+}

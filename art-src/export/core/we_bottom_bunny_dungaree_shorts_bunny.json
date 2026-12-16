@@ -1,0 +1,30 @@
+{
+  "id": "we_bottom_bunny_dungaree_shorts_bunny",
+  "collection": "we",
+  "slot": "bottom",
+  "name": "Check Shorts",
+  "parts": [
+    {
+      "part": "main",
+      "file": "wardrobe/we/we_bottom_bunny_dungaree_shorts_bunny__main.webp",
+      "offset": [
+        225,
+        1390
+      ],
+      "size": [
+        594,
+        437
+      ],
+      "z": 302,
+      "group": "body"
+    }
+  ],
+  "thumb": "wardrobe/we/we_bottom_bunny_dungaree_shorts_bunny__thumb.webp",
+  "tags": [
+    "western",
+    "playful"
+  ],
+  "bodies": [
+    "bunny"
+  ]
+}

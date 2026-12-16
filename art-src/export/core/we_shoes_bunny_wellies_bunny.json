@@ -1,0 +1,30 @@
+{
+  "id": "we_shoes_bunny_wellies_bunny",
+  "collection": "we",
+  "slot": "shoes",
+  "name": "Wellies",
+  "parts": [
+    {
+      "part": "main",
+      "file": "wardrobe/we/we_shoes_bunny_wellies_bunny__main.webp",
+      "offset": [
+        262,
+        1759
+      ],
+      "size": [
+        611,
+        204
+      ],
+      "z": 232,
+      "group": "body"
+    }
+  ],
+  "thumb": "wardrobe/we/we_shoes_bunny_wellies_bunny__thumb.webp",
+  "tags": [
+    "western",
+    "rain"
+  ],
+  "bodies": [
+    "bunny"
+  ]
+}

@@ -8,6 +8,7 @@ import '../../data/catalog.dart';
 import '../fx/sparkle_burst.dart';
 import '../idle/breathing.dart';
 import '../idle/face_animator.dart';
+import 'body_warp.dart';
 import 'layer_stack.dart';
 
 /// A short spin between two turnaround views: the old view fades out while the new one fades in, and the
@@ -184,6 +185,10 @@ class AvatarPainter extends CustomPainter {
         );
         continue;
       }
+      if (layer.bend != null) {
+        _drawBent(canvas, img, part, layer.bend!, paint);
+        continue;
+      }
       if (layer.flip) {
         canvas.save();
         canvas.translate(kTemplateWidth, 0);
@@ -194,6 +199,33 @@ class AvatarPainter extends CustomPainter {
         canvas.drawImageRect(img, src, part.rect, paint);
       }
     }
+  }
+
+  /// Bend meshes by part file and target body (the mesh depends only on the part's rect and the two bodies).
+  static final _meshes = <String, ui.Vertices>{};
+
+  /// Draws [part] bent from bend.from onto bend.to (ARCHITECTURE 4.10): a joint-line mesh sampling the image.
+  void _drawBent(Canvas canvas, ui.Image img, PartSpec part, ({BodySpec from, BodySpec to}) bend, Paint paint) {
+    final r = part.rect;
+    final key = '${part.file}|${bend.from.id}>${bend.to.id}';
+    final v = _meshes.putIfAbsent(key, () {
+      final m = bendMesh(bend.from, bend.to, r, cols: 16, rowsBetween: 3);
+      // texture coordinates in image pixels
+      final sx = img.width / r.width, sy = img.height / r.height;
+      return ui.Vertices(
+        ui.VertexMode.triangles,
+        m.positions,
+        textureCoordinates: [for (final t in m.texCoords) Offset((t.dx - r.left) * sx, (t.dy - r.top) * sy)],
+        indices: m.indices,
+      );
+    });
+    final shader = ui.ImageShader(img, TileMode.clamp, TileMode.clamp, Matrix4.identity().storage,
+        filterQuality: FilterQuality.medium);
+    final p = Paint()
+      ..shader = shader
+      ..color = paint.color
+      ..filterQuality = FilterQuality.medium;
+    canvas.drawVertices(v, BlendMode.srcOver, p);
   }
 
   /// The face sub-layer (and its opacity) for [channel] in [frame]; null when the base already shows it.

@@ -1,0 +1,29 @@
+{
+  "id": "hair_girl11_5",
+  "collection": "core",
+  "slot": "hair",
+  "name": "A neat bun at the back of the head",
+  "parts": [
+    {
+      "part": "front",
+      "file": "hair/core_hair_girl11_5__front.webp",
+      "offset": [
+        248,
+        24
+      ],
+      "size": [
+        538,
+        662
+      ],
+      "z": 602,
+      "group": "head"
+    }
+  ],
+  "thumb": "hair/core_hair_girl11_5__thumb.webp",
+  "tags": [
+    "hair"
+  ],
+  "bodies": [
+    "girl11"
+  ]
+}

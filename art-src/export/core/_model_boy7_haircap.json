@@ -1,0 +1,15 @@
+{
+  "part": "base",
+  "file": "avatar/model_boy7__haircap.webp",
+  "offset": [
+    201,
+    93
+  ],
+  "size": [
+    650,
+    1900
+  ],
+  "z": 200,
+  "group": "body",
+  "includesInnerwear": true
+}

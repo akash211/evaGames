@@ -3,6 +3,7 @@ import 'dart:ui' show Color, Rect;
 
 import 'package:flutter/services.dart' show AssetBundle;
 
+import '../engine/avatar/body_warp.dart';
 import '../engine/avatar/slot.dart';
 
 /// Template space (ASSET_MANIFEST.md section 1).
@@ -171,7 +172,26 @@ class ItemSpec {
     this.hideInViews = false,
     this.tags = const [],
     this.bodies = const [kDefaultBody],
+    this.bend,
   });
+
+  /// 0.4: drawn for another body of the same family (ARCHITECTURE 4.10): the item's art is for [bend].from and is
+  /// drawn bent onto [bend].to with a joint-line mesh. Null: drawn as painted.
+  final ({BodySpec from, BodySpec to})? bend;
+
+  /// This item drawn on [to] (bent from [from]). Front only for now: bent turnaround views come with 0.4.0.
+  ItemSpec bentFor(BodySpec from, BodySpec to) => ItemSpec(
+    id: id,
+    slot: slot,
+    name: name,
+    parts: parts,
+    thumb: thumb,
+    recolorSource: recolorSource,
+    hideInViews: hideInViews,
+    tags: tags,
+    bodies: [to.id],
+    bend: (from: from, to: to),
+  );
 
   final String id;
   final Slot slot;
@@ -230,6 +250,23 @@ class ItemSpec {
 /// The original doll's body id (items without a 'bodies' field are drawn for her).
 const kDefaultBody = 'girl';
 
+/// Words in an item id that make it a girl's piece (Little Brother gets Eva's other tops, bottoms and shoes bent).
+const _girlish = ['skirt', 'frock', 'lehenga', 'ghagra', 'maryjane', 'ballet', 'heel', 'tutu', 'blouse', 'crop',
+  'leggings', 'jutti', 'sandals_strappy', 'pinafore', 'kurti', 'jeogori', 'choli', 'dupatta', 'saree', 'flower'];
+
+/// Whether Eva's [item] is offered bent onto [body].
+bool bendsOnto(ItemSpec item, String body) {
+  if (item.slot == Slot.hair || item.slot == Slot.makeupLid || item.slot == Slot.makeupBlush ||
+      item.slot == Slot.makeupLip || item.slot == Slot.sticker) {
+    return false;
+  }
+  if (body == 'boy7') {
+    const ok = {Slot.top, Slot.bottom, Slot.shoes, Slot.outer, Slot.handheld};
+    return ok.contains(item.slot) && !_girlish.any(item.id.contains);
+  }
+  return true;
+}
+
 /// All bundled content. Phase 0 has one pack ("core").
 class Catalog {
   Catalog({
@@ -239,6 +276,7 @@ class Catalog {
     this.recolor,
     this.baseViews = const {},
     this.baseMirrorable = false,
+    this.bodies = const {},
   }) : items = List.unmodifiable(items),
        _byId = {for (final i in items) i.id: i};
 
@@ -252,6 +290,9 @@ class Catalog {
   /// Non-front views of the base body (one part each, with its own region map).
   final Map<String, PartSpec> baseViews;
   final bool baseMirrorable;
+
+  /// 0.4 body types by id (bodies.json): joint lines for bending items between bodies.
+  final Map<String, BodySpec> bodies;
 
   ViewParts? baseFor(String view) => partsForView(
     view,
@@ -273,6 +314,16 @@ class Catalog {
       for (final i in items)
         if (i.fitsBody(model.id)) i,
     ];
+    // 0.4: Eva's items bent onto the other children (same family, same pose): everything for the sisters but
+    // hairstyles and face looks (theirs are their own); for Little Brother the boyish slots only
+    final from = bodies[kDefaultBody], to = bodies[model.id];
+    if (model.id != kDefaultBody && from != null && to != null && to.canBendFrom(from)) {
+      final own = {for (final i in fits) i.id};
+      for (final i in items) {
+        if (!i.fitsBody(kDefaultBody) || own.contains(i.id) || !bendsOnto(i, model.id)) continue;
+        fits.add(i.bentFor(from, to));
+      }
+    }
     if (model.id == kDefaultBody || model.base == null) {
       return Catalog(
         base: base,
@@ -281,10 +332,11 @@ class Catalog {
         recolor: recolor,
         baseViews: baseViews,
         baseMirrorable: baseMirrorable,
+        bodies: bodies,
       );
     }
     // no recolouring: the hair and skin masks are measured on Eva, not on the new models
-    return Catalog(base: model.base!, items: fits);
+    return Catalog(base: model.base!, items: fits, bodies: bodies);
   }
 
   factory Catalog.fromPackJson(String text) {
@@ -304,8 +356,24 @@ class Catalog {
   }
 
   static Future<Catalog> load(AssetBundle bundle) async {
-    return Catalog.fromPackJson(await bundle.loadString('assets/${packs.first}'));
+    final c = Catalog.fromPackJson(await bundle.loadString('assets/${packs.first}'));
+    try {
+      final b = BodySpec.listFromJson(jsonDecode(await bundle.loadString('assets/packs/core/bodies.json')));
+      return c.withBodies({for (final x in b) x.id: x});
+    } catch (_) {
+      return c; // no bodies.json: no bending
+    }
   }
+
+  Catalog withBodies(Map<String, BodySpec> b) => Catalog(
+    base: base,
+    items: items,
+    face: face,
+    recolor: recolor,
+    baseViews: baseViews,
+    baseMirrorable: baseMirrorable,
+    bodies: b,
+  );
 }
 
 /// One model in the model picker (models.json). Models whose art is not made yet have ready: false and are

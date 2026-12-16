@@ -1,0 +1,29 @@
+{
+  "id": "in_bag_cross_embroidered_woman20",
+  "collection": "in",
+  "slot": "handheld",
+  "name": "Embroidered Bag",
+  "parts": [
+    {
+      "part": "main",
+      "file": "wardrobe/in/in_bag_cross_embroidered_woman20__main.webp",
+      "offset": [
+        372,
+        504
+      ],
+      "size": [
+        434,
+        716
+      ],
+      "z": 382,
+      "group": "body"
+    }
+  ],
+  "thumb": "wardrobe/in/in_bag_cross_embroidered_woman20__thumb.webp",
+  "tags": [
+    "bag"
+  ],
+  "bodies": [
+    "woman20"
+  ]
+}

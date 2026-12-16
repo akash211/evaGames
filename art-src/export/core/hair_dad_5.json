@@ -1,0 +1,29 @@
+{
+  "id": "hair_dad_5",
+  "collection": "core",
+  "slot": "hair",
+  "name": "Short spiky hair",
+  "parts": [
+    {
+      "part": "front",
+      "file": "hair/core_hair_dad_5__front.webp",
+      "offset": [
+        236,
+        56
+      ],
+      "size": [
+        565,
+        460
+      ],
+      "z": 602,
+      "group": "head"
+    }
+  ],
+  "thumb": "hair/core_hair_dad_5__thumb.webp",
+  "tags": [
+    "hair"
+  ],
+  "bodies": [
+    "dad"
+  ]
+}

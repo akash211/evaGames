@@ -23,12 +23,17 @@ class StudioCategory {
     CategoryKind.items => catalog?.items.any((i) => slots.contains(i.slot)) ?? false,
     // makeup masks and the sticker safe zone are measured on Eva's face: other models (no face layers yet)
     // show these as "coming soon" until they are measured for them
-    CategoryKind.makeup || CategoryKind.stickers => catalog == null || catalog.face != null,
+    // 0.4: models without Eva's face masks get painted face looks (makeup or face paint) as items instead
+    CategoryKind.makeup => catalog == null || catalog.face != null || catalog.items.any((i) => kFaceLookSlots.contains(i.slot)),
+    CategoryKind.stickers => catalog == null || catalog.face != null,
     CategoryKind.hairColor || CategoryKind.skin => catalog == null || catalog.recolor != null,
     _ => true,
   };
   String get icon => 'assets/ui/icons/cat_$id.webp';
 }
+
+/// The painted face-look slots (0.4 makeup and face paint for the models without Eva's face masks).
+const kFaceLookSlots = {Slot.makeupLid, Slot.makeupBlush, Slot.makeupLip};
 
 /// The rail, in order. A category with no items in the catalog is shown as "coming soon". Hairstyles are their own
 /// category: never listed under clothes.
@@ -44,7 +49,7 @@ const studioCategories = <StudioCategory>[
     'jewellery',
     'Jewellery',
     CategoryKind.items,
-    slots: {Slot.necklace, Slot.earrings, Slot.bangles, Slot.anklets},
+    slots: {Slot.necklace, Slot.earrings, Slot.bangles, Slot.anklets, Slot.eyewear},
   ),
   StudioCategory('hairacc', 'Hair bits', CategoryKind.items, slots: {Slot.hairAcc}),
   StudioCategory('bags', 'Bags', CategoryKind.items, slots: {Slot.handheld}),

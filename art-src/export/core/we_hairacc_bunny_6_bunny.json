@@ -1,0 +1,29 @@
+{
+  "id": "we_hairacc_bunny_6_bunny",
+  "collection": "we",
+  "slot": "hairAcc",
+  "name": "Tiara",
+  "parts": [
+    {
+      "part": "main",
+      "file": "wardrobe/we/we_hairacc_bunny_6_bunny__main.webp",
+      "offset": [
+        114,
+        105
+      ],
+      "size": [
+        807,
+        923
+      ],
+      "z": 615,
+      "group": "head"
+    }
+  ],
+  "thumb": "wardrobe/we/we_hairacc_bunny_6_bunny__thumb.webp",
+  "tags": [
+    "bunny"
+  ],
+  "bodies": [
+    "bunny"
+  ]
+}

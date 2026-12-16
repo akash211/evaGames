@@ -1,0 +1,30 @@
+{
+  "id": "we_shoes_sandals_dad_dad",
+  "collection": "we",
+  "slot": "shoes",
+  "name": "Sandals",
+  "parts": [
+    {
+      "part": "main",
+      "file": "wardrobe/we/we_shoes_sandals_dad_dad__main.webp",
+      "offset": [
+        295,
+        1252
+      ],
+      "size": [
+        413,
+        705
+      ],
+      "z": 232,
+      "group": "body"
+    }
+  ],
+  "thumb": "wardrobe/we/we_shoes_sandals_dad_dad__thumb.webp",
+  "tags": [
+    "western",
+    "summer"
+  ],
+  "bodies": [
+    "dad"
+  ]
+}

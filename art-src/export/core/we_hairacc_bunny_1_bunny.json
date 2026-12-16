@@ -1,0 +1,29 @@
+{
+  "id": "we_hairacc_bunny_1_bunny",
+  "collection": "we",
+  "slot": "hairAcc",
+  "name": "Fur Tuft",
+  "parts": [
+    {
+      "part": "main",
+      "file": "wardrobe/we/we_hairacc_bunny_1_bunny__main.webp",
+      "offset": [
+        164,
+        98
+      ],
+      "size": [
+        702,
+        930
+      ],
+      "z": 615,
+      "group": "head"
+    }
+  ],
+  "thumb": "wardrobe/we/we_hairacc_bunny_1_bunny__thumb.webp",
+  "tags": [
+    "bunny"
+  ],
+  "bodies": [
+    "bunny"
+  ]
+}

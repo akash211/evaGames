@@ -1,0 +1,30 @@
+{
+  "id": "in_dress_sherwani_dad_dad",
+  "collection": "in",
+  "slot": "dress",
+  "name": "Sherwani",
+  "parts": [
+    {
+      "part": "main",
+      "file": "wardrobe/in/in_dress_sherwani_dad_dad__main.webp",
+      "offset": [
+        157,
+        663
+      ],
+      "size": [
+        734,
+        1211
+      ],
+      "z": 322,
+      "group": "body"
+    }
+  ],
+  "thumb": "wardrobe/in/in_dress_sherwani_dad_dad__thumb.webp",
+  "tags": [
+    "indian",
+    "festive"
+  ],
+  "bodies": [
+    "dad"
+  ]
+}

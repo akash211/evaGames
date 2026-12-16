@@ -1,0 +1,30 @@
+{
+  "id": "core_makeupblush_makeup_sparkles_woman20",
+  "collection": "core",
+  "slot": "makeupBlush",
+  "name": "Face Sparkles",
+  "parts": [
+    {
+      "part": "main",
+      "file": "wardrobe/core/core_makeupblush_makeup_sparkles_woman20__main.webp",
+      "offset": [
+        346,
+        58
+      ],
+      "size": [
+        359,
+        479
+      ],
+      "z": 530,
+      "group": "head"
+    }
+  ],
+  "thumb": "wardrobe/core/core_makeupblush_makeup_sparkles_woman20__thumb.webp",
+  "tags": [
+    "face"
+  ],
+  "bodies": [
+    "woman20"
+  ],
+  "hideInViews": true
+}

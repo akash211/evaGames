@@ -1,0 +1,30 @@
+{
+  "id": "jp_dress_bunny_kimono_bunny",
+  "collection": "jp",
+  "slot": "dress",
+  "name": "Kimono",
+  "parts": [
+    {
+      "part": "main",
+      "file": "wardrobe/jp/jp_dress_bunny_kimono_bunny__main.webp",
+      "offset": [
+        151,
+        1087
+      ],
+      "size": [
+        739,
+        815
+      ],
+      "z": 322,
+      "group": "body"
+    }
+  ],
+  "thumb": "wardrobe/jp/jp_dress_bunny_kimono_bunny__thumb.webp",
+  "tags": [
+    "japanese",
+    "cultural"
+  ],
+  "bodies": [
+    "bunny"
+  ]
+}

@@ -1,0 +1,29 @@
+{
+  "id": "we_necklace_bunny_bell_bunny",
+  "collection": "we",
+  "slot": "necklace",
+  "name": "Bell Collar",
+  "parts": [
+    {
+      "part": "main",
+      "file": "wardrobe/we/we_necklace_bunny_bell_bunny__main.webp",
+      "offset": [
+        252,
+        1051
+      ],
+      "size": [
+        520,
+        223
+      ],
+      "z": 362,
+      "group": "body"
+    }
+  ],
+  "thumb": "wardrobe/we/we_necklace_bunny_bell_bunny__thumb.webp",
+  "tags": [
+    "accessory"
+  ],
+  "bodies": [
+    "bunny"
+  ]
+}

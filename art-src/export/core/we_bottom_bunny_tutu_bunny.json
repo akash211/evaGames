@@ -1,0 +1,30 @@
+{
+  "id": "we_bottom_bunny_tutu_bunny",
+  "collection": "we",
+  "slot": "bottom",
+  "name": "Tutu",
+  "parts": [
+    {
+      "part": "main",
+      "file": "wardrobe/we/we_bottom_bunny_tutu_bunny__main.webp",
+      "offset": [
+        67,
+        1331
+      ],
+      "size": [
+        922,
+        528
+      ],
+      "z": 302,
+      "group": "body"
+    }
+  ],
+  "thumb": "wardrobe/we/we_bottom_bunny_tutu_bunny__thumb.webp",
+  "tags": [
+    "western",
+    "party"
+  ],
+  "bodies": [
+    "bunny"
+  ]
+}

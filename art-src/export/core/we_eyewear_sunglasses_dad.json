@@ -1,0 +1,29 @@
+{
+  "id": "we_eyewear_sunglasses_dad",
+  "collection": "we",
+  "slot": "eyewear",
+  "name": "Sunglasses",
+  "parts": [
+    {
+      "part": "main",
+      "file": "wardrobe/we/we_eyewear_sunglasses_dad__main.webp",
+      "offset": [
+        254,
+        132
+      ],
+      "size": [
+        516,
+        531
+      ],
+      "z": 622,
+      "group": "head"
+    }
+  ],
+  "thumb": "wardrobe/we/we_eyewear_sunglasses_dad__thumb.webp",
+  "tags": [
+    "accessory"
+  ],
+  "bodies": [
+    "dad"
+  ]
+}

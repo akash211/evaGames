@@ -1,0 +1,30 @@
+{
+  "id": "we_dress_bunny_party_bunny",
+  "collection": "we",
+  "slot": "dress",
+  "name": "Party Dress",
+  "parts": [
+    {
+      "part": "main",
+      "file": "wardrobe/we/we_dress_bunny_party_bunny__main.webp",
+      "offset": [
+        188,
+        779
+      ],
+      "size": [
+        698,
+        1130
+      ],
+      "z": 322,
+      "group": "body"
+    }
+  ],
+  "thumb": "wardrobe/we/we_dress_bunny_party_bunny__thumb.webp",
+  "tags": [
+    "western",
+    "party"
+  ],
+  "bodies": [
+    "bunny"
+  ]
+}

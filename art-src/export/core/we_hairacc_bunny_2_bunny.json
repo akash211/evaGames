@@ -1,0 +1,29 @@
+{
+  "id": "we_hairacc_bunny_2_bunny",
+  "collection": "we",
+  "slot": "hairAcc",
+  "name": "Pink Bow",
+  "parts": [
+    {
+      "part": "main",
+      "file": "wardrobe/we/we_hairacc_bunny_2_bunny__main.webp",
+      "offset": [
+        142,
+        80
+      ],
+      "size": [
+        784,
+        948
+      ],
+      "z": 615,
+      "group": "head"
+    }
+  ],
+  "thumb": "wardrobe/we/we_hairacc_bunny_2_bunny__thumb.webp",
+  "tags": [
+    "bunny"
+  ],
+  "bodies": [
+    "bunny"
+  ]
+}

@@ -1016,6 +1016,751 @@
    "#F0F0D0",
    "#F0F0F0",
    "#B07030"
+  ],
+  "we_hairacc_bunny_1_bunny": [
+   "#F0F0D0",
+   "#D0B0B0",
+   "#F0F0F0"
+  ],
+  "we_hairacc_bunny_2_bunny": [
+   "#F090B0",
+   "#F0B0B0",
+   "#F09090"
+  ],
+  "we_hairacc_bunny_3_bunny": [
+   "#B07050",
+   "#905030",
+   "#B09090"
+  ],
+  "we_hairacc_bunny_4_bunny": [
+   "#F0D0B0",
+   "#F0F0F0",
+   "#F0F0D0"
+  ],
+  "hair_woman20_1": [
+   "#503030",
+   "#301010",
+   "#303010"
+  ],
+  "hair_woman20_2": [
+   "#301010",
+   "#503030",
+   "#303010"
+  ],
+  "hair_woman20_3": [
+   "#503030",
+   "#303030",
+   "#303010"
+  ],
+  "hair_woman20_4": [
+   "#503030",
+   "#303010",
+   "#301010"
+  ],
+  "hair_woman20_5": [
+   "#301010",
+   "#503030",
+   "#303010"
+  ],
+  "hair_woman20_6": [
+   "#301010",
+   "#503030",
+   "#303010"
+  ],
+  "hair_dad_1": [
+   "#301010",
+   "#503030",
+   "#303010"
+  ],
+  "hair_dad_2": [
+   "#301010",
+   "#503030",
+   "#303030"
+  ],
+  "hair_dad_3": [
+   "#301010",
+   "#503010",
+   "#503030"
+  ],
+  "hair_dad_4": [
+   "#301010",
+   "#503030",
+   "#303010"
+  ],
+  "hair_dad_5": [
+   "#301010",
+   "#503030",
+   "#303030"
+  ],
+  "hair_dad_6": [
+   "#503030",
+   "#301010"
+  ],
+  "hair_boy7_1": [
+   "#301010",
+   "#503030",
+   "#303010"
+  ],
+  "hair_boy7_2": [
+   "#301010",
+   "#503030",
+   "#303010"
+  ],
+  "hair_boy7_3": [
+   "#301010",
+   "#503030",
+   "#503010"
+  ],
+  "hair_boy7_4": [
+   "#301010",
+   "#503030",
+   "#303010"
+  ],
+  "hair_boy7_5": [
+   "#301010",
+   "#503030",
+   "#303010"
+  ],
+  "hair_boy7_6": [
+   "#301010",
+   "#503030",
+   "#303010"
+  ],
+  "hair_girl11_1": [
+   "#503030",
+   "#301010",
+   "#503010"
+  ],
+  "hair_girl11_2": [
+   "#503030",
+   "#301010",
+   "#303010"
+  ],
+  "hair_girl11_3": [
+   "#503030",
+   "#303010",
+   "#301010"
+  ],
+  "hair_girl11_4": [
+   "#503030",
+   "#503010",
+   "#301010"
+  ],
+  "hair_girl11_5": [
+   "#503030",
+   "#503010",
+   "#301010"
+  ],
+  "hair_girl11_6": [
+   "#503030",
+   "#503010",
+   "#301010"
+  ],
+  "hair_girl6_1": [
+   "#503030",
+   "#301010",
+   "#303030"
+  ],
+  "hair_girl6_2": [
+   "#503030",
+   "#301010",
+   "#303010"
+  ],
+  "hair_girl6_3": [
+   "#503030",
+   "#301010",
+   "#303010"
+  ],
+  "hair_girl6_4": [
+   "#301010",
+   "#503030",
+   "#303010"
+  ],
+  "hair_girl6_5": [
+   "#503030",
+   "#301010",
+   "#303010"
+  ],
+  "hair_girl6_6": [
+   "#301010",
+   "#503030",
+   "#303010"
+  ],
+  "we_top_tee_stripe_woman20": [
+   "#303050",
+   "#F0F0D0",
+   "#103030"
+  ],
+  "we_top_sweater_woman_woman20": [
+   "#D07070",
+   "#D09090",
+   "#B07070"
+  ],
+  "we_top_shirt_denim_w_woman20": [
+   "#90B0B0",
+   "#B0D0D0",
+   "#709090"
+  ],
+  "in_top_kurti_short_woman20": [
+   "#D09010",
+   "#D0B070",
+   "#B07010"
+  ],
+  "we_top_cardigan_woman_woman20": [
+   "#F0F0D0",
+   "#D0D0B0",
+   "#D0B090"
+  ],
+  "we_top_hoodie_woman_woman20": [
+   "#B090B0",
+   "#D0B0D0",
+   "#907090"
+  ],
+  "we_bottom_skirt_midi_w_woman20": [
+   "#709070",
+   "#507050",
+   "#90B090"
+  ],
+  "we_bottom_trousers_wide_woman20": [
+   "#B09070",
+   "#D0B090",
+   "#D0D0B0"
+  ],
+  "in_bottom_palazzo_w_woman20": [
+   "#F0F0D0",
+   "#D0D0D0",
+   "#D0D0B0"
+  ],
+  "we_bottom_joggers_w_woman20": [
+   "#909090",
+   "#707070",
+   "#B0B090"
+  ],
+  "we_bottom_skirt_denim_w_woman20": [
+   "#305070",
+   "#507090",
+   "#507070"
+  ],
+  "in_dress_saree_blue_woman20": [
+   "#103070",
+   "#105090",
+   "#103050"
+  ],
+  "jp_dress_kimono_w_woman20": [
+   "#B090B0",
+   "#907090",
+   "#D0B0D0"
+  ],
+  "we_dress_shirtdress_woman20": [
+   "#90B0B0",
+   "#709090",
+   "#B0D0D0"
+  ],
+  "we_shoes_sneakers_w_woman20": [
+   "#B0B0B0",
+   "#D0D0D0",
+   "#D0D0B0"
+  ],
+  "we_shoes_boots_w_woman20": [
+   "#907090",
+   "#503010",
+   "#705070"
+  ],
+  "we_shoes_sandals_w_woman20": [
+   "#B07050",
+   "#D09050",
+   "#B07030"
+  ],
+  "in_shoes_kolhapuri_w_woman20": [
+   "#703010",
+   "#503010",
+   "#703030"
+  ],
+  "we_top_tee_dad_dad": [
+   "#303050",
+   "#103050",
+   "#101030"
+  ],
+  "we_top_hoodie_dad_dad": [
+   "#909090",
+   "#707070",
+   "#505050"
+  ],
+  "we_top_shirt_white_dad": [
+   "#F0F0F0",
+   "#F0F0D0",
+   "#D0D0D0"
+  ],
+  "we_bottom_shorts_dad_dad": [
+   "#907050",
+   "#705030",
+   "#907030"
+  ],
+  "we_bottom_joggers_dad_dad": [
+   "#303010",
+   "#301010",
+   "#303030"
+  ],
+  "we_bottom_trousers_grey_dad": [
+   "#707070",
+   "#505050",
+   "#909090"
+  ],
+  "in_bottom_pajama_dad_dad": [
+   "#F0F0D0",
+   "#D0D0B0",
+   "#B0B0B0"
+  ],
+  "in_dress_sherwani_dad_dad": [
+   "#F0D0B0",
+   "#F0F0D0",
+   "#D0B090"
+  ],
+  "jp_dress_yukata_dad_dad": [
+   "#303050",
+   "#101030",
+   "#103030"
+  ],
+  "we_dress_tracksuit_dad_dad": [
+   "#5090D0",
+   "#5070B0",
+   "#305090"
+  ],
+  "we_dress_raincoat_dad_dad": [
+   "#F0D050",
+   "#F0B030",
+   "#D09030"
+  ],
+  "we_shoes_boots_dad_dad": [
+   "#503010",
+   "#301010",
+   "#501010"
+  ],
+  "we_shoes_sandals_dad_dad": [
+   "#503010",
+   "#501010",
+   "#703010"
+  ],
+  "in_shoes_mojari_dad_dad": [
+   "#905010",
+   "#D09030",
+   "#B07030"
+  ],
+  "we_shoes_oxford_dad_dad": [
+   "#303030",
+   "#303010",
+   "#503030"
+  ],
+  "we_top_shirt_check_boy_boy7": [
+   "#903050",
+   "#703030"
+  ],
+  "we_top_polo_boy_boy7": [
+   "#F0D050",
+   "#F0B030",
+   "#D09030"
+  ],
+  "we_top_sweater_boy_boy7": [
+   "#F0F0D0",
+   "#305090",
+   "#5070B0"
+  ],
+  "we_top_tee_rocket_boy7": [
+   "#F07010",
+   "#D05010"
+  ],
+  "we_bottom_joggers_grey_boy7": [
+   "#707070",
+   "#909070",
+   "#505050"
+  ],
+  "we_bottom_shorts_denim_boy_boy7": [
+   "#305070",
+   "#507090",
+   "#303050"
+  ],
+  "we_bottom_chinos_boy_boy7": [
+   "#303050",
+   "#303030",
+   "#101030"
+  ],
+  "in_bottom_dhoti_boy_boy7": [
+   "#F0F0D0",
+   "#D0B090",
+   "#B09070"
+  ],
+  "jp_dress_jinbei_boy_boy7": [
+   "#507090",
+   "#305070",
+   "#307090"
+  ],
+  "we_dress_dungarees_boy_boy7": [
+   "#305070",
+   "#507090",
+   "#D03030"
+  ],
+  "we_dress_raincoat_boy_boy7": [
+   "#509050",
+   "#507050",
+   "#709050"
+  ],
+  "we_shoes_wellies_boy_boy7": [
+   "#105030",
+   "#307030",
+   "#305030"
+  ],
+  "we_shoes_boots_boy_boy7": [
+   "#503010",
+   "#301010",
+   "#501010"
+  ],
+  "in_shoes_mojari_boy_boy7": [],
+  "we_shoes_slipons_boy_boy7": [
+   "#D0D0B0",
+   "#F0D0B0",
+   "#F0F0D0"
+  ],
+  "we_top_bunny_hoodie_bunny": [
+   "#70B0D0",
+   "#5090B0",
+   "#90D0D0"
+  ],
+  "we_top_bunny_sweater_bunny": [
+   "#B01010",
+   "#901010",
+   "#D03030"
+  ],
+  "we_top_bunny_shirt_bunny": [
+   "#90B070",
+   "#70B070",
+   "#307030"
+  ],
+  "we_top_bunny_cardigan_bunny": [
+   "#D0B0D0",
+   "#B090B0",
+   "#907090"
+  ],
+  "we_top_bunny_tee_heart_bunny": [
+   "#F0F0F0",
+   "#F0F0D0",
+   "#D0D0D0"
+  ],
+  "we_bottom_bunny_shorts_bunny": [
+   "#70B0D0",
+   "#5090B0",
+   "#5070B0"
+  ],
+  "we_bottom_bunny_jeans_bunny": [
+   "#507090",
+   "#305070",
+   "#509090"
+  ],
+  "we_bottom_bunny_tutu_bunny": [
+   "#F090B0",
+   "#F0B0D0",
+   "#F0B0B0"
+  ],
+  "we_bottom_bunny_dungaree_shorts_bunny": [
+   "#D05050",
+   "#F0F0D0",
+   "#901010"
+  ],
+  "we_bottom_bunny_leggings_bunny": [],
+  "we_dress_bunny_party_bunny": [
+   "#F0F090",
+   "#F0D070",
+   "#F0B050"
+  ],
+  "jp_dress_bunny_kimono_bunny": [
+   "#F09090",
+   "#F0B0B0",
+   "#F0F0F0"
+  ],
+  "we_dress_bunny_pyjamas_bunny": [
+   "#90D0F0",
+   "#70B0D0",
+   "#5070B0"
+  ],
+  "we_shoes_bunny_wellies_bunny": [
+   "#F0F050",
+   "#D09030",
+   "#F0B030"
+  ],
+  "we_shoes_bunny_boots_bunny": [
+   "#703030",
+   "#905030",
+   "#F0F0F0"
+  ],
+  "we_shoes_bunny_sandals_bunny": [
+   "#B090B0",
+   "#D0B0B0",
+   "#B0B0D0"
+  ],
+  "we_shoes_bunny_slippers_bunny": [
+   "#F09050",
+   "#D05030",
+   "#F07050"
+  ],
+  "we_shoes_bunny_maryjane_bunny": [
+   "#303070",
+   "#305090",
+   "#B0D0F0"
+  ],
+  "we_shoes_bunny_sneakers2_bunny": [
+   "#D0B0B0",
+   "#F0F0F0",
+   "#D0D0D0"
+  ],
+  "we_bag_cross_leather_woman20": [
+   "#905030",
+   "#703030",
+   "#703010"
+  ],
+  "we_bag_cross_canvas_woman20": [
+   "#709050",
+   "#505030",
+   "#707050"
+  ],
+  "we_bag_cross_red_woman20": [
+   "#B03030",
+   "#901010",
+   "#D03030"
+  ],
+  "in_bag_cross_embroidered_woman20": [],
+  "we_bag_cross_leather_dad": [
+   "#703010",
+   "#501010",
+   "#503010"
+  ],
+  "we_bag_cross_canvas_dad": [
+   "#507030",
+   "#305030",
+   "#507050"
+  ],
+  "we_bag_cross_red_dad": [
+   "#D03030",
+   "#901010",
+   "#B01010"
+  ],
+  "in_bag_cross_embroidered_dad": [
+   "#B09070"
+  ],
+  "we_bag_cross_star_boy7": [
+   "#F0D050"
+  ],
+  "we_bag_cross_strawberry_boy7": [
+   "#D03030",
+   "#B09090"
+  ],
+  "we_bag_cross_denim_boy7": [
+   "#7090B0",
+   "#305070",
+   "#709090"
+  ],
+  "we_bag_cross_cat_boy7": [
+   "#F0F0D0",
+   "#B05070",
+   "#F07090"
+  ],
+  "we_bag_cross_star_bunny": [
+   "#F0F070",
+   "#B09090",
+   "#F0D050"
+  ],
+  "we_bag_cross_strawberry_bunny": [
+   "#B03030",
+   "#D03030",
+   "#903030"
+  ],
+  "we_bag_cross_denim_bunny": [
+   "#507090",
+   "#305070"
+  ],
+  "we_bag_cross_cat_bunny": [
+   "#B09090",
+   "#B05070",
+   "#D07090"
+  ],
+  "we_necklace_heart_woman20": [
+   "#B09050",
+   "#D0B070",
+   "#B09070"
+  ],
+  "we_earrings_studs_woman20": [
+   "#F0D090"
+  ],
+  "in_bangles_glass_woman20": [],
+  "we_hairacc_clips_woman20": [],
+  "we_hairacc_cap_dad": [
+   "#D03030",
+   "#F03030",
+   "#901010"
+  ],
+  "we_eyewear_sunglasses_dad": [
+   "#303030",
+   "#F0D0B0"
+  ],
+  "we_bangles_watch_dad": [
+   "#B07050",
+   "#705050",
+   "#D09090"
+  ],
+  "we_necklace_bowtie_dad": [
+   "#F03030",
+   "#B01010",
+   "#901010"
+  ],
+  "we_hairacc_cap_boy7": [
+   "#D03030",
+   "#B03030",
+   "#F03030"
+  ],
+  "we_eyewear_sunglasses_boy7": [
+   "#503030",
+   "#301010"
+  ],
+  "we_bangles_watch_boy7": [
+   "#B09070",
+   "#303050",
+   "#B07050"
+  ],
+  "we_necklace_bowtie_boy7": [
+   "#D03030",
+   "#B01030",
+   "#F03050"
+  ],
+  "we_necklace_bunny_bell_bunny": [
+   "#F09090",
+   "#F0B0B0",
+   "#D07070"
+  ],
+  "we_eyewear_bunny_glasses_bunny": [
+   "#B03030",
+   "#B09090"
+  ],
+  "we_bangles_bunny_bunny": [
+   "#F0D090",
+   "#F0D0B0"
+  ],
+  "we_necklace_bunny_scarf_bunny": [
+   "#F09050",
+   "#50D0D0",
+   "#3090B0"
+  ],
+  "core_makeupblush_pink_woman20": [
+   "#F09090",
+   "#F0D090"
+  ],
+  "core_makeuplip_rose_woman20": [
+   "#F0D0B0",
+   "#F07070",
+   "#F0D090"
+  ],
+  "core_makeuplid_lilac_woman20": [
+   "#F0D0B0",
+   "#D0B0D0",
+   "#F0F0F0"
+  ],
+  "core_makeupblush_makeup_sparkles_woman20": [
+   "#D09070"
+  ],
+  "core_makeupblush_facepaint_tiger_dad": [
+   "#F0F0D0",
+   "#F09030",
+   "#F09050"
+  ],
+  "core_makeupblush_facepaint_superhero_dad": [
+   "#F0F0D0",
+   "#1050B0",
+   "#F07050"
+  ],
+  "core_makeupblush_facepaint_stars_dad": [
+   "#F0F0D0",
+   "#F0D0B0"
+  ],
+  "core_makeupblush_facepaint_rainbow_dad": [
+   "#F0F0D0",
+   "#F07050",
+   "#D05030"
+  ],
+  "core_makeupblush_facepaint_tiger_boy7": [
+   "#F07010",
+   "#F05010"
+  ],
+  "core_makeupblush_facepaint_superhero_boy7": [
+   "#F09070",
+   "#3070B0",
+   "#105090"
+  ],
+  "core_makeupblush_facepaint_stars_boy7": [
+   "#F09070",
+   "#D07050"
+  ],
+  "core_makeupblush_facepaint_rainbow_boy7": [
+   "#905030",
+   "#B05030"
+  ],
+  "core_makeupblush_pink_girl11": [
+   "#F0D0D0",
+   "#F09090"
+  ],
+  "core_makeuplip_rose_girl11": [
+   "#F0D0D0",
+   "#F09070"
+  ],
+  "core_makeuplid_lilac_girl11": [
+   "#F0D0D0",
+   "#F0B0D0"
+  ],
+  "core_makeupblush_makeup_sparkles_girl11": [
+   "#F0D0D0",
+   "#F09070"
+  ],
+  "core_makeupblush_pink_girl6": [
+   "#F0F0D0",
+   "#F0D0B0",
+   "#F09070"
+  ],
+  "core_makeuplip_rose_girl6": [
+   "#F0F0D0",
+   "#F0D0B0",
+   "#D09070"
+  ],
+  "core_makeuplid_lilac_girl6": [
+   "#F0F0D0",
+   "#F0D0B0"
+  ],
+  "core_makeupblush_makeup_sparkles_girl6": [
+   "#F0F0D0",
+   "#F0D0B0",
+   "#D09070"
+  ],
+  "core_makeupblush_facepaint_tiger_bunny": [
+   "#F09030",
+   "#F07030",
+   "#D07030"
+  ],
+  "core_makeupblush_facepaint_superhero_bunny": [
+   "#3070B0",
+   "#305090",
+   "#5090D0"
+  ],
+  "core_makeupblush_facepaint_stars_bunny": [
+   "#F0F0F0",
+   "#F0F0D0",
+   "#F0D0D0"
+  ],
+  "core_makeupblush_facepaint_rainbow_bunny": [
+   "#F0F0F0",
+   "#F0F0D0"
+  ],
+  "we_hairacc_bunny_5_bunny": [
+   "#F0D0B0"
+  ],
+  "we_hairacc_bunny_6_bunny": [
+   "#F0D0B0",
+   "#F0D0D0",
+   "#F0F0D0"
   ]
  }
 }

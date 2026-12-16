@@ -1,0 +1,30 @@
+{
+  "id": "core_makeupblush_pink_girl6",
+  "collection": "core",
+  "slot": "makeupBlush",
+  "name": "Pink Blush",
+  "parts": [
+    {
+      "part": "main",
+      "file": "wardrobe/core/core_makeupblush_pink_girl6__main.webp",
+      "offset": [
+        257,
+        119
+      ],
+      "size": [
+        481,
+        640
+      ],
+      "z": 530,
+      "group": "head"
+    }
+  ],
+  "thumb": "wardrobe/core/core_makeupblush_pink_girl6__thumb.webp",
+  "tags": [
+    "face"
+  ],
+  "bodies": [
+    "girl6"
+  ],
+  "hideInViews": true
+}

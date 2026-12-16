@@ -1,0 +1,29 @@
+{
+  "id": "hair_boy7_2",
+  "collection": "core",
+  "slot": "hair",
+  "name": "Short spiky hair",
+  "parts": [
+    {
+      "part": "front",
+      "file": "hair/core_hair_boy7_2__front.webp",
+      "offset": [
+        220,
+        48
+      ],
+      "size": [
+        639,
+        488
+      ],
+      "z": 602,
+      "group": "head"
+    }
+  ],
+  "thumb": "hair/core_hair_boy7_2__thumb.webp",
+  "tags": [
+    "hair"
+  ],
+  "bodies": [
+    "boy7"
+  ]
+}

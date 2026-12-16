@@ -1,0 +1,29 @@
+{
+  "id": "hair_girl6_4",
+  "collection": "core",
+  "slot": "hair",
+  "name": "A high bun",
+  "parts": [
+    {
+      "part": "front",
+      "file": "hair/core_hair_girl6_4__front.webp",
+      "offset": [
+        272,
+        2
+      ],
+      "size": [
+        515,
+        717
+      ],
+      "z": 602,
+      "group": "head"
+    }
+  ],
+  "thumb": "hair/core_hair_girl6_4__thumb.webp",
+  "tags": [
+    "hair"
+  ],
+  "bodies": [
+    "girl6"
+  ]
+}

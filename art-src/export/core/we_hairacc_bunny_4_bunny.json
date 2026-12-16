@@ -1,0 +1,29 @@
+{
+  "id": "we_hairacc_bunny_4_bunny",
+  "collection": "we",
+  "slot": "hairAcc",
+  "name": "Daisy",
+  "parts": [
+    {
+      "part": "main",
+      "file": "wardrobe/we/we_hairacc_bunny_4_bunny__main.webp",
+      "offset": [
+        143,
+        84
+      ],
+      "size": [
+        779,
+        944
+      ],
+      "z": 615,
+      "group": "head"
+    }
+  ],
+  "thumb": "wardrobe/we/we_hairacc_bunny_4_bunny__thumb.webp",
+  "tags": [
+    "bunny"
+  ],
+  "bodies": [
+    "bunny"
+  ]
+}

@@ -1,0 +1,29 @@
+{
+  "id": "hair_dad_4",
+  "collection": "core",
+  "slot": "hair",
+  "name": "Slightly longer swept-back hair",
+  "parts": [
+    {
+      "part": "front",
+      "file": "hair/core_hair_dad_4__front.webp",
+      "offset": [
+        213,
+        63
+      ],
+      "size": [
+        617,
+        615
+      ],
+      "z": 602,
+      "group": "head"
+    }
+  ],
+  "thumb": "hair/core_hair_dad_4__thumb.webp",
+  "tags": [
+    "hair"
+  ],
+  "bodies": [
+    "dad"
+  ]
+}

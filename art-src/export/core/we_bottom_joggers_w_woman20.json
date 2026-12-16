@@ -1,0 +1,30 @@
+{
+  "id": "we_bottom_joggers_w_woman20",
+  "collection": "we",
+  "slot": "bottom",
+  "name": "Joggers",
+  "parts": [
+    {
+      "part": "main",
+      "file": "wardrobe/we/we_bottom_joggers_w_woman20__main.webp",
+      "offset": [
+        304,
+        1016
+      ],
+      "size": [
+        487,
+        875
+      ],
+      "z": 302,
+      "group": "body"
+    }
+  ],
+  "thumb": "wardrobe/we/we_bottom_joggers_w_woman20__thumb.webp",
+  "tags": [
+    "western",
+    "sporty"
+  ],
+  "bodies": [
+    "woman20"
+  ]
+}

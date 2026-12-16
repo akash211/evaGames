@@ -1,0 +1,29 @@
+{
+  "id": "hair_dad_2",
+  "collection": "core",
+  "slot": "hair",
+  "name": "A short buzz cut",
+  "parts": [
+    {
+      "part": "front",
+      "file": "hair/core_hair_dad_2__front.webp",
+      "offset": [
+        260,
+        62
+      ],
+      "size": [
+        509,
+        408
+      ],
+      "z": 602,
+      "group": "head"
+    }
+  ],
+  "thumb": "hair/core_hair_dad_2__thumb.webp",
+  "tags": [
+    "hair"
+  ],
+  "bodies": [
+    "dad"
+  ]
+}

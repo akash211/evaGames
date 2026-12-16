@@ -1,0 +1,29 @@
+{
+  "id": "we_bag_cross_denim_bunny",
+  "collection": "we",
+  "slot": "handheld",
+  "name": "Denim Bag",
+  "parts": [
+    {
+      "part": "main",
+      "file": "wardrobe/we/we_bag_cross_denim_bunny__main.webp",
+      "offset": [
+        161,
+        1052
+      ],
+      "size": [
+        741,
+        836
+      ],
+      "z": 382,
+      "group": "body"
+    }
+  ],
+  "thumb": "wardrobe/we/we_bag_cross_denim_bunny__thumb.webp",
+  "tags": [
+    "bag"
+  ],
+  "bodies": [
+    "bunny"
+  ]
+}

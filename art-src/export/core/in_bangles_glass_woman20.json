@@ -1,0 +1,29 @@
+{
+  "id": "in_bangles_glass_woman20",
+  "collection": "in",
+  "slot": "bangles",
+  "name": "Glass Bangles",
+  "parts": [
+    {
+      "part": "main",
+      "file": "wardrobe/in/in_bangles_glass_woman20__main.webp",
+      "offset": [
+        226,
+        782
+      ],
+      "size": [
+        584,
+        452
+      ],
+      "z": 352,
+      "group": "body"
+    }
+  ],
+  "thumb": "wardrobe/in/in_bangles_glass_woman20__thumb.webp",
+  "tags": [
+    "accessory"
+  ],
+  "bodies": [
+    "woman20"
+  ]
+}

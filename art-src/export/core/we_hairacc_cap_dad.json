@@ -1,0 +1,29 @@
+{
+  "id": "we_hairacc_cap_dad",
+  "collection": "we",
+  "slot": "hairAcc",
+  "name": "Cap",
+  "parts": [
+    {
+      "part": "main",
+      "file": "wardrobe/we/we_hairacc_cap_dad__main.webp",
+      "offset": [
+        273,
+        72
+      ],
+      "size": [
+        483,
+        218
+      ],
+      "z": 615,
+      "group": "head"
+    }
+  ],
+  "thumb": "wardrobe/we/we_hairacc_cap_dad__thumb.webp",
+  "tags": [
+    "accessory"
+  ],
+  "bodies": [
+    "dad"
+  ]
+}

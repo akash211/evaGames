@@ -1,0 +1,29 @@
+{
+  "id": "we_bag_cross_red_woman20",
+  "collection": "we",
+  "slot": "handheld",
+  "name": "Red Bag",
+  "parts": [
+    {
+      "part": "main",
+      "file": "wardrobe/we/we_bag_cross_red_woman20__main.webp",
+      "offset": [
+        276,
+        504
+      ],
+      "size": [
+        458,
+        864
+      ],
+      "z": 382,
+      "group": "body"
+    }
+  ],
+  "thumb": "wardrobe/we/we_bag_cross_red_woman20__thumb.webp",
+  "tags": [
+    "bag"
+  ],
+  "bodies": [
+    "woman20"
+  ]
+}

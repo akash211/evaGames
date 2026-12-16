@@ -1,0 +1,31 @@
+{
+  "id": "in_dress_saree_blue_woman20",
+  "collection": "in",
+  "slot": "dress",
+  "name": "Saree",
+  "parts": [
+    {
+      "part": "main",
+      "file": "wardrobe/in/in_dress_saree_blue_woman20__main.webp",
+      "offset": [
+        283,
+        502
+      ],
+      "size": [
+        513,
+        1488
+      ],
+      "z": 322,
+      "group": "body"
+    }
+  ],
+  "thumb": "wardrobe/in/in_dress_saree_blue_woman20__thumb.webp",
+  "tags": [
+    "indian",
+    "cultural",
+    "festive"
+  ],
+  "bodies": [
+    "woman20"
+  ]
+}

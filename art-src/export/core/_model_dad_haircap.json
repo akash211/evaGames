@@ -1,0 +1,15 @@
+{
+  "part": "base",
+  "file": "avatar/model_dad__haircap.webp",
+  "offset": [
+    174,
+    111
+  ],
+  "size": [
+    700,
+    1878
+  ],
+  "z": 200,
+  "group": "body",
+  "includesInnerwear": true
+}

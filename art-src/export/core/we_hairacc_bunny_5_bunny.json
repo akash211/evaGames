@@ -1,0 +1,29 @@
+{
+  "id": "we_hairacc_bunny_5_bunny",
+  "collection": "we",
+  "slot": "hairAcc",
+  "name": "Beanie",
+  "parts": [
+    {
+      "part": "main",
+      "file": "wardrobe/we/we_hairacc_bunny_5_bunny__main.webp",
+      "offset": [
+        176,
+        105
+      ],
+      "size": [
+        683,
+        809
+      ],
+      "z": 615,
+      "group": "head"
+    }
+  ],
+  "thumb": "wardrobe/we/we_hairacc_bunny_5_bunny__thumb.webp",
+  "tags": [
+    "bunny"
+  ],
+  "bodies": [
+    "bunny"
+  ]
+}

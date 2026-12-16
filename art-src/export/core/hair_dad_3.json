@@ -1,0 +1,29 @@
+{
+  "id": "hair_dad_3",
+  "collection": "core",
+  "slot": "hair",
+  "name": "Short curly hair",
+  "parts": [
+    {
+      "part": "front",
+      "file": "hair/core_hair_dad_3__front.webp",
+      "offset": [
+        213,
+        61
+      ],
+      "size": [
+        613,
+        560
+      ],
+      "z": 602,
+      "group": "head"
+    }
+  ],
+  "thumb": "hair/core_hair_dad_3__thumb.webp",
+  "tags": [
+    "hair"
+  ],
+  "bodies": [
+    "dad"
+  ]
+}

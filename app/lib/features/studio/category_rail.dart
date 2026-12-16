@@ -30,6 +30,11 @@ class CategoryRail extends StatelessWidget {
 
   @override
   Widget build(BuildContext context) {
+    // 0.4 preview: the models other than Eva show only the sections that work for them (no "coming soon" tiles)
+    final c0 = catalog;
+    final cats = c0 != null && c0.face == null
+        ? [for (final c in studioCategories) if (c.isLive(c0)) c]
+        : studioCategories;
     Widget tile(StudioCategory c) => _CategoryTile(
       key: Key('cat_${c.id}'),
       category: c,
@@ -43,9 +48,9 @@ class CategoryRail extends StatelessWidget {
         key: const Key('category_rail'),
         physics: ItemCarousel.physics,
         padding: const EdgeInsets.symmetric(vertical: 10),
-        itemCount: studioCategories.length,
+        itemCount: cats.length,
         separatorBuilder: (_, _) => const SizedBox(height: 2),
-        itemBuilder: (_, i) => Center(child: tile(studioCategories[i])),
+        itemBuilder: (_, i) => Center(child: tile(cats[i])),
       );
     }
     return SizedBox(
@@ -55,9 +60,9 @@ class CategoryRail extends StatelessWidget {
         scrollDirection: Axis.horizontal,
         physics: ItemCarousel.physics,
         padding: const EdgeInsets.fromLTRB(10, 4, 10, 4),
-        itemCount: studioCategories.length,
+        itemCount: cats.length,
         separatorBuilder: (_, _) => const SizedBox(width: 4),
-        itemBuilder: (_, i) => tile(studioCategories[i]),
+        itemBuilder: (_, i) => tile(cats[i]),
       ),
     );
   }

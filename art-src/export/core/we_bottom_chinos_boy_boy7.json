@@ -1,0 +1,30 @@
+{
+  "id": "we_bottom_chinos_boy_boy7",
+  "collection": "we",
+  "slot": "bottom",
+  "name": "Chinos",
+  "parts": [
+    {
+      "part": "main",
+      "file": "wardrobe/we/we_bottom_chinos_boy_boy7__main.webp",
+      "offset": [
+        317,
+        1134
+      ],
+      "size": [
+        427,
+        752
+      ],
+      "z": 302,
+      "group": "body"
+    }
+  ],
+  "thumb": "wardrobe/we/we_bottom_chinos_boy_boy7__thumb.webp",
+  "tags": [
+    "western",
+    "smart"
+  ],
+  "bodies": [
+    "boy7"
+  ]
+}

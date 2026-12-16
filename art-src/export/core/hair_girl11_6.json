@@ -1,0 +1,29 @@
+{
+  "id": "hair_girl11_6",
+  "collection": "core",
+  "slot": "hair",
+  "name": "Two long plaits",
+  "parts": [
+    {
+      "part": "front",
+      "file": "hair/core_hair_girl11_6__front.webp",
+      "offset": [
+        237,
+        70
+      ],
+      "size": [
+        580,
+        1187
+      ],
+      "z": 602,
+      "group": "head"
+    }
+  ],
+  "thumb": "hair/core_hair_girl11_6__thumb.webp",
+  "tags": [
+    "hair"
+  ],
+  "bodies": [
+    "girl11"
+  ]
+}

@@ -1,0 +1,30 @@
+{
+  "id": "in_shoes_mojari_dad_dad",
+  "collection": "in",
+  "slot": "shoes",
+  "name": "Mojaris",
+  "parts": [
+    {
+      "part": "main",
+      "file": "wardrobe/in/in_shoes_mojari_dad_dad__main.webp",
+      "offset": [
+        328,
+        1858
+      ],
+      "size": [
+        376,
+        124
+      ],
+      "z": 232,
+      "group": "body"
+    }
+  ],
+  "thumb": "wardrobe/in/in_shoes_mojari_dad_dad__thumb.webp",
+  "tags": [
+    "indian",
+    "festive"
+  ],
+  "bodies": [
+    "dad"
+  ]
+}

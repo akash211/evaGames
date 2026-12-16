@@ -1,0 +1,29 @@
+{
+  "id": "hair_girl11_1",
+  "collection": "core",
+  "slot": "hair",
+  "name": "A long side braid over one shoulder",
+  "parts": [
+    {
+      "part": "front",
+      "file": "hair/core_hair_girl11_1__front.webp",
+      "offset": [
+        189,
+        64
+      ],
+      "size": [
+        630,
+        1173
+      ],
+      "z": 602,
+      "group": "head"
+    }
+  ],
+  "thumb": "hair/core_hair_girl11_1__thumb.webp",
+  "tags": [
+    "hair"
+  ],
+  "bodies": [
+    "girl11"
+  ]
+}

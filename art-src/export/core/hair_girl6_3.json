@@ -1,0 +1,29 @@
+{
+  "id": "hair_girl6_3",
+  "collection": "core",
+  "slot": "hair",
+  "name": "Two short plaits tied",
+  "parts": [
+    {
+      "part": "front",
+      "file": "hair/core_hair_girl6_3__front.webp",
+      "offset": [
+        237,
+        116
+      ],
+      "size": [
+        575,
+        920
+      ],
+      "z": 602,
+      "group": "head"
+    }
+  ],
+  "thumb": "hair/core_hair_girl6_3__thumb.webp",
+  "tags": [
+    "hair"
+  ],
+  "bodies": [
+    "girl6"
+  ]
+}

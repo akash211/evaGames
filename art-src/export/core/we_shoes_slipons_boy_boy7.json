@@ -1,0 +1,30 @@
+{
+  "id": "we_shoes_slipons_boy_boy7",
+  "collection": "we",
+  "slot": "shoes",
+  "name": "Slip-ons",
+  "parts": [
+    {
+      "part": "main",
+      "file": "wardrobe/we/we_shoes_slipons_boy_boy7__main.webp",
+      "offset": [
+        301,
+        738
+      ],
+      "size": [
+        454,
+        1242
+      ],
+      "z": 232,
+      "group": "body"
+    }
+  ],
+  "thumb": "wardrobe/we/we_shoes_slipons_boy_boy7__thumb.webp",
+  "tags": [
+    "western",
+    "everyday"
+  ],
+  "bodies": [
+    "boy7"
+  ]
+}

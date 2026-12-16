@@ -1,0 +1,29 @@
+{
+  "id": "we_hairacc_clips_woman20",
+  "collection": "we",
+  "slot": "hairAcc",
+  "name": "Hair Clips",
+  "parts": [
+    {
+      "part": "main",
+      "file": "wardrobe/we/we_hairacc_clips_woman20__main.webp",
+      "offset": [
+        350,
+        53
+      ],
+      "size": [
+        364,
+        238
+      ],
+      "z": 615,
+      "group": "head"
+    }
+  ],
+  "thumb": "wardrobe/we/we_hairacc_clips_woman20__thumb.webp",
+  "tags": [
+    "accessory"
+  ],
+  "bodies": [
+    "woman20"
+  ]
+}

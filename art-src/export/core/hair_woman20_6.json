@@ -1,0 +1,29 @@
+{
+  "id": "hair_woman20_6",
+  "collection": "core",
+  "slot": "hair",
+  "name": "A high ponytail",
+  "parts": [
+    {
+      "part": "front",
+      "file": "hair/core_hair_woman20_6__front.webp",
+      "offset": [
+        364,
+        0
+      ],
+      "size": [
+        455,
+        740
+      ],
+      "z": 602,
+      "group": "head"
+    }
+  ],
+  "thumb": "hair/core_hair_woman20_6__thumb.webp",
+  "tags": [
+    "hair"
+  ],
+  "bodies": [
+    "woman20"
+  ]
+}

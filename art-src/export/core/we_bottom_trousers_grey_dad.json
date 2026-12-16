@@ -1,0 +1,30 @@
+{
+  "id": "we_bottom_trousers_grey_dad",
+  "collection": "we",
+  "slot": "bottom",
+  "name": "Smart Trousers",
+  "parts": [
+    {
+      "part": "main",
+      "file": "wardrobe/we/we_bottom_trousers_grey_dad__main.webp",
+      "offset": [
+        311,
+        1143
+      ],
+      "size": [
+        426,
+        767
+      ],
+      "z": 302,
+      "group": "body"
+    }
+  ],
+  "thumb": "wardrobe/we/we_bottom_trousers_grey_dad__thumb.webp",
+  "tags": [
+    "western",
+    "smart"
+  ],
+  "bodies": [
+    "dad"
+  ]
+}

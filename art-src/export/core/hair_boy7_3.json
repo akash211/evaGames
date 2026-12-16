@@ -1,0 +1,29 @@
+{
+  "id": "hair_boy7_3",
+  "collection": "core",
+  "slot": "hair",
+  "name": "Short curly hair",
+  "parts": [
+    {
+      "part": "front",
+      "file": "hair/core_hair_boy7_3__front.webp",
+      "offset": [
+        175,
+        54
+      ],
+      "size": [
+        714,
+        619
+      ],
+      "z": 602,
+      "group": "head"
+    }
+  ],
+  "thumb": "hair/core_hair_boy7_3__thumb.webp",
+  "tags": [
+    "hair"
+  ],
+  "bodies": [
+    "boy7"
+  ]
+}

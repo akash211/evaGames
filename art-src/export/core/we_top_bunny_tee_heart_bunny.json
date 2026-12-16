@@ -1,0 +1,30 @@
+{
+  "id": "we_top_bunny_tee_heart_bunny",
+  "collection": "we",
+  "slot": "top",
+  "name": "Heart Tee",
+  "parts": [
+    {
+      "part": "main",
+      "file": "wardrobe/we/we_top_bunny_tee_heart_bunny__main.webp",
+      "offset": [
+        187,
+        941
+      ],
+      "size": [
+        654,
+        873
+      ],
+      "z": 312,
+      "group": "body"
+    }
+  ],
+  "thumb": "wardrobe/we/we_top_bunny_tee_heart_bunny__thumb.webp",
+  "tags": [
+    "western",
+    "everyday"
+  ],
+  "bodies": [
+    "bunny"
+  ]
+}

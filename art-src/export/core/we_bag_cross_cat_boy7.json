@@ -1,0 +1,29 @@
+{
+  "id": "we_bag_cross_cat_boy7",
+  "collection": "we",
+  "slot": "handheld",
+  "name": "Kitty Bag",
+  "parts": [
+    {
+      "part": "main",
+      "file": "wardrobe/we/we_bag_cross_cat_boy7__main.webp",
+      "offset": [
+        199,
+        728
+      ],
+      "size": [
+        653,
+        914
+      ],
+      "z": 382,
+      "group": "body"
+    }
+  ],
+  "thumb": "wardrobe/we/we_bag_cross_cat_boy7__thumb.webp",
+  "tags": [
+    "bag"
+  ],
+  "bodies": [
+    "boy7"
+  ]
+}

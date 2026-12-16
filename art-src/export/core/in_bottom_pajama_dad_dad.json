@@ -1,0 +1,30 @@
+{
+  "id": "in_bottom_pajama_dad_dad",
+  "collection": "in",
+  "slot": "bottom",
+  "name": "Pajama",
+  "parts": [
+    {
+      "part": "main",
+      "file": "wardrobe/in/in_bottom_pajama_dad_dad__main.webp",
+      "offset": [
+        295,
+        1094
+      ],
+      "size": [
+        466,
+        846
+      ],
+      "z": 302,
+      "group": "body"
+    }
+  ],
+  "thumb": "wardrobe/in/in_bottom_pajama_dad_dad__thumb.webp",
+  "tags": [
+    "indian",
+    "everyday"
+  ],
+  "bodies": [
+    "dad"
+  ]
+}

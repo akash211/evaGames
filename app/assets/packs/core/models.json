@@ -20,16 +20,17 @@
     "we_shoes_sneakers_white_girl11"
    ],
    "base": {
-    "file": "avatar/model_girl11__base.webp",
+    "file": "avatar/model_girl11__haircap.webp",
     "offset": [
-     147,
+     143,
      72
     ],
     "size": [
      748,
-     1925
+     1933
     ]
-   }
+   },
+   "defaultHair": "hair_girl11_1"
   },
   {
    "id": "boy7",
@@ -42,16 +43,17 @@
     "we_shoes_sneakers_blue_boy7"
    ],
    "base": {
-    "file": "avatar/model_boy7__base.webp",
+    "file": "avatar/model_boy7__haircap.webp",
     "offset": [
-     207,
-     90
+     201,
+     93
     ],
     "size": [
-     636,
-     1902
+     650,
+     1900
     ]
-   }
+   },
+   "defaultHair": "hair_boy7_2"
   },
   {
    "id": "dad",
@@ -59,21 +61,22 @@
    "icon": "man",
    "ready": true,
    "base": {
-    "file": "avatar/model_dad__base.webp",
+    "file": "avatar/model_dad__haircap.webp",
     "offset": [
-     182,
-     86
+     174,
+     111
     ],
     "size": [
-     684,
-     1903
+     700,
+     1878
     ]
    },
    "starter": [
     "we_top_shirt_check_dad",
     "we_bottom_jeans_dad_dad",
     "we_shoes_sneakers_dad_dad"
-   ]
+   ],
+   "defaultHair": "hair_dad_1"
   },
   {
    "id": "bunny",
@@ -102,21 +105,22 @@
    "icon": "face_4",
    "ready": true,
    "base": {
-    "file": "avatar/model_girl6__base.webp",
+    "file": "avatar/model_girl6__haircap.webp",
     "offset": [
      75,
-     109
+     120
     ],
     "size": [
      892,
-     1887
+     1877
     ]
    },
    "starter": [
     "we_top_tee_stars_girl6",
     "we_bottom_leggings_pink_girl6",
     "we_shoes_sneakers_purple_girl6"
-   ]
+   ],
+   "defaultHair": "hair_girl6_1"
   },
   {
    "id": "woman20",
@@ -124,20 +128,21 @@
    "icon": "woman",
    "ready": true,
    "base": {
-    "file": "avatar/model_woman20__base.webp",
+    "file": "avatar/model_woman20__haircap.webp",
     "offset": [
-     249,
-     73
+     250,
+     74
     ],
     "size": [
-     533,
-     1927
+     535,
+     1926
     ]
    },
    "starter": [
     "we_bottom_jeans_woman_woman20",
     "we_shoes_flats_woman_woman20"
-   ]
+   ],
+   "defaultHair": "hair_woman20_1"
   }
  ]
 }

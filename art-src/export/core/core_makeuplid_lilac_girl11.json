@@ -1,0 +1,30 @@
+{
+  "id": "core_makeuplid_lilac_girl11",
+  "collection": "core",
+  "slot": "makeupLid",
+  "name": "Lilac Shimmer",
+  "parts": [
+    {
+      "part": "main",
+      "file": "wardrobe/core/core_makeuplid_lilac_girl11__main.webp",
+      "offset": [
+        240,
+        55
+      ],
+      "size": [
+        568,
+        680
+      ],
+      "z": 498,
+      "group": "head"
+    }
+  ],
+  "thumb": "wardrobe/core/core_makeuplid_lilac_girl11__thumb.webp",
+  "tags": [
+    "face"
+  ],
+  "bodies": [
+    "girl11"
+  ],
+  "hideInViews": true
+}

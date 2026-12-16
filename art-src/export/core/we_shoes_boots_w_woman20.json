@@ -1,0 +1,30 @@
+{
+  "id": "we_shoes_boots_w_woman20",
+  "collection": "we",
+  "slot": "shoes",
+  "name": "Ankle Boots",
+  "parts": [
+    {
+      "part": "main",
+      "file": "wardrobe/we/we_shoes_boots_w_woman20__main.webp",
+      "offset": [
+        267,
+        605
+      ],
+      "size": [
+        506,
+        1391
+      ],
+      "z": 232,
+      "group": "body"
+    }
+  ],
+  "thumb": "wardrobe/we/we_shoes_boots_w_woman20__thumb.webp",
+  "tags": [
+    "western",
+    "winter"
+  ],
+  "bodies": [
+    "woman20"
+  ]
+}
